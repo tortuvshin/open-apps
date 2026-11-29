@@ -4,6 +4,7 @@ name: Off Grid AI Desktop
 repoUrl: https://github.com/off-grid-ai/OGAD
 projectType: real-app
 category: productivity
+stack: javascript
 summary: A desktop AI app for macOS, Windows and Linux that downloads open models and runs them on
   your own computer for chat, vision, image generation, voice and questions over your documents. It
   also serves those models to other apps through one local OpenAI-compatible API.
