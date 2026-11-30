@@ -14,6 +14,21 @@ tags:
   - image-viewer
   - animated-webp
   - pdf-viewer
+distribution:
+  channels:
+    - type: github-releases
+      platform: macos
+      label: Apple silicon and Intel DMGs
+      url: https://github.com/ixiehao/LumaView/releases/latest
+bestFor:
+  - Browsing an existing image folder from Finder without importing it.
+  - Checking EXIF information and quickly paging through PDFs or animations.
+whyListed:
+  - It documents how a native Swift app handles Finder launches and keeps navigation and zoom state per window.
+  - The project pairs a runnable, dual-architecture viewer with public development notes and format limitations that make it useful as a small macOS reference app.
+caveats:
+  - Requires macOS 12 or later and a DMG for your Mac's architecture.
+  - Current downloads are ad-hoc signed and lack Apple notarization.
 seo:
   title: LumaView – Open Source Image Viewer for Mac
   description: A native macOS viewer for browsing folders, checking EXIF metadata, playing animations and reading PDFs.
