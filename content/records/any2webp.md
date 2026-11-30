@@ -15,6 +15,21 @@ tags:
   - gif
   - image-converter
   - frame-editor
+distribution:
+  channels:
+    - type: website
+      platform: macos
+      label: Stable Apple silicon DMG
+      url: https://ixiehao.github.io/Any2WebP/download/
+bestFor:
+  - Making or comparing short animated WebP and GIF exports locally.
+  - Studying a Tauri app that connects a desktop frame editor to libwebp.
+whyListed:
+  - The published hummingbird example lets readers compare the source GIF and lossless WebP from the documented workflow.
+  - The repository includes the codec, frame-editing workflow, build notes and tests, which make the app useful to study independently of its star count.
+caveats:
+  - The stable Mac download requires Apple silicon and macOS 26 or later.
+  - Video import requires FFmpeg and ffprobe. The separate Windows x64 build is a preview.
 seo:
   title: Any2WebP – Open Source WebP and GIF Converter
   description: Batch-convert images and make or edit animated WebP and GIF files without uploading your media.
