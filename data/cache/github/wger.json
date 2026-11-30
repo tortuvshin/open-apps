@@ -3,7 +3,7 @@
   "slug": "wger",
   "repoUrl": "https://github.com/wger-project/flutter",
   "source": "api",
-  "lastSuccessAt": "2026-11-15T10:39:51.359Z",
+  "lastSuccessAt": "2026-11-30T03:28:38.889Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:13:42.780Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/wger-project/flutter/releases{/id}",
       "deployments_url": "https://api.github.com/repos/wger-project/flutter/deployments",
       "created_at": "2020-09-12T10:09:59Z",
-      "updated_at": "2026-11-15T03:06:57Z",
-      "pushed_at": "2026-11-13T08:24:44Z",
+      "updated_at": "2026-11-28T08:47:12Z",
+      "pushed_at": "2026-11-26T15:58:24Z",
       "git_url": "git://github.com/wger-project/flutter.git",
       "ssh_url": "git@github.com:wger-project/flutter.git",
       "clone_url": "https://github.com/wger-project/flutter.git",
       "svn_url": "https://github.com/wger-project/flutter",
       "homepage": "",
       "size": 400675,
-      "stargazers_count": 995,
+      "stargazers_count": 1002,
       "watchers_count": 943,
       "language": "Dart",
       "has_issues": true,
@@ -118,7 +118,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 456,
+      "forks_count": 460,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -211,7 +211,7 @@
       "contributorsKnown": 336
     },
     "sync": {
-      "syncedAt": "2026-11-15T10:39:51.359Z",
+      "syncedAt": "2026-11-30T03:28:38.889Z",
       "source": "api"
     },
     "languages": {
@@ -259,13 +259,13 @@
         "facts": {
           "appId": "de.wger.flutter",
           "suggestedVersionCode": 290,
-          "evidence": "https://github.com/wger-project/flutter/blob/b7b7f25a977d2ae5f75273509cdc31e00a5b2c57/android/app/build.gradle",
+          "evidence": "https://github.com/wger-project/flutter/blob/6fc01581fbafce0d3333935ed817c64595863421/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/de.wger.flutter",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -276,12 +276,12 @@
         "facts": {
           "appId": "de.wger.flutter",
           "match": "metainfo",
-          "evidence": "https://github.com/wger-project/flutter/blob/b7b7f25a977d2ae5f75273509cdc31e00a5b2c57/flatpak/de.wger.flutter.metainfo.xml"
+          "evidence": "https://github.com/wger-project/flutter/blob/6fc01581fbafce0d3333935ed817c64595863421/flatpak/de.wger.flutter.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/de.wger.flutter",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -305,10 +305,10 @@
         "type": "package-manager",
         "platform": "linux",
         "label": "AUR",
-        "url": "https://aur.archlinux.org/packages/flutter-gradle",
+        "url": "https://aur.archlinux.org/packages/flutter",
         "facts": {
           "repository": "aur",
-          "package": "flutter-gradle",
+          "package": "flutter",
           "version": "3.41.2",
           "project": "flutter",
           "match": "project-name",
@@ -317,7 +317,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/flutter/versions",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -328,7 +328,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "flutter",
-          "version": "3.50.0",
+          "version": "3.50.1",
           "project": "flutter",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -336,7 +336,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/flutter/versions",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -347,7 +347,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "flutter",
-          "version": "3.47.4",
+          "version": "3.47.9",
           "project": "flutter",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -355,7 +355,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/flutter/versions",
-          "fetchedAt": "2026-11-01T10:21:00.168Z"
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -366,7 +366,7 @@
         "facts": {
           "repository": "scoop",
           "package": "flutter",
-          "version": "3.50.0",
+          "version": "3.50.1",
           "project": "flutter",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -374,7 +374,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/flutter/versions",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       }
     ],
@@ -528,8 +528,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/wger-project/flutter/blob/b7b7f25a977d2ae5f75273509cdc31e00a5b2c57/flatpak/de.wger.flutter.metainfo.xml",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "url": "https://github.com/wger-project/flutter/blob/6fc01581fbafce0d3333935ed817c64595863421/flatpak/de.wger.flutter.metainfo.xml",
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -537,8 +537,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/wger-project/flutter/blob/b7b7f25a977d2ae5f75273509cdc31e00a5b2c57/flatpak/de.wger.flutter.metainfo.xml",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "url": "https://github.com/wger-project/flutter/blob/6fc01581fbafce0d3333935ed817c64595863421/flatpak/de.wger.flutter.metainfo.xml",
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       },
       {
@@ -546,8 +546,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/wger-project/flutter/blob/b7b7f25a977d2ae5f75273509cdc31e00a5b2c57/flatpak/de.wger.flutter.metainfo.xml",
-          "fetchedAt": "2026-11-15T10:39:49.411Z"
+          "url": "https://github.com/wger-project/flutter/blob/6fc01581fbafce0d3333935ed817c64595863421/flatpak/de.wger.flutter.metainfo.xml",
+          "fetchedAt": "2026-11-30T03:28:37.129Z"
         }
       }
     ]

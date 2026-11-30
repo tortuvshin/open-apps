@@ -3,7 +3,7 @@
   "slug": "comfyui",
   "repoUrl": "https://github.com/Comfy-Org/ComfyUI",
   "source": "api",
-  "lastSuccessAt": "2026-11-15T10:30:54.541Z",
+  "lastSuccessAt": "2026-11-30T03:19:55.648Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:12:52.014Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "Comfy-Org/ComfyUI",
-      "stargazers_count": 146923,
-      "forks_count": 17520,
-      "open_issues_count": 5541,
+      "stargazers_count": 149261,
+      "forks_count": 17818,
+      "open_issues_count": 5674,
       "language": "Python",
-      "pushed_at": "2026-11-15T09:20:40Z",
-      "updated_at": "2026-11-15T10:19:55Z",
+      "pushed_at": "2026-11-30T00:12:29Z",
+      "updated_at": "2026-11-30T03:10:02Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -47,10 +47,10 @@
         "stable-diffusion"
       ]
     },
-    "latestReleaseAt": "2026-11-10T21:42:42Z",
+    "latestReleaseAt": "2026-11-18T22:55:32Z",
     "homepage": "https://www.comfy.org/",
     "sync": {
-      "syncedAt": "2026-11-15T10:30:54.541Z",
+      "syncedAt": "2026-11-30T03:19:55.648Z",
       "source": "api"
     }
   },
@@ -79,15 +79,15 @@
         "facts": {
           "repository": "aur",
           "package": "comfyui",
-          "version": "0.43.0",
+          "version": "0.46.0",
           "project": "comfyui",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/comfyui/versions",
-          "fetchedAt": "2026-11-08T09:57:50.547Z"
+          "fetchedAt": "2026-11-30T03:19:53.547Z"
         }
       },
       {
@@ -98,7 +98,7 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "comfyui",
-          "version": "0.44.0",
+          "version": "0.45.4",
           "project": "comfyui",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -106,7 +106,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/comfyui/versions",
-          "fetchedAt": "2026-11-15T10:30:52.561Z"
+          "fetchedAt": "2026-11-30T03:19:53.547Z"
         }
       }
     ],

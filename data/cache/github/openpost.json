@@ -3,7 +3,7 @@
   "slug": "openpost",
   "repoUrl": "https://github.com/getopenpost/openpost",
   "source": "api",
-  "lastSuccessAt": "2026-11-15T10:36:00.989Z",
+  "lastSuccessAt": "2026-11-30T03:24:58.641Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:12:07.421Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "getopenpost/openpost",
-      "stargazers_count": 915,
-      "forks_count": 127,
-      "open_issues_count": 1,
+      "stargazers_count": 994,
+      "forks_count": 144,
+      "open_issues_count": 6,
       "language": "TypeScript",
-      "pushed_at": "2026-11-14T18:04:25Z",
-      "updated_at": "2026-11-15T06:52:08Z",
+      "pushed_at": "2026-11-29T22:10:11Z",
+      "updated_at": "2026-11-30T02:56:56Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -54,17 +54,14 @@
         "golang",
         "mcp-server",
         "self-hosted",
-        "social-media",
-        "social-media-automation",
         "social-media-scheduler",
-        "svelte",
-        "sveltekit"
+        "svelte"
       ]
     },
-    "latestReleaseAt": "2026-11-14T18:03:44Z",
+    "latestReleaseAt": "2026-11-29T22:07:34Z",
     "homepage": "https://openpo.st",
     "sync": {
-      "syncedAt": "2026-11-15T10:36:00.989Z",
+      "syncedAt": "2026-11-30T03:24:58.641Z",
       "source": "api"
     }
   },
@@ -91,15 +88,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/getopenpost/openpost/releases/latest",
         "facts": {
-          "tag": "v7.41.6",
+          "tag": "v7.43.2",
           "assets": [
             "openpost-app-android.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/getopenpost/openpost/releases/tag/v7.41.6",
-          "fetchedAt": "2026-11-15T10:35:57.957Z"
+          "url": "https://github.com/getopenpost/openpost/releases/tag/v7.43.2",
+          "fetchedAt": "2026-11-30T03:24:55.353Z"
         }
       },
       {
@@ -108,7 +105,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/getopenpost/openpost/releases/latest",
         "facts": {
-          "tag": "v7.41.6",
+          "tag": "v7.43.2",
           "assets": [
             "openpost-cli-windows-amd64.exe",
             "openpost-mcp-windows-amd64.exe",
@@ -117,8 +114,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/getopenpost/openpost/releases/tag/v7.41.6",
-          "fetchedAt": "2026-11-15T10:35:57.957Z"
+          "url": "https://github.com/getopenpost/openpost/releases/tag/v7.43.2",
+          "fetchedAt": "2026-11-30T03:24:55.353Z"
         }
       }
     ],
