@@ -60,6 +60,7 @@ whyListed:
   - Keeps no accounts, analytics or tracking cookies, converts prices into 37 currencies with the
     European Central Bank's daily rates, and speaks 17 languages.
 caveats:
+  - Young project (first release March 2026), listed as an exception to the 50-star guideline because it runs as a live public service with iOS and Android apps, is released almost daily and has outside contributors.
   - Prices exist only where a source publishes them. The United States has EV chargers only, and the
     twelve Fuelo.net countries, Ireland and Norway show their last prices because those sources refuse
     scrapers or went offline.

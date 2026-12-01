@@ -24,6 +24,9 @@ tags:
   - peercoin
   - proof-of-stake
   - electrumx
+caveats:
+  - Small community, listed as an exception to the 50-star guideline because it is the official Peercoin wallet, with five years of releases and outside contributors.
+  - Development slowed in 2026; the last release was in July 2026.
 seo:
   title: "Peercoin Flutter Review: Peercoin Wallet App"
   description: Peercoin Flutter is a self-custodial light wallet for Peercoin on Android, iOS and the web, with seed phrase backup and testnet support. AGPL-3.0.

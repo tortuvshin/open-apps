@@ -44,11 +44,11 @@ whyListed:
   - Both speech engines run locally on Core ML; recognition works offline after the model download.
   - Ships expected model digests in the signed app and refuses downloaded models that do not match.
 caveats:
+  - Young project (first release August 2026), listed as an exception to the 50-star guideline because it is actively released, has outside contributors, verifies its model downloads and publishes a reproducible benchmark.
   - Apple silicon and macOS 14 or later only.
   - Dictation only — there is no file or recording import.
   - Optional Plainsay Cloud (hosted transcription and cleanup) is a paid subscription and sends audio
     to the service; Voice Edit and LLM cleanup send text to the provider you configure.
-  - Young project — first public in August 2026.
 relations:
   - type: alternative-to
     to: wispr-flow

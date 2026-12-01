@@ -59,6 +59,7 @@ whyListed:
   - The monorepo provides a concrete example of sharing password-manager schemas and cryptographic
     workflows across several TypeScript clients.
 caveats:
+  - Small community, listed as an exception to the 50-star guideline because it has been developed since 2021 and ships a working web vault and browser extensions in the Chrome, Firefox and Edge stores.
   - Authier is early-stage and has not published an independent third-party security audit; an
     established audited password manager is the safer default for important secrets.
   - The native React Native clients are present in source but are not a current public download

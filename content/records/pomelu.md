@@ -27,6 +27,11 @@ distribution:
       url: https://github.com/ateymoori/pomelu/releases/latest
     - type: play-store
       url: https://play.google.com/store/apps/details?id=se.royan.pomelu
+    - type: app-store
+      platform: ios
+      label: App Store
+      url: https://apps.apple.com/app/id6826160384
+      verified: true
 tags:
   - self-hosted
   - privacy
@@ -40,9 +45,9 @@ whyListed:
   - No account and no tracking; chats go straight between the phone and your own agent
   - Layouts for foldables and tablets, with TalkBack and VoiceOver support
 caveats:
-  - Needs a running Hermes Agent 0.21.5 or newer; it is a client, not a standalone assistant
-  - Bot Screen needs a Linux gateway host with Bot Screen set up
-  - Young project (first public release October 2026)
+  - Young project (first release October 2026), listed as an exception to the 50-star guideline because it ships on Google Play and the App Store and already gets feature requests from outside users.
+  - Needs a running Hermes Agent 0.21.5 or newer; it is a client, not a standalone assistant.
+  - Bot Screen needs a Linux gateway host with Bot Screen set up.
 addedAt: 2026-11-03
 submittedBy: royan-agent
 ---

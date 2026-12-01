@@ -63,12 +63,11 @@ whyListed:
   - The project documents installation, self-hosting, hardware expectations, release verification,
     privacy, governance, and third-party package licensing.
 caveats:
+  - Young project (first release August 2026), listed as an exception to the 50-star guideline because it is a complete POS with packaged releases for Windows, macOS and Linux, and shop operators already file issues and send fixes.
   - Posnic-owned source is AGPL-3.0-only, while release packages bundle separately licensed
     components including MongoDB Community Server under SSPL-1.0.
   - Windows is the best-tested retail-hardware target; macOS and Linux builds are published but
     tested less.
-  - The project is early and low-star, so evaluate it as a useful codebase rather than a popularity
-    signal.
 seo:
   title: "Posnic POS: Offline POS & Billing Software"
   description: Posnic POS is offline-first POS and billing software for shops and restaurants on Windows, macOS and Linux, with inventory and receipts. AGPL-3.0.

@@ -54,12 +54,12 @@ whyListed:
   - Notes, transcripts and audio land in files you own, with export folders, hooks, a signed webhook
     and an API to hand them on.
 caveats:
+  - Young project (first release September 2026), listed as an exception to the 50-star guideline because it ships frequent releases with a Homebrew tap and a self-hosted transcription server, and is one of few open-source call recorders that transcribe on the device without a meeting bot.
   - The recorder needs an Apple silicon Mac with macOS 14.4 or later; the Windows and Linux builds are
     the command line only and cannot record.
   - Ask, enhanced notes and the rolling memo use a language model, by default your own Claude Code or
     Codex, which sends the transcript to Anthropic or OpenAI; a local OpenAI-compatible model or no
     provider keeps it on the machine.
-  - Young project — first public in September 2026, 1.0.0 in October 2026.
 relations:
   - type: alternative-to
     to: granola

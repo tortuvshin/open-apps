@@ -24,7 +24,8 @@ whyListed:
   - The public repository contains the MIT-licensed application, with installation and project-agent documentation.
   - Tasks combine a brief and shared context with returned reports and files for review.
 caveats:
-  - Infrastructure and model usage have separate costs despite the free Community software license.
+  - Young project (first release February 2026), listed as an exception to the 50-star guideline because it has a team of several maintainers, releases several times a week and gets bug reports from outside users.
+  - Infrastructure and model usage cost extra, even on the free Community plan.
   - Assigning an agent does not automatically start a run; execution needs an explicit start and output review.
   - These notes are based on public documentation, not independent runtime testing.
 tags:

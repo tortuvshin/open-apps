@@ -46,7 +46,9 @@ whyListed:
   - The codebase combines a Tauri desktop app, Rust CLI, local transcription, Markdown storage, and
     read-only MCP access.
 caveats:
-  - The desktop app currently requires an Apple Silicon Mac; the CLI also supports Linux.
+  - Young project (first release August 2026), listed as an exception to the 50-star guideline because it ships signed, notarized macOS builds on a frequent release schedule and keeps meeting notes as plain local Markdown with no account or backend.
+  - Built on the Anarlog codebase, whose history makes up most of the repository.
+  - The desktop app is for Apple Silicon Macs, with a Windows 11 port in preview; the CLI also supports Linux.
 relations:
   - type: alternative-to
     to: granola
