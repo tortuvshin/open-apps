@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "slug": "terax-ai",
   "repoUrl": "https://github.com/crynta/terax-ai",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T17:02:14.410Z",
   "partialFailures": [
     {
@@ -12,6 +12,16 @@
     },
     {
       "at": "2026-12-01T14:51:29.884Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:39:54.512Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:39:54.512Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -24,8 +34,8 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:02:14.410Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:39:54.512Z",
+      "source": "html"
     },
     "repository": {
       "full_name": "crynta/terax-ai",
@@ -143,12 +153,12 @@
           "version": "0.9.0",
           "project": "terax-ai",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/terax-ai/versions",
-          "fetchedAt": "2026-12-01T17:02:12.015Z"
+          "fetchedAt": "2026-12-01T17:39:53.273Z"
         }
       }
     ],

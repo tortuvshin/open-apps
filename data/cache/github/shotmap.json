@@ -2,11 +2,21 @@
   "schemaVersion": 1,
   "slug": "shotmap",
   "repoUrl": "https://github.com/ixiehao/ShotMap",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T17:01:15.153Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:52.826Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:39:18.418Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:39:18.418Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -42,8 +52,13 @@
     "latestReleaseAt": "2026-11-21T00:24:47Z",
     "homepage": "https://ixiehao.github.io/ShotMap/",
     "sync": {
-      "syncedAt": "2026-12-01T17:01:15.153Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:39:18.418Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "MIT",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

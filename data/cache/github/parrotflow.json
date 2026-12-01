@@ -2,11 +2,21 @@
   "schemaVersion": 1,
   "slug": "parrotflow",
   "repoUrl": "https://github.com/znat/parrotflow",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T16:59:49.262Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:49:56.899Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:38:20.331Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:38:20.331Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -41,8 +51,13 @@
     "latestReleaseAt": "2026-11-11T12:08:28Z",
     "homepage": "https://parrotflow.io",
     "sync": {
-      "syncedAt": "2026-12-01T16:59:49.262Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:38:20.331Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "GPL-3.0",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

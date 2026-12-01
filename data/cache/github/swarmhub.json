@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "slug": "swarmhub",
+  "repoUrl": "https://github.com/conrader/swarmhub",
+  "source": "html",
+  "lastSuccessAt": null,
+  "partialFailures": [
+    {
+      "at": "2026-12-01T17:39:38.662Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:39:38.662Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
+  "github": {
+    "html": {
+      "license": "MIT",
+      "language": null,
+      "topics": []
+    },
+    "sync": {
+      "syncedAt": "2026-12-01T17:39:38.662Z",
+      "source": "html"
+    }
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [],
+    "screenshots": []
+  }
+}

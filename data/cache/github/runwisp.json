@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "slug": "runwisp",
   "repoUrl": "https://github.com/runwisp/runwisp",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T17:01:04.937Z",
   "partialFailures": [
     {
@@ -12,6 +12,16 @@
     },
     {
       "at": "2026-12-01T14:50:44.795Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:39:10.519Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:39:10.519Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -59,8 +69,8 @@
     "latestReleaseAt": "2026-11-25T12:10:50Z",
     "homepage": "https://runwisp.com/",
     "sync": {
-      "syncedAt": "2026-12-01T17:01:04.937Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:39:10.519Z",
+      "source": "html"
     },
     "html": {
       "license": "GPL-3.0",
@@ -115,12 +125,12 @@
           "version": "1.11.0",
           "project": "runwisp",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/runwisp/versions",
-          "fetchedAt": "2026-12-01T17:01:01.752Z"
+          "fetchedAt": "2026-12-01T17:39:09.277Z"
         }
       }
     ],
