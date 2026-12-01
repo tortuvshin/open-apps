@@ -3,17 +3,23 @@
   "slug": "orbi",
   "repoUrl": "https://github.com/orbi-build/orbi",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:20.204Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:14:19.549Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:14:19.549Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Open-source (AGPL-3.0), self-hostable lights-out software factory for the agent era: label a GitHub Issue, get an independently reviewed, merged PR and a tagged release.",
   "github": {
     "repository": {
       "full_name": "orbi-build/orbi",
       "stargazers_count": 263,
       "forks_count": 33,
-      "open_issues_count": 39,
+      "open_issues_count": 17,
       "language": "Python",
-      "pushed_at": "2026-11-30T02:41:42Z",
+      "pushed_at": "2026-12-01T12:05:48Z",
       "updated_at": "2026-11-27T18:58:15Z",
       "archived": false,
       "disabled": false,
@@ -44,10 +50,10 @@
         "software-delivery"
       ]
     },
-    "latestReleaseAt": "2026-11-29T18:24:20Z",
+    "latestReleaseAt": "2026-12-01T05:54:28Z",
     "homepage": "https://orbi.build",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:20.204Z",
+      "syncedAt": "2026-12-01T16:14:19.549Z",
       "source": "api"
     }
   },

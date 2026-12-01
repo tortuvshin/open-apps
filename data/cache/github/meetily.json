@@ -3,13 +3,8 @@
   "slug": "meetily",
   "repoUrl": "https://github.com/Zackriya-Solutions/meetily",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:23:37.655Z",
+  "lastSuccessAt": "2026-12-01T16:11:55.533Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:11:22.761Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:35:37.733Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:17:34.530Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:11:55.533Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
   "github": {
     "repository": {
       "full_name": "Zackriya-Solutions/meetily",
-      "stargazers_count": 33140,
-      "forks_count": 3684,
-      "open_issues_count": 426,
+      "stargazers_count": 33183,
+      "forks_count": 3688,
+      "open_issues_count": 428,
       "language": "Rust",
       "pushed_at": "2026-11-14T14:05:41Z",
-      "updated_at": "2026-11-30T02:25:27Z",
+      "updated_at": "2026-12-01T15:56:44Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -74,7 +74,7 @@
     "latestReleaseAt": "2026-11-14T13:53:36Z",
     "homepage": "https://meetily.ai",
     "sync": {
-      "syncedAt": "2026-11-30T03:23:37.655Z",
+      "syncedAt": "2026-12-01T16:11:55.533Z",
       "source": "api"
     }
   },

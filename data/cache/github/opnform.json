@@ -3,7 +3,7 @@
   "slug": "opnform",
   "repoUrl": "https://github.com/OpnForm/OpnForm",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:17.805Z",
+  "lastSuccessAt": "2026-12-01T16:14:16.814Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:17:06.476Z",
@@ -19,6 +19,11 @@
       "at": "2026-09-30T16:18:51.930Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:14:16.814Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Beautiful Open-Source Form Builder",
@@ -26,11 +31,11 @@
     "repository": {
       "full_name": "OpnForm/OpnForm",
       "stargazers_count": 4043,
-      "forks_count": 590,
-      "open_issues_count": 23,
+      "forks_count": 589,
+      "open_issues_count": 20,
       "language": "PHP",
-      "pushed_at": "2026-11-28T09:25:44Z",
-      "updated_at": "2026-11-29T03:08:22Z",
+      "pushed_at": "2026-12-01T10:37:58Z",
+      "updated_at": "2026-11-30T22:26:02Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -51,7 +56,7 @@
     "latestReleaseAt": "2026-11-27T10:36:31Z",
     "homepage": "https://opnform.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:17.805Z",
+      "syncedAt": "2026-12-01T16:14:16.814Z",
       "source": "api"
     }
   },

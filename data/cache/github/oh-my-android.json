@@ -3,7 +3,7 @@
   "slug": "oh-my-android",
   "repoUrl": "https://github.com/ateymoori/oh-my-android",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:14.995Z",
+  "lastSuccessAt": "2026-12-01T16:12:48.952Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:19:17.179Z",
@@ -14,6 +14,11 @@
       "at": "2026-09-30T16:18:01.329Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:12:48.952Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Free ADB GUI and Android Emulator control panel for macOS. One click for dark mode, font scale, RTL and pseudo-locales, TalkBack, layout bounds, network speed and GPS: no adb commands. Layout Inspector in dp for any app (Compose and Views) with Figma overlay and TalkBack-order audit. Plus an MCP server for AI agents.",
@@ -24,7 +29,7 @@
       "forks_count": 15,
       "open_issues_count": 4,
       "language": "Swift",
-      "pushed_at": "2026-11-29T20:28:22Z",
+      "pushed_at": "2026-12-01T01:56:22Z",
       "updated_at": "2026-11-26T12:50:07Z",
       "archived": false,
       "disabled": false,
@@ -59,7 +64,7 @@
     "latestReleaseAt": "2026-11-17T21:19:44Z",
     "homepage": "https://royan.se/work/oh-my-android/",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:14.995Z",
+      "syncedAt": "2026-12-01T16:12:48.952Z",
       "source": "api"
     }
   },

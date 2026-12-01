@@ -3,18 +3,24 @@
   "slug": "pomelu",
   "repoUrl": "https://github.com/ateymoori/pomelu",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:56.326Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:15:00.322Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:15:00.322Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Pomelu: open-source Android & iOS app for Hermes Agent (Nous Research). Chat with your self-hosted AI agent on phone, foldable and tablet: voice, files, approvals, Bot Screen.",
   "github": {
     "repository": {
       "full_name": "ateymoori/pomelu",
-      "stargazers_count": 22,
+      "stargazers_count": 23,
       "forks_count": 4,
-      "open_issues_count": 4,
+      "open_issues_count": 6,
       "language": "Dart",
-      "pushed_at": "2026-11-21T13:57:02Z",
-      "updated_at": "2026-11-29T16:41:20Z",
+      "pushed_at": "2026-12-01T03:16:08Z",
+      "updated_at": "2026-12-01T02:54:25Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-21T13:57:02Z",
     "homepage": "https://royan.se/pomelu/",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:56.326Z",
+      "syncedAt": "2026-12-01T16:15:00.322Z",
       "source": "api"
     }
   },

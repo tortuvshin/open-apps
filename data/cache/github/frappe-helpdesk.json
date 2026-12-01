@@ -3,7 +3,7 @@
   "slug": "frappe-helpdesk",
   "repoUrl": "https://github.com/frappe/helpdesk",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:01.661Z",
+  "lastSuccessAt": "2026-12-01T16:08:33.422Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:13:48.750Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:15:39.339Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:08:33.422Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Modern, Streamlined, Free and Open Source Customer Service Software",
   "github": {
     "repository": {
       "full_name": "frappe/helpdesk",
-      "stargazers_count": 3524,
-      "forks_count": 1038,
-      "open_issues_count": 213,
+      "stargazers_count": 3525,
+      "forks_count": 1041,
+      "open_issues_count": 218,
       "language": "Vue",
-      "pushed_at": "2026-11-29T22:08:18Z",
-      "updated_at": "2026-11-29T23:02:18Z",
+      "pushed_at": "2026-12-01T05:54:43Z",
+      "updated_at": "2026-12-01T14:54:49Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -57,7 +62,7 @@
     "latestReleaseAt": "2026-11-25T22:09:30Z",
     "homepage": "https://frappe.io/helpdesk",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:01.661Z",
+      "syncedAt": "2026-12-01T16:08:33.422Z",
       "source": "api"
     }
   },

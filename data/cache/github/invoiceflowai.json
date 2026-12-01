@@ -3,24 +3,29 @@
   "slug": "invoiceflowai",
   "repoUrl": "https://github.com/EthanYoQ/Invoice-Downloader",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:56.947Z",
+  "lastSuccessAt": "2026-12-01T16:09:39.257Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:16:22.811Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:09:39.257Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "电子发票整理与报销准备工具：从邮箱批量收集 PDF/OFD/XML 发票，OCR 识别、分类归档并生成 Excel 汇总；提供 Windows/macOS 桌面版与 DSH 插件。",
   "github": {
     "repository": {
       "full_name": "EthanYoQ/Invoice-Downloader",
-      "stargazers_count": 562,
+      "stargazers_count": 563,
       "forks_count": 60,
       "open_issues_count": 2,
       "language": "Python",
       "pushed_at": "2026-11-24T08:14:53Z",
-      "updated_at": "2026-11-28T16:47:17Z",
+      "updated_at": "2026-12-01T15:45:23Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -52,7 +57,7 @@
     "latestReleaseAt": "2026-09-25T10:06:22Z",
     "homepage": "https://github.com/EthanYoQ/Invoice-Downloader/releases/latest",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:56.947Z",
+      "syncedAt": "2026-12-01T16:09:39.257Z",
       "source": "api"
     }
   },

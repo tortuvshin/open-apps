@@ -3,8 +3,14 @@
   "slug": "plainsay",
   "repoUrl": "https://github.com/conrader/plainsay",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:45.178Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:14:48.262Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:14:48.262Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Native Mac dictation in a 12 MB download. Free Local mode with Whisper + Parakeet, reproducible benchmarks, optional Cloud. MIT-licensed client.",
   "github": {
     "repository": {
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-22T20:55:24Z",
     "homepage": "https://plainsay.app",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:45.178Z",
+      "syncedAt": "2026-12-01T16:14:48.262Z",
       "source": "api"
     }
   },

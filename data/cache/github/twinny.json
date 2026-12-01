@@ -3,7 +3,7 @@
   "slug": "twinny",
   "repoUrl": "https://github.com/twinnydotdev/twinny",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:27:48.334Z",
+  "lastSuccessAt": "2026-12-01T16:17:45.251Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:18:57.061Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:20:36.794Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:17:45.251Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-source AI coding assistant for VS Code. Coding agent, code completion, chat, edits and reviews with local or hosted models. Your models, your infrastructure.",
   "github": {
     "repository": {
       "full_name": "twinnydotdev/twinny",
-      "stargazers_count": 3712,
-      "forks_count": 248,
+      "stargazers_count": 3711,
+      "forks_count": 247,
       "open_issues_count": 67,
       "language": "TypeScript",
-      "pushed_at": "2026-11-24T13:10:27Z",
-      "updated_at": "2026-11-30T03:06:50Z",
+      "pushed_at": "2026-11-30T15:03:24Z",
+      "updated_at": "2026-12-01T06:04:56Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -62,7 +67,7 @@
     "latestReleaseAt": "2026-09-22T10:32:33Z",
     "homepage": "https://twinny.dev",
     "sync": {
-      "syncedAt": "2026-11-30T03:27:48.334Z",
+      "syncedAt": "2026-12-01T16:17:45.251Z",
       "source": "api"
     }
   },

@@ -3,13 +3,8 @@
   "slug": "wger",
   "repoUrl": "https://github.com/wger-project/flutter",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:38.889Z",
+  "lastSuccessAt": "2026-12-01T16:18:47.850Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:13:42.780Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:38:03.969Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:21:15.744Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:18:47.850Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Flutter fitness/workout app for wger",
@@ -102,7 +102,7 @@
       "deployments_url": "https://api.github.com/repos/wger-project/flutter/deployments",
       "created_at": "2020-09-12T10:09:59Z",
       "updated_at": "2026-11-28T08:47:12Z",
-      "pushed_at": "2026-11-26T15:58:24Z",
+      "pushed_at": "2026-12-01T00:55:30Z",
       "git_url": "git://github.com/wger-project/flutter.git",
       "ssh_url": "git@github.com:wger-project/flutter.git",
       "clone_url": "https://github.com/wger-project/flutter.git",
@@ -118,11 +118,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 460,
+      "forks_count": 459,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 98,
+      "open_issues_count": 105,
       "license": {
         "spdx_id": "AGPL-3.0",
         "name": "AGPL-3.0"
@@ -211,7 +211,7 @@
       "contributorsKnown": 336
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:28:38.889Z",
+      "syncedAt": "2026-12-01T16:18:47.850Z",
       "source": "api"
     },
     "languages": {

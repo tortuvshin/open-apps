@@ -3,13 +3,8 @@
   "slug": "freeflow",
   "repoUrl": "https://github.com/zachlatta/freeflow",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:04.153Z",
+  "lastSuccessAt": "2026-12-01T16:08:36.500Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:10:10.702Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:34:21.908Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:15:41.282Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:08:36.500Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Free & fast alternative to Wispr Flow",
   "github": {
     "repository": {
       "full_name": "zachlatta/freeflow",
-      "stargazers_count": 3165,
-      "forks_count": 323,
+      "stargazers_count": 3168,
+      "forks_count": 322,
       "open_issues_count": 72,
       "language": "Swift",
       "pushed_at": "2026-11-23T12:48:12Z",
-      "updated_at": "2026-11-28T17:31:09Z",
+      "updated_at": "2026-11-30T17:04:57Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -53,7 +53,7 @@
     "latestReleaseAt": "2026-10-09T07:43:25Z",
     "homepage": "https://freeflow.zachlatta.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:04.153Z",
+      "syncedAt": "2026-12-01T16:08:36.500Z",
       "source": "api"
     }
   },

@@ -3,7 +3,7 @@
   "slug": "vicinae",
   "repoUrl": "https://github.com/vicinaehq/vicinae",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:03.816Z",
+  "lastSuccessAt": "2026-12-01T16:18:06.906Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:37:47.336Z",
@@ -24,18 +24,23 @@
       "at": "2026-09-30T16:20:50.658Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:18:06.906Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "A focused launcher for your desktop - native, fast, extensible",
   "github": {
     "repository": {
       "full_name": "vicinaehq/vicinae",
-      "stargazers_count": 10761,
-      "forks_count": 361,
-      "open_issues_count": 292,
+      "stargazers_count": 10787,
+      "forks_count": 362,
+      "open_issues_count": 300,
       "language": "C++",
-      "pushed_at": "2026-11-29T15:23:08Z",
-      "updated_at": "2026-11-30T03:22:15Z",
+      "pushed_at": "2026-11-30T12:40:20Z",
+      "updated_at": "2026-12-01T13:21:08Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,10 +62,10 @@
         "windows"
       ]
     },
-    "latestReleaseAt": "2026-11-15T23:52:48Z",
+    "latestReleaseAt": "2026-11-30T12:58:44Z",
     "homepage": "https://vicinae.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:03.816Z",
+      "syncedAt": "2026-12-01T16:18:06.906Z",
       "source": "api"
     }
   },
@@ -87,7 +92,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/vicinaehq/vicinae/releases/latest",
         "facts": {
-          "tag": "v0.30.1",
+          "tag": "v0.31.0",
           "assets": [
             "Vicinae-aarch64.AppImage",
             "Vicinae-x86_64.AppImage"
@@ -95,8 +100,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/vicinaehq/vicinae/releases/tag/v0.30.1",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "url": "https://github.com/vicinaehq/vicinae/releases/tag/v0.31.0",
+          "fetchedAt": "2026-12-01T16:18:02.779Z"
         }
       },
       {
@@ -105,15 +110,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/vicinaehq/vicinae/releases/latest",
         "facts": {
-          "tag": "v0.30.1",
+          "tag": "v0.31.0",
           "assets": [
             "Vicinae.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/vicinaehq/vicinae/releases/tag/v0.30.1",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "url": "https://github.com/vicinaehq/vicinae/releases/tag/v0.31.0",
+          "fetchedAt": "2026-12-01T16:18:02.779Z"
         }
       },
       {
@@ -122,15 +127,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/vicinaehq/vicinae/releases/latest",
         "facts": {
-          "tag": "v0.30.1",
+          "tag": "v0.31.0",
           "assets": [
             "vicinae-x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/vicinaehq/vicinae/releases/tag/v0.30.1",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "url": "https://github.com/vicinaehq/vicinae/releases/tag/v0.31.0",
+          "fetchedAt": "2026-12-01T16:18:02.779Z"
         }
       },
       {

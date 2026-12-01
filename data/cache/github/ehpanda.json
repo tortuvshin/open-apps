@@ -3,13 +3,8 @@
   "slug": "ehpanda",
   "repoUrl": "https://github.com/EhPanda-Team/EhPanda",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:20:13.672Z",
+  "lastSuccessAt": "2026-12-01T16:07:30.064Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:39.642Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:47.034Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:14:57.307Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:07:30.064Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA.",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/EhPanda-Team/EhPanda/releases{/id}",
       "deployments_url": "https://api.github.com/repos/EhPanda-Team/EhPanda/deployments",
       "created_at": "2020-10-28T14:32:59Z",
-      "updated_at": "2026-11-29T15:22:38Z",
-      "pushed_at": "2026-11-30T01:15:36Z",
+      "updated_at": "2026-12-01T08:58:25Z",
+      "pushed_at": "2026-12-01T16:03:20Z",
       "git_url": "git://github.com/EhPanda-Team/EhPanda.git",
       "ssh_url": "git@github.com:EhPanda-Team/EhPanda.git",
       "clone_url": "https://github.com/EhPanda-Team/EhPanda.git",
       "svn_url": "https://github.com/EhPanda-Team/EhPanda",
       "homepage": "https://ehpanda.app",
       "size": 78381,
-      "stargazers_count": 4081,
+      "stargazers_count": 4084,
       "watchers_count": 3907,
       "language": "Swift",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 265,
+      "forks_count": 266,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 20,
+      "open_issues_count": 11,
       "license": {
         "spdx_id": "MIT",
         "name": "MIT"
@@ -208,7 +208,7 @@
       "contributorsKnown": 22
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:20:13.672Z",
+      "syncedAt": "2026-12-01T16:07:30.064Z",
       "source": "api"
     },
     "languages": {
@@ -219,7 +219,7 @@
       "language": null,
       "topics": []
     },
-    "latestReleaseAt": "2026-11-12T18:13:21Z",
+    "latestReleaseAt": "2026-11-30T09:08:57Z",
     "homepage": "https://ehpanda.app"
   },
   "health": {
@@ -245,19 +245,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/EhPanda-Team/EhPanda/releases/latest",
         "facts": {
-          "tag": "3.0.0",
+          "tag": "3.1.0",
           "assets": [
             "EhPanda-AltStore.ipa",
-            "EhPanda-AltStorePAL-647d58c8-9641-3e96-9f9f-cce15e24ce2c.ipa",
-            "EhPanda-AltStorePAL-e02d8e15-2647-3a6b-928d-038446b3e5e1.ipa",
             "EhPanda-GitHub.ipa",
             "EhPanda-SideStore.ipa"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/EhPanda-Team/EhPanda/releases/tag/3.0.0",
-          "fetchedAt": "2026-11-30T03:20:11.051Z"
+          "url": "https://github.com/EhPanda-Team/EhPanda/releases/tag/3.1.0",
+          "fetchedAt": "2026-12-01T16:07:27.447Z"
         }
       }
     ],

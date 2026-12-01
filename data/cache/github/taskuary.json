@@ -3,13 +3,8 @@
   "slug": "taskuary",
   "repoUrl": "https://github.com/ldbumble/taskuary",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:27:28.455Z",
+  "lastSuccessAt": "2026-12-01T16:17:14.152Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:13:13.200Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:37:29.839Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:20:18.209Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:17:14.152Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Your AI work partner. Mail, chats and tickets become one list in the right order; your agents do the work, and nothing goes out until you approve. Free, open source, runs on your computer.",
@@ -39,7 +39,7 @@
       "forks_count": 60,
       "open_issues_count": 9,
       "language": "Python",
-      "pushed_at": "2026-11-30T03:17:51Z",
+      "pushed_at": "2026-12-01T09:44:02Z",
       "updated_at": "2026-11-26T22:20:08Z",
       "archived": false,
       "disabled": false,
@@ -71,10 +71,10 @@
         "workflow-automation"
       ]
     },
-    "latestReleaseAt": "2026-11-29T22:16:22Z",
+    "latestReleaseAt": "2026-12-01T09:08:34Z",
     "homepage": "https://taskuary.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:27:28.455Z",
+      "syncedAt": "2026-12-01T16:17:14.152Z",
       "source": "api"
     }
   },
@@ -100,7 +100,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ldbumble/taskuary/releases/latest",
         "facts": {
-          "tag": "v0.4.6.19",
+          "tag": "v0.4.6.31",
           "assets": [
             "Taskuary.exe",
             "TaskuarySetup.exe"
@@ -108,8 +108,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ldbumble/taskuary/releases/tag/v0.4.6.19",
-          "fetchedAt": "2026-11-30T03:27:26.178Z"
+          "url": "https://github.com/ldbumble/taskuary/releases/tag/v0.4.6.31",
+          "fetchedAt": "2026-12-01T16:17:11.305Z"
         }
       }
     ],

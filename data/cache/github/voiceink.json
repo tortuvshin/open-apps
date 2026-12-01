@@ -3,13 +3,8 @@
   "slug": "voiceink",
   "repoUrl": "https://github.com/Beingpax/VoiceInk",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:12.324Z",
+  "lastSuccessAt": "2026-12-01T16:18:16.153Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:13:31.158Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:37:51.627Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:20:57.752Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:18:16.153Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
   "github": {
     "repository": {
       "full_name": "Beingpax/VoiceInk",
-      "stargazers_count": 7247,
-      "forks_count": 1035,
+      "stargazers_count": 7256,
+      "forks_count": 1037,
       "open_issues_count": 175,
       "language": "Swift",
-      "pushed_at": "2026-11-29T11:15:54Z",
-      "updated_at": "2026-11-30T02:20:35Z",
+      "pushed_at": "2026-12-01T12:57:36Z",
+      "updated_at": "2026-12-01T14:14:29Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,7 +57,7 @@
     "latestReleaseAt": "2026-11-11T04:32:49Z",
     "homepage": "https://tryvoiceink.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:12.324Z",
+      "syncedAt": "2026-12-01T16:18:16.153Z",
       "source": "api"
     }
   },

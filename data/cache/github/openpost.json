@@ -3,13 +3,8 @@
   "slug": "openpost",
   "repoUrl": "https://github.com/getopenpost/openpost",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:58.641Z",
+  "lastSuccessAt": "2026-12-01T16:13:50.306Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:07.421Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:22.326Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:18:36.304Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:50.306Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
   "github": {
     "repository": {
       "full_name": "getopenpost/openpost",
-      "stargazers_count": 994,
-      "forks_count": 144,
-      "open_issues_count": 6,
+      "stargazers_count": 1014,
+      "forks_count": 148,
+      "open_issues_count": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T22:10:11Z",
-      "updated_at": "2026-11-30T02:56:56Z",
+      "pushed_at": "2026-12-01T15:30:10Z",
+      "updated_at": "2026-12-01T15:55:56Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -58,10 +58,10 @@
         "svelte"
       ]
     },
-    "latestReleaseAt": "2026-11-29T22:07:34Z",
+    "latestReleaseAt": "2026-12-01T15:29:24Z",
     "homepage": "https://openpo.st",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:58.641Z",
+      "syncedAt": "2026-12-01T16:13:50.306Z",
       "source": "api"
     }
   },
@@ -88,15 +88,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/getopenpost/openpost/releases/latest",
         "facts": {
-          "tag": "v7.43.2",
+          "tag": "v9.0.0",
           "assets": [
             "openpost-app-android.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/getopenpost/openpost/releases/tag/v7.43.2",
-          "fetchedAt": "2026-11-30T03:24:55.353Z"
+          "url": "https://github.com/getopenpost/openpost/releases/tag/v9.0.0",
+          "fetchedAt": "2026-12-01T16:13:45.030Z"
         }
       },
       {
@@ -105,7 +105,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/getopenpost/openpost/releases/latest",
         "facts": {
-          "tag": "v7.43.2",
+          "tag": "v9.0.0",
           "assets": [
             "openpost-cli-windows-amd64.exe",
             "openpost-mcp-windows-amd64.exe",
@@ -114,8 +114,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/getopenpost/openpost/releases/tag/v7.43.2",
-          "fetchedAt": "2026-11-30T03:24:55.353Z"
+          "url": "https://github.com/getopenpost/openpost/releases/tag/v9.0.0",
+          "fetchedAt": "2026-12-01T16:13:45.030Z"
         }
       }
     ],

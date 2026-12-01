@@ -3,7 +3,7 @@
   "slug": "excalidraw",
   "repoUrl": "https://github.com/excalidraw/excalidraw",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:20:28.767Z",
+  "lastSuccessAt": "2026-12-01T16:07:49.463Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:13:17.451Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:15:10.268Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:07:49.463Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Virtual whiteboard for sketching hand-drawn like diagrams",
   "github": {
     "repository": {
       "full_name": "excalidraw/excalidraw",
-      "stargazers_count": 136554,
-      "forks_count": 16365,
-      "open_issues_count": 3635,
+      "stargazers_count": 136679,
+      "forks_count": 16407,
+      "open_issues_count": 3652,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T20:20:38Z",
-      "updated_at": "2026-11-30T03:20:13Z",
+      "pushed_at": "2026-12-01T15:29:21Z",
+      "updated_at": "2026-12-01T15:34:10Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -51,7 +56,7 @@
     "latestReleaseAt": "2026-04-21T08:43:20Z",
     "homepage": "https://excalidraw.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:20:28.767Z",
+      "syncedAt": "2026-12-01T16:07:49.463Z",
       "source": "api"
     }
   },

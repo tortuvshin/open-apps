@@ -3,13 +3,8 @@
   "slug": "fluidvoice",
   "repoUrl": "https://github.com/altic-dev/FluidVoice",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:20:42.085Z",
+  "lastSuccessAt": "2026-12-01T16:08:06.521Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:57.693Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:34:08.516Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:15:22.917Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:08:06.521Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight!  Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
   "github": {
     "repository": {
       "full_name": "altic-dev/FluidVoice",
-      "stargazers_count": 13374,
-      "forks_count": 1014,
-      "open_issues_count": 123,
+      "stargazers_count": 13397,
+      "forks_count": 1015,
+      "open_issues_count": 129,
       "language": "Swift",
-      "pushed_at": "2026-11-29T23:35:14Z",
-      "updated_at": "2026-11-30T01:47:40Z",
+      "pushed_at": "2026-12-01T06:40:40Z",
+      "updated_at": "2026-12-01T15:05:23Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -58,9 +58,9 @@
       ]
     },
     "latestReleaseAt": "2026-11-13T11:25:26Z",
-    "homepage": "https://altic.dev/fluid",
+    "homepage": "https://www.fluidvoice.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:20:42.085Z",
+      "syncedAt": "2026-12-01T16:08:06.521Z",
       "source": "api"
     }
   },

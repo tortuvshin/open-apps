@@ -3,18 +3,24 @@
   "slug": "solidping",
   "repoUrl": "https://github.com/fclairamb/solidping",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:26:49.071Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:16:13.348Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:16:13.348Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Distributed, self-hostable uptime monitoring: 40 check types, multi-region workers, private agents, status pages, incidents and on-call escalation — in a single Go binary.",
   "github": {
     "repository": {
       "full_name": "fclairamb/solidping",
-      "stargazers_count": 71,
-      "forks_count": 7,
+      "stargazers_count": 74,
+      "forks_count": 6,
       "open_issues_count": 6,
       "language": "Go",
-      "pushed_at": "2026-11-30T01:34:54Z",
-      "updated_at": "2026-11-29T21:41:00Z",
+      "pushed_at": "2026-12-01T14:10:12Z",
+      "updated_at": "2026-12-01T05:09:39Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -45,10 +51,10 @@
         "website-monitoring"
       ]
     },
-    "latestReleaseAt": "2026-11-30T00:47:51Z",
+    "latestReleaseAt": "2026-12-01T11:31:16Z",
     "homepage": "https://www.solidping.io",
     "sync": {
-      "syncedAt": "2026-11-30T03:26:49.071Z",
+      "syncedAt": "2026-12-01T16:16:13.348Z",
       "source": "api"
     }
   },

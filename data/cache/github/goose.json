@@ -3,7 +3,7 @@
   "slug": "goose",
   "repoUrl": "https://github.com/aaif-goose/goose",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:15.874Z",
+  "lastSuccessAt": "2026-12-01T16:08:51.700Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:13:58.940Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:15:48.726Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:08:51.700Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
   "github": {
     "repository": {
       "full_name": "aaif-goose/goose",
-      "stargazers_count": 57148,
-      "forks_count": 6693,
-      "open_issues_count": 566,
+      "stargazers_count": 57200,
+      "forks_count": 6701,
+      "open_issues_count": 572,
       "language": "Rust",
-      "pushed_at": "2026-11-27T17:32:56Z",
-      "updated_at": "2026-11-30T03:03:11Z",
+      "pushed_at": "2026-12-01T11:31:11Z",
+      "updated_at": "2026-12-01T15:27:10Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -48,7 +53,7 @@
     "latestReleaseAt": "2026-11-26T00:09:20Z",
     "homepage": "https://goose-docs.ai/",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:15.874Z",
+      "syncedAt": "2026-12-01T16:08:51.700Z",
       "source": "api"
     }
   },

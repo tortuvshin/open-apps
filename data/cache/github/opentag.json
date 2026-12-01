@@ -3,13 +3,8 @@
   "slug": "opentag",
   "repoUrl": "https://github.com/amplifthq/opentag",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:06.838Z",
+  "lastSuccessAt": "2026-12-01T16:13:59.868Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:09.539Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:24.542Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:18:42.992Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:59.868Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud agents, Codex, Claude Code, Grok, Grok Bot, OpenCode, Antigravity, and Cursor.",
@@ -37,10 +37,10 @@
       "full_name": "amplifthq/openmeld",
       "stargazers_count": 1439,
       "forks_count": 88,
-      "open_issues_count": 20,
+      "open_issues_count": 21,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T12:20:19Z",
-      "updated_at": "2026-11-29T12:20:20Z",
+      "pushed_at": "2026-11-30T22:06:09Z",
+      "updated_at": "2026-11-30T15:51:00Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -71,7 +71,7 @@
     },
     "latestReleaseAt": "2026-10-16T10:27:02Z",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:06.838Z",
+      "syncedAt": "2026-12-01T16:13:59.868Z",
       "source": "api"
     },
     "homepage": "https://openmeld.ai"

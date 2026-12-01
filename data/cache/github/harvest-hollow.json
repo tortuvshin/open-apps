@@ -3,18 +3,24 @@
   "slug": "harvest-hollow",
   "repoUrl": "https://github.com/KrasimirKralev/harvest-hollow",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:34.102Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:09:14.062Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:09:14.062Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Harness Hollow: a cozy co-op 3D farming game for two, in the browser. Play free or self-host (Node + Three.js); self-hosters get Harvey, a helper that turns a wish into a game mod.",
   "github": {
     "repository": {
       "full_name": "KrasimirKralev/harvest-hollow",
-      "stargazers_count": 18,
+      "stargazers_count": 19,
       "forks_count": 7,
       "open_issues_count": 6,
       "language": "JavaScript",
       "pushed_at": "2026-10-23T09:17:02Z",
-      "updated_at": "2026-11-27T04:54:41Z",
+      "updated_at": "2026-11-30T17:10:49Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-10-19T21:24:20Z",
     "homepage": "https://krasimirkralev.github.io/harvest-hollow/",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:34.102Z",
+      "syncedAt": "2026-12-01T16:09:14.062Z",
       "source": "api"
     }
   },

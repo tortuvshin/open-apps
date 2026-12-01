@@ -3,13 +3,8 @@
   "slug": "orbit",
   "repoUrl": "https://github.com/Noveum/orbit",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:22.740Z",
+  "lastSuccessAt": "2026-12-01T16:14:22.406Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:17.023Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:31.487Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:18:53.996Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:14:22.406Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Free, open source, realtime task manager. Issues, boards, sprints, projects and docs that sync instantly. Keyboard-first, self-hostable, with an MCP server for AI agents. No pricing, ever.",
@@ -36,7 +36,7 @@
     "repository": {
       "full_name": "Noveum/orbit",
       "stargazers_count": 86,
-      "forks_count": 27,
+      "forks_count": 28,
       "open_issues_count": 52,
       "language": "TypeScript",
       "pushed_at": "2026-11-30T00:42:16Z",
@@ -74,7 +74,7 @@
     "latestReleaseAt": "2026-11-29T00:15:01Z",
     "homepage": "https://orbit.noveum.ai",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:22.740Z",
+      "syncedAt": "2026-12-01T16:14:22.406Z",
       "source": "api"
     }
   },

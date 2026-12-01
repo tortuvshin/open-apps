@@ -3,7 +3,7 @@
   "slug": "invokeai",
   "repoUrl": "https://github.com/invoke-ai/InvokeAI",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:59.882Z",
+  "lastSuccessAt": "2026-12-01T16:09:42.613Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:14:31.417Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:16:25.156Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:09:42.613Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
   "github": {
     "repository": {
       "full_name": "invoke-ai/InvokeAI",
-      "stargazers_count": 29207,
-      "forks_count": 3135,
-      "open_issues_count": 298,
+      "stargazers_count": 29200,
+      "forks_count": 3137,
+      "open_issues_count": 312,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T00:46:41Z",
-      "updated_at": "2026-11-30T03:16:18Z",
+      "pushed_at": "2026-12-01T15:56:10Z",
+      "updated_at": "2026-12-01T15:57:11Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,7 +62,7 @@
     "latestReleaseAt": "2026-11-03T02:30:14Z",
     "homepage": "https://invoke-ai.github.io/InvokeAI/",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:59.882Z",
+      "syncedAt": "2026-12-01T16:09:42.613Z",
       "source": "api"
     }
   },

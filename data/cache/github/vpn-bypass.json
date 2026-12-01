@@ -3,8 +3,14 @@
   "slug": "vpn-bypass",
   "repoUrl": "https://github.com/GeiserX/VPN-Bypass",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:27.378Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:18:35.501Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:18:35.501Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "macOS menu-bar app for fine-grained VPN routing: bypass the VPN for chosen domains/services, force others through it, or (Custom mode) route each domain/subnet out a specific egress — direct, a specific VPN, an HTTP/SOCKS5 proxy, or a Tailscale peer. Includes a vpnb CLI.",
   "github": {
     "repository": {
@@ -13,7 +19,7 @@
       "forks_count": 12,
       "open_issues_count": 2,
       "language": "Swift",
-      "pushed_at": "2026-11-28T02:13:43Z",
+      "pushed_at": "2026-12-01T12:47:01Z",
       "updated_at": "2026-11-26T04:05:46Z",
       "archived": false,
       "disabled": false,
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-28T02:47:13Z",
     "homepage": "https://geiserx.github.io/VPN-Bypass/",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:27.378Z",
+      "syncedAt": "2026-12-01T16:18:35.501Z",
       "source": "api"
     }
   },

@@ -3,18 +3,24 @@
   "slug": "aster-mail",
   "repoUrl": "https://github.com/Aster-Privacy/Aster-Mail",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:18:52.857Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:05:39.375Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:05:39.375Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Cross-platform encrypted email client for Aster",
   "github": {
     "repository": {
       "full_name": "Aster-Privacy/Aster-Mail",
-      "stargazers_count": 130,
+      "stargazers_count": 134,
       "forks_count": 10,
-      "open_issues_count": 21,
+      "open_issues_count": 34,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T14:18:32Z",
-      "updated_at": "2026-11-28T14:58:20Z",
+      "pushed_at": "2026-12-01T15:49:48Z",
+      "updated_at": "2026-12-01T05:33:05Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -33,7 +39,7 @@
     "latestReleaseAt": "2026-11-27T20:06:12Z",
     "homepage": "https://astermail.org",
     "sync": {
-      "syncedAt": "2026-11-30T03:18:52.857Z",
+      "syncedAt": "2026-12-01T16:05:39.375Z",
       "source": "api"
     }
   },
@@ -61,12 +67,12 @@
         "facts": {
           "appId": "org.astermail.Mail",
           "match": "metainfo",
-          "evidence": "https://github.com/Aster-Privacy/Aster-Mail/blob/ff84f636d3847154ed7672a14514ee226b53f67f/flatpak/org.astermail.Mail.metainfo.xml"
+          "evidence": "https://github.com/Aster-Privacy/Aster-Mail/blob/dd21e793ef954e5c13d37f9b00641cdfb9b509f6/flatpak/org.astermail.Mail.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/org.astermail.Mail",
-          "fetchedAt": "2026-11-30T03:18:50.627Z"
+          "fetchedAt": "2026-12-01T16:05:36.454Z"
         }
       },
       {

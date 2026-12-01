@@ -3,13 +3,8 @@
   "slug": "openless",
   "repoUrl": "https://github.com/Open-Less/openless",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:48.851Z",
+  "lastSuccessAt": "2026-12-01T16:13:32.322Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:02.232Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:16.944Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:18:26.823Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:32.322Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)",
   "github": {
     "repository": {
       "full_name": "Open-Less/openless",
-      "stargazers_count": 4196,
-      "forks_count": 409,
-      "open_issues_count": 69,
+      "stargazers_count": 4209,
+      "forks_count": 410,
+      "open_issues_count": 79,
       "language": "Rust",
-      "pushed_at": "2026-11-30T03:02:37Z",
-      "updated_at": "2026-11-30T03:08:11Z",
+      "pushed_at": "2026-12-01T15:27:37Z",
+      "updated_at": "2026-12-01T14:12:06Z",
       "archived": false,
       "disabled": false,
       "default_branch": "beta",
@@ -67,10 +67,10 @@
         "wispr-flow-alternative"
       ]
     },
-    "latestReleaseAt": "2026-11-17T08:59:36Z",
+    "latestReleaseAt": "2026-12-01T10:39:51Z",
     "homepage": "https://openless.top",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:48.851Z",
+      "syncedAt": "2026-12-01T16:13:32.322Z",
       "source": "api"
     }
   },
@@ -97,18 +97,18 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Open-Less/openless/releases/latest",
         "facts": {
-          "tag": "v2.0.2-tauri",
+          "tag": "v2.0.3-tauri",
           "assets": [
-            "OpenLess_2.0.2+build.20261115_arm64-v8a.apk",
-            "OpenLess_2.0.2+build.20261115_armeabi-v7a.apk",
-            "OpenLess_2.0.2+build.20261115_x86.apk",
-            "OpenLess_2.0.2+build.20261115_x86_64.apk"
+            "OpenLess_2.0.3_arm64-v8a.apk",
+            "OpenLess_2.0.3_armeabi-v7a.apk",
+            "OpenLess_2.0.3_x86.apk",
+            "OpenLess_2.0.3_x86_64.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.2-tauri",
-          "fetchedAt": "2026-11-30T03:24:45.285Z"
+          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-tauri",
+          "fetchedAt": "2026-12-01T16:13:28.451Z"
         }
       },
       {
@@ -117,16 +117,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Open-Less/openless/releases/latest",
         "facts": {
-          "tag": "v2.0.2-tauri",
+          "tag": "v2.0.3-tauri",
           "assets": [
-            "OpenLess_2.0.2+build.20261115_aarch64.dmg",
-            "OpenLess_2.0.2+build.20261115_x64.dmg"
+            "OpenLess_2.0.3_aarch64.dmg",
+            "OpenLess_2.0.3_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.2-tauri",
-          "fetchedAt": "2026-11-30T03:24:45.285Z"
+          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-tauri",
+          "fetchedAt": "2026-12-01T16:13:28.451Z"
         }
       },
       {
@@ -135,16 +135,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Open-Less/openless/releases/latest",
         "facts": {
-          "tag": "v2.0.2-tauri",
+          "tag": "v2.0.3-tauri",
           "assets": [
-            "OpenLess_2.0.2+build.20261115_x64-setup.exe",
-            "OpenLess_2.0.2+build.20261115_x64_en-US.msi"
+            "OpenLess_2.0.3_x64-setup.exe",
+            "OpenLess_2.0.3_x64_en-US.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.2-tauri",
-          "fetchedAt": "2026-11-30T03:24:45.285Z"
+          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-tauri",
+          "fetchedAt": "2026-12-01T16:13:28.451Z"
         }
       },
       {

@@ -3,13 +3,8 @@
   "slug": "cortex-docs",
   "repoUrl": "https://github.com/cortex-docs/cortex",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:58.242Z",
+  "lastSuccessAt": "2026-12-01T16:07:12.854Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:32.740Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:39.517Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:14:47.491Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:07:12.854Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown.",
   "github": {
     "repository": {
       "full_name": "cortex-docs/cortex",
-      "stargazers_count": 3285,
+      "stargazers_count": 3284,
       "forks_count": 158,
       "open_issues_count": 3,
       "language": "TypeScript",
       "pushed_at": "2026-10-06T05:58:39Z",
-      "updated_at": "2026-11-19T19:28:38Z",
+      "updated_at": "2026-12-01T07:19:06Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -73,7 +73,7 @@
     "latestReleaseAt": "2026-09-28T08:21:12Z",
     "homepage": "https://cortexdocs.dev",
     "sync": {
-      "syncedAt": "2026-11-30T03:19:58.242Z",
+      "syncedAt": "2026-12-01T16:07:12.854Z",
       "source": "api"
     }
   },

@@ -3,8 +3,14 @@
   "slug": "open-reports",
   "repoUrl": "https://github.com/varaprasadreddy9676/open-reports",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:35.152Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:13:16.566Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:13:16.566Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Open-source, self-hosted report designer and rendering engine. JSON templates, embeddable designer, PDF/API output, and a JRXML importer that creates reviewable drafts.",
   "github": {
     "repository": {
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-10-04T16:20:55Z",
     "homepage": "https://open-reports-demo.onrender.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:35.152Z",
+      "syncedAt": "2026-12-01T16:13:16.566Z",
       "source": "api"
     }
   },

@@ -3,18 +3,24 @@
   "slug": "device-hub-pro",
   "repoUrl": "https://github.com/gitemre/device-hub-pro",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:20:07.690Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:07:24.249Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:07:24.249Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Android and iOS devices, side by side on your Mac. Mirror, control, change settings and capture — free and open source.",
   "github": {
     "repository": {
       "full_name": "gitemre/device-hub-pro",
-      "stargazers_count": 197,
+      "stargazers_count": 199,
       "forks_count": 20,
       "open_issues_count": 1,
       "language": "Swift",
       "pushed_at": "2026-10-22T10:23:42Z",
-      "updated_at": "2026-11-29T21:57:35Z",
+      "updated_at": "2026-11-30T12:08:05Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-10-22T10:23:25Z",
     "homepage": "https://gitemre.github.io/device-hub-pro/",
     "sync": {
-      "syncedAt": "2026-11-30T03:20:07.690Z",
+      "syncedAt": "2026-12-01T16:07:24.249Z",
       "source": "api"
     }
   },

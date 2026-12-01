@@ -3,18 +3,24 @@
   "slug": "orkas",
   "repoUrl": "https://github.com/Orkas-AI/Orkas",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:25.625Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:14:25.455Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:14:25.455Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
   "github": {
     "repository": {
       "full_name": "Orkas-AI/Orkas",
-      "stargazers_count": 8141,
-      "forks_count": 520,
-      "open_issues_count": 22,
+      "stargazers_count": 7825,
+      "forks_count": 521,
+      "open_issues_count": 23,
       "language": "JavaScript",
-      "pushed_at": "2026-11-29T22:25:55Z",
-      "updated_at": "2026-11-29T13:40:18Z",
+      "pushed_at": "2026-11-30T22:42:37Z",
+      "updated_at": "2026-12-01T14:45:42Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-26T14:22:49Z",
     "homepage": "https://orkas.ai?source=gh-orkas",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:25.625Z",
+      "syncedAt": "2026-12-01T16:14:25.455Z",
       "source": "api"
     }
   },

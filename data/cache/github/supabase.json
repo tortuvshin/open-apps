@@ -3,7 +3,7 @@
   "slug": "supabase",
   "repoUrl": "https://github.com/supabase/supabase",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:27:09.755Z",
+  "lastSuccessAt": "2026-12-01T16:16:48.628Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:18:23.234Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:20:04.434Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:16:48.628Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
   "github": {
     "repository": {
       "full_name": "supabase/supabase",
-      "stargazers_count": 115630,
-      "forks_count": 15099,
-      "open_issues_count": 1366,
+      "stargazers_count": 115719,
+      "forks_count": 15113,
+      "open_issues_count": 1365,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T02:56:10Z",
-      "updated_at": "2026-11-30T02:22:31Z",
+      "pushed_at": "2026-12-01T16:12:33Z",
+      "updated_at": "2026-12-01T16:13:07Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -63,7 +68,7 @@
     "latestReleaseAt": "2026-08-07T13:57:57Z",
     "homepage": "https://supabase.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:27:09.755Z",
+      "syncedAt": "2026-12-01T16:16:48.628Z",
       "source": "api"
     }
   },

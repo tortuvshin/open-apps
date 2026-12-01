@@ -3,13 +3,8 @@
   "slug": "mathematics",
   "repoUrl": "https://github.com/j-j-gajjar/mathematics/",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:23:25.727Z",
+  "lastSuccessAt": "2026-12-01T16:11:39.444Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:11:15.035Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:35:29.442Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:17:23.600Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:11:39.444Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "In this application, we can perform some actions like subtraction, addition, multiplication, and division. And by selecting any of these, you will receive a PDF with the answer key to your MCQ or question!",
@@ -194,7 +194,7 @@
       "contributorsKnown": 5
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:23:25.727Z",
+      "syncedAt": "2026-12-01T16:11:39.444Z",
       "source": "api"
     },
     "languages": {

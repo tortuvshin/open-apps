@@ -3,13 +3,8 @@
   "slug": "blink-comparison",
   "repoUrl": "https://github.com/proninyaroslav/blink-comparison",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:19.278Z",
+  "lastSuccessAt": "2026-12-01T16:06:11.849Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:14.156Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:19.951Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:14:16.188Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:06:11.849Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Simplifies comparing photos of tamper-evident seals and patterns using your eyes",
@@ -191,7 +191,7 @@
       "contributorsKnown": 5
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:19:19.278Z",
+      "syncedAt": "2026-12-01T16:06:11.849Z",
       "source": "api"
     },
     "languages": {

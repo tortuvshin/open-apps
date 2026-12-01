@@ -3,13 +3,8 @@
   "slug": "harbour",
   "repoUrl": "https://github.com/rrroyal/Harbour",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:30.394Z",
+  "lastSuccessAt": "2026-12-01T16:09:09.001Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:10:22.992Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:34:33.911Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:16:01.606Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:09:09.001Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Docker/Portainer management app for iOS, iPadOS and macOS.",
@@ -101,7 +101,7 @@
       "releases_url": "https://api.github.com/repos/rrroyal/Harbour/releases{/id}",
       "deployments_url": "https://api.github.com/repos/rrroyal/Harbour/deployments",
       "created_at": "2020-04-06T22:16:35Z",
-      "updated_at": "2026-11-26T14:14:20Z",
+      "updated_at": "2026-11-30T14:45:51Z",
       "pushed_at": "2026-07-23T20:56:23Z",
       "git_url": "git://github.com/rrroyal/Harbour.git",
       "ssh_url": "git@github.com:rrroyal/Harbour.git",
@@ -109,7 +109,7 @@
       "svn_url": "https://github.com/rrroyal/Harbour",
       "homepage": "https://harbour.shameful.xyz",
       "size": 41914,
-      "stargazers_count": 769,
+      "stargazers_count": 768,
       "watchers_count": 753,
       "language": "Swift",
       "has_issues": true,
@@ -162,7 +162,7 @@
       "subscribers_count": 12
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:21:30.394Z",
+      "syncedAt": "2026-12-01T16:09:09.001Z",
       "source": "api"
     },
     "languages": {

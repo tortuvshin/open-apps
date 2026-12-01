@@ -3,13 +3,8 @@
   "slug": "centaur",
   "repoUrl": "https://github.com/paradigmxyz/centaur",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:41.588Z",
+  "lastSuccessAt": "2026-12-01T16:06:46.144Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:28.505Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:35.032Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:14:35.903Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:06:46.144Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Centaur is frontier, agentic infrastructure that you own. Centaur is like Claude Tag, but open source and on steroids.",
   "github": {
     "repository": {
       "full_name": "paradigmxyz/centaur",
-      "stargazers_count": 1462,
-      "forks_count": 299,
-      "open_issues_count": 132,
+      "stargazers_count": 1464,
+      "forks_count": 301,
+      "open_issues_count": 131,
       "language": "Rust",
-      "pushed_at": "2026-11-30T03:10:46Z",
-      "updated_at": "2026-11-30T03:19:03Z",
+      "pushed_at": "2026-12-01T15:53:04Z",
+      "updated_at": "2026-12-01T07:25:15Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -53,7 +53,7 @@
     "latestReleaseAt": "2026-11-20T20:47:33Z",
     "homepage": "https://centaur.run",
     "sync": {
-      "syncedAt": "2026-11-30T03:19:41.588Z",
+      "syncedAt": "2026-12-01T16:06:46.144Z",
       "source": "api"
     }
   },

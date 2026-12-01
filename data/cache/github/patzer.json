@@ -3,18 +3,24 @@
   "slug": "patzer",
   "repoUrl": "https://github.com/SikamikanikoBG/patzer",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:33.235Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:14:34.109Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:14:34.109Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Self-hosted Chess.com alternative: Game Review for your Chess.com & Lichess games, play vs Stockfish or a friend, lessons + opening trainer, AI coach on your own Ollama/vLLM, EN·BG·ES·DE·RU, one Docker container",
   "github": {
     "repository": {
       "full_name": "SikamikanikoBG/patzer",
       "stargazers_count": 86,
       "forks_count": 26,
-      "open_issues_count": 24,
+      "open_issues_count": 19,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T04:43:56Z",
-      "updated_at": "2026-11-29T19:01:04Z",
+      "pushed_at": "2026-12-01T04:45:25Z",
+      "updated_at": "2026-11-30T10:16:42Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -44,9 +50,9 @@
         "vllm"
       ]
     },
-    "latestReleaseAt": "2026-11-29T04:53:52Z",
+    "latestReleaseAt": "2026-12-01T04:52:00Z",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:33.235Z",
+      "syncedAt": "2026-12-01T16:14:34.109Z",
       "source": "api"
     },
     "homepage": "https://sikamikanikobg.github.io/patzer/"

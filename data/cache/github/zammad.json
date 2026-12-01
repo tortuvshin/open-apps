@@ -3,7 +3,7 @@
   "slug": "zammad",
   "repoUrl": "https://github.com/zammad/zammad",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:51.863Z",
+  "lastSuccessAt": "2026-12-01T16:19:02.799Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:19:50.375Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:21:27.498Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:19:02.799Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Zammad is a web based open source helpdesk/customer support system.",
   "github": {
     "repository": {
       "full_name": "zammad/zammad",
-      "stargazers_count": 6159,
-      "forks_count": 1118,
-      "open_issues_count": 492,
+      "stargazers_count": 6163,
+      "forks_count": 1120,
+      "open_issues_count": 501,
       "language": "Ruby",
-      "pushed_at": "2026-11-27T15:42:12Z",
-      "updated_at": "2026-11-29T22:49:49Z",
+      "pushed_at": "2026-12-01T16:04:16Z",
+      "updated_at": "2026-11-30T23:56:04Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -57,7 +62,7 @@
     },
     "homepage": "https://zammad.org",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:51.863Z",
+      "syncedAt": "2026-12-01T16:19:02.799Z",
       "source": "api"
     }
   },

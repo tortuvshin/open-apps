@@ -3,7 +3,7 @@
   "slug": "tooljet",
   "repoUrl": "https://github.com/ToolJet/ToolJet",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:27:36.937Z",
+  "lastSuccessAt": "2026-12-01T16:17:29.894Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:18:46.500Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:20:27.441Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:17:29.894Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
   "github": {
     "repository": {
       "full_name": "ToolJet/ToolJet",
-      "stargazers_count": 41329,
-      "forks_count": 5523,
-      "open_issues_count": 988,
+      "stargazers_count": 41335,
+      "forks_count": 5526,
+      "open_issues_count": 959,
       "language": "HTML",
-      "pushed_at": "2026-11-29T20:10:30Z",
-      "updated_at": "2026-11-30T02:47:34Z",
+      "pushed_at": "2026-12-01T16:12:19Z",
+      "updated_at": "2026-12-01T07:35:01Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,10 +64,10 @@
         "workflow-automation"
       ]
     },
-    "latestReleaseAt": "2026-11-25T05:10:29Z",
+    "latestReleaseAt": "2026-12-01T15:38:42Z",
     "homepage": "https://tooljet.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:27:36.937Z",
+      "syncedAt": "2026-12-01T16:17:29.894Z",
       "source": "api"
     }
   },

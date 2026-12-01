@@ -3,13 +3,8 @@
   "slug": "unwrap",
   "repoUrl": "https://github.com/twostraws/Unwrap",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:27:53.627Z",
+  "lastSuccessAt": "2026-12-01T16:17:51.406Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:13:25.441Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:37:42.412Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:20:41.727Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:17:51.406Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Learn Swift interactively on your iPhone.",
@@ -187,7 +187,7 @@
       "contributorsKnown": 65
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:27:53.627Z",
+      "syncedAt": "2026-12-01T16:17:51.406Z",
       "source": "api"
     },
     "languages": {

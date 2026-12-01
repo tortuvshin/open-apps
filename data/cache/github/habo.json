@@ -3,13 +3,8 @@
   "slug": "habo",
   "repoUrl": "https://github.com/xpavle00/Habo",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:22.434Z",
+  "lastSuccessAt": "2026-12-01T16:08:58.240Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:10:15.786Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:34:26.952Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:15:54.109Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:08:58.240Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:21:22.434Z",
+      "syncedAt": "2026-12-01T16:08:58.240Z",
       "source": "api"
     },
     "repository": {
       "full_name": "xpavle00/Habo",
-      "stargazers_count": 1580,
+      "stargazers_count": 1581,
       "forks_count": 183,
       "open_issues_count": 30,
       "language": "Dart",
       "pushed_at": "2026-11-16T14:50:46Z",
-      "updated_at": "2026-11-29T13:27:40Z",
+      "updated_at": "2026-12-01T15:33:11Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",

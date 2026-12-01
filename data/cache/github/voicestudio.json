@@ -3,13 +3,8 @@
   "slug": "voicestudio",
   "repoUrl": "https://github.com/debpalash/VoiceStudio",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:15.564Z",
+  "lastSuccessAt": "2026-12-01T16:18:20.002Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:13:32.995Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:37:54.006Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:20:59.670Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:18:20.002Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "github": {
     "repository": {
       "full_name": "debpalash/VoiceStudio",
-      "stargazers_count": 120419,
-      "forks_count": 13439,
-      "open_issues_count": 24,
+      "stargazers_count": 121320,
+      "forks_count": 13545,
+      "open_issues_count": 9,
       "language": "Python",
-      "pushed_at": "2026-11-30T03:20:47Z",
-      "updated_at": "2026-11-30T03:27:27Z",
+      "pushed_at": "2026-12-01T15:09:53Z",
+      "updated_at": "2026-12-01T16:18:00Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -73,7 +73,7 @@
     "latestReleaseAt": "2026-11-12T08:53:29Z",
     "homepage": "https://voicestudio.sh",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:15.564Z",
+      "syncedAt": "2026-12-01T16:18:20.002Z",
       "source": "api"
     }
   },

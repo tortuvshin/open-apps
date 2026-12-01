@@ -3,7 +3,7 @@
   "slug": "openproject",
   "repoUrl": "https://github.com/opf/openproject",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:02.642Z",
+  "lastSuccessAt": "2026-12-01T16:13:53.595Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:16:54.075Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:18:40.967Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:53.595Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
   "github": {
     "repository": {
       "full_name": "opf/openproject",
-      "stargazers_count": 17861,
-      "forks_count": 3861,
-      "open_issues_count": 367,
+      "stargazers_count": 17903,
+      "forks_count": 3868,
+      "open_issues_count": 377,
       "language": "Ruby",
-      "pushed_at": "2026-11-30T03:15:04Z",
-      "updated_at": "2026-11-30T02:06:48Z",
+      "pushed_at": "2026-12-01T16:10:50Z",
+      "updated_at": "2026-12-01T15:45:45Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -64,7 +69,7 @@
     "latestReleaseAt": "2026-11-19T12:07:25Z",
     "homepage": "https://www.openproject.org",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:02.642Z",
+      "syncedAt": "2026-12-01T16:13:53.595Z",
       "source": "api"
     }
   },

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "slug": "shotmap",
+  "repoUrl": "https://github.com/ixiehao/ShotMap",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:16:07.260Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:16:07.260Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
+  "sourceDescription": "ShotMap — Video Contact Sheet Maker for Mac. Turn each clip into a screenshot grid with automatic frame selection, timeline edits and batch PNG/JPG/WebP export.",
+  "github": {
+    "repository": {
+      "full_name": "ixiehao/ShotMap",
+      "stargazers_count": 11,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "language": "C",
+      "pushed_at": "2026-12-01T08:02:28Z",
+      "updated_at": "2026-11-30T11:53:55Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "contact-sheet",
+        "frame-extraction",
+        "macos",
+        "macos-app",
+        "open-source",
+        "privacy",
+        "video-storyboard",
+        "video-thumbnail"
+      ]
+    },
+    "latestReleaseAt": "2026-11-21T00:24:47Z",
+    "homepage": "https://ixiehao.github.io/ShotMap/",
+    "sync": {
+      "syncedAt": "2026-12-01T16:16:07.260Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ixiehao/ShotMap/releases/latest",
+        "facts": {
+          "tag": "v0.2.20",
+          "assets": [
+            "ShotMap-0.2.20-arm64.dmg",
+            "ShotMap-0.2.20-x86_64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ixiehao/ShotMap/releases/tag/v0.2.20",
+          "fetchedAt": "2026-12-01T16:16:04.435Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/Assets/Brand/app-icon.svg",
+        "path": "Assets/Brand/app-icon.svg",
+        "blobSha": "9d834fc8e8737adf3ecbed6ab07335f80a690beb",
+        "format": "svg",
+        "bytes": 1232,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/Assets/Brand/app-icon.svg",
+          "fetchedAt": "2026-12-01T16:16:04.435Z"
+        }
+      },
+      {
+        "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/Sources/ShotMapApp/Resources/AppIcon.png",
+        "path": "Sources/ShotMapApp/Resources/AppIcon.png",
+        "blobSha": "03d324b5eac35d650372340838f07da1f1d43be2",
+        "format": "png",
+        "bytes": 20280,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/Sources/ShotMapApp/Resources/AppIcon.png",
+          "fetchedAt": "2026-12-01T16:16:04.435Z"
+        }
+      },
+      {
+        "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/website/assets/app-icon.png",
+        "path": "website/assets/app-icon.png",
+        "blobSha": "b45813134a2fbebf3093e7dcc3e109f712214558",
+        "format": "png",
+        "bytes": 9096,
+        "width": 256,
+        "height": 256,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/website/assets/app-icon.png",
+          "fetchedAt": "2026-12-01T16:16:04.435Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

@@ -3,8 +3,14 @@
   "slug": "itspaint",
   "repoUrl": "https://github.com/joshlin2201/itspaint",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:22:10.770Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:09:53.920Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:09:53.920Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "MS Paint for the Mac. Mark up screenshots or paint from scratch. The drawing engine ships as PaintKit, a UI-free Swift package with no dependencies that supports macOS 12 and iOS 15 and later.",
   "github": {
     "repository": {
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-24T08:00:22Z",
     "homepage": "https://itspaintmac.com/",
     "sync": {
-      "syncedAt": "2026-11-30T03:22:10.770Z",
+      "syncedAt": "2026-12-01T16:09:53.920Z",
       "source": "api"
     }
   },

@@ -3,13 +3,8 @@
   "slug": "rome",
   "repoUrl": "https://github.com/rome-os/rome",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:26:28.978Z",
+  "lastSuccessAt": "2026-12-01T16:15:49.351Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:45.379Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:59.140Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:19:34.910Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:15:49.351Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse.",
   "github": {
     "repository": {
       "full_name": "rome-os/rome",
-      "stargazers_count": 996,
+      "stargazers_count": 1011,
       "forks_count": 73,
-      "open_issues_count": 374,
+      "open_issues_count": 371,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T02:51:55Z",
-      "updated_at": "2026-11-30T02:39:29Z",
+      "pushed_at": "2026-12-01T12:30:12Z",
+      "updated_at": "2026-12-01T15:24:22Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -64,10 +64,10 @@
         "workflow-automation"
       ]
     },
-    "latestReleaseAt": "2026-11-29T00:44:22Z",
+    "latestReleaseAt": "2026-11-30T17:25:07Z",
     "homepage": "https://romeos.cc",
     "sync": {
-      "syncedAt": "2026-11-30T03:26:28.978Z",
+      "syncedAt": "2026-12-01T16:15:49.351Z",
       "source": "api"
     }
   },

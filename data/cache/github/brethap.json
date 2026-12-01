@@ -3,13 +3,8 @@
   "slug": "brethap",
   "repoUrl": "https://github.com/jithware/brethap",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:25.697Z",
+  "lastSuccessAt": "2026-12-01T16:06:19.843Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:19.379Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:25.223Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:14:21.943Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:06:19.843Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "github": {
@@ -52,7 +52,7 @@
     "latestReleaseAt": "2026-10-08T17:17:12Z",
     "homepage": "https://jithware.github.io/brethap",
     "sync": {
-      "syncedAt": "2026-11-30T03:19:25.697Z",
+      "syncedAt": "2026-12-01T16:06:19.843Z",
       "source": "api"
     }
   },

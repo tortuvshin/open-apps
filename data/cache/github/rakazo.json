@@ -3,13 +3,8 @@
   "slug": "rakazo",
   "repoUrl": "https://github.com/elie222/rakazo",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:26:17.857Z",
+  "lastSuccessAt": "2026-12-01T16:15:36.738Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:38.204Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:53.104Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:19:28.872Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:15:36.738Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
   "github": {
     "repository": {
       "full_name": "elie222/rakazo",
-      "stargazers_count": 10232,
-      "forks_count": 1838,
-      "open_issues_count": 506,
+      "stargazers_count": 10617,
+      "forks_count": 1885,
+      "open_issues_count": 516,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T01:04:36Z",
-      "updated_at": "2026-11-30T03:19:51Z",
+      "pushed_at": "2026-12-01T16:15:29Z",
+      "updated_at": "2026-12-01T16:10:15Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -67,7 +67,7 @@
     "latestReleaseAt": "2026-11-24T16:05:41Z",
     "homepage": "https://rakazo.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:26:17.857Z",
+      "syncedAt": "2026-12-01T16:15:36.738Z",
       "source": "api"
     }
   },

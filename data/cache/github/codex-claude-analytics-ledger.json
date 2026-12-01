@@ -3,8 +3,14 @@
   "slug": "codex-claude-analytics-ledger",
   "repoUrl": "https://github.com/imnakul/codex-analytics",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:50.618Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:07:03.263Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:07:03.263Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Local Codex & Claude Analytics Ledger: a privacy-first dashboard for Codex and Claude Code sessions, token usage, runtime, model performance, and API-equivalent cost estimates. Runs locally; your data stays on your machine.",
   "github": {
     "repository": {
@@ -36,7 +42,7 @@
       ]
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:19:50.618Z",
+      "syncedAt": "2026-12-01T16:07:03.263Z",
       "source": "api"
     }
   },

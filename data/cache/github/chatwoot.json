@@ -3,7 +3,7 @@
   "slug": "chatwoot",
   "repoUrl": "https://github.com/chatwoot/chatwoot",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:44.595Z",
+  "lastSuccessAt": "2026-12-01T16:06:51.502Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:12:44.949Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:14:38.340Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:06:51.502Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
   "github": {
     "repository": {
       "full_name": "chatwoot/chatwoot",
-      "stargazers_count": 40803,
-      "forks_count": 9944,
-      "open_issues_count": 1660,
+      "stargazers_count": 40875,
+      "forks_count": 9962,
+      "open_issues_count": 1663,
       "language": "Ruby",
-      "pushed_at": "2026-11-28T13:18:39Z",
-      "updated_at": "2026-11-30T03:05:13Z",
+      "pushed_at": "2026-12-01T14:43:42Z",
+      "updated_at": "2026-12-01T15:36:34Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -63,7 +68,7 @@
     "latestReleaseAt": "2026-11-28T02:02:38Z",
     "homepage": "https://www.chatwoot.com/help-center",
     "sync": {
-      "syncedAt": "2026-11-30T03:19:44.595Z",
+      "syncedAt": "2026-12-01T16:06:51.502Z",
       "source": "api"
     }
   },

@@ -3,8 +3,14 @@
   "slug": "runwisp",
   "repoUrl": "https://github.com/runwisp/runwisp",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:26:35.059Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:15:55.634Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:15:55.634Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Cron job manager + process supervisor in a single binary. Web dashboard, TUI, retries, failure notifications. crond/supervisord replacement",
   "github": {
     "repository": {
@@ -13,7 +19,7 @@
       "forks_count": 8,
       "open_issues_count": 4,
       "language": "Go",
-      "pushed_at": "2026-11-29T11:15:48Z",
+      "pushed_at": "2026-12-01T15:00:30Z",
       "updated_at": "2026-11-29T13:07:49Z",
       "archived": false,
       "disabled": false,
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-25T12:10:50Z",
     "homepage": "https://runwisp.com/",
     "sync": {
-      "syncedAt": "2026-11-30T03:26:35.059Z",
+      "syncedAt": "2026-12-01T16:15:55.634Z",
       "source": "api"
     }
   },

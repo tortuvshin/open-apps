@@ -3,17 +3,23 @@
   "slug": "manawg",
   "repoUrl": "https://github.com/Abuarchiv/manawg",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:23:16.023Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:11:26.660Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:11:26.660Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Free, open-source app for shared flats and roommates: split expenses, cleaning rota, shopping list, calendar and chat. A self-hostable Splitwise alternative with Docker.",
   "github": {
     "repository": {
       "full_name": "Abuarchiv/manawg",
       "stargazers_count": 1,
       "forks_count": 1,
-      "open_issues_count": 1,
+      "open_issues_count": 5,
       "language": "TypeScript",
-      "pushed_at": "2026-11-26T12:54:45Z",
+      "pushed_at": "2026-11-30T05:38:28Z",
       "updated_at": "2026-11-22T10:26:06Z",
       "archived": false,
       "disabled": false,
@@ -48,7 +54,7 @@
     "latestReleaseAt": "2026-11-26T10:06:13Z",
     "homepage": "https://manawg.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:23:16.023Z",
+      "syncedAt": "2026-12-01T16:11:26.660Z",
       "source": "api"
     }
   },

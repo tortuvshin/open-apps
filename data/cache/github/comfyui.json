@@ -3,7 +3,7 @@
   "slug": "comfyui",
   "repoUrl": "https://github.com/Comfy-Org/ComfyUI",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:55.648Z",
+  "lastSuccessAt": "2026-12-01T16:07:09.721Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:12:52.014Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:14:45.042Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:07:09.721Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
   "github": {
     "repository": {
       "full_name": "Comfy-Org/ComfyUI",
-      "stargazers_count": 149261,
-      "forks_count": 17818,
-      "open_issues_count": 5674,
+      "stargazers_count": 149486,
+      "forks_count": 17862,
+      "open_issues_count": 5691,
       "language": "Python",
-      "pushed_at": "2026-11-30T00:12:29Z",
-      "updated_at": "2026-11-30T03:10:02Z",
+      "pushed_at": "2026-12-01T16:06:25Z",
+      "updated_at": "2026-12-01T16:06:05Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -50,7 +55,7 @@
     "latestReleaseAt": "2026-11-18T22:55:32Z",
     "homepage": "https://www.comfy.org/",
     "sync": {
-      "syncedAt": "2026-11-30T03:19:55.648Z",
+      "syncedAt": "2026-12-01T16:07:09.721Z",
       "source": "api"
     }
   },

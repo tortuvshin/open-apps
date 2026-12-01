@@ -3,13 +3,8 @@
   "slug": "aifetchly",
   "repoUrl": "https://github.com/robertzengcn/aiFetchly",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:18:12.470Z",
+  "lastSuccessAt": "2026-12-01T16:04:45.317Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:08:37.536Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:32:42.548Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:13:28.090Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:04:45.317Z",
+      "source": "candidates",
+      "reason": "repology: fetch failed (ETIMEDOUT)"
     }
   ],
   "sourceDescription": "aiFetchly is an Desktop AI Agent for Business Automation, include function of local knowledge, browser automation, installable skills, scheduled tasks, plugins",
@@ -39,7 +39,7 @@
       "forks_count": 0,
       "open_issues_count": 51,
       "language": "TypeScript",
-      "pushed_at": "2026-11-27T03:46:45Z",
+      "pushed_at": "2026-12-01T13:35:58Z",
       "updated_at": "2026-11-27T02:00:22Z",
       "archived": false,
       "disabled": false,
@@ -71,9 +71,9 @@
         "workflow-automation"
       ]
     },
-    "latestReleaseAt": "2026-11-22T22:43:15Z",
+    "latestReleaseAt": "2026-11-30T09:49:46Z",
     "sync": {
-      "syncedAt": "2026-11-30T03:18:12.470Z",
+      "syncedAt": "2026-12-01T16:04:45.317Z",
       "source": "api"
     },
     "homepage": "https://www.aifetchly.com"
@@ -100,15 +100,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/robertzengcn/aiFetchly/releases/latest",
         "facts": {
-          "tag": "v1.1.141",
+          "tag": "v1.1.145",
           "assets": [
-            "aiFetchly-1.1.141-arm64.dmg"
+            "aiFetchly-1.1.145-arm64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.141",
-          "fetchedAt": "2026-11-30T03:18:09.602Z"
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.145",
+          "fetchedAt": "2026-12-01T16:04:41.522Z"
         }
       },
       {
@@ -117,7 +117,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/robertzengcn/aiFetchly/releases/latest",
         "facts": {
-          "tag": "v1.1.141",
+          "tag": "v1.1.145",
           "assets": [
             "AiFetchlySetup.exe",
             "aiFetchly.msi"
@@ -125,8 +125,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.141",
-          "fetchedAt": "2026-11-30T03:18:09.602Z"
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.145",
+          "fetchedAt": "2026-12-01T16:04:41.522Z"
         }
       }
     ],

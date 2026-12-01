@@ -3,13 +3,8 @@
   "slug": "rustdesk",
   "repoUrl": "https://github.com/rustdesk/rustdesk",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:26:37.223Z",
+  "lastSuccessAt": "2026-12-01T16:15:58.259Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:49.907Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:37:03.825Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:19:39.413Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:15:58.259Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:26:37.223Z",
+      "syncedAt": "2026-12-01T16:15:58.259Z",
       "source": "api"
     },
     "repository": {
       "full_name": "rustdesk/rustdesk",
-      "stargazers_count": 132111,
-      "forks_count": 21412,
-      "open_issues_count": 237,
+      "stargazers_count": 132484,
+      "forks_count": 21512,
+      "open_issues_count": 234,
       "language": "Rust",
-      "pushed_at": "2026-11-29T14:41:37Z",
-      "updated_at": "2026-11-30T03:24:04Z",
+      "pushed_at": "2026-12-01T15:51:18Z",
+      "updated_at": "2026-12-01T16:03:57Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -107,13 +107,13 @@
         "facts": {
           "appId": "com.carriez.flutter_hbb",
           "suggestedVersionCode": 105030003,
-          "evidence": "https://github.com/rustdesk/rustdesk/blob/459b4141ee9173583f91029ef039783416db411c/flutter/android/app/build.gradle",
+          "evidence": "https://github.com/rustdesk/rustdesk/blob/621cace69651f9b4ad4651bc053ab484d2d96ed2/flutter/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.carriez.flutter_hbb",
-          "fetchedAt": "2026-11-30T03:26:35.542Z"
+          "fetchedAt": "2026-12-01T16:15:56.210Z"
         }
       },
       {
@@ -124,12 +124,12 @@
         "facts": {
           "appId": "com.rustdesk.RustDesk",
           "match": "metainfo",
-          "evidence": "https://github.com/rustdesk/rustdesk/blob/459b4141ee9173583f91029ef039783416db411c/flatpak/com.rustdesk.RustDesk.metainfo.xml"
+          "evidence": "https://github.com/rustdesk/rustdesk/blob/621cace69651f9b4ad4651bc053ab484d2d96ed2/flatpak/com.rustdesk.RustDesk.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/com.rustdesk.RustDesk",
-          "fetchedAt": "2026-11-30T03:26:35.542Z"
+          "fetchedAt": "2026-12-01T16:15:56.210Z"
         }
       },
       {
@@ -423,8 +423,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/rustdesk/rustdesk/blob/459b4141ee9173583f91029ef039783416db411c/flatpak/com.rustdesk.RustDesk.metainfo.xml",
-          "fetchedAt": "2026-11-30T03:26:35.542Z"
+          "url": "https://github.com/rustdesk/rustdesk/blob/621cace69651f9b4ad4651bc053ab484d2d96ed2/flatpak/com.rustdesk.RustDesk.metainfo.xml",
+          "fetchedAt": "2026-12-01T16:15:56.210Z"
         }
       }
     ]

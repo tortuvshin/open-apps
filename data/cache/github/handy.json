@@ -3,13 +3,8 @@
   "slug": "handy",
   "repoUrl": "https://github.com/cjpais/Handy",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:21:27.972Z",
+  "lastSuccessAt": "2026-12-01T16:09:04.503Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:10:20.964Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:34:31.767Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:15:58.880Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:09:04.503Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "A free, open source, and extensible speech-to-text application that works completely offline.",
   "github": {
     "repository": {
       "full_name": "cjpais/Handy",
-      "stargazers_count": 40764,
-      "forks_count": 3853,
-      "open_issues_count": 166,
+      "stargazers_count": 41032,
+      "forks_count": 3866,
+      "open_issues_count": 170,
       "language": "Rust",
       "pushed_at": "2026-11-27T07:01:55Z",
-      "updated_at": "2026-11-30T03:10:42Z",
+      "updated_at": "2026-12-01T16:08:14Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -58,7 +58,7 @@
     "latestReleaseAt": "2026-11-24T06:28:41Z",
     "homepage": "https://handy.computer",
     "sync": {
-      "syncedAt": "2026-11-30T03:21:27.972Z",
+      "syncedAt": "2026-12-01T16:09:04.503Z",
       "source": "api"
     }
   },

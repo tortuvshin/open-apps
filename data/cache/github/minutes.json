@@ -3,7 +3,7 @@
   "slug": "minutes",
   "repoUrl": "https://github.com/silverstein/minutes",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:23:49.440Z",
+  "lastSuccessAt": "2026-12-01T16:12:13.425Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:55.901Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:17:44.798Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:12:13.425Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.",
   "github": {
     "repository": {
       "full_name": "silverstein/minutes",
-      "stargazers_count": 1629,
+      "stargazers_count": 1630,
       "forks_count": 189,
-      "open_issues_count": 77,
+      "open_issues_count": 83,
       "language": "Rust",
-      "pushed_at": "2026-11-30T01:31:34Z",
-      "updated_at": "2026-11-30T01:55:02Z",
+      "pushed_at": "2026-12-01T07:22:30Z",
+      "updated_at": "2026-11-30T03:54:41Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,7 +62,7 @@
     "latestReleaseAt": "2026-11-23T20:14:18Z",
     "homepage": "https://useminutes.app",
     "sync": {
-      "syncedAt": "2026-11-30T03:23:49.440Z",
+      "syncedAt": "2026-12-01T16:12:13.425Z",
       "source": "api"
     }
   },

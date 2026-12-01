@@ -3,13 +3,8 @@
   "slug": "nextcowork",
   "repoUrl": "https://github.com/AIDotNet/NextCoWork",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:01.431Z",
+  "lastSuccessAt": "2026-12-01T16:12:32.424Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:11:37.536Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:35:52.741Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:17:55.130Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:12:32.424Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open Cowork - Opensource Claude Cowork for Windows & macOS & Linux. ",
@@ -50,7 +50,7 @@
     "latestReleaseAt": "2026-11-23T19:23:45Z",
     "homepage": "https://nextco.work/",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:01.431Z",
+      "syncedAt": "2026-12-01T16:12:32.424Z",
       "source": "api"
     }
   },

@@ -3,8 +3,14 @@
   "slug": "iota-watch",
   "repoUrl": "https://github.com/molimao/iota",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:22:02.724Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T16:09:45.602Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T16:09:45.602Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
+    }
+  ],
   "sourceDescription": "Open-source, five-language mining dashboard for IOTA Train at Home, PRL, BNT, XMR, ERG, ZEPH and more: saved addresses, worker status, available rewards and optional Mac agent controls.",
   "github": {
     "repository": {
@@ -13,7 +19,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T11:37:57Z",
+      "pushed_at": "2026-12-01T13:59:26Z",
       "updated_at": "2026-11-11T08:06:23Z",
       "archived": false,
       "disabled": false,
@@ -44,7 +50,7 @@
     },
     "homepage": "https://iotahome.site",
     "sync": {
-      "syncedAt": "2026-11-30T03:22:02.724Z",
+      "syncedAt": "2026-12-01T16:09:45.602Z",
       "source": "api"
     }
   },

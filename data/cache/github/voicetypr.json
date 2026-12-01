@@ -3,13 +3,8 @@
   "slug": "voicetypr",
   "repoUrl": "https://github.com/ideaplexa/voicetypr",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:18.118Z",
+  "lastSuccessAt": "2026-12-01T16:18:22.601Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:13:35.894Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:37:56.415Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:21:02.014Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:18:22.601Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Voicetypr - AI powered offline voice to text dictation tool for busy founders, vibe coders, AI power users on macos, windows. Alternative to wispr flow and superwhisper.",
   "github": {
     "repository": {
       "full_name": "ideaplexa/voicetypr",
-      "stargazers_count": 748,
-      "forks_count": 101,
+      "stargazers_count": 749,
+      "forks_count": 102,
       "open_issues_count": 14,
       "language": "Rust",
-      "pushed_at": "2026-11-29T20:42:37Z",
-      "updated_at": "2026-11-25T20:52:18Z",
+      "pushed_at": "2026-11-30T22:39:03Z",
+      "updated_at": "2026-11-30T20:15:29Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,10 +59,10 @@
         "whisper-ai"
       ]
     },
-    "latestReleaseAt": "2026-11-12T12:26:20Z",
+    "latestReleaseAt": "2026-11-30T20:10:50Z",
     "homepage": "https://voicetypr.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:18.118Z",
+      "syncedAt": "2026-12-01T16:18:22.601Z",
       "source": "api"
     }
   },
@@ -89,16 +89,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ideaplexa/voicetypr/releases/latest",
         "facts": {
-          "tag": "v2.0.12",
+          "tag": "v2.0.13",
           "assets": [
-            "Voicetypr_2.0.12_aarch64.dmg",
-            "Voicetypr_2.0.12_x86_64.dmg"
+            "Voicetypr_2.0.13_aarch64.dmg",
+            "Voicetypr_2.0.13_x86_64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ideaplexa/voicetypr/releases/tag/v2.0.12",
-          "fetchedAt": "2026-11-15T10:39:25.245Z"
+          "url": "https://github.com/ideaplexa/voicetypr/releases/tag/v2.0.13",
+          "fetchedAt": "2026-12-01T16:18:20.560Z"
         }
       },
       {
@@ -107,15 +107,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ideaplexa/voicetypr/releases/latest",
         "facts": {
-          "tag": "v2.0.12",
+          "tag": "v2.0.13",
           "assets": [
-            "Voicetypr_2.0.12_x64-setup.exe"
+            "Voicetypr_2.0.13_x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ideaplexa/voicetypr/releases/tag/v2.0.12",
-          "fetchedAt": "2026-11-15T10:39:25.245Z"
+          "url": "https://github.com/ideaplexa/voicetypr/releases/tag/v2.0.13",
+          "fetchedAt": "2026-12-01T16:18:20.560Z"
         }
       }
     ],

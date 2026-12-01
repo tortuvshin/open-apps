@@ -3,7 +3,7 @@
   "slug": "pocketbase",
   "repoUrl": "https://github.com/pocketbase/pocketbase",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:52.919Z",
+  "lastSuccessAt": "2026-12-01T16:14:56.801Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:17:27.902Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:19:13.160Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:14:56.801Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open Source realtime backend in 1 file",
   "github": {
     "repository": {
       "full_name": "pocketbase/pocketbase",
-      "stargazers_count": 61600,
-      "forks_count": 3763,
+      "stargazers_count": 61613,
+      "forks_count": 3767,
       "open_issues_count": 1,
       "language": "Go",
       "pushed_at": "2026-10-26T18:07:11Z",
-      "updated_at": "2026-11-29T23:00:23Z",
+      "updated_at": "2026-12-01T16:09:00Z",
       "archived": true,
       "disabled": false,
       "default_branch": "master",
@@ -48,7 +53,7 @@
     "latestReleaseAt": "2026-10-23T11:21:45Z",
     "homepage": "https://pocketbase.io",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:52.919Z",
+      "syncedAt": "2026-12-01T16:14:56.801Z",
       "source": "api"
     }
   },

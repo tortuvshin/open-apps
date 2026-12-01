@@ -3,7 +3,7 @@
   "slug": "zed",
   "repoUrl": "https://github.com/zed-industries/zed",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:54.961Z",
+  "lastSuccessAt": "2026-12-01T16:19:07.879Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:19:53.860Z",
@@ -24,18 +24,23 @@
       "at": "2026-11-15T10:40:07.133Z",
       "source": "candidates",
       "reason": "flathub: flathub.org HTTP 500"
+    },
+    {
+      "at": "2026-12-01T16:19:07.879Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
   "github": {
     "repository": {
       "full_name": "zed-industries/zed",
-      "stargazers_count": 96009,
-      "forks_count": 11920,
-      "open_issues_count": 3053,
+      "stargazers_count": 96129,
+      "forks_count": 11945,
+      "open_issues_count": 3026,
       "language": "Rust",
-      "pushed_at": "2026-11-30T02:50:47Z",
-      "updated_at": "2026-11-30T03:18:04Z",
+      "pushed_at": "2026-12-01T16:14:33Z",
+      "updated_at": "2026-12-01T16:07:31Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -53,7 +58,7 @@
     "latestReleaseAt": "2026-11-25T17:43:29Z",
     "homepage": "https://zed.dev",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:54.961Z",
+      "syncedAt": "2026-12-01T16:19:07.879Z",
       "source": "api"
     }
   },
@@ -176,8 +181,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/zed-industries/zed/blob/a36d4850f3c087bfef8a3552e2e15d72d97efdf4/crates/zed/resources/flatpak/zed.metainfo.xml.in",
-          "fetchedAt": "2026-11-30T03:28:52.379Z"
+          "url": "https://github.com/zed-industries/zed/blob/680376087671849ad3f9498fad9f7150fe39453f/crates/zed/resources/flatpak/zed.metainfo.xml.in",
+          "fetchedAt": "2026-12-01T16:19:03.640Z"
         }
       },
       {
@@ -185,8 +190,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/zed-industries/zed/blob/a36d4850f3c087bfef8a3552e2e15d72d97efdf4/crates/zed/resources/flatpak/zed.metainfo.xml.in",
-          "fetchedAt": "2026-11-30T03:28:52.379Z"
+          "url": "https://github.com/zed-industries/zed/blob/680376087671849ad3f9498fad9f7150fe39453f/crates/zed/resources/flatpak/zed.metainfo.xml.in",
+          "fetchedAt": "2026-12-01T16:19:03.640Z"
         }
       },
       {
@@ -194,8 +199,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/zed-industries/zed/blob/a36d4850f3c087bfef8a3552e2e15d72d97efdf4/crates/zed/resources/flatpak/zed.metainfo.xml.in",
-          "fetchedAt": "2026-11-30T03:28:52.379Z"
+          "url": "https://github.com/zed-industries/zed/blob/680376087671849ad3f9498fad9f7150fe39453f/crates/zed/resources/flatpak/zed.metainfo.xml.in",
+          "fetchedAt": "2026-12-01T16:19:03.640Z"
         }
       },
       {
@@ -203,8 +208,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/zed-industries/zed/blob/a36d4850f3c087bfef8a3552e2e15d72d97efdf4/crates/zed/resources/flatpak/zed.metainfo.xml.in",
-          "fetchedAt": "2026-11-30T03:28:52.379Z"
+          "url": "https://github.com/zed-industries/zed/blob/680376087671849ad3f9498fad9f7150fe39453f/crates/zed/resources/flatpak/zed.metainfo.xml.in",
+          "fetchedAt": "2026-12-01T16:19:03.640Z"
         }
       },
       {
@@ -212,8 +217,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/zed-industries/zed/blob/a36d4850f3c087bfef8a3552e2e15d72d97efdf4/crates/zed/resources/flatpak/zed.metainfo.xml.in",
-          "fetchedAt": "2026-11-30T03:28:52.379Z"
+          "url": "https://github.com/zed-industries/zed/blob/680376087671849ad3f9498fad9f7150fe39453f/crates/zed/resources/flatpak/zed.metainfo.xml.in",
+          "fetchedAt": "2026-12-01T16:19:03.640Z"
         }
       }
     ]

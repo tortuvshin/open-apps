@@ -3,13 +3,8 @@
   "slug": "open-cowork",
   "repoUrl": "https://github.com/OpenCoworkAI/open-cowork",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:27.449Z",
+  "lastSuccessAt": "2026-12-01T16:13:04.700Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:11:51.993Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:07.127Z",
       "source": "candidates",
@@ -29,18 +24,23 @@
       "at": "2026-09-30T16:18:11.442Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:04.700Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration.",
   "github": {
     "repository": {
       "full_name": "OpenCoworkAI/open-cowork",
-      "stargazers_count": 2291,
+      "stargazers_count": 2295,
       "forks_count": 327,
       "open_issues_count": 113,
       "language": "TypeScript",
       "pushed_at": "2026-10-20T10:08:13Z",
-      "updated_at": "2026-11-28T21:02:18Z",
+      "updated_at": "2026-12-01T08:51:33Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -68,7 +68,7 @@
     "latestReleaseAt": "2026-05-23T16:43:09Z",
     "homepage": "https://github.com/OpenCoworkAI/open-cowork",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:27.449Z",
+      "syncedAt": "2026-12-01T16:13:04.700Z",
       "source": "api"
     }
   },

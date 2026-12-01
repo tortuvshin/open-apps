@@ -3,7 +3,7 @@
   "slug": "presenton",
   "repoUrl": "https://github.com/presenton/presenton",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:26:02.580Z",
+  "lastSuccessAt": "2026-12-01T16:15:08.255Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:17:34.342Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:19:18.555Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:15:08.255Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
   "github": {
     "repository": {
       "full_name": "presenton/presenton",
-      "stargazers_count": 12086,
-      "forks_count": 1814,
+      "stargazers_count": 12107,
+      "forks_count": 1820,
       "open_issues_count": 34,
       "language": "TypeScript",
       "pushed_at": "2026-11-23T06:24:13Z",
-      "updated_at": "2026-11-30T03:08:50Z",
+      "updated_at": "2026-12-01T15:10:16Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -53,7 +58,7 @@
     "latestReleaseAt": "2026-10-26T16:05:21Z",
     "homepage": "https://presenton.ai",
     "sync": {
-      "syncedAt": "2026-11-30T03:26:02.580Z",
+      "syncedAt": "2026-12-01T16:15:08.255Z",
       "source": "api"
     }
   },

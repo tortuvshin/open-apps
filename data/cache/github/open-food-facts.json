@@ -3,13 +3,8 @@
   "slug": "open-food-facts",
   "repoUrl": "https://github.com/openfoodfacts/smooth-app",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:32.681Z",
+  "lastSuccessAt": "2026-12-01T16:13:13.503Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:11:56.366Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:11.635Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:18:15.848Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:13.503Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "🤳🥫 The new Open Food Facts mobile application for Android and iOS, crafted with Flutter and Dart",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/openfoodfacts/smooth-app/releases{/id}",
       "deployments_url": "https://api.github.com/repos/openfoodfacts/smooth-app/deployments",
       "created_at": "2020-04-23T12:13:55Z",
-      "updated_at": "2026-11-29T08:42:49Z",
-      "pushed_at": "2026-11-29T20:06:44Z",
+      "updated_at": "2026-12-01T12:35:02Z",
+      "pushed_at": "2026-12-01T15:54:00Z",
       "git_url": "git://github.com/openfoodfacts/smooth-app.git",
       "ssh_url": "git@github.com:openfoodfacts/smooth-app.git",
       "clone_url": "https://github.com/openfoodfacts/smooth-app.git",
       "svn_url": "https://github.com/openfoodfacts/smooth-app",
       "homepage": "https://world.openfoodfacts.org/open-food-facts-mobile-app?utm_source=off&utf_medium=web&utm_campaign=github-repo",
       "size": 326624,
-      "stargazers_count": 1467,
+      "stargazers_count": 1468,
       "watchers_count": 1385,
       "language": "Dart",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": true,
       "has_pages": true,
       "has_discussions": true,
-      "forks_count": 526,
+      "forks_count": 528,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 706,
+      "open_issues_count": 711,
       "license": {
         "spdx_id": "Apache-2.0",
         "name": "Apache-2.0"
@@ -217,7 +217,7 @@
       "contributorsKnown": 116
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:24:32.681Z",
+      "syncedAt": "2026-12-01T16:13:13.503Z",
       "source": "api"
     },
     "languages": {

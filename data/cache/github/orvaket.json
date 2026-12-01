@@ -3,13 +3,8 @@
   "slug": "orvaket",
   "repoUrl": "https://github.com/Akam1123/orvaket",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:25:28.047Z",
+  "lastSuccessAt": "2026-12-01T16:14:28.363Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:12:19.300Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:33.740Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:18:56.265Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:14:28.363Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Orvaket — free local-first accounts receivable follow-up workspace",
@@ -59,7 +59,7 @@
     "latestReleaseAt": "2026-09-26T17:10:40Z",
     "homepage": "https://orvaket.pages.dev/",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:28.047Z",
+      "syncedAt": "2026-12-01T16:14:28.363Z",
       "source": "api"
     }
   },

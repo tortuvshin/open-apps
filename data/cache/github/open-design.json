@@ -3,13 +3,8 @@
   "slug": "open-design",
   "repoUrl": "https://github.com/nexu-io/open-design",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:29.416Z",
+  "lastSuccessAt": "2026-12-01T16:13:07.235Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:11:53.492Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:36:08.685Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:18:12.874Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:07.235Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:24:29.416Z",
+      "syncedAt": "2026-12-01T16:13:07.235Z",
       "source": "api"
     },
     "repository": {
       "full_name": "nexu-io/open-design",
-      "stargazers_count": 110243,
-      "forks_count": 12436,
-      "open_issues_count": 1482,
+      "stargazers_count": 110565,
+      "forks_count": 12466,
+      "open_issues_count": 1499,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T03:23:40Z",
-      "updated_at": "2026-11-30T03:16:36Z",
+      "pushed_at": "2026-12-01T07:44:39Z",
+      "updated_at": "2026-12-01T16:06:04Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",

@@ -3,7 +3,7 @@
   "slug": "umami",
   "repoUrl": "https://github.com/umami-software/umami",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:27:51.055Z",
+  "lastSuccessAt": "2026-12-01T16:17:48.059Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:18:59.662Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:20:39.116Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:17:48.059Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
   "github": {
     "repository": {
       "full_name": "umami-software/umami",
-      "stargazers_count": 40483,
-      "forks_count": 8704,
-      "open_issues_count": 150,
+      "stargazers_count": 40510,
+      "forks_count": 8720,
+      "open_issues_count": 156,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T02:50:36Z",
-      "updated_at": "2026-11-29T21:05:25Z",
+      "pushed_at": "2026-12-01T10:29:03Z",
+      "updated_at": "2026-12-01T16:07:55Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -53,7 +58,7 @@
     "latestReleaseAt": "2026-11-12T02:57:20Z",
     "homepage": "https://umami.is",
     "sync": {
-      "syncedAt": "2026-11-30T03:27:51.055Z",
+      "syncedAt": "2026-12-01T16:17:48.059Z",
       "source": "api"
     }
   },

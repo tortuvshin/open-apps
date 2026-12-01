@@ -3,13 +3,8 @@
   "slug": "bluewallet",
   "repoUrl": "https://github.com/BlueWallet/BlueWallet",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:19:22.301Z",
+  "lastSuccessAt": "2026-12-01T16:06:16.521Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:16.575Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:22.447Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:14:19.058Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:06:16.521Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Bitcoin wallet for iOS & Android. Built with React Native ",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/BlueWallet/BlueWallet/releases{/id}",
       "deployments_url": "https://api.github.com/repos/BlueWallet/BlueWallet/deployments",
       "created_at": "2018-01-14T20:14:02Z",
-      "updated_at": "2026-11-29T16:40:59Z",
-      "pushed_at": "2026-11-29T20:28:37Z",
+      "updated_at": "2026-12-01T08:35:27Z",
+      "pushed_at": "2026-12-01T15:29:10Z",
       "git_url": "git://github.com/BlueWallet/BlueWallet.git",
       "ssh_url": "git@github.com:BlueWallet/BlueWallet.git",
       "clone_url": "https://github.com/BlueWallet/BlueWallet.git",
       "svn_url": "https://github.com/BlueWallet/BlueWallet",
       "homepage": "https://bluewallet.io",
       "size": 212697,
-      "stargazers_count": 3365,
+      "stargazers_count": 3366,
       "watchers_count": 3238,
       "language": "TypeScript",
       "has_issues": true,
@@ -122,7 +122,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 471,
+      "open_issues_count": 477,
       "license": {
         "spdx_id": "MIT",
         "name": "MIT"
@@ -223,7 +223,7 @@
       "openPullRequests": 76
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:19:22.301Z",
+      "syncedAt": "2026-12-01T16:06:16.521Z",
       "source": "api"
     },
     "html": {
@@ -231,7 +231,7 @@
       "language": null,
       "topics": []
     },
-    "latestReleaseAt": "2026-10-06T18:21:24Z",
+    "latestReleaseAt": "2026-11-30T09:43:08Z",
     "homepage": "https://bluewallet.io"
   },
   "health": {
@@ -257,32 +257,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/BlueWallet/BlueWallet/releases/latest",
         "facts": {
-          "tag": "v8.0.2",
+          "tag": "v8.0.4",
           "assets": [
-            "BlueWallet-8.0.2.apk"
+            "BlueWallet-8.0.4-1793805164.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/BlueWallet/BlueWallet/releases/tag/v8.0.2",
-          "fetchedAt": "2026-10-11T09:45:55.380Z"
-        }
-      },
-      {
-        "type": "github-releases",
-        "platform": "macos",
-        "label": "GitHub Releases",
-        "url": "https://github.com/BlueWallet/BlueWallet/releases/latest",
-        "facts": {
-          "tag": "v8.0.2",
-          "assets": [
-            "BlueWallet.8.0.2.dmg"
-          ]
-        },
-        "provenance": {
-          "source": "github-releases",
-          "url": "https://github.com/BlueWallet/BlueWallet/releases/tag/v8.0.2",
-          "fetchedAt": "2026-10-11T09:45:55.380Z"
+          "url": "https://github.com/BlueWallet/BlueWallet/releases/tag/v8.0.4",
+          "fetchedAt": "2026-12-01T16:06:13.205Z"
         }
       },
       {

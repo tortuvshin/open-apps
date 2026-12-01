@@ -3,13 +3,8 @@
   "slug": "appflowy",
   "repoUrl": "https://github.com/AppFlowy-IO/AppFlowy",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:18:44.269Z",
+  "lastSuccessAt": "2026-12-01T16:05:25.942Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:08:55.721Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:00.640Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-09-30T16:13:48.679Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:05:25.942Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
@@ -101,7 +101,7 @@
       "releases_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases{/id}",
       "deployments_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/deployments",
       "created_at": "2021-06-16T12:56:48Z",
-      "updated_at": "2026-11-30T03:01:30Z",
+      "updated_at": "2026-12-01T15:36:28Z",
       "pushed_at": "2026-11-15T11:08:51Z",
       "git_url": "git://github.com/AppFlowy-IO/AppFlowy.git",
       "ssh_url": "git@github.com:AppFlowy-IO/AppFlowy.git",
@@ -109,7 +109,7 @@
       "svn_url": "https://github.com/AppFlowy-IO/AppFlowy",
       "homepage": "https://appflowy.com",
       "size": 93897,
-      "stargazers_count": 79777,
+      "stargazers_count": 79840,
       "watchers_count": 74159,
       "language": "Dart",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 6405,
+      "forks_count": 6413,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1060,
+      "open_issues_count": 1064,
       "license": {
         "spdx_id": "AGPL-3.0",
         "name": "AGPL-3.0"
@@ -185,7 +185,7 @@
       "subscribers_count": 388
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:18:44.269Z",
+      "syncedAt": "2026-12-01T16:05:25.942Z",
       "source": "api"
     },
     "languages": {

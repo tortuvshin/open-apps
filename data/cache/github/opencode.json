@@ -3,7 +3,7 @@
   "slug": "opencode",
   "repoUrl": "https://github.com/anomalyco/opencode",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:24:38.688Z",
+  "lastSuccessAt": "2026-12-01T16:13:20.364Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:16:32.753Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:18:18.986Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T16:13:20.364Z",
+      "source": "candidates",
+      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ETIMEDOUT))"
     }
   ],
   "sourceDescription": "The open source coding agent.",
   "github": {
     "repository": {
       "full_name": "anomalyco/opencode",
-      "stargazers_count": 230042,
-      "forks_count": 31360,
-      "open_issues_count": 4140,
+      "stargazers_count": 230424,
+      "forks_count": 31442,
+      "open_issues_count": 4199,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T02:40:00Z",
-      "updated_at": "2026-11-30T03:20:24Z",
+      "pushed_at": "2026-12-01T16:09:48Z",
+      "updated_at": "2026-12-01T16:11:33Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -43,7 +48,7 @@
     "latestReleaseAt": "2026-11-17T07:21:32Z",
     "homepage": "https://opencode.ai",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:38.688Z",
+      "syncedAt": "2026-12-01T16:13:20.364Z",
       "source": "api"
     }
   },
