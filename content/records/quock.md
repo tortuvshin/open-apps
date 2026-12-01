@@ -43,7 +43,7 @@ caveats:
   - iPhone only for now; the Android build is not published yet.
   - Young project, public since June 2026. Unofficial, not affiliated with Ollama.
 seo:
-  title: "Quock – Open Source iPhone Client for Ollama Cloud"
+  title: "Quock: Open Source iPhone App for Ollama Cloud"
   description: Quock is an open-source iPhone app for chatting with Ollama Cloud models, with streaming
     replies, web search and photo and PDF attachments. MIT.
 addedAt: 2026-11-23

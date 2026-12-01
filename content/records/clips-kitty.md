@@ -56,7 +56,7 @@ caveats:
   - Needs 16 GB of RAM and about 20 GB of disk. An NVIDIA RTX 2060 or better is recommended; without a GPU everything runs on the CPU, more slowly.
   - Clips recorded videos and VODs, not streams that are still live.
 seo:
-  title: "Clips Kitty – Open Source Opus Clip Alternative"
+  title: "Clips Kitty: Open Source Opus Clip Alternative"
   description: Clips Kitty turns long videos and streams into captioned 9:16 clips on your own PC, with local Whisper and a local LLM. AGPL-3.0, free on Windows.
 addedAt: 2026-11-15
 submittedBy: ColinGPT9

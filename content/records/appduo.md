@@ -29,7 +29,7 @@ submittedBy: tamia6
 licenses:
   - gpl-3.0
 seo:
-  title: "AppDuo – Open Source macOS App Cloner"
+  title: "AppDuo: Open Source macOS App Cloner"
   description: "Native macOS app cloner with separate data directories and custom names and icons."
 ---
 

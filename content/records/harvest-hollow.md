@@ -42,7 +42,7 @@ caveats:
   - The code was written by AI coding agents (mostly Claude Code, with OpenAI Codex for second opinions) under the author's direction, and the illustrations come from an AI image model
   - Farms on the public host that nobody visits for 7 days are deleted; the in-game helper Harvey works on self-hosted copies only, for now
 seo:
-  title: "Harness Hollow – Open Source Co-op Farming Game for Two"
+  title: "Harness Hollow: Open Source Co-op Farming Game"
   description: Harness Hollow is a free, open-source 3D farming game for two players in the browser. Play on the public host or self-host the Node.js server. MIT licensed.
 addedAt: 2026-11-14
 submittedBy: KrasimirKralev

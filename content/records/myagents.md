@@ -26,7 +26,7 @@ whyListed:
 addedAt: 2026-11-22
 submittedBy: hAcKlyc
 seo:
-  title: MyAgents – Open Source AI Agent Workspace
+  title: "MyAgents: Open Source AI Agent Workspace"
   description: MyAgents runs AI agents in desktop workspaces and keeps schedules and run history for recurring work on macOS and Windows.
 ---
 

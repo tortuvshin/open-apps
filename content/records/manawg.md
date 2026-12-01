@@ -47,7 +47,7 @@ caveats:
   - Phone-first layout only, no desktop layout
   - Built with heavy AI assistance
 seo:
-  title: "ManaWG – Open Source Shared Flat and Roommate App"
+  title: "ManaWG: Open Source App for Shared Flats"
   description: ManaWG is a free open-source app for shared flats with expense splitting, a cleaning rota, shopping list, calendar and chat. Self-host with Docker. Apache-2.0.
 addedAt: 2026-11-06
 submittedBy: Abuarchiv

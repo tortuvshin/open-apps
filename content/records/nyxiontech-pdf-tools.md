@@ -47,7 +47,7 @@ caveats:
   - The desktop build is Windows only; there is no macOS or Linux binary, and the installers are not yet code-signed.
   - The website is English and Polish only. The other four translated locales (German, Spanish, French, Ukrainian) ship in the desktop app, not on the web.
 seo:
-  title: "Nyxiontech PDF Tools – Open Source PDF Toolkit"
+  title: "Nyxiontech PDF Tools: Open Source PDF Toolkit"
   description: Nyxiontech PDF Tools is a free browser PDF and image toolkit that merges, splits, signs, redacts, converts and OCRs files on your own device. Open source under AGPL-3.0.
 addedAt: 2026-11-10
 submittedBy: jurecki007

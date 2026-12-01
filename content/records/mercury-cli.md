@@ -18,7 +18,7 @@ tags:
   - cli
   - developer-tools
 seo:
-  title: Mercury CLI – Open Source Terminal Coding Agent
+  title: "Mercury CLI: Open Source Terminal Coding Agent"
 addedAt: 2026-11-01
 submittedBy: Whq02
 ---

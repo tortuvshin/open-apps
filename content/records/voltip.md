@@ -30,7 +30,7 @@ caveats:
   - The Windows installer is not code-signed and the macOS app is not notarized.
   - A pure Wayland session has no global hotkey; bind a compositor shortcut to `voltip-desktop --toggle`.
 seo:
-  title: Voltip – Open Source Voice Typing for Desktop and Android
+  title: "Voltip: Open Source Voice Typing for Desktop"
 addedAt: 2026-10-22
 submittedBy: sunerpy
 ---

@@ -30,7 +30,7 @@ caveats:
   - The stable Mac app requires macOS 13 or later. The DMGs are split by architecture and lack Apple notarization.
   - The separate Windows 11 x64 build is an unsigned preview.
 seo:
-  title: ShotMap – Open Source Video Contact Sheet Maker for Mac
+  title: "ShotMap: Open Source Video Contact Sheet Maker"
   description: Compare footage with timecoded contact sheets, adjust frames on a timeline, and export PNG, JPG or WebP grids locally.
 addedAt: 2026-11-30
 submittedBy: ixiehao

@@ -64,7 +64,7 @@ relations:
       url: https://parrotflow.io/compare/wispr-flow-alternative/
       checkedAt: 2026-10-28
 seo:
-  title: "ParrotFlow – Open Source Scriptable Dictation for Mac"
+  title: "ParrotFlow: Open Source Scriptable Mac Dictation"
   description: ParrotFlow transcribes on your Mac with Parakeet, fixes names from the text on your
     screen, and formats numbers, dates and links with your rules. GPL-3.0.
 addedAt: 2026-10-28

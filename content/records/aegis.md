@@ -29,7 +29,7 @@ caveats:
   - Default monitoring observes activity. Process actions are explicit, and selected-action policy and MCP routes require separate setup.
   - Coverage depends on available sensors and process identity; unknown or short-lived processes and some file activity can be missed.
 seo:
-  title: "AEGIS – Open Source AI Agent Desktop Monitor"
+  title: "AEGIS: Open Source AI Agent Desktop Monitor"
   description: "AEGIS monitors local AI-agent processes, configured file activity and TCP endpoints in a Windows-first desktop app. MIT source and Windows beta."
 addedAt: 2026-10-26
 submittedBy: antropos17

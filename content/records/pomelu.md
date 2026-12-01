@@ -10,7 +10,8 @@ summary: A Flutter mobile client for Hermes Agent, the self-hosted AI agent by N
   no Pomelu account and no analytics.
 description: Open-source Android and iOS app to chat with your self-hosted Hermes Agent bots.
 seo:
-  title: "Pomelu – Open Source Hermes Agent App for Android"
+  title: "Pomelu: Open Source Hermes Agent App for Android"
+  description: Pomelu is an open-source Flutter app for chatting with self-hosted Hermes Agent bots, with voice, files, one-tap approvals and no account.
 platforms:
   - android
   - ios

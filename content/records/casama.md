@@ -8,6 +8,8 @@ summary: AI teammates (bots) that do real work on sandboxed Linux computers of t
   them live and take over, read and edit what they remember, run them on schedules, and approve risky
   steps such as sending, paying or deleting before they happen.
 description: AI teammates with their own sandboxed computers, editable memory and approval before risky actions.
+seo:
+  description: Casama gives AI teammates their own sandboxed Linux computers, with live takeover, editable memory, schedules and approval before risky steps.
 platforms:
   - ios
   - android
