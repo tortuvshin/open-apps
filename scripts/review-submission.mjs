@@ -142,6 +142,7 @@ for (const file of files) {
     !fullName ? 'needs human review' : duplicate ? 'blocked' : undefined,
   );
 
+  let repoFacts = null;
   if (fullName) {
     const repo = await github(`/repos/${fullName}`);
     if (repo.status === 'missing') {
@@ -150,6 +151,7 @@ for (const file of files) {
       add('Repository', UNKNOWN, repo.reason, 'needs human review');
     } else {
       const r = repo.data;
+      repoFacts = r;
       add('Repository', PASS, `${r.stargazers_count}★ · last push ${String(r.pushed_at).slice(0, 10)}`);
       add('Archived', r.archived ? FAIL : PASS, r.archived ? 'archived' : 'active', r.archived ? 'needs human review' : undefined);
       const spdx = r.license?.spdx_id;
@@ -199,6 +201,75 @@ for (const file of files) {
     (data.whyListed ?? []).length ? undefined : 'needs human review',
   );
 
+  // House rules the page check (scripts/check-page-meta.mjs) and
+  // CONTRIBUTING.md enforce, flagged here so the contributor can fix them
+  // before a maintainer looks.
+  const caveats = (data.caveats ?? []).map(String);
+  if (repoFacts) {
+    const ageMonths = (Date.now() - Date.parse(repoFacts.created_at)) / (30.4 * 864e5);
+    const stars = repoFacts.stargazers_count ?? 0;
+    const needsMaturity = stars < 100 || ageMonths < 6;
+    const hasMaturity = /young project|small community|early-stage|first release/i.test(caveats[0] ?? '');
+    const needsException = stars < 50;
+    const hasException = caveats.some((c) => /exception to the 50-star guideline/i.test(c));
+    const ok = (!needsMaturity || hasMaturity) && (!needsException || hasException);
+    add(
+      'Maturity caveat',
+      ok ? PASS : WARN,
+      ok
+        ? needsMaturity
+          ? 'first caveat says the project is young or small'
+          : 'not needed'
+        : needsException
+          ? 'under 50★: the first caveat should say why it is listed anyway ("Young project (first release …), listed as an exception to the 50-star guideline because …")'
+          : 'under 100★ or under 6 months old: the first caveat should say the project is young or small',
+      ok ? undefined : 'needs human review',
+    );
+  }
+
+  const title = String(data.seo?.title ?? '');
+  const titleOk = title && !/ [–—-] /.test(title) && title.length <= 48 && !/\|/.test(title);
+  add(
+    'Search title',
+    titleOk ? PASS : WARN,
+    title
+      ? `${title.length} chars${titleOk ? '' : ' · use "Name: Open Source …", 48 characters at most, no " | Open App Scout"'}`
+      : 'missing `seo.title` ("Name: Open Source …", 48 characters at most)',
+    titleOk ? undefined : 'needs human review',
+  );
+  const snippet = String(data.seo?.description ?? data.description ?? '');
+  const snippetOk = snippet.length >= 70 && snippet.length <= 160 && !snippet.includes('`');
+  add(
+    'Search description',
+    snippetOk ? PASS : WARN,
+    `${snippet.length} chars${snippetOk ? '' : ' · keep `seo.description` (or `description`) between 70 and 160 characters, no code spans'}`,
+    snippetOk ? undefined : 'needs human review',
+  );
+
+  const tags = (data.tags ?? []).map(String);
+  const implied = new Set([data.category, data.stack, ...(data.platforms ?? [])].filter(Boolean).map(String));
+  const noise = tags.filter(
+    (t) =>
+      implied.has(t) ||
+      /^(open-?source|oss|foss|app|apps|application|real-app|desktop-app|mobile-app|web-app|cross-platform|desktop|mobile|mit|gpl.*|agpl.*|apache.*|hacktoberfest)$/.test(t),
+  );
+  const tagsOk = tags.length >= 3 && tags.length <= 8 && noise.length === 0;
+  add(
+    'Tags',
+    tagsOk ? PASS : WARN,
+    tagsOk
+      ? tags.join(', ')
+      : `${tags.length} tag(s)${noise.length ? ` · drop ${noise.map((t) => `\`${t}\``).join(', ')} (the page already shows category, stack and platforms)` : ''} · use 3–8 tags for what the app does`,
+    tagsOk ? undefined : 'needs human review',
+  );
+
+  const stale = `${body}\n${caveats.join('\n')}`.match(
+    /\b\d[\d,.]*k?\s+(?:GitHub\s+)?(?:stars|★|downloads|installs|forks|contributors|open issues|open PRs)\b/i,
+  );
+  if (stale) {
+    add('Counts in copy', WARN, `"${stale[0]}" goes stale; the page shows live GitHub numbers`, 'needs human review');
+  }
+
   sections.push(
     [
       `### ${data.name} (\`${slug}\`)`,
@@ -230,7 +301,7 @@ const markdown = [
   '- [ ] Category, stack and platforms are right',
   '- [ ] The review says something the GitHub description does not',
   '- [ ] Install channels open the right app (then mark them `verified: true`)',
-  '- [ ] Below 50★: an exception reason is recorded',
+  '- [ ] Below 50★: actively developed and worth it, with the reason in the first caveat',
   '',
   '</details>',
   '',
