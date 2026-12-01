@@ -3,29 +3,42 @@ name: "Termphin"
 repoUrl: https://github.com/Termphin/Termphin
 category: developer-tools
 stack: flutter
-description: "Never lose an SSH session again. A free, open-source SSH client with sessions that survive a dropped connection."
+description: SSH client for Android and iOS whose sessions survive a locked phone, lost signal or a network change.
 platforms:
   - ios
   - android
 tags:
-  - android
-  - dart
-  - devops
-  - flutter
-  - gplv3
+  - ssh-client
+  - sftp
+  - terminal
+  - port-forwarding
   - homelab
-  - ios
-  - open-source
+  - devops
 licenses:
   - gpl-3.0
 links:
   website: https://termphin.dev
+distribution:
+  channels:
+    - type: play-store
+      platform: android
+      label: Google Play
+      url: https://play.google.com/store/apps/details?id=dev.termphin.termphin
+      verified: true
+    - type: app-store
+      platform: ios
+      label: App Store
+      url: https://apps.apple.com/app/id6813191168
+      verified: true
 whyListed:
   - "Sessions keep running on the server when the phone locks, loses signal or switches networks, and you reattach mid-line with scrollback intact. The terminal is drawn natively in Flutter, not a web view, so htop, vim and other TUIs render properly."
 bestFor:
   - "People who manage servers or a homelab over SSH from their phone, or check on long-running jobs and coding agents while away from the desk."
 caveats:
+  - Young project (first release October 2026) with 20 stars, listed as an exception to the 50-star guideline because it is a polished app on Google Play and the App Store with an active release history.
   - "Session persistence needs a small open-source helper on the server. Push notifications and end-to-end encrypted sync are part of the paid Pro plan."
+seo:
+  title: "Termphin: Open Source Persistent SSH Client"
 addedAt: 2026-11-17
 submittedBy: mikolajbadyl
 ---

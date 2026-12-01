@@ -30,12 +30,16 @@ bestFor:
   - Deaf and hard-of-hearing people who want to see the direction, loudness and type of sounds in videos, music and games.
   - Studying a Kotlin and Jetpack Compose overlay app that captures playback audio and runs YAMNet and Silero VAD on device with ONNX Runtime.
 whyListed:
-  - It was tested with deaf and hard-of-hearing students at Seoul National School for the Deaf, and its defaults were changed from their feedback.
+  - Shows the direction, loudness and type of sounds from other apps as an overlay, an accessibility tool few open-source projects offer.
   - Everything runs on the device; the app has no internet permission and never saves or sends audio.
 caveats:
+  - Young project (first release September 2026) with 7 stars, listed as an exception to the 50-star guideline because it is a complete, actively developed accessibility app for deaf and hard-of-hearing users.
   - Phones show left and right only, and the classifier can mislabel sounds when many overlap.
   - Some apps block other apps from capturing their audio, and nothing is captured when the media volume is zero.
-  - Distributed as an APK on GitHub Releases; it is not on Google Play.
+  - Distributed as an APK on GitHub Releases and on ONE store in Korea; it is not on Google Play.
+seo:
+  title: "SoundVisualizer: Open Source Sound Awareness App"
+  description: SoundVisualizer shows the direction, loudness and type of sounds on an Android phone's screen edges, for deaf and hard-of-hearing people.
 addedAt: 2026-11-19
 submittedBy: amophi
 ---

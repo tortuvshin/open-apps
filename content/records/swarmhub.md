@@ -9,12 +9,11 @@ summary: A native Mac chat app where each contact is a persistent coding bot run
   you already signed in to, on the Mac itself or on a macOS or Linux server over SSH. It supports
   Claude Code, Codex, Gemini CLI (beta) and OpenCode. You follow each bot's tool steps live and hand
   work from one bot to another; where the runtime allows it, you answer approvals in the chat.
-description: Open-source Grok Bot alternative for Mac that runs coding-agent CLIs as persistent chat bots; supports Claude Code, Codex, Gemini CLI and OpenCode.
+description: Native Mac chat app that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent bots on your Mac or an SSH server.
 sourceDescription: Open-source Grok Bot alternative for Mac ($0, MIT). Run Claude Code, Codex, Gemini CLI & OpenCode
   as a team on your Mac or SSH server.
 platforms:
   - macos
-  - desktop
 licenses:
   - mit
 links:
@@ -47,7 +46,8 @@ whyListed:
   - Bots run on your machine or your server with your own CLI logins; no SwarmHub account or cloud.
   - Bundles a local stdio MCP server that gives the supported agent CLIs typed tools for handoffs and helpers.
 caveats:
-  - Young project — the repository was created in October 2026.
+  - Young project (created October 2026) with 5 stars, listed as an exception to the 50-star guideline because it is an actively developed, signed and notarized app with frequent releases, a Homebrew cask and full architecture docs.
+  - Setup installs Herdr Core and the SwarmHub workspace service on the Mac or server that runs the bots.
   - The app is macOS 14+ only; Linux is supported only as an SSH server for bots.
   - Needs a supported agent CLI (Claude Code, Codex, Gemini CLI (beta) or OpenCode) installed and signed in;
     those providers bill their own usage.
@@ -61,9 +61,8 @@ relations:
       quote: Open-source Grok Bot alternative for Mac ($0, MIT).
       checkedAt: 2026-11-30
 seo:
-  title: "SwarmHub: Open Source Grok Bot Alternative | Open App Scout"
-  description: SwarmHub runs coding-agent CLIs as persistent chat bots on your Mac or an SSH server, with
-    live tool steps and handoffs. Supports Claude Code, Codex, Gemini CLI and OpenCode. MIT, $0.
+  title: "SwarmHub: Open Source Grok Bot Alternative"
+  description: SwarmHub runs Claude Code, Codex, Gemini CLI and OpenCode as persistent chat bots on your Mac or an SSH server, with live tool steps and handoffs.
 addedAt: 2026-11-30
 source:
   type: manual

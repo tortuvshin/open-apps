@@ -24,13 +24,14 @@ bestFor:
   - Browsing an existing image folder from Finder without importing it.
   - Checking EXIF information and quickly paging through PDFs or animations.
 whyListed:
-  - It documents how a native Swift app handles Finder launches and keeps navigation and zoom state per window.
-  - The project pairs a runnable, dual-architecture viewer with public development notes and format limitations that make it useful as a small macOS reference app.
+  - Opens straight from Finder and pages through the folder with the arrow keys, no import or library step.
+  - Plays animated GIF and WebP and keeps the reading position in PDFs, in a ~2 MB native app.
 caveats:
+  - Young project (first release October 2026) with 21 stars, listed as an exception to the 50-star guideline because it is a polished native viewer with 13 releases and separate Apple silicon and Intel builds.
   - Requires macOS 12 or later and a DMG for your Mac's architecture.
   - Current downloads are ad-hoc signed and lack Apple notarization.
 seo:
-  title: LumaView – Open Source Image Viewer for Mac
+  title: "LumaView: Open Source Image Viewer for Mac"
   description: A native macOS viewer for browsing folders, checking EXIF metadata, playing animations and reading PDFs.
 addedAt: 2026-11-30
 submittedBy: ixiehao
