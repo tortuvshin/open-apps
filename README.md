@@ -156,7 +156,6 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [LayoutKeeper](https://openappscout.com/apps/layoutkeeper/) - macOS menu bar app that saves window layouts per external monitor and restores positions, sizes, and Spaces on reconnect. ([Source](https://github.com/tumingke0/LayoutKeeper))
 - [MangoDisk](https://openappscout.com/apps/mangodisk/) - Find what fills your disk on Mac and Windows and review every file before it is removed. ([Source](https://github.com/harry0703/MangoDisk))
 - [Onion Browser](https://openappscout.com/apps/onionbrowser/) - Private web browser for iPhone and iPad that routes your browsing through the Tor network. ([Source](https://github.com/OnionBrowser/OnionBrowser))
-- [PeopleInSpace](https://openappscout.com/apps/peopleinspace/) - Sample app showing who is in space and where the ISS is, a Kotlin Multiplatform reference for developers. ([Source](https://github.com/joreilly/PeopleInSpace))
 - [ReNotify](https://openappscout.com/apps/renotify/) - Notification history for Android that saves every notification, including dismissed ones, and can resend any of them with its original time. ([Source](https://github.com/Bahoz420/ReNotify-App-OpenSource))
 - [ServerBox](https://openappscout.com/apps/flutter_server_box/) - Monitor and manage your servers over SSH with live charts, a terminal and SFTP, on phone and desktop. ([Source](https://github.com/lollipopkit/flutter_server_box))
 - [SoundVisualizer](https://openappscout.com/apps/soundvisualizer/) - Shows the sound a phone is playing as a glow on the screen edges, for deaf and hard-of-hearing people. ([Source](https://github.com/SOVIS-Team/SoundVisualizer-Android))
@@ -180,7 +179,6 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [GitUp](https://openappscout.com/apps/gitup/) - A fast Git client for Mac where you edit history directly on a live commit graph. ([Source](https://github.com/git-up/GitUp))
 - [Goose](https://openappscout.com/apps/goose/) - An AI agent for Mac, Windows and Linux that codes, researches and automates tasks with any model. ([Source](https://github.com/aaif-goose/goose))
 - [Harbour](https://openappscout.com/apps/harbour/) - Manage Docker containers and stacks from iPhone, iPad and Mac through your Portainer server. ([Source](https://github.com/rrroyal/Harbour))
-- [HorizonCalendar](https://openappscout.com/apps/horizoncalendar/) - Airbnb's iOS calendar component, from simple date pickers to full month and week calendars. ([Source](https://github.com/airbnb/HorizonCalendar))
 - [iSH](https://openappscout.com/apps/ish/) - Run a Linux shell and command-line tools on your iPhone and iPad. ([Source](https://github.com/ish-app/ish))
 - [Kaeso](https://openappscout.com/apps/kaeso/) - MIT-licensed, self-hosted AI gateway in Rust, with OpenAI- and Anthropic-compatible APIs, SSO, budgets and request logs. ([Source](https://github.com/logicplanes/kaeso))
 - [Keycloak](https://openappscout.com/apps/keycloak/) - Add single sign-on, social login and user management to your apps with a self-hosted server. ([Source](https://github.com/keycloak/keycloak))
@@ -255,7 +253,6 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Media
 
-- [AudioKit](https://openappscout.com/apps/audiokit/) - A Swift framework for audio synthesis, processing and analysis in iOS, macOS and tvOS apps. ([Source](https://github.com/AudioKit/AudioKit))
 - [Buzz](https://openappscout.com/apps/buzz/) - Offline transcription and translation of audio and video with Whisper, on Mac, Windows and Linux. ([Source](https://github.com/chidiwilliams/buzz))
 - [Clips Kitty](https://openappscout.com/apps/clips-kitty/) - Free desktop app that cuts long videos and streams into captioned vertical clips on your own PC. ([Source](https://github.com/ColinGPT9/clips-studio))
 - [ComfyUI](https://openappscout.com/apps/comfyui/) - Generate images, video and audio with open AI models on your own GPU by wiring nodes into a workflow. ([Source](https://github.com/Comfy-Org/ComfyUI))
@@ -269,7 +266,6 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [ShotMap](https://openappscout.com/apps/shotmap/) - Turn each video into a grid of timecoded screenshots to review footage before editing. ([Source](https://github.com/ixiehao/ShotMap))
 - [SplitAudio](https://openappscout.com/apps/splitaudio/) - Keeps the music app on Bluetooth and sends every other app to the phone speaker, on Android phones without root. ([Source](https://github.com/monarchsofchaos004-gif/splitaudio))
 - [SwarmUI](https://openappscout.com/apps/swarmui/) - A beginner-friendly web app for generating AI images and video locally, built on ComfyUI. ([Source](https://github.com/mcmonkeyprojects/SwarmUI))
-- [Swift Radio Pro](https://openappscout.com/apps/swift-radio-pro/) - An iPhone radio station app template with live streams, now-playing info, album art and CarPlay controls. ([Source](https://github.com/analogcode/Swift-Radio-Pro))
 - [Vibe](https://openappscout.com/apps/vibe/) - Offline transcription for audio and video on Mac, Windows and Linux, with speaker labels and subtitles. ([Source](https://github.com/thewh1teagle/vibe))
 - [Voicebox](https://openappscout.com/apps/voicebox/) - A local AI voice studio for voice cloning, text-to-speech and dictation on Mac, Windows and Linux. ([Source](https://github.com/jamiepine/voicebox))
 - [VoiceStudio](https://openappscout.com/apps/voicestudio/) - A local voice studio for voice cloning, video dubbing, dictation and audiobooks on Mac, Windows and Linux. ([Source](https://github.com/debpalash/VoiceStudio))
@@ -285,7 +281,6 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Shopping
 
 - [Artsy](https://openappscout.com/apps/eigen/) - Artsy's official app for discovering fine art, following artists and bidding in online auctions. ([Source](https://github.com/artsy/eigen))
-- [Label StoreMax](https://openappscout.com/apps/flutter-woocommerce-app/) - A ready-made Android and iOS shopping app template for WooCommerce stores. ([Source](https://github.com/woosignal/flutter-woocommerce-app))
 
 ## News and Magazine
 
