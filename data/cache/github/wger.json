@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "wger",
   "repoUrl": "https://github.com/wger-project/flutter",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:03:24.932Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:31:44.567Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:23:05.689Z",
@@ -102,7 +102,7 @@
       "deployments_url": "https://api.github.com/repos/wger-project/flutter/deployments",
       "created_at": "2020-09-12T10:09:59Z",
       "updated_at": "2026-11-28T08:47:12Z",
-      "pushed_at": "2026-12-01T16:52:32Z",
+      "pushed_at": "2026-12-01T18:29:21Z",
       "git_url": "git://github.com/wger-project/flutter.git",
       "ssh_url": "git@github.com:wger-project/flutter.git",
       "clone_url": "https://github.com/wger-project/flutter.git",
@@ -122,7 +122,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 103,
+      "open_issues_count": 104,
       "license": {
         "spdx_id": "AGPL-3.0",
         "name": "AGPL-3.0"
@@ -211,8 +211,8 @@
       "contributorsKnown": 336
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:40:42.741Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T18:31:44.567Z",
+      "source": "api"
     },
     "languages": {
       "Dart": 3150499,
@@ -266,6 +266,22 @@
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/de.wger.flutter",
           "fetchedAt": "2026-12-01T17:03:22.357Z"
+        }
+      },
+      {
+        "type": "flathub",
+        "platform": "linux",
+        "label": "Flathub",
+        "url": "https://flathub.org/apps/de.wger.flutter",
+        "facts": {
+          "appId": "de.wger.flutter",
+          "match": "metainfo",
+          "evidence": "https://github.com/wger-project/flutter/blob/5155a034b0e6d823f02bf7ad65ca49652ab6e8be/flatpak/de.wger.flutter.metainfo.xml"
+        },
+        "provenance": {
+          "source": "flathub",
+          "url": "https://flathub.org/api/v2/appstream/de.wger.flutter",
+          "fetchedAt": "2026-12-01T18:31:39.978Z"
         }
       },
       {

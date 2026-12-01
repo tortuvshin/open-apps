@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "voiceink",
   "repoUrl": "https://github.com/Beingpax/VoiceInk",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:02:56.484Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:30:55.946Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:57.752Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Beingpax/VoiceInk",
-      "stargazers_count": 7256,
+      "stargazers_count": 7257,
       "forks_count": 1037,
       "open_issues_count": 175,
       "language": "Swift",
       "pushed_at": "2026-12-01T12:57:36Z",
-      "updated_at": "2026-12-01T14:14:29Z",
+      "updated_at": "2026-12-01T17:37:46Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,8 +57,8 @@
     "latestReleaseAt": "2026-11-11T04:32:49Z",
     "homepage": "https://tryvoiceink.com",
     "sync": {
-      "syncedAt": "2026-12-01T17:40:25.613Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T18:30:55.946Z",
+      "source": "api"
     },
     "html": {
       "license": null,
@@ -111,12 +111,12 @@
           "version": "2.27",
           "project": "voiceink",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/voiceink/versions",
-          "fetchedAt": "2026-12-01T17:40:24.388Z"
+          "fetchedAt": "2026-12-01T18:30:52.774Z"
         }
       }
     ],

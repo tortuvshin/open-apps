@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "rockxy",
   "repoUrl": "https://github.com/RockxyApp/Rockxy",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:00:54.474Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:27:46.613Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:19:32.573Z",
@@ -39,8 +39,8 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:39:05.062Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T18:27:46.613Z",
+      "source": "api"
     },
     "repository": {
       "full_name": "RockxyApp/Rockxy",
@@ -128,12 +128,12 @@
           "version": "0.42.0",
           "project": "rockxy",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rockxy/versions",
-          "fetchedAt": "2026-12-01T17:39:03.796Z"
+          "fetchedAt": "2026-12-01T18:27:42.981Z"
         }
       }
     ],

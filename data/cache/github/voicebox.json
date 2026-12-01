@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "voicebox",
   "repoUrl": "https://github.com/jamiepine/voicebox",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:02:54.236Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:30:51.754Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:55.854Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:40:23.595Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T18:30:51.754Z",
+      "source": "api"
     },
     "repository": {
       "full_name": "jamiepine/voicebox",
-      "stargazers_count": 61638,
+      "stargazers_count": 61641,
       "forks_count": 7801,
-      "open_issues_count": 518,
+      "open_issues_count": 519,
       "language": "Python",
       "pushed_at": "2026-12-01T14:38:33Z",
-      "updated_at": "2026-12-01T16:33:18Z",
+      "updated_at": "2026-12-01T17:33:31Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -153,12 +153,12 @@
           "version": "0.7.0",
           "project": "voicebox",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/voicebox/versions",
-          "fetchedAt": "2026-12-01T17:40:22.362Z"
+          "fetchedAt": "2026-12-01T18:30:47.759Z"
         }
       }
     ],

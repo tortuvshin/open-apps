@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "utm",
   "repoUrl": "https://github.com/utmapp/UTM",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:02:41.180Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:30:26.680Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:43.833Z",
@@ -101,7 +101,7 @@
       "releases_url": "https://api.github.com/repos/utmapp/UTM/releases{/id}",
       "deployments_url": "https://api.github.com/repos/utmapp/UTM/deployments",
       "created_at": "2019-04-12T16:09:24Z",
-      "updated_at": "2026-12-01T16:46:06Z",
+      "updated_at": "2026-12-01T17:44:37Z",
       "pushed_at": "2026-11-18T09:02:56Z",
       "git_url": "git://github.com/utmapp/UTM.git",
       "ssh_url": "git@github.com:utmapp/UTM.git",
@@ -109,7 +109,7 @@
       "svn_url": "https://github.com/utmapp/UTM",
       "homepage": "https://getutm.app",
       "size": 50567,
-      "stargazers_count": 37147,
+      "stargazers_count": 37148,
       "watchers_count": 34747,
       "language": "Swift",
       "has_issues": true,
@@ -118,7 +118,7 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 1933,
+      "forks_count": 1934,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -182,8 +182,8 @@
       "subscribers_count": 381
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:40:13.976Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T18:30:26.680Z",
+      "source": "api"
     },
     "languages": {
       "Swift": 2045626,
@@ -334,12 +334,12 @@
           "version": "5.0.9-2",
           "project": "utm",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/utm/versions",
-          "fetchedAt": "2026-12-01T17:40:12.702Z"
+          "fetchedAt": "2026-12-01T18:30:23.283Z"
         }
       }
     ],

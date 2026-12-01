@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "runwisp",
   "repoUrl": "https://github.com/runwisp/runwisp",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:01:04.937Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:28:03.734Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:44.795Z",
@@ -34,7 +34,7 @@
       "forks_count": 8,
       "open_issues_count": 5,
       "language": "Go",
-      "pushed_at": "2026-12-01T16:50:33Z",
+      "pushed_at": "2026-12-01T17:50:01Z",
       "updated_at": "2026-11-29T13:07:49Z",
       "archived": false,
       "disabled": false,
@@ -69,8 +69,8 @@
     "latestReleaseAt": "2026-11-25T12:10:50Z",
     "homepage": "https://runwisp.com/",
     "sync": {
-      "syncedAt": "2026-12-01T17:39:10.519Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T18:28:03.734Z",
+      "source": "api"
     },
     "html": {
       "license": "GPL-3.0",
@@ -125,12 +125,12 @@
           "version": "1.11.0",
           "project": "runwisp",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/runwisp/versions",
-          "fetchedAt": "2026-12-01T17:39:09.277Z"
+          "fetchedAt": "2026-12-01T18:28:00.436Z"
         }
       }
     ],
