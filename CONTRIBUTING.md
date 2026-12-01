@@ -98,13 +98,16 @@ Every record carries a `seo.title` — the line people see in search
 results. People search for what an app *is* ("open source CRM"), not for
 its category, so:
 
-- Write `{Name} – Open Source {what it is}`, under 65 characters:
-  `Habo – Open Source Privacy-First Habit Tracker`.
+- Write `{Name}: Open Source {what it is}`, 48 characters at most (the
+  site adds " | Open App Scout"): `Habo: Open Source Habit Tracker`.
 - Use the name people know (`Kodi`, not `xbmc`).
 - Say "{X} Alternative" only when the project describes itself that way
   in its own README or repository description.
 - Name the stack or platform when that is what makes the app worth
-  finding: `Hacki – Open Source Hacker News Client Built with Flutter`.
+  finding: `Hacki: Open Source Flutter Hacker News Client`.
+- Below 50 stars, the first caveat says why the app is listed anyway:
+  `Young project (first release May 2026) with 12 stars, listed as an
+  exception to the 50-star guideline because …`.
 - One plain phrase. No keyword lists, no "best", no year.
 
 ## Local checks
