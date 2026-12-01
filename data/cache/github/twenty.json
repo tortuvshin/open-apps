@@ -3,13 +3,8 @@
   "slug": "twenty",
   "repoUrl": "https://github.com/twentyhq/twenty",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T14:51:40.265Z",
+  "lastSuccessAt": "2026-12-01T17:02:30.216Z",
   "partialFailures": [
-    {
-      "at": "2026-11-01T10:20:08.974Z",
-      "source": "candidates",
-      "reason": "tree: GitHub truncated the file tree"
-    },
     {
       "at": "2026-11-08T10:05:26.802Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-12-01T14:51:40.265Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:02:30.216Z",
+      "source": "candidates",
+      "reason": "tree: GitHub truncated the file tree"
     }
   ],
   "sourceDescription": "The open alternative to Salesforce, designed for AI.",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:51:40.265Z",
+      "syncedAt": "2026-12-01T17:02:30.216Z",
       "source": "api"
     },
     "repository": {
       "full_name": "twentyhq/twenty",
-      "stargazers_count": 61755,
-      "forks_count": 10264,
-      "open_issues_count": 174,
+      "stargazers_count": 61758,
+      "forks_count": 10265,
+      "open_issues_count": 167,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T14:51:26Z",
-      "updated_at": "2026-12-01T14:51:06Z",
+      "pushed_at": "2026-12-01T17:02:24Z",
+      "updated_at": "2026-12-01T16:47:11Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "tura",
   "repoUrl": "https://github.com/Tura-AI/tura",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:27:42.204Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:02:25.866Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:18:51.543Z",
@@ -185,8 +185,8 @@
       "subscribers_count": 4
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:51:38.036Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T17:02:25.866Z",
+      "source": "api"
     },
     "languages": {
       "Rust": 5581213,
@@ -321,12 +321,12 @@
           "version": "0.1.37",
           "project": "tura",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/tura/versions",
-          "fetchedAt": "2026-12-01T14:51:36.598Z"
+          "fetchedAt": "2026-12-01T17:02:23.561Z"
         }
       }
     ],

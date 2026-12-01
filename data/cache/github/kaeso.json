@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "kaeso",
   "repoUrl": "https://github.com/logicplanes/kaeso",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:22:19.269Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:56:27.442Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:47:33.449Z",
@@ -22,9 +22,9 @@
       "full_name": "logicplanes/kaeso",
       "stargazers_count": 62,
       "forks_count": 3,
-      "open_issues_count": 4,
+      "open_issues_count": 8,
       "language": "Rust",
-      "pushed_at": "2026-11-29T23:55:24Z",
+      "pushed_at": "2026-12-01T09:59:34Z",
       "updated_at": "2026-11-25T22:44:46Z",
       "archived": false,
       "disabled": false,
@@ -59,8 +59,8 @@
     "latestReleaseAt": "2026-11-25T23:52:49Z",
     "homepage": "https://kaeso.app",
     "sync": {
-      "syncedAt": "2026-12-01T14:47:33.449Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T16:56:27.442Z",
+      "source": "api"
     },
     "html": {
       "license": "MIT",
@@ -110,20 +110,6 @@
         "provenance": {
           "source": "repo-asset",
           "url": "https://github.com/logicplanes/kaeso/blob/b6835c14e95f4098fedcf8bea309d6cf8d649d2a/plugins/kaeso-cursor/assets/logo.svg",
-          "fetchedAt": "2026-11-15T10:33:15.923Z"
-        }
-      },
-      {
-        "url": "https://github.com/logicplanes/kaeso/blob/b6835c14e95f4098fedcf8bea309d6cf8d649d2a/plugins/kaeso/assets/icon.png",
-        "path": "plugins/kaeso/assets/icon.png",
-        "blobSha": "6baee5f4c548d36622b8f51a3d669dadac09824f",
-        "format": "png",
-        "bytes": 10426,
-        "width": 512,
-        "height": 512,
-        "provenance": {
-          "source": "repo-asset",
-          "url": "https://github.com/logicplanes/kaeso/blob/b6835c14e95f4098fedcf8bea309d6cf8d649d2a/plugins/kaeso/assets/icon.png",
           "fetchedAt": "2026-11-15T10:33:15.923Z"
         }
       }

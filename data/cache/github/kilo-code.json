@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "kilo-code",
   "repoUrl": "https://github.com/Kilo-Org/kilocode",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:22:39.442Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:56:47.486Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:00.997Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Kilo-Org/kilocode",
-      "stargazers_count": 28160,
-      "forks_count": 3411,
-      "open_issues_count": 1013,
+      "stargazers_count": 28175,
+      "forks_count": 3418,
+      "open_issues_count": 1031,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T22:55:30Z",
-      "updated_at": "2026-11-30T02:27:32Z",
+      "pushed_at": "2026-12-01T16:54:45Z",
+      "updated_at": "2026-12-01T16:50:20Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,8 +66,8 @@
     "latestReleaseAt": "2026-11-27T09:22:50Z",
     "homepage": "https://kilo.ai/",
     "sync": {
-      "syncedAt": "2026-12-01T14:47:46.522Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T16:56:47.486Z",
+      "source": "api"
     },
     "html": {
       "license": "MIT",
@@ -103,12 +103,12 @@
           "version": "7.8.40",
           "project": "kilocode",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/kilocode/versions",
-          "fetchedAt": "2026-12-01T14:47:45.179Z"
+          "fetchedAt": "2026-12-01T16:56:44.910Z"
         }
       }
     ],

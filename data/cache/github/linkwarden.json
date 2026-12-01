@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "linkwarden",
   "repoUrl": "https://github.com/linkwarden/linkwarden",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:23:02.528Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:57:15.109Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:17.978Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/linkwarden/linkwarden/releases{/id}",
       "deployments_url": "https://api.github.com/repos/linkwarden/linkwarden/deployments",
       "created_at": "2022-04-09T07:53:01Z",
-      "updated_at": "2026-11-30T03:16:34Z",
-      "pushed_at": "2026-11-26T02:36:20Z",
+      "updated_at": "2026-12-01T15:56:50Z",
+      "pushed_at": "2026-12-01T15:06:50Z",
       "git_url": "git://github.com/linkwarden/linkwarden.git",
       "ssh_url": "git@github.com:linkwarden/linkwarden.git",
       "clone_url": "https://github.com/linkwarden/linkwarden.git",
       "svn_url": "https://github.com/linkwarden/linkwarden",
       "homepage": "https://linkwarden.app",
       "size": 36884,
-      "stargazers_count": 20573,
+      "stargazers_count": 20585,
       "watchers_count": 19029,
       "language": "TypeScript",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 903,
+      "forks_count": 904,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 720,
+      "open_issues_count": 343,
       "license": {
         "spdx_id": "AGPL-3.0",
         "name": "AGPL-3.0"
@@ -220,8 +220,8 @@
       "openPullRequests": 28
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:48:05.119Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T16:57:15.109Z",
+      "source": "api"
     },
     "html": {
       "license": "AGPL-3.0",
@@ -259,12 +259,12 @@
           "version": "2.17.0",
           "project": "linkwarden",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/linkwarden/versions",
-          "fetchedAt": "2026-12-01T14:48:03.793Z"
+          "fetchedAt": "2026-12-01T16:57:13.047Z"
         }
       },
       {

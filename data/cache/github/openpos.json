@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "openpos",
   "repoUrl": "https://github.com/onepiece92/openPOS",
-  "source": "html",
-  "lastSuccessAt": null,
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:59:13.667Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:49:31.561Z",
@@ -16,6 +16,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
+  "sourceDescription": "Free, 100% offline point-of-sale app for shops and cafes. No subscription, no account. Never sends your data anywhere.",
   "github": {
     "html": {
       "license": "MIT",
@@ -23,9 +24,53 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:49:31.561Z",
-      "source": "html"
-    }
+      "syncedAt": "2026-12-01T16:59:13.667Z",
+      "source": "api"
+    },
+    "repository": {
+      "full_name": "onepiece92/openPOS",
+      "stargazers_count": 3,
+      "forks_count": 2,
+      "open_issues_count": 0,
+      "language": "Dart",
+      "pushed_at": "2026-11-27T10:04:25Z",
+      "updated_at": "2026-11-27T13:24:50Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "android",
+        "flutter",
+        "inventory",
+        "ios",
+        "offline-first",
+        "point-of-sale",
+        "pos",
+        "privacy",
+        "receipt-printer",
+        "restaurant",
+        "retail",
+        "small-business"
+      ]
+    },
+    "homepage": "https://onepiece92.github.io/openPOS/"
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Clear license found"
+    ]
   },
   "candidates": {
     "channels": [],

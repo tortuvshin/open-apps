@@ -3,7 +3,7 @@
   "slug": "immich",
   "repoUrl": "https://github.com/immich-app/immich",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T14:47:06.091Z",
+  "lastSuccessAt": "2026-12-01T16:56:00.604Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:10:34.423Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/immich-app/immich/releases{/id}",
       "deployments_url": "https://api.github.com/repos/immich-app/immich/deployments",
       "created_at": "2022-02-03T15:56:27Z",
-      "updated_at": "2026-12-01T14:26:22Z",
-      "pushed_at": "2026-12-01T14:45:48Z",
+      "updated_at": "2026-12-01T16:40:07Z",
+      "pushed_at": "2026-12-01T16:51:37Z",
       "git_url": "git://github.com/immich-app/immich.git",
       "ssh_url": "git@github.com:immich-app/immich.git",
       "clone_url": "https://github.com/immich-app/immich.git",
       "svn_url": "https://github.com/immich-app/immich",
       "homepage": "https://immich.app",
       "size": 324461,
-      "stargazers_count": 120601,
+      "stargazers_count": 120612,
       "watchers_count": 108423,
       "language": "TypeScript",
       "has_issues": true,
@@ -122,7 +122,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 677,
+      "open_issues_count": 675,
       "license": {
         "spdx_id": "AGPL-3.0",
         "name": "AGPL-3.0"
@@ -220,7 +220,7 @@
       "contributorsKnown": 955
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:47:06.091Z",
+      "syncedAt": "2026-12-01T16:56:00.604Z",
       "source": "api"
     },
     "languages": {
@@ -279,13 +279,13 @@
         "facts": {
           "appId": "app.alextran.immich",
           "suggestedVersionCode": 3040299,
-          "evidence": "https://github.com/immich-app/immich/blob/cd571b09fe1761da01a2891a50b053ac6f717da6/mobile/android/app/build.gradle",
+          "evidence": "https://github.com/immich-app/immich/blob/9e6503e4e5eb7e9368f61adfb841c7dab088a0cb/mobile/android/app/build.gradle",
           "fastlane": "mobile/android/fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/app.alextran.immich",
-          "fetchedAt": "2026-12-01T14:47:02.726Z"
+          "fetchedAt": "2026-12-01T16:55:57.787Z"
         }
       },
       {

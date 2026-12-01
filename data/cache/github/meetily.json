@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "meetily",
   "repoUrl": "https://github.com/Zackriya-Solutions/meetily",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:23:37.655Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:57:51.703Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:45.206Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Zackriya-Solutions/meetily",
-      "stargazers_count": 33140,
-      "forks_count": 3684,
-      "open_issues_count": 426,
+      "stargazers_count": 33184,
+      "forks_count": 3688,
+      "open_issues_count": 429,
       "language": "Rust",
       "pushed_at": "2026-11-14T14:05:41Z",
-      "updated_at": "2026-11-30T02:25:27Z",
+      "updated_at": "2026-12-01T16:21:31Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -74,8 +74,8 @@
     "latestReleaseAt": "2026-11-14T13:53:36Z",
     "homepage": "https://meetily.ai",
     "sync": {
-      "syncedAt": "2026-12-01T14:48:30.068Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T16:57:51.703Z",
+      "source": "api"
     },
     "html": {
       "license": "MIT",
@@ -183,12 +183,12 @@
           "version": "0.5.0",
           "project": "meetily",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/meetily/versions",
-          "fetchedAt": "2026-12-01T14:48:28.736Z"
+          "fetchedAt": "2026-12-01T16:57:49.741Z"
         }
       },
       {
@@ -202,12 +202,12 @@
           "version": "0.5.0",
           "project": "meetily",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/meetily/versions",
-          "fetchedAt": "2026-12-01T14:48:28.736Z"
+          "fetchedAt": "2026-12-01T16:57:49.741Z"
         }
       }
     ],
