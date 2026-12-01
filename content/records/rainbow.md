@@ -6,8 +6,8 @@ category: finance
 stack: react-native
 summary: A polished Ethereum wallet for iPhone and Android with built-in swaps, an NFT gallery, a
   browser for crypto apps and Hyperliquid perpetuals, across Ethereum mainnet and L2s. It is a React
-  Native app whose smooth feel comes from Reanimated 3 plus FlashList. The project was acquired by OrangeFun in 2024
-  and remains actively developed under the rainbow-me organization.
+  Native app whose smooth feel comes from Reanimated 3 plus FlashList, and is actively developed under the rainbow-me
+  organization.
 description: Ethereum wallet for iOS and Android with built-in swaps, an NFT gallery and a browser for crypto apps.
 sourceDescription: 🌈‒ the Ethereum wallet that lives in your pocket.
 platforms:
@@ -93,11 +93,9 @@ crypto app can feel like in the hand.
   NFTs, token lists), Skia for chart rendering, and Gorhom's
   bottom-sheet gives the app the snap that other RN wallets struggled
   to match for years.
-- **Post-acquisition, still shipping.** The rainbow-me team was
-  acquired by OrangeFun in 2024, but the open-source repo on the
-  `develop` branch is still active — recent commits land weekly, the
-  latest tagged release is v2.0.39, and 70+ contributors have touched
-  the codebase. The license is GPL-3.0 and the project remains a
+- **Still shipping in the open.** The `develop` branch of the
+  open-source repo is actively maintained, with commits landing
+  regularly. The license is GPL-3.0 and the project remains a
   usable reference implementation, not a tombstone.
 
 ## How it works
@@ -131,10 +129,9 @@ shipped flow.
 
 ## Caveats
 
-- **Acquired project, unclear long-term direction.** Rainbow was
-  acquired by OrangeFun in 2024, and the open-source repo still ships
-  releases, but roadmap decisions now sit inside a corporate parent.
-  If you are evaluating Rainbow as a base for a new wallet, treat
+- **Company-driven roadmap.** The open-source repo still ships
+  releases, but roadmap decisions are made by the company behind
+  the wallet. If you are evaluating Rainbow as a base for a new wallet, treat
   upstream as a fast-moving target rather than a stable dependency.
 - **No native desktop build.** There is a browser extension, but
   Rainbow has never shipped a first-party macOS or Windows desktop

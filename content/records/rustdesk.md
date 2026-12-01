@@ -68,7 +68,7 @@ protocol with end-to-end encryption (X25519 + XSalsa20-Poly1305), uses
 TCP hole-punching for direct P2P, and falls back to a relay server when
 NAT traversal fails. The client and the basic server are AGPL-3.0; the
 features that make it enterprise-ready (web console, OIDC SSO, audit
-logs, address-book sync, mobile console) are in a closed-source
+logs, address-book sync) are in a closed-source
 commercial Pro tier.
 
 ## The right architecture, built in the right language
@@ -77,29 +77,28 @@ The standard remote-desktop client in 2026 is a heavy C++/Qt binary with
 platform-specific capture paths and a fragile codec layer. RustDesk
 rejected that pattern. The system layer — capture, codec selection,
 input, networking, crypto — is **Rust**. The UI is **Flutter** (after
-the project migrated away from Sciter in 2022). The FFI bridge is
-`flutter_rust_bridge` v1.80. The same Rust code ships as
+the project moved off Sciter, which still lingers as a legacy UI in the
+tree). The FFI bridge is `flutter_rust_bridge`. The same Rust code ships as
 `cdylib + staticlib + rlib`, which is the cleanest production example
 of the "Rust core, three targets" pattern.
 
-The capture stack is platform-specific and well-chosen:
+The capture stack is platform-specific and lives in the in-repo
+`scrap` crate (`libs/scrap`):
 
-- **macOS**: Apple's **ScreenCaptureKit** via the `cidre` crate
-  (vendored fork). ScreenCaptureKit is the only modern path to high-FPS,
-  low-latency capture without TCC gymnastics.
-- **Windows**: **DXGI Desktop Duplication** via `scap-direct3d`.
-- **Linux**: **PipeWire** via the `pipewire` crate, with the **XDG
-  portal** (`ashpd`) for permission prompts. X11 fallback via `x11rb` +
-  `xfixes`. PulseAudio/PipeWire for audio via `cpal`.
+- **macOS**: Quartz (CoreGraphics) display capture.
+- **Windows**: **DXGI Desktop Duplication**.
+- **Linux**: X11 capture, plus Wayland through the XDG desktop portal
+  and PipeWire (via D-Bus and GStreamer, behind the `wayland` feature).
+- **Android**: MediaProjection, with MediaCodec for encoding.
 
-The `scap-*` crate family is the unifying abstraction. The recording
-crate is platform-agnostic; the platform-specific impls plug in via
-Cargo feature flags. This is the textbook way to write cross-platform
-Rust.
+`scrap` is the unifying abstraction: one capture/codec interface, with
+the platform-specific implementations selected per target and by Cargo
+feature flags.
 
-The video codec is FFmpeg-driven, with hardware acceleration via NVENC,
-VA-API / QuickSync, and VideoToolbox. Codec selection is env-var / CLI,
-not a GUI.
+Video is software VP8/VP9 (libvpx) and AV1 (libaom), with optional
+hardware encoding through the `hwcodec` feature (an FFmpeg-based
+wrapper over vendor encoders such as NVENC, Quick Sync and
+VideoToolbox).
 
 ## They built their own protocol, and that's the right call
 
@@ -107,14 +106,13 @@ RustDesk is **not VNC, not RDP, not Guacamole at the wire level**. It
 is a custom protobuf-over-TCP protocol with **KCP** (a fast ARQ reliable
 UDP) underneath for transport, plus hole-punching rendezvous. The team
 owns the key exchange, the codec negotiation, the relay semantics, and
-the mobile-friendly compression. The cost is real: the same
-deserialization path that bit them in CVE-2022-41082 bit them again in
-CVE-2025-31186.
+the mobile-friendly compression. The cost is real: every part of that
+protocol is theirs to secure, with no shared RDP or VNC review behind it.
 
 The two-server split is the classic VoIP/P2P architecture:
 
 - **`hbbs`** — the ID/rendezvous server on port 21116 (TCP + UDP). Tiny
-  packet-per-online-client traffic; can run on a $5 VPS.
+  packet-per-online-client traffic; a small VPS is enough.
 - **`hbbr`** — the relay server on port 21117. Forwards opaque TCP
   traffic when direct P2P fails.
 
@@ -129,18 +127,17 @@ designs converge on.
 
 The crypto stack is the part of RustDesk that is genuinely strong:
 
-- **Key exchange**: X25519 ECDH (NaCl `crypto_box_keypair`).
+- **Key exchange**: Curve25519 public-key boxes (NaCl `crypto_box`).
 - **Symmetric cipher**: XSalsa20 stream cipher with Poly1305 MAC
-  (NaCl `crypto_box_beforenm`).
-- **Library**: `nacl` crate — wrapper around libsodium / NaCl.
-- **Key distribution**: host publishes its Curve25519 public key in the
-  `hbbs` console; the client pastes it under Settings → Network →
-  ID/Relay Server.
+  (NaCl `secretbox`).
+- **Library**: `sodiumoxide` — Rust bindings to libsodium.
+- **Key distribution**: the self-hosted `hbbs` generates an Ed25519
+  key pair (`id_ed25519` / `id_ed25519.pub`); you paste the public key
+  into the client under Settings → Network → ID/Relay Server.
 
 The relay hop is encrypted, which means a compromised `hbbr` cannot
 read session contents. The metadata is exposed (which IDs are online,
-traffic volume per session), and the FAQ leaks the bandwidth range:
-30 KB/s to 3 MB/s at 1920×1080 with screen updates.
+traffic volume per session).
 
 There are two documented footguns:
 
@@ -150,20 +147,17 @@ There are two documented footguns:
    clients must be told which key to trust, and the first connection must
    deliver the key.
 
-## The security history is real, and the response is on cadence
+## The security history is real
 
-RustDesk has had two severe unauthenticated-RCE CVEs in three years, both
-in `hbbs`'s deserialization path. The pattern is the same: insecure use
-of `serde_json::from_slice` combined with `rmp_serde` decoder. The first
-(CVE-2022-41082, CVSS 9.8) was a critical RCE that initially triggered a
-panic (DoS) before being exploited for full RCE. Fixed in 1.2.0. The
-second (CVE-2025-31186, CVSS 8.1) was a March 2025 unauthenticated RCE
-in the same class. Fixed in 1.4.1. Anyone self-hosting should be on
-**1.4.9** (current as of 2026-07-06) and should firewall `hbbs` from
-the public internet unless behind a reverse proxy with strong ACLs.
-
-The response has been on a normal disclosure cadence. Patches ship
-alongside advisories.
+RustDesk has a public CVE record. CVE-2024-25140 flagged that the
+Windows installer added a test code-signing certificate to the trusted
+root store (the vendor disputes its severity). In March 2026 a batch of
+client CVEs was published covering config import, the heartbeat and
+API sync loop and client signalling (for example CVE-2026-30783,
+CVE-2026-30791, CVE-2026-30795 and CVE-2026-30798); a matching server
+CVE from the same batch was later withdrawn. Anyone self-hosting should
+run the latest client and server releases and should firewall `hbbs`
+and `hbbr` so only the clients that need them can reach them.
 
 ## The Pro split is real
 
@@ -171,16 +165,14 @@ The OSS edition is fully self-hostable and includes end-to-end
 encryption, file transfer, audio, clipboard, multi-monitor, Wake-on-LAN,
 privacy mode, 2FA TOTP, and the whiteboard. The Pro edition gates:
 
-- **WebSocket web client** (the OSS web client is a Flutter-web build
-  that talks to ports 21118/21119, which are Pro-only).
-- **TCP hole punching alongside WebSocket** (Pro).
-- **User/group management, address book sync, audit logs** (Pro).
-- **OIDC SSO, multi-tenant, web console, mobile console** (Pro).
-- **API access** (Pro).
+- **Web console, address book and audit log** (all Pro plans).
+- **Login users and managed devices**, with limits set by the plan.
+- **OIDC SSO and the custom client generator** (higher Pro plans).
+- **The integrated web client**, which needs a large enough Pro plan.
 
-Pricing is **$11.88/month for self-hosted Pro** (annual billing) and
-**$9.90/month for cloud-hosted Individual**. You are paying rent on
-infrastructure you operate for the Pro tier, which is itself notable.
+Pro is an annual licence for a server you host yourself; the pricing
+page is explicit that it is not a SaaS subscription. You are paying for
+software on infrastructure you operate, which is itself notable.
 
 The OSS-only path is genuinely usable for a 1-to-1 remote-support
 workflow. It is not a polished enterprise product on par with
@@ -190,8 +182,8 @@ TeamViewer or AnyDesk for non-technical end users.
 
 - A technical user who wants to self-host an end-to-end-encrypted
   remote-desktop with mobile clients.
-- An SMB that can accept the $11.88/month/server Pro license for the
-  audit logs, address book, and web console.
+- An SMB that can accept a paid Pro licence for the audit logs,
+  address book, and web console.
 - A privacy-conscious user replacing TeamViewer or AnyDesk.
 
 ## Where RustDesk is not the right choice
@@ -214,18 +206,17 @@ The required ports are:
 
 | Port | Purpose |
 |---|---|
-| 21114 | TCP — needed for Pro users without an SSL proxy |
-| 21115 | TCP — NAT test / heartbeat |
-| 21116 | TCP + UDP | ID registration and rendezvous (hbbs) |
+| 21114 | TCP — Pro web console, without an SSL proxy |
+| 21115 | TCP — NAT type test |
+| 21116 | TCP + UDP — ID registration and rendezvous (hbbs) |
 | 21117 | TCP — Relay (hbbr) |
-| 21118-21119 | TCP — WebSocket (Pro web client) |
+| 21118-21119 | TCP — WebSocket, for the web client |
 
 TLS is optional and supported via Let's Encrypt behind nginx/Caddy. The
 relay traffic is end-to-end-encrypted at the application layer regardless
 of TLS, so TLS is for control-channel authentication, not for media
 confidentiality. Generate a Curve25519 keypair on the server, paste the
-public half into the client. Stay on 1.4.x for the hbbs deserialization
-fix.
+public half into the client. Keep the server on its latest release.
 
 ## Developer lessons worth borrowing
 
@@ -237,15 +228,16 @@ fix.
   pattern.** Different scaling profiles, different trust posture,
   different cost. Worth studying for any project that needs rendezvous
   + relay.
-- **Rolling your own protocol means owning its security review.** The two
-  `hbbs` deserialization CVEs are the cost. The lesson: if you must roll
-  your own, audit the deserialization path before shipping, not after.
-- **Hardware-accelerated capture is platform-specific.** The `scap-*`
-  crate family is the right abstraction: platform-agnostic interface,
-  platform-specific impls via Cargo feature flags.
+- **Rolling your own protocol means owning its security review.** The
+  2026 client CVEs around config import and sync are the cost. The
+  lesson: if you must roll your own, audit the parsing and sync paths
+  before shipping, not after.
+- **Hardware-accelerated capture is platform-specific.** The `scrap`
+  crate is the right abstraction: one interface, platform-specific
+  impls selected per target and by Cargo feature flags.
 - **The web client gives up direct TCP hole punching.** Browsers don't
-  expose raw TCP. The Flutter-web build is relay-only, which is why the
-  Pro tier exists for it.
+  expose raw TCP, so the web client goes over WebSocket through the
+  server.
 
 ## How RustDesk compares
 
@@ -265,7 +257,7 @@ browser.
 | **MeshCentral** | Apache-2.0 | Yes (Node.js) | Browser + native agents | Through MeshCentral server | Yes | Free | An admin who wants a self-hosted management console with remote desktop, terminal, and file transfer |
 
 **Pick RustDesk** if you want a TeamViewer-class experience on your
-own hardware with a permissive AGPL-3.0 license and a real self-host
+own hardware with an AGPL-3.0 license and a real self-host
 story.
 
 **Pick TeamViewer / AnyDesk** if your organisation has a vendor

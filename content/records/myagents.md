@@ -17,13 +17,14 @@ distribution:
   channels:
     - type: github-releases
       label: macOS and Windows installers
-      url: https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.14
+      url: https://github.com/hAcKlyc/MyAgents/releases/latest
 tags:
   - ai-agents
   - task-automation
   - task-scheduling
 whyListed:
-  - A Tauri desktop codebase that combines per-workspace agent runtimes with scheduled tasks and persistent run history.
+  - Gives each project its own agent workspace with its own runtime, model, skills and tools, so you can run Claude, Codex or DeepSeek agents side by side.
+  - Turns recurring work into scheduled tasks with run history, and can run a local script on a schedule that wakes the agent only when a condition is met.
 bestFor:
   - People who run AI agents on recurring work and want schedules and run history in one desktop app.
   - Users who switch between Claude, Codex and DeepSeek agent runtimes on different projects.
@@ -44,8 +45,8 @@ seo:
 
 MyAgents is a desktop app for keeping agent work with the project files it uses. Each workspace can use its own runtime and tools. The task center keeps schedules and run history, so repeated work does not have to start with a new chat each time.
 
-The codebase is an example of a Tauri app that combines local file workspaces, more than one agent runtime, and a persistent task system. Version 0.5.14 has installers for Apple Silicon, Intel Macs, and Windows x64. The app is free; model access requires a compatible provider subscription or API configuration and may incur separate charges.
+Tasks can run on a one-time schedule, a fixed interval or a cron expression, and a scheduled local script can wake the agent only when something changes, such as a finished build or a new file. Releases include installers for Apple Silicon and Intel Macs and for Windows x64. The app is free; model access requires a compatible provider subscription or API configuration and may incur separate charges.
 
 - [Repository and license](https://github.com/hAcKlyc/MyAgents)
-- [English documentation](https://github.com/hAcKlyc/MyAgents/blob/v0.5.14/README.en.md)
-- [Release and installers](https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.14)
+- [English documentation](https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md)
+- [Latest release and installers](https://github.com/hAcKlyc/MyAgents/releases/latest)

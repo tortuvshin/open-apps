@@ -159,8 +159,9 @@ flutter run -d linux   # or android, ios, macos
 
 **Minimum:** iOS 13+ or Android 6+ for the mobile builds; macOS 11+,
 a recent Ubuntu LTS, or Windows 10/11 for the desktop builds. Monero
-sync from genesis wants ~50 GB; a `restore_height` cuts that to
-roughly the wallet's age.
+sync is light: the app scans blocks from a remote node rather than
+storing the chain, but restoring an old wallet without a restore
+height or date means scanning from the start and can take a while.
 
 **Integration tip:** if you are cataloguing open wallets, treat
 Cake Wallet as the "more chains" entry next to single-chain peers

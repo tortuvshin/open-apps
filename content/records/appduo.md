@@ -18,9 +18,10 @@ bestFor:
   - Mac users who keep work and personal accounts in separate copies of the same app.
   - People who want clones with their own names and icons so they are easy to tell apart.
 whyListed:
-  - "Provides a native SwiftUI workflow for creating and managing separate app instances."
-  - "Its Swift engine, CLI and app-specific recipes are useful examples of macOS bundle and process handling."
+  - "Creates and manages separate copies of a Mac app from a native SwiftUI window, each with its own data, name and icon."
+  - "Flags a clone when the original app updates and refreshes it in one click while keeping the clone's data and settings."
 caveats:
+  - "Young project (first release September 2026), so expect rough edges and frequent changes."
   - "Requires macOS 14 or later."
   - "Compatibility depends on the target app and its version; clone creation does not guarantee every login or notification works."
 addedAt: 2026-10-24

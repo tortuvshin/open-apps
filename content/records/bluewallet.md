@@ -75,33 +75,37 @@ hardware-wallet integration.
 - **Multi-wallet model.** BlueWallet organises funds into separate
   wallets (Savings, Spending, Trading) so balances are not
   accidentally commingled.
-- **Lightning done right.** The Lightning wallet supports
-  channel-open, channel-close, MPP, and zero-conf channels through
-  the bundled LDK node. There is no custodial intermediary.
-- **Hardware wallet integration.** Connect a Coldcard, Ledger, or
-  Trezor and sign transactions air-gapped; BlueWallet never holds
-  the seed.
+- **Two kinds of Lightning wallet.** The classic Lightning wallet is
+  an LndHub account: custodial, run by BlueWallet's hub by default or
+  by an LndHub you host yourself. A newer Ark-based Lightning wallet
+  (built on the Arkade SDK, with Boltz swaps to pay and receive
+  Lightning invoices) keeps the keys on the phone instead.
+- **Hardware wallet integration.** Coldcard and other PSBT-capable
+  hardware wallets can sign transactions air-gapped; BlueWallet never
+  holds the seed.
 
 ## How it works
 
 BlueWallet is a React Native application; the same JavaScript code
-ships to iOS and Android. Storage is encrypted with a user-supplied
-passphrase using `crypto-js` AES-256; the seed is BIP-39 encoded and
-never leaves the device.
+ships to iOS and Android. Storage can be encrypted with a
+user-supplied password (AES, in a CryptoJS-compatible format); the
+seed is BIP-39 encoded and never leaves the device.
 
-Lightning support uses LDK (Lightning Dev Kit) running in-process
-via a JSI bridge; channels are persisted to the encrypted storage
-layer alongside on-chain wallet metadata. The wallet talks to
-electrum and Esplora servers over Tor by default.
+Lightning comes in two wallet classes: `lightning-custodian-wallet`
+talks to an LndHub server over HTTP, and `lightning-ark-wallet` uses
+the Arkade SDK with Boltz submarine and reverse swaps. There is no
+Lightning node running on the phone. On-chain wallets talk to
+Electrum servers over TLS, defaulting to BlueWallet's own server
+with a few public fallbacks; you can point it at your own Electrum
+server, including a `.onion` address. Tor is not the default.
 
 ## Caveats
 
-- **Onboarding friction.** Setting up a Lightning channel requires
-  the user to pick a node operator and fund a channel. First-run
-  UX is improving but is not yet "press one button".
-- **iOS-only features.** Apple policy blocks some Lightning
-  integrations; the iOS build ships with a subset of the Android
-  feature set.
+- **Lightning trade-offs.** The LndHub wallet is custodial unless
+  you run your own LndHub; the Ark wallet avoids that but depends on
+  an Ark operator and swap provider. Neither is a full Lightning node.
+- **Platform differences.** Some features differ between the iOS and
+  Android builds.
 - **License is MIT for the wallet code, with portions under various
   permissive upstream licenses** — read each bundled component's
   license before forking.
@@ -119,11 +123,11 @@ npm install
 npm run start
 ```
 
-**Minimum:** an iPhone running iOS 14+ or an Android phone running
-Android 8+. Lightning functionality requires either a custodial
-compromise or running your own LDK-compatible node.
+**Minimum:** a current iPhone or Android phone. Lightning means
+either a custodial LndHub account (BlueWallet's or your own) or the
+Ark-based wallet.
 
-**Integration tip:** BlueWallet is the rare mobile-first wallet that
-takes Lightning seriously; if you are cataloguing wallets for a
+**Integration tip:** BlueWallet pairs on-chain self-custody with
+Lightning on one phone; if you are cataloguing wallets for a
 Bitcoin-aware directory, prioritise it over the "Lite wallet"
 alternatives.

@@ -27,12 +27,15 @@ bestFor:
   - Adult E-Hentai and ExHentai readers who want a native iPhone and iPad client.
   - iOS developers looking for a large real-world SwiftUI and Composable Architecture codebase.
 whyListed:
+  - Puts the whole E-Hentai routine in one native app, from search and favorites to a full-screen
+    reader, comments, ratings, torrents and archive downloads, with bundled tag translations.
   - A large, shipping app written entirely in SwiftUI, with no UIKit view layer to fall back on.
 caveats:
   - Adult content of varying legality by country, and the app does no moderation of its own.
   - Not on the App Store; you sideload the IPA with AltStore or SideStore, or build it in Xcode.
   - Unofficial client that scrapes HTML pages, so site changes can break features until an update
     ships.
+  - Released builds send anonymized crash reports to Sentry; usage analytics (TelemetryDeck) are opt-in.
   - Maintenance comes in bursts, with long quiet stretches between releases.
 seo:
   title: "EhPanda Review: E-Hentai Client for iPhone"

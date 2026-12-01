@@ -30,6 +30,7 @@ whyListed:
   - Covers QR login, feeds, following, history, live streams, danmaku and subtitles in a
     remote-first interface.
 caveats:
+  - An Apple TV (tvOS) app only; it does not run on iPhone or iPad.
   - Not on the App Store or TestFlight, so you have to build it or sideload an unsigned nightly IPA
     and manage certificate expiry.
   - Unofficial client built on undocumented Bilibili endpoints that can change or break without

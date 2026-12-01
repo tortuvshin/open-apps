@@ -7,7 +7,7 @@ stack: flutter
 summary: A private daily journal for writing entries, rating your mood and keeping photo memories,
   with flashbacks that bring back past entries on their anniversaries. Everything stays on your
   device with no account, ads or telemetry; the Flutter app stores entries and Markdown notes in a
-  local SQLite database across six desktop and mobile platforms.
+  local SQLite database, and ready-made builds are for Android.
 description: A private daily journal with moods, photos and Markdown notes, stored on your device with no account.
 sourceDescription: Daily diary & journaling app
 licenses:
@@ -62,16 +62,17 @@ for users leaving hosted journal services.
   live in a SQLite database on the device (with optional external
   storage), so the journal works without a network and stays
   exportable as plain JSON.
-- **Cross-platform parity.** A single Flutter codebase targets
-  Android, iOS, Linux, macOS, Windows, and Snap, so desktop and
-  phone share entries through the standard backup-restore flow.
+- **Cross-platform codebase, Android releases.** The Flutter tree has
+  Android, iOS, Linux, macOS, Windows and Snap targets, but published
+  builds are Android only; other platforms mean building from source.
 - **Mood and flashbacks.** Each entry carries an optional mood
   score, and a `flashback_manager` resurfaces "on this day" entries
   from prior years — a private TimeHop whose tone you can tune by
   excluding low-mood days.
 - **F-Droid friendly.** A Nix flake, an `AppImageBuilder` config, and
   reproducible Android builds let the app ship on F-Droid,
-  IzzyOnDroid, and GitHub Releases without modification.
+  IzzyOnDroid, and GitHub Releases (Android APKs) without
+  modification.
 
 ## How it works
 
@@ -107,8 +108,9 @@ plus `android_alarm_manager_plus` for random daily reminders, and
 ## Deployment notes
 
 For end users, the simplest path is installing from F-Droid or
-IzzyOnDroid on Android; iOS, macOS, Windows, and Linux builds live
-on the GitHub Releases page.
+IzzyOnDroid on Android; GitHub Releases carries the same Android APKs
+(arm64, armeabi-v7a and x86_64). There are no published iOS, macOS,
+Windows or Linux builds, so those platforms need a build from source.
 
 To build from source:
 

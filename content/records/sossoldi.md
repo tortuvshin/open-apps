@@ -4,12 +4,13 @@ repoUrl: https://github.com/RIP-Comm/sossoldi
 projectType: real-app
 category: finance
 stack: flutter
-summary: A personal finance app that tracks your net worth, expenses, income and investments in
-  place of a spreadsheet, with all data kept on your device. It is community-maintained, built with
+summary: A personal finance app that tracks your net worth, accounts, expenses, income and budgets in
+  place of a spreadsheet, with all data kept on your device; investment tracking is planned but not
+  shipped yet. It is community-maintained, built with
   Flutter (Riverpod for state, SQLite storage, fl_chart for charts) and published on the App Store,
   Google Play and F-Droid.
-description: A net worth and personal finance tracker for expenses, income and investments, on
-  mobile, desktop and web.
+description: A net worth and personal finance tracker for accounts, expenses, income and budgets, on
+  mobile and desktop.
 sourceDescription: "\"Sossoldi\" is a wealth management / personal finance / Net Worth tracking app,
   made with Flutter."
 licenses:
@@ -33,8 +34,8 @@ caveats:
   - Built for one person's finances, not a shared household.
 seo:
   title: "Sossoldi Review: Net Worth and Finance Tracker"
-  description: Sossoldi tracks net worth, expenses, income and investments on iOS, Android, desktop and
-    web, with data stored locally. MIT, built with Flutter.
+  description: Sossoldi tracks net worth, expenses, income and budgets on iOS, Android and desktop, with
+    data stored locally. MIT, built with Flutter.
 addedAt: 2026-08-11
 source:
   type: github-topic
@@ -50,8 +51,9 @@ visibility: keep
 Sossoldi is a free, MIT-licensed wealth management app built with Flutter
 by the RIP-Comm community. It exists to replace a blogger's Google Sheets
 net worth tracker with a friendly mobile and desktop client, so
-non-technical users can track net worth, expenses, and investments
-without touching a spreadsheet. The codebase is a single Dart project
+non-technical users can track net worth, expenses, and income
+without touching a spreadsheet (investment tracking is on the
+roadmap). The codebase is a single Dart project
 that ships to iOS, Android, macOS, Windows, Linux, and the Web.
 
 ## Why it matters

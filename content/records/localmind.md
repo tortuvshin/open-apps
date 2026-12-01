@@ -18,6 +18,23 @@ licenses:
   - mit
 links:
   github: https://github.com/abdulmominsakib/localmind
+distribution:
+  channels:
+    - type: app-store
+      platform: ios
+      label: App Store
+      url: https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480
+      verified: true
+    - type: play-store
+      platform: android
+      label: Google Play
+      url: https://play.google.com/store/apps/details?id=pro.momin.localmind
+      verified: true
+    - type: github-releases
+      platform: android
+      label: GitHub Releases (APK)
+      url: https://github.com/abdulmominsakib/localmind/releases/latest
+      verified: true
 tags:
   - ai-chat
   - local-llm
@@ -108,10 +125,10 @@ optional S3 cloud-sync target that ships with end-to-end encryption.
 - **MCP tools are a power feature.** A misconfigured MCP server can
   give a model shell access; treat endpoint URLs with the same care
   you would give any LLM agent tool.
-- **iOS App Store status is unclear.** The repo publishes source
-  only; distribution is via `flutter run` or sideload at present.
-
 ## Deployment notes
+
+Install it from the App Store or Google Play, or grab the Android APK
+from GitHub Releases. To build it yourself:
 
 ```bash
 git clone https://github.com/abdulmominsakib/localmind.git

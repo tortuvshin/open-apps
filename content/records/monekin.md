@@ -53,8 +53,8 @@ visibility: keep
 ---
 Monekin is an open-source, offline-first personal finance manager
 written in Flutter from a single Dart codebase and currently shipping
-to Android (Google Play) and Windows (GitHub releases / Microsoft
-Store). It targets users who want unlimited accounts, transactions,
+to Android (Google Play, or the APK on GitHub Releases) and Windows
+(an installer on GitHub Releases). It targets users who want unlimited accounts, transactions,
 budgets, goals, investments, and debts without ever handing their
 ledger to a third party — every byte lives in a local SQLite
 database, and the app works without an internet connection.
@@ -77,9 +77,9 @@ database, and the app works without an internet connection.
   picker as fallbacks. The layout collapses to an
   `AppNavigationSidebar` on tablet and desktop.
 - **Mature, not abandoned.** First released on Google Play in October
-  2021 (originally Ionic + Angular), migrated to Flutter in 2023,
-  the codebase has over 1,000 commits and is at release
-  `9.2.1+920001` with active PRs and a translated UI.
+  2021 (originally Ionic + Angular) and migrated to Flutter in 2023,
+  it still ships regular releases for Android and Windows and has a
+  translated UI.
 
 ## How it works
 

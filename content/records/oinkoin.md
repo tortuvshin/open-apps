@@ -6,8 +6,9 @@ category: finance
 stack: flutter
 summary: An ad-free expense tracker for Android, Windows and Linux that keeps your spending, income
   and budgets on your device, with charts, CSV import and a biometric lock, and needs no internet.
-  It is written in Flutter and stores everything in a local SQLite database. PRO unlocks encrypted backups,
-  recurring patterns, tags, and custom date ranges, and the whole thing ships in 24 locales.
+  It is written in Flutter and stores everything in a local SQLite database. The former PRO features
+  (backups, recurring records, tags, custom date ranges and more) are currently free for everyone,
+  and the whole thing ships in 24 locales.
 description: Offline, ad-free expense tracker for Android, Windows and Linux with budgets, charts and biometric lock.
 sourceDescription: Oinkoin is a flutter app for helping you managing your expenses. No internet required.
 platforms:
@@ -32,7 +33,7 @@ whyListed:
   - No ads, and the free build covers daily expense and income tracking with charts.
   - Desktop builds for Windows and Linux alongside the Android app.
 caveats:
-  - Backups, recurring records, tags and custom date ranges need the paid PRO unlock, which is free in the F-Droid build.
+  - The PRO features are free for now, but the README says paid features may come back.
   - No sync between devices; data moves only through backup files.
   - No iOS or macOS release.
 seo:
@@ -54,9 +55,9 @@ Oinkoin is a privacy-first personal-finance tracker written in Flutter.
 Every expense, income, transfer, and recurring pattern lives in a local
 SQLite database (`sqflite` on mobile, `sqflite_common_ffi` on desktop) —
 the app never makes a network call, never asks for runtime permissions
-beyond biometric app-lock, and ships to Android, iOS, Linux, Windows,
-and macOS from a single Dart codebase. Android is the actively published
-target; iOS and desktop packages live in the tree but are not
+beyond biometric app-lock, and builds for Android, iOS, Linux, Windows,
+and macOS from a single Dart codebase. Android, Windows and Linux are
+published; iOS and macOS targets live in the tree but are not
 distributed.
 
 ## Why it matters
@@ -76,12 +77,13 @@ distributed.
   the balance and per-category views; the `statistics/` module exposes
   aggregated lists, balance charts, and CSV export built on top of the
   same `Record` type the UI uses.
-- **PRO as the funding model.** The free build covers the daily-driver
-  workflow; a paid unlock (also free on F-Droid) adds encrypted
-  backup/restore (`encrypt` + `crypto`, AES-encrypted JSON written to
-  `/storage/emulated/0/Documents/oinkoin`), recurring patterns, tags,
-  and custom date ranges. Donations also go via Bitcoin, Monero, and
-  Buy Me a Coffee.
+- **PRO features, currently free.** Oinkoin PRO was a separate paid
+  app with encrypted backup/restore (`encrypt` + `crypto`,
+  AES-encrypted JSON written to `/storage/emulated/0/Documents/oinkoin`),
+  recurring patterns, tags, custom date ranges and more. Those features
+  are now free for everyone in Oinkoin; PRO is no longer listed on
+  Google Play but stays on F-Droid. Donations also go via Bitcoin,
+  Monero, and Buy Me a Coffee.
 - **24 locales.** Translation files in `assets/locales/` cover English,
   Italian, German, French, Spanish, both Portuguese variants, Russian,
   Arabic, Chinese, Turkish, Polish, and more, managed through
@@ -116,23 +118,23 @@ gentle rating nudge.
 
 ## Caveats
 
-- **Android-first distribution.** Google Play ships the free build
-  and the paid PRO build; F-Droid carries PRO for free but lags Play
-  by a release or two. iOS, Linux, Windows, and macOS targets are in
-  the repo but not published.
-- **PRO gates serious workflows.** Backup/restore, recurring records,
-  tags, and custom date ranges sit behind the paid unlock; either
-  accept those gaps or pull F-Droid's free PRO build.
+- **Android and desktop, no Apple builds.** Google Play ships
+  Oinkoin; F-Droid carries PRO but can lag behind GitHub. Each GitHub
+  release also ships a Windows installer and portable zip and Linux
+  AppImage, deb and rpm packages. iOS and macOS targets are in the
+  repo but not published.
+- **Free PRO may not last.** The README says paid features may be
+  introduced again, so the current all-free setup could change.
 - **Single-device by design.** There is no cloud sync — backups are
-  local JSON files (encrypted in PRO, plain in free).
+  local JSON files, optionally encrypted.
 - **GPL-3.0 license.** Forks must publish source modifications; fine
   for personal use, restrictive for closed-source redistribution.
 
 ## Deployment notes
 
-Download the latest APK from the GitHub releases page (built by the
-in-repo GitHub Actions workflows), install from Google Play, or grab
-PRO from F-Droid. Pairing the GitHub release URL with
+Download the latest APK, Windows installer or Linux package from the
+GitHub releases page (built by the in-repo GitHub Actions workflows),
+install from Google Play, or grab PRO from F-Droid. Pairing the GitHub release URL with
 [Obtainium](https://github.com/ImranR98/Obtainium) gives self-updating
 installs.
 

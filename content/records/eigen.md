@@ -63,9 +63,9 @@ artworks, galleries, and live timed auctions.
 ## Why it matters
 
 - **A major cultural institution, not a side project.** Eigen is the
-  official consumer app for artsy.net — an MIT-licensed
-  repo with more than 150 contributors. Collectors open it to follow
-  galleries or bid at Sotheby's online sales.
+  official consumer app for artsy.net, published as an MIT-licensed
+  repo. Collectors open it to follow galleries and bid in Artsy's
+  online auctions.
 - **Live auction bidding is a first-class flow.** Eigen has a
   dedicated `src/app/Components/Bidding` tree (`Screens`,
   `Validators`, `Context`, `Helpers`) for the timed-bidding UX: lot

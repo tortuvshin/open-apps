@@ -67,8 +67,9 @@ yourself.
 - **A real habit model, not a checklist.** Habits carry
   Atomic-Habits-style fields (`cue`, `routine`, `reward`, `sanction`,
   `accountant`) plus a `twoDayRule` toggle. Day entries are typed
-  (`clear`, `check`, `fail`, `skip`, `progress`), so a "skip" can
-  break a streak but a "fail" preserves the history — and numeric
+  (`clear`, `check`, `fail`, `skip`, `progress`): a "skip" keeps the
+  streak alive, while a "fail" resets it (unless the two-day rule lets
+  one missed day pass) — and numeric
   habits track a target, a partial value, and a unit for things like
   "drink 2 L of water."
 - **Self-hostable without forking.** The `supabase/` directory ships

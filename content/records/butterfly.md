@@ -115,9 +115,10 @@ round-trip.
   via Git URLs rather than published versions, which makes
   reproducible builds depend on a moving target until those
   packages are tagged.
-- **Pre-1.0 versioning.** `pubspec.yaml` reports `2.6.0-beta.5+193`
-  on the `develop` branch, so APIs and the `.bfly` format are still
-  in flux between minor versions.
+- **Fast-moving release train.** Stable releases ship alongside
+  release candidates and a nightly build, and the `develop` branch
+  runs ahead of the stable app, so pick the stable channel if you
+  want fewer surprises.
 
 ## Deployment notes
 

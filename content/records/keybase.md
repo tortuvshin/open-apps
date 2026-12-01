@@ -7,8 +7,8 @@ stack: react-native
 summary: Encrypted chat and file sharing where your identity is proven by public posts on Twitter,
   GitHub, Reddit and your own website. Keybase layers an end-to-end-encrypted chat protocol and the
   KBFS encrypted filesystem on top of that verified identity — a model no mainstream messenger
-  replicates. The consumer product was wound down in 2024 after Zoom's 2020 acquisition, but the Go
-  client, chat1 protocol, and KBFS / Stellar libraries remain useful as reference implementations.
+  replicates. Zoom bought Keybase in 2020; the service is still running and the desktop and mobile
+  clients still get releases from this repository.
 description: Encrypted chat and file sharing tied to identities you prove on your public social
   accounts.
 sourceDescription: Keybase Go Library, Client, Service, OS X, iOS, Android, Electron..
@@ -54,7 +54,7 @@ caveats:
   - Past phishing and proof-verification incidents hit users, though not the underlying crypto.
 seo:
   title: "Keybase Review: Encrypted Chat and Identity"
-  description: Keybase ties encrypted chat and file sharing to verified social identities. The product wound down in 2024; its Go client stays open source. BSD-3-Clause.
+  description: Keybase ties encrypted chat and file sharing to verified social identities, with clients for desktop and mobile that are still released. BSD-3-Clause.
 addedAt: 2026-06-13
 source:
   type: import
@@ -100,12 +100,12 @@ website accounts through signed proof statements rather than OAuth.
   folder's mutations are tracked in a Merkle tree
   (`go/merkletree2/`) so any node can be re-verified independently.
 - **Post-acquisition status.** Zoom acquired Keybase in May 2020 to
-  bootstrap end-to-end encryption for Zoom Meetings; in October 2023
-  the team announced end-of-life, and the consumer apps (desktop,
-  Android, iOS) and encrypted file-sharing service were discontinued
-  on 2024-09-15. The Go client, the chat1 protocol definitions, KBFS,
-  and the Stellar wallet integration remain on GitHub under BSD-3
-  and are still useful as reference implementations.
+  bring end-to-end encryption to Zoom Meetings. The Keybase service
+  kept running: the README says the macOS, Windows, Linux, iOS and
+  Android apps are actively developed in this repository, and client
+  releases (chat, KBFS and mobile fixes) continued through 2026. The
+  Go client, the chat1 protocol definitions and KBFS are also useful
+  as reference implementations under BSD-3.
 
 ## How it works
 
@@ -115,8 +115,10 @@ listens on a Unix domain socket (macOS/Linux) or named pipe (Windows).
 The daemon holds the unlocked device keys in memory, so a single
 device-level login unlocks the CLI, the desktop GUI, and the KBFS
 mount simultaneously. React Native (`shared/desktop`, `shared/ios`,
-`shared/android`) is the shared UI layer; the native macOS app in
-`osx/` is developed in parallel with the Electron desktop client.
+`shared/android`) is the shared UI layer; the desktop app is an
+Electron client that shares React code with the mobile apps, and
+`osx/` holds the native macOS installer and privileged helper it
+bundles.
 
 Wire formats are defined in `protocol/avdl/` as Avro IDL — `keybase1`
 for the core API, `chat1` for messaging (with `chat_ui`, `commands`,
@@ -131,36 +133,28 @@ client's view of a folder is current without trusting the server.
 
 ## Caveats
 
-- **The hosted service is gone.** No new signups are possible and
-  existing keys will not be available forever; anything you build
-  today should treat Keybase as a read-only codebase.
-- **Security history.** Keybase users were targeted in a 2018 Stellar
-  phishing campaign that mimicked legitimate airdrop pages to harvest
-  wallet seeds; in 2021 a bug in the Coinbase verification flow
-  briefly allowed attackers to bind arbitrary Twitter handles to
-  their identities. These were user-side and integration issues, not
-  breaks of the underlying crypto, but they remain instructive.
-- **Practical audience.** The user base that flocked to Keybase
-  during the 2020–2021 E2EE boom has largely moved on to Signal and
-  Matrix; chat rooms are mostly dormant.
+- **One company runs the service.** Keybase's servers are operated
+  by Keybase, owned by Zoom, and cannot be self-hosted, so your
+  chats and folders depend on that one operator.
+- **Security history.** Keybase users have been targeted by phishing,
+  and proof verification has had incidents. These were user-side and
+  integration issues, not breaks of the underlying crypto, but they
+  remain instructive.
+- **Practical audience.** Many people who used Keybase have moved to
+  Signal and Matrix, so fewer of your contacts are likely to be on it.
 
 ## Deployment notes
 
 ```bash
-# CLI client — install from the GitHub release tarball
-curl -O https://github.com/keybase/client/releases/download/v6.6.3/keybase-v6.6.3.tar.xz
-tar -xJf keybase-v6.6.3.tar.xz
-sudo ./keybase_6.6.3/install
+# Desktop / mobile / CLI — official installers
+# https://keybase.io/download (macOS, Windows, Linux; iOS and Android
+# through the app stores)
 
-# Or build from source (requires Go 1.19+)
+# Or build the CLI from source (Go version per go/go.mod)
 git clone https://github.com/keybase/client.git
 cd client/go
 go install -tags production github.com/keybase/client/go/keybase
 keybase
-
-# Desktop / mobile
-# Pre-built binaries for macOS, Windows, Linux, iOS, Android lived
-# at https://keybase.io/download prior to the 2024-09-15 shutdown.
 
 # KBFS — FUSE on Linux/macOS, Dokan on Windows
 sudo /usr/local/bin/keybase mount
@@ -168,8 +162,8 @@ ls /keybase/private/<username>
 ```
 
 **Minimum:** Linux 5.x or macOS 11+ with FUSE installed for KBFS; any
-modern desktop OS for the CLI alone. Building from source needs Go 1.19
-plus Node 4.x for the Avro IDL tooling.
+modern desktop OS for the CLI alone. Building from source needs the Go
+toolchain named in `go/go.mod`, plus Node for the Avro IDL tooling.
 
 **Integration tip:** the Go packages under `go/kbfs/libkbfs/`,
 `go/chat/`, and `go/merklestore/` are the parts most worth importing.

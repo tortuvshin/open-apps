@@ -117,9 +117,6 @@ config under `android/app/build.gradle.kts` and `ios/Flutter/`.
   users who never sign in have Firebase Crashlytics, Analytics, and
   Remote Config compiled into the binary; only Firestore/Auth/Storage
   are gated behind the cloud-sync toggle.
-- **Pre-1.0 versioning.** Version `2.32.1+798` in `pubspec.yaml` is
-  not yet on a SemVer-stable release. Expect occasional schema
-  churn on the ObjectBox side.
 - **macOS is desktop-flavored mobile, not a native windowing app.**
   The desktop build shares most of the mobile UI rather than
   offering a distinct macOS layout.

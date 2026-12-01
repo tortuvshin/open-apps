@@ -10,11 +10,40 @@ summary: A private logbook for tasks, time tracking, journaling, habits and heal
 description: A private logbook for tasks, time, journaling, habits and health, synced with end-to-end
   encryption.
 platforms:
+  - ios
   - android
   - macos
   - linux
 licenses:
   - gpl-3.0
+links:
+  github: https://github.com/matthiasn/lotti
+distribution:
+  channels:
+    - type: app-store
+      platform: ios
+      label: App Store
+      url: https://apps.apple.com/app/lotti-app/id6752654664
+      verified: true
+    - type: app-store
+      platform: macos
+      label: Mac App Store
+      url: https://apps.apple.com/app/lotti-app/id6752654664
+      verified: true
+    - type: play-store
+      platform: android
+      label: Google Play
+      url: https://play.google.com/store/apps/details?id=com.matthiasn.lotti
+      verified: true
+    - type: flathub
+      platform: linux
+      label: Flathub
+      url: https://flathub.org/en/apps/com.matthiasn.lotti
+      verified: true
+    - type: github-releases
+      label: GitHub Releases (APK, DMG, AppImage)
+      url: https://github.com/matthiasn/lotti/releases/latest
+      verified: true
 tags:
   - time-tracker
   - journaling
