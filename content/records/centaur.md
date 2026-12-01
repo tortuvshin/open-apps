@@ -93,16 +93,15 @@ The platform keeps the parts that are hard to build yourself:
 **Look elsewhere**
 
 - You want to try it on a laptop in ten minutes. [AgentConnect](/apps/agentconnect/) starts with Docker Compose.
-- You want the agent to work on your own machine and checkout. [OpenTag](/apps/opentag/) pairs a runner on a computer you control.
 - You do not use 1Password — the documented first boot resolves runtime secrets through it.
 
 ## How it compares
 
-| | Centaur | [AgentConnect](/apps/agentconnect/) | [OpenTag](/apps/opentag/) |
-|---|---|---|---|
-| Where work runs | Kubernetes sandbox per thread | Daemons you add | Your paired computer |
-| Setup | k3s or Kubernetes, 1Password, Slack app | Docker Compose | Docker Compose relay + CLI runner |
-| Licence | MIT or Apache-2.0 | Apache-2.0 | MIT |
+| | Centaur | [AgentConnect](/apps/agentconnect/) |
+|---|---|---|
+| Where work runs | Kubernetes sandbox per thread | Daemons you add |
+| Setup | k3s or Kubernetes, 1Password, Slack app | Docker Compose |
+| Licence | MIT or Apache-2.0 | Apache-2.0 |
 
 See the verdicts in [open-source Claude Tag alternatives](/collections/open-source-claude-tag-alternatives/).
 

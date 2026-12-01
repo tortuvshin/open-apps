@@ -84,19 +84,18 @@ Routing uses reusable "Decisions" powered by Jev: which agent answers, which spe
 
 **Look elsewhere**
 
-- You want one teammate in one Slack workspace with the least setup. [OpenTag](/apps/opentag/) is narrower.
 - You want each conversation in an isolated container with shell and tools. [Centaur](/apps/centaur/) is built around Kubernetes sandboxes.
 
 ## How it compares
 
-| | AgentConnect | [Centaur](/apps/centaur/) | [OpenTag](/apps/opentag/) |
-|---|---|---|---|
-| Channels | Slack, Telegram, Discord, Lark, Google Chat + code hosts | Slack, API | Slack |
-| Agents | Many, with roles | Shared agent, any CLI harness | One ACP coding agent |
-| Execution | Daemons you add | Kubernetes sandbox per thread | Your own paired computer |
-| Licence | Apache-2.0 | MIT or Apache-2.0 | MIT |
+| | AgentConnect | [Centaur](/apps/centaur/) |
+|---|---|---|
+| Channels | Slack, Telegram, Discord, Lark, Google Chat + code hosts | Slack, API |
+| Agents | Many, with roles | Shared agent, any CLI harness |
+| Execution | Daemons you add | Kubernetes sandbox per thread |
+| Licence | Apache-2.0 | MIT or Apache-2.0 |
 
-All three are compared in [open-source Claude Tag alternatives](/collections/open-source-claude-tag-alternatives/).
+Both are compared in [open-source Claude Tag alternatives](/collections/open-source-claude-tag-alternatives/).
 
 ## Running it
 

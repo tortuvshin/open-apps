@@ -76,7 +76,7 @@ The README is clear about where it differs from self-hosted chat front ends such
 
 ## Who it is for
 
-A solo developer with a box that is always on, or a small team lead who wants teammates to share a host. If you want an agent that lives in a team Slack channel, look at [OpenTag](/apps/opentag/) or the other [open-source Claude Tag alternatives](/collections/open-source-claude-tag-alternatives/). If you want the agent on your desktop, see [OpenWork](/apps/openwork/).
+A solo developer with a box that is always on, or a small team lead who wants teammates to share a host. If you want an agent that lives in a team Slack channel, look at the [open-source Claude Tag alternatives](/collections/open-source-claude-tag-alternatives/). If you want the agent on your desktop, see [OpenWork](/apps/openwork/).
 
 ## Running it
 

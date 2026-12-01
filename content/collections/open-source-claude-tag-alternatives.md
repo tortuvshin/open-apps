@@ -4,17 +4,16 @@ Claude Tag is Anthropic's way of bringing Claude into a Slack channel: anyone ta
 
 ## How to choose
 
-| | [AgentConnect](/apps/agentconnect/) | [Centaur](/apps/centaur/) | [OpenTag](/apps/opentag/) |
-|---|---|---|---|
-| Channels | Slack, Telegram, Discord, Lark, Google Chat, code hosts | Slack, API, optional Teams | Slack |
-| Agents | Many, each with a role | One shared agent, any CLI harness | One ACP coding agent |
-| Where work runs | Daemons you add | Kubernetes sandbox per thread | A computer you pair |
-| Setup | Docker Compose | k3s or Kubernetes, 1Password | Docker Compose relay + CLI |
-| Licence | Apache-2.0 | MIT or Apache-2.0 | MIT |
+| | [AgentConnect](/apps/agentconnect/) | [Centaur](/apps/centaur/) |
+|---|---|---|
+| Channels | Slack, Telegram, Discord, Lark, Google Chat, code hosts | Slack, API, optional Teams |
+| Agents | Many, each with a role | One shared agent, any CLI harness |
+| Where work runs | Daemons you add | Kubernetes sandbox per thread |
+| Setup | Docker Compose | k3s or Kubernetes, 1Password |
+| Licence | Apache-2.0 | MIT or Apache-2.0 |
 
 - **Several agents with different jobs?** AgentConnect.
 - **Every request in a clean, isolated machine?** Centaur.
-- **Code must stay on your own computer?** OpenTag.
 
 ## Not listed and why
 
