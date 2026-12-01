@@ -14,7 +14,8 @@ platforms:
   - linux
   - desktop
 licenses:
-  - noassertion
+  - agpl-3.0
+  - mit
 links:
   github: https://github.com/CapSoftware/Cap
   website: https://cap.so
@@ -64,10 +65,6 @@ custom domain, password protection, viewer analytics, and team
 workspaces on the cloud.
 
 ## Three modes, one binary, first-party capture
-
-![Cap's three-recordings menu — Instant, Studio, and Screenshot modes in one Tauri-based desktop binary](/images/cap/three-modes.png)
-
-*Cap's three-recordings menu in one Tauri-based desktop binary: Instant mode for fast share links, Studio mode for local record-then-edit, and Screenshot mode for capture-and-beautify.*
 
 Cap's product is unusual because it ships three distinct screen-
 recording modes in one Tauri-based desktop binary. **Instant Mode**

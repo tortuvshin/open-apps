@@ -24,7 +24,7 @@ distribution:
   channels:
     - type: self-host
       label: Docker
-      url: https://docs.presenton.ai/v3/get-started/quickstart
+      url: https://docs.presenton.ai/user-guide/start-with-presenton
       verified: true
     - type: github-releases
       label: Desktop app
@@ -100,5 +100,5 @@ The code is Apache-2.0. Presenton sends anonymous usage data by default; set `DI
 ## Verified sources
 
 - Repository and README — <https://github.com/presenton/presenton> (29 Sep 2026)
-- Quick start — <https://docs.presenton.ai/v3/get-started/quickstart>
+- Quick start — <https://docs.presenton.ai/user-guide/start-with-presenton>
 - Releases — <https://github.com/presenton/presenton/releases>

@@ -42,6 +42,17 @@ exclude = [
   '^https?://(www\.)?facebook\.com',
   '^https?://apps\.apple\.com',
   '^https?://play\.google\.com',
+  # Sites behind bot protection that answer 403 to the checker but open
+  # in a browser (checked by hand 2026-12-02).
+  '^https?://forum\.invoiceninja\.com',
+  '^https?://demo\.invoiceninja\.com',
+  '^https?://docs\.affine\.pro',
+  '^https?://(www\.)?artsy\.net',
+  '^https?://tech\.eu',
+  '^https?://(www\.)?pipedrive\.com',
+  '^https?://snapcraft\.io',
+  # API endpoints shown as text, not pages (an MCP endpoint answers 405 to GET).
+  '/mcp$',
   # Resource hints and asset CDNs, not links a reader follows.
   '^https://fonts\.(googleapis|gstatic)\.com',
   '^https://avatars\.githubusercontent\.com',

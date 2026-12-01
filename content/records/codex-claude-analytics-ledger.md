@@ -1,6 +1,6 @@
 ---
 name: Local Codex & Claude Analytics Ledger
-repoUrl: https://github.com/imnakul/codex-analytics
+repoUrl: https://github.com/imnakul/claude-codex-analytics
 projectType: real-app
 category: developer-tools
 stack: react
@@ -13,7 +13,7 @@ platforms:
 licenses:
   - mit
 links:
-  github: https://github.com/imnakul/codex-analytics
+  github: https://github.com/imnakul/claude-codex-analytics
 tags:
   - codex
   - claude-code

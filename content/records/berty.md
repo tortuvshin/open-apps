@@ -14,7 +14,8 @@ platforms:
   - android
   - ios
 licenses:
-  - noassertion
+  - apache-2.0
+  - mit
 links:
   github: https://github.com/berty/berty
 distribution:

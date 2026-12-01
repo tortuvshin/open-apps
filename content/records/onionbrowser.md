@@ -13,7 +13,7 @@ sourceDescription: An open-source, privacy-enhancing web browser for iOS, utiliz
 platforms:
   - ios
 licenses:
-  - noassertion
+  - bsd
 links:
   github: https://github.com/OnionBrowser/OnionBrowser
 distribution:

@@ -88,10 +88,6 @@ macOS, Windows, Linux, iOS, and Android. The product is genuinely
 local-first, but the open-core split means that a self-hosted multi-seat
 deployment requires a paid commercial license.
 
-![AppFlowy workspace — block editor with a Grid database view](/images/appflowy/workspace.png)
-
-*AppFlowy's Notion-shaped workspace: a block editor on the left, a Grid database view on the right, both running on a local-first Rust+Flutter stack.*
-
 ## What AppFlowy is, and what it isn't trying to be
 
 AppFlowy's pitch is straightforward: build a Notion-shaped workspace that
@@ -252,7 +248,7 @@ a personal workspace.
 
 ## Verified sources
 
-- AppFlowy repository: <https://github.com/AppFlowy-Cloud/AppFlowy-Cloud>
+- AppFlowy Cloud repository: <https://github.com/AppFlowy-IO/AppFlowy-Cloud>
 - Self-hosting tier and pricing — `SELF_HOST_LICENSE_AGREEMENT.md` in
   the AppFlowy-Cloud repo.
 - E2EE Reddit thread — r/AppFlowy, "Let's address the elephant in the

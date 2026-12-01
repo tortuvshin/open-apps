@@ -1,6 +1,6 @@
 ---
 name: Status
-repoUrl: https://github.com/status-im/status-react
+repoUrl: https://github.com/status-im/status-legacy
 projectType: real-app
 category: communication
 stack: react-native
@@ -15,7 +15,7 @@ platforms:
 licenses:
   - mpl-2.0
 links:
-  github: https://github.com/status-im/status-react
+  github: https://github.com/status-im/status-legacy
 distribution:
   channels: []
 tags:
@@ -32,8 +32,8 @@ source:
   type: import
   provider: github
   owner: status-im
-  repo: status-react
-  url: https://github.com/status-im/status-react
+  repo: status-legacy
+  url: https://github.com/status-im/status-legacy
 curation:
   reviewed: false
   reviewedAt: 2026-06-07T23:19:27+08:00

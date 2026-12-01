@@ -60,10 +60,6 @@ library to anyone. The result feels close to Google Photos while keeping your
 data on a disk you control, under an AGPL-3.0 license that the maintainers
 deliberately cannot relicense more permissively.
 
-![Immich timeline view — grouped photos with date rail](/images/immich/timeline.png)
-
-*Immich's timeline view, the closest implementation of Google Photos' grouped-by-date UX outside of Google itself.*
-
 ## From a side project to a Google-Photos-shaped standard
 
 Immich is the rare self-hosted app whose UX compares favorably to its

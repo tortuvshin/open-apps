@@ -1,6 +1,6 @@
 ---
 name: Glim
-repoUrl: https://github.com/NeoPanic/Glim
+repoUrl: https://github.com/glimapp/glim
 category: tools
 stack: rust
 summary: A free Mac app that opens Markdown, PDFs, images, JSON, CSV and source code side by side in
@@ -42,11 +42,11 @@ someone studying desktop Rust, the public source separates the application,
 services and core crates. It is a viewer with basic text editing, rather
 than an IDE or a complete Office suite.
 
-[Apple Silicon and Intel installers](https://github.com/NeoPanic/Glim/releases/latest)
+[Apple Silicon and Intel installers](https://github.com/glimapp/glim/releases/latest)
 are available. Current DMGs are ad-hoc signed and not Apple-notarized; the
 README explains the first launch. PDF, Office and image previews are
 read-only, and large/long-line text may use read-only pages. See the
-[format support guide](https://github.com/NeoPanic/Glim/blob/main/docs/file-format-support.md)
+[format support guide](https://github.com/glimapp/glim/blob/main/docs/file-format-support.md)
 for reader-specific limitations.
 
 Submitted by the project maintainer. These notes describe the documented

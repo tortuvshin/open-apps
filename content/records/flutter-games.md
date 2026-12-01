@@ -1,6 +1,6 @@
 ---
 name: Flutter Games
-repoUrl: https://github.com/searchy2/FlutterGames
+repoUrl: https://github.com/rayliverified/FlutterGames
 projectType: real-app
 category: shopping
 stack: flutter
@@ -15,7 +15,7 @@ platforms:
 licenses:
   - 0bsd
 links:
-  github: https://github.com/searchy2/FlutterGames
+  github: https://github.com/rayliverified/FlutterGames
 distribution:
   channels: []
 tags:
@@ -30,9 +30,9 @@ addedAt: 2026-06-07
 source:
   type: import
   provider: github
-  owner: searchy2
+  owner: rayliverified
   repo: FlutterGames
-  url: https://github.com/searchy2/FlutterGames
+  url: https://github.com/rayliverified/FlutterGames
 curation:
   reviewed: false
   reviewedAt: 2026-06-07T01:47:40+08:00

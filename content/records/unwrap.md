@@ -13,7 +13,7 @@ sourceDescription: Learn Swift interactively on your iPhone.
 platforms:
   - ios
 licenses:
-  - noassertion
+  - mit
 links:
   github: https://github.com/twostraws/Unwrap
 distribution:

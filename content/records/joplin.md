@@ -58,10 +58,6 @@ maintained for nearly a decade by a small lead-contributor team, with a
 public warrant canary, a stable plugin API, and a real cross-platform
 feature surface.
 
-![Joplin desktop client — Markdown editor with renderer split-pane](/images/joplin/editor.png)
-
-*Joplin's desktop client: a Markdown editor on the left, the rendered preview on the right. The same data renders identically on iOS, Android, and the web client.*
-
 ## Plain Markdown is the product
 
 Joplin's most important design decision is also the least visible: a
@@ -252,8 +248,8 @@ note archive.
   "Joplin Server Personal Use License" prohibiting commercial hosting).
 - Joplin Server Pricing — <https://joplinapp.org/plans/> (€30–€40 per
   user per year for Business).
-- Joplin warrant canary — <https://joplinapp.org/canary/> (current
-  statement date 2026-06-19; valid until 2026-08-18).
+- Joplin warrant canary — <https://github.com/laurent22/joplin/blob/dev/readme/canary.md>
+  (signed statement updated every 60 days).
 - Editor strategy — `NoteEditor.tsx` in the desktop client; mobile
   ProseMirror editor introduced in Joplin 3.4 (September 2025).
 - Comparison facts about other projects — drawn from each project's
