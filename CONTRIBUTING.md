@@ -101,9 +101,13 @@ its category, so:
   in its own README or repository description.
 - Name the stack or platform when that is what makes the app worth
   finding: `Hacki: Open Source Flutter Hacker News Client`.
-- Below 50 stars, the first caveat says why the app is listed anyway:
-  `Young project (first release May 2026) with 12 stars, listed as an
-  exception to the 50-star guideline because …`.
+- Under 100 stars, or a repository younger than six months: the first
+  caveat says so (`Young project (first release May 2026) …` or `Small
+  community …`). Under 50 stars it also says why the app is listed anyway:
+  `Young project (first release May 2026), listed as an exception to the
+  50-star guideline because …`.
+- No counts that change: stars, downloads, forks, contributors and open
+  issues are shown live on the page, so leave them out of the copy.
 - One plain phrase. No keyword lists, no "best", no year.
 
 ## Local checks
