@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "joplin",
   "repoUrl": "https://github.com/laurent22/joplin",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:22:16.462Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:06:47.792Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:14:41.961Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/laurent22/joplin/releases{/id}",
       "deployments_url": "https://api.github.com/repos/laurent22/joplin/deployments",
       "created_at": "2017-01-16T21:49:41Z",
-      "updated_at": "2026-11-30T02:19:58Z",
-      "pushed_at": "2026-11-29T22:25:34Z",
+      "updated_at": "2026-12-01T12:31:06Z",
+      "pushed_at": "2026-12-01T13:02:28Z",
       "git_url": "git://github.com/laurent22/joplin.git",
       "ssh_url": "git@github.com:laurent22/joplin.git",
       "clone_url": "https://github.com/laurent22/joplin.git",
       "svn_url": "https://github.com/laurent22/joplin",
       "homepage": "https://joplinapp.org",
       "size": 648664,
-      "stargazers_count": 57422,
+      "stargazers_count": 57438,
       "watchers_count": 55683,
       "language": "TypeScript",
       "has_issues": true,
@@ -118,7 +118,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 6487,
+      "forks_count": 6490,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -200,8 +200,8 @@
       "contributorsKnown": 813
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:47:31.522Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T17:06:47.792Z",
+      "source": "api"
     },
     "languages": {
       "TypeScript": 11526211,
@@ -256,17 +256,15 @@
         "label": "F-Droid",
         "url": "https://f-droid.org/packages/net.cozic.joplin/",
         "facts": {
-          "repository": "fdroid",
-          "package": "net.cozic.joplin",
-          "version": "3.7.14",
-          "project": "joplin",
-          "match": "project-name",
-          "versionMatchesRelease": false
+          "appId": "net.cozic.joplin",
+          "suggestedVersionCode": 2097823,
+          "evidence": "https://github.com/laurent22/joplin/blob/069984e5af44e9c42ded05c0ed82dcbed2ab0eaf/packages/app-mobile/android/app/build.gradle",
+          "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
-          "source": "repology",
-          "url": "https://repology.org/project/joplin/versions",
-          "fetchedAt": "2026-12-01T14:47:30.040Z"
+          "source": "fdroid",
+          "url": "https://f-droid.org/api/v1/packages/net.cozic.joplin",
+          "fetchedAt": "2026-12-01T17:06:45.173Z"
         }
       },
       {
@@ -351,12 +349,12 @@
           "version": "3.7.24",
           "project": "joplin",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/joplin/versions",
-          "fetchedAt": "2026-12-01T14:47:30.040Z"
+          "fetchedAt": "2026-12-01T17:06:45.173Z"
         }
       },
       {
@@ -408,12 +406,12 @@
           "version": "3.7.24",
           "project": "joplin",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/joplin/versions",
-          "fetchedAt": "2026-12-01T14:47:30.040Z"
+          "fetchedAt": "2026-12-01T17:06:45.173Z"
         }
       },
       {
@@ -427,12 +425,12 @@
           "version": "3.7.24",
           "project": "joplin",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/joplin/versions",
-          "fetchedAt": "2026-12-01T14:47:30.040Z"
+          "fetchedAt": "2026-12-01T17:06:45.173Z"
         }
       },
       {
@@ -446,12 +444,12 @@
           "version": "3.7.24",
           "project": "joplin",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/joplin/versions",
-          "fetchedAt": "2026-12-01T14:47:30.040Z"
+          "fetchedAt": "2026-12-01T17:06:45.173Z"
         }
       }
     ],

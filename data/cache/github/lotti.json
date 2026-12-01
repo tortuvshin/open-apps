@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "lotti",
   "repoUrl": "https://github.com/matthiasn/lotti",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:23:13.552Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:07:44.770Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:48:13.886Z",
@@ -20,12 +20,12 @@
   "github": {
     "repository": {
       "full_name": "matthiasn/lotti",
-      "stargazers_count": 1211,
+      "stargazers_count": 1210,
       "forks_count": 122,
-      "open_issues_count": 12,
+      "open_issues_count": 17,
       "language": "Dart",
-      "pushed_at": "2026-11-30T00:57:36Z",
-      "updated_at": "2026-11-29T12:20:25Z",
+      "pushed_at": "2026-12-01T11:05:07Z",
+      "updated_at": "2026-12-01T15:36:37Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,8 +59,8 @@
     "latestReleaseAt": "2026-11-29T00:43:39Z",
     "homepage": "https://matthiasn.github.io/lotti/",
     "sync": {
-      "syncedAt": "2026-12-01T14:48:13.886Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T17:07:44.770Z",
+      "source": "api"
     },
     "html": {
       "license": "GPL-3.0",
@@ -92,12 +92,13 @@
         "url": "https://flathub.org/apps/com.matthiasn.lotti",
         "facts": {
           "appId": "com.matthiasn.lotti",
-          "match": "appstream-urls"
+          "match": "metainfo",
+          "evidence": "https://github.com/matthiasn/lotti/blob/3cf610d746cf02305785e745ff56dc820479069a/flatpak/com.matthiasn.lotti.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/com.matthiasn.lotti",
-          "fetchedAt": "2026-12-01T14:48:12.378Z"
+          "fetchedAt": "2026-12-01T17:07:43.133Z"
         }
       },
       {
@@ -209,8 +210,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/matthiasn/lotti/blob/46d1cca50fd0cea6b4f3c7e5df379284ed2ee424/flatpak/com.matthiasn.lotti.metainfo.xml",
-          "fetchedAt": "2026-11-30T03:23:11.376Z"
+          "url": "https://github.com/matthiasn/lotti/blob/3cf610d746cf02305785e745ff56dc820479069a/flatpak/com.matthiasn.lotti.metainfo.xml",
+          "fetchedAt": "2026-12-01T17:07:43.133Z"
         }
       }
     ]

@@ -3,7 +3,7 @@
   "slug": "purr",
   "repoUrl": "https://github.com/iamarunbrahma/purr",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T14:50:23.097Z",
+  "lastSuccessAt": "2026-12-01T17:10:40.646Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:23.097Z",
@@ -51,7 +51,7 @@
     "latestReleaseAt": "2026-11-03T04:22:49Z",
     "homepage": "https://purr.arunbrahma.com",
     "sync": {
-      "syncedAt": "2026-12-01T14:50:23.097Z",
+      "syncedAt": "2026-12-01T17:10:40.646Z",
       "source": "api"
     }
   },
@@ -71,6 +71,23 @@
   },
   "candidates": {
     "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/iamarunbrahma/purr/releases/latest",
+        "facts": {
+          "tag": "v0.0.2",
+          "assets": [
+            "Purr.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/iamarunbrahma/purr/releases/tag/v0.0.2",
+          "fetchedAt": "2026-12-01T17:10:38.606Z"
+        }
+      },
       {
         "type": "package-manager",
         "platform": "linux",
@@ -110,7 +127,22 @@
         }
       }
     ],
-    "logos": [],
+    "logos": [
+      {
+        "url": "https://github.com/iamarunbrahma/purr/blob/adaa5b03137777c96092c36784472dede5a4423c/Resources/purr_app_logo.png",
+        "path": "Resources/purr_app_logo.png",
+        "blobSha": "536ca94d1a87ec3822bb73a8bb9983ae946fd72e",
+        "format": "png",
+        "bytes": 815894,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/iamarunbrahma/purr/blob/adaa5b03137777c96092c36784472dede5a4423c/Resources/purr_app_logo.png",
+          "fetchedAt": "2026-12-01T17:10:38.606Z"
+        }
+      }
+    ],
     "screenshots": []
   }
 }

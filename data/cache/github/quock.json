@@ -3,7 +3,7 @@
   "slug": "quock",
   "repoUrl": "https://github.com/matteocelani/quock",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T14:50:25.257Z",
+  "lastSuccessAt": "2026-12-01T17:10:43.103Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:25.257Z",
@@ -48,7 +48,7 @@
     "latestReleaseAt": "2026-08-31T11:43:10Z",
     "homepage": "https://www.quock.app",
     "sync": {
-      "syncedAt": "2026-12-01T14:50:25.257Z",
+      "syncedAt": "2026-12-01T17:10:43.103Z",
       "source": "api"
     }
   },
@@ -68,7 +68,50 @@
   },
   "candidates": {
     "channels": [],
-    "logos": [],
+    "logos": [
+      {
+        "url": "https://github.com/matteocelani/quock/blob/24e2f9518bfff15d3a6f381d4e77fbe355c4f62c/assets/images/icon-dark.png",
+        "path": "assets/images/icon-dark.png",
+        "blobSha": "a7fbae4570870399a3570450e195aae25966e766",
+        "format": "png",
+        "bytes": 54677,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/matteocelani/quock/blob/24e2f9518bfff15d3a6f381d4e77fbe355c4f62c/assets/images/icon-dark.png",
+          "fetchedAt": "2026-12-01T17:10:41.067Z"
+        }
+      },
+      {
+        "url": "https://github.com/matteocelani/quock/blob/24e2f9518bfff15d3a6f381d4e77fbe355c4f62c/assets/images/icon-light.png",
+        "path": "assets/images/icon-light.png",
+        "blobSha": "072101afe3ff44926ba7fe16870300715c06b1a4",
+        "format": "png",
+        "bytes": 73605,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/matteocelani/quock/blob/24e2f9518bfff15d3a6f381d4e77fbe355c4f62c/assets/images/icon-light.png",
+          "fetchedAt": "2026-12-01T17:10:41.067Z"
+        }
+      },
+      {
+        "url": "https://github.com/matteocelani/quock/blob/24e2f9518bfff15d3a6f381d4e77fbe355c4f62c/website/public/app-icon.png",
+        "path": "website/public/app-icon.png",
+        "blobSha": "9b5b693280801f033cd7dc7fa9dfdd108da4a416",
+        "format": "png",
+        "bytes": 7485,
+        "width": 144,
+        "height": 144,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/matteocelani/quock/blob/24e2f9518bfff15d3a6f381d4e77fbe355c4f62c/website/public/app-icon.png",
+          "fetchedAt": "2026-12-01T17:10:41.067Z"
+        }
+      }
+    ],
     "screenshots": []
   }
 }

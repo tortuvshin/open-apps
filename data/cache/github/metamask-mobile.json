@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "metamask-mobile",
   "repoUrl": "https://github.com/MetaMask/metamask-mobile",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:23:44.612Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:08:19.824Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:51.146Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/MetaMask/metamask-mobile/releases{/id}",
       "deployments_url": "https://api.github.com/repos/MetaMask/metamask-mobile/deployments",
       "created_at": "2018-07-18T11:47:08Z",
-      "updated_at": "2026-11-29T16:05:17Z",
-      "pushed_at": "2026-11-30T03:12:20Z",
+      "updated_at": "2026-12-01T16:03:22Z",
+      "pushed_at": "2026-12-01T17:07:36Z",
       "git_url": "git://github.com/MetaMask/metamask-mobile.git",
       "ssh_url": "git@github.com:MetaMask/metamask-mobile.git",
       "clone_url": "https://github.com/MetaMask/metamask-mobile.git",
       "svn_url": "https://github.com/MetaMask/metamask-mobile",
       "homepage": "https://metamask.io",
       "size": 2072984,
-      "stargazers_count": 3094,
+      "stargazers_count": 3096,
       "watchers_count": 3002,
       "language": "TypeScript",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": false,
       "has_pages": true,
       "has_discussions": false,
-      "forks_count": 1698,
+      "forks_count": 1699,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 2046,
+      "open_issues_count": 2078,
       "license": {
         "spdx_id": "NOASSERTION",
         "name": "NOASSERTION"
@@ -232,15 +232,15 @@
       "openPullRequests": 482
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:48:39.614Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T17:08:19.824Z",
+      "source": "api"
     },
     "html": {
       "license": null,
       "language": null,
       "topics": []
     },
-    "latestReleaseAt": "2026-11-27T04:58:47Z",
+    "latestReleaseAt": "2026-12-01T07:16:45Z",
     "homepage": "https://metamask.io"
   },
   "health": {
@@ -259,7 +259,25 @@
     ]
   },
   "candidates": {
-    "channels": [],
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/MetaMask/metamask-mobile/releases/latest",
+        "facts": {
+          "tag": "v8.22.0",
+          "assets": [
+            "metamask-production-main-8.22.0-8096.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/MetaMask/metamask-mobile/releases/tag/v8.22.0",
+          "fetchedAt": "2026-12-01T17:08:16.476Z"
+        }
+      }
+    ],
     "logos": [
       {
         "url": "https://github.com/MetaMask/metamask-mobile/blob/465c98e80ed70f415286437e795ad2bd8b34f100/app/component-library/components/Icons/Icon/Icon.png",

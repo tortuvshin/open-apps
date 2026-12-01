@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "slug": "swarmhub",
+  "repoUrl": "https://github.com/conrader/swarmhub",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:11:58.246Z",
+  "partialFailures": [],
+  "sourceDescription": "Open-source Grok Bot alternative for Mac ($0, MIT). Run Claude Code, Codex, Gemini CLI & OpenCode as a team on your Mac or SSH server.",
+  "github": {
+    "repository": {
+      "full_name": "conrader/swarmhub",
+      "stargazers_count": 5,
+      "forks_count": 0,
+      "open_issues_count": 1,
+      "language": "Swift",
+      "pushed_at": "2026-12-01T16:43:23Z",
+      "updated_at": "2026-12-01T02:27:42Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "apple-silicon",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "gemini-cli",
+        "grok-bot",
+        "grok-bot-alternative",
+        "llm",
+        "macos",
+        "mcp",
+        "multi-agent",
+        "native-app",
+        "open-source",
+        "opencode",
+        "ssh",
+        "swiftui"
+      ]
+    },
+    "latestReleaseAt": "2026-12-01T15:24:32Z",
+    "homepage": "https://swarmhub.org",
+    "sync": {
+      "syncedAt": "2026-12-01T17:11:58.246Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/conrader/swarmhub/releases/latest",
+        "facts": {
+          "tag": "v0.8.146",
+          "assets": [
+            "SwarmHub-0.8.146-180-c6ad199707cf-x86_64-arm64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/conrader/swarmhub/releases/tag/v0.8.146",
+          "fetchedAt": "2026-12-01T17:11:56.148Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/conrader/swarmhub/blob/7239fdbf61ad476499e1cf949db18cdc50068983/Resources/AppIcon/AppIcon-dark.iconset/icon_128x128.png",
+        "path": "Resources/AppIcon/AppIcon-dark.iconset/icon_128x128.png",
+        "blobSha": "e668e6befcbfc4ab981cba3478eed04d8181d408",
+        "format": "png",
+        "bytes": 11917,
+        "width": 128,
+        "height": 128,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/conrader/swarmhub/blob/7239fdbf61ad476499e1cf949db18cdc50068983/Resources/AppIcon/AppIcon-dark.iconset/icon_128x128.png",
+          "fetchedAt": "2026-12-01T17:11:56.148Z"
+        }
+      },
+      {
+        "url": "https://github.com/conrader/swarmhub/blob/7239fdbf61ad476499e1cf949db18cdc50068983/Resources/AppIcon/SwarmHub-icon-dark.svg",
+        "path": "Resources/AppIcon/SwarmHub-icon-dark.svg",
+        "blobSha": "4ea01d2228d19746e3a3ba57f126a6e4ed583945",
+        "format": "svg",
+        "bytes": 13629,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/conrader/swarmhub/blob/7239fdbf61ad476499e1cf949db18cdc50068983/Resources/AppIcon/SwarmHub-icon-dark.svg",
+          "fetchedAt": "2026-12-01T17:11:56.148Z"
+        }
+      },
+      {
+        "url": "https://github.com/conrader/swarmhub/blob/7239fdbf61ad476499e1cf949db18cdc50068983/Resources/AppIcon/SwarmHub-icon-light.svg",
+        "path": "Resources/AppIcon/SwarmHub-icon-light.svg",
+        "blobSha": "570fe1e4d2a7e80e1da8ce531b6687836a5b0ca7",
+        "format": "svg",
+        "bytes": 13629,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/conrader/swarmhub/blob/7239fdbf61ad476499e1cf949db18cdc50068983/Resources/AppIcon/SwarmHub-icon-light.svg",
+          "fetchedAt": "2026-12-01T17:11:56.148Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

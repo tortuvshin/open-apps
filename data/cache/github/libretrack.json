@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "libretrack",
   "repoUrl": "https://github.com/proninyaroslav/libretrack",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:22:56.656Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:07:27.782Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:12.119Z",
@@ -101,7 +101,7 @@
       "releases_url": "https://api.github.com/repos/proninyaroslav/libretrack/releases{/id}",
       "deployments_url": "https://api.github.com/repos/proninyaroslav/libretrack/deployments",
       "created_at": "2021-06-18T10:09:46Z",
-      "updated_at": "2026-11-25T00:27:10Z",
+      "updated_at": "2026-11-30T07:43:34Z",
       "pushed_at": "2026-06-30T19:05:23Z",
       "git_url": "git://github.com/proninyaroslav/libretrack.git",
       "ssh_url": "git@github.com:proninyaroslav/libretrack.git",
@@ -109,7 +109,7 @@
       "svn_url": "https://github.com/proninyaroslav/libretrack",
       "homepage": "",
       "size": 7872,
-      "stargazers_count": 373,
+      "stargazers_count": 375,
       "watchers_count": 356,
       "language": "Dart",
       "has_issues": true,
@@ -118,7 +118,7 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 27,
+      "forks_count": 28,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -191,8 +191,8 @@
       "contributorsKnown": 6
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:48:00.932Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T17:07:27.782Z",
+      "source": "api"
     },
     "languages": {
       "Dart": 1910458,
@@ -308,12 +308,12 @@
           "version": "1.7.0",
           "project": "libretrack",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/libretrack/versions",
-          "fetchedAt": "2026-12-01T14:47:59.479Z"
+          "fetchedAt": "2026-12-01T17:07:24.743Z"
         }
       }
     ],

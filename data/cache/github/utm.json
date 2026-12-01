@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "utm",
   "repoUrl": "https://github.com/utmapp/UTM",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:27:56.087Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T17:12:49.535Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:19:04.176Z",
@@ -101,7 +101,7 @@
       "releases_url": "https://api.github.com/repos/utmapp/UTM/releases{/id}",
       "deployments_url": "https://api.github.com/repos/utmapp/UTM/deployments",
       "created_at": "2019-04-12T16:09:24Z",
-      "updated_at": "2026-11-29T21:16:10Z",
+      "updated_at": "2026-12-01T16:46:06Z",
       "pushed_at": "2026-11-18T09:02:56Z",
       "git_url": "git://github.com/utmapp/UTM.git",
       "ssh_url": "git@github.com:utmapp/UTM.git",
@@ -109,7 +109,7 @@
       "svn_url": "https://github.com/utmapp/UTM",
       "homepage": "https://getutm.app",
       "size": 50567,
-      "stargazers_count": 37127,
+      "stargazers_count": 37147,
       "watchers_count": 34747,
       "language": "Swift",
       "has_issues": true,
@@ -122,7 +122,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1038,
+      "open_issues_count": 1040,
       "license": {
         "spdx_id": "Apache-2.0",
         "name": "Apache-2.0"
@@ -182,8 +182,8 @@
       "subscribers_count": 381
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:51:47.750Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T17:12:49.535Z",
+      "source": "api"
     },
     "languages": {
       "Swift": 2045626,
@@ -334,12 +334,12 @@
           "version": "5.0.9-2",
           "project": "utm",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/utm/versions",
-          "fetchedAt": "2026-12-01T14:51:46.323Z"
+          "fetchedAt": "2026-12-01T17:12:47.462Z"
         }
       }
     ],
