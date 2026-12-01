@@ -19,7 +19,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - e-commerce
+  - video-games
+  - demo-app
 bestFor: []
 whyListed: []
 caveats: []

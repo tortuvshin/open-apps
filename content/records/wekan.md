@@ -33,8 +33,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
   - privacy
+  - kanban
 bestFor:
   - Teams moving boards off Trello onto their own server, with an importer for the move.
   - Organisations that need a Kanban board inside an internal network with no internet access.

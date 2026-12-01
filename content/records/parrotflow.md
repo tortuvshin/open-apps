@@ -37,8 +37,9 @@ distribution:
 tags:
   - offline-first
   - privacy
-  - desktop-app
   - developer-tools
+  - dictation
+  - speech-to-text
 bestFor:
   - Dictating prompts into Claude Code, Codex CLI or a terminal, where names and code terms matter.
   - People who want to see and change every step between speech and the text that is pasted.

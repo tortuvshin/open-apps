@@ -24,6 +24,8 @@ distribution:
 tags:
   - swift
   - native
+  - calendar
+  - ui-component
 bestFor: []
 whyListed:
   - Airbnb's production calendar component, built to stay fast over virtually unlimited date ranges.

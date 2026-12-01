@@ -31,8 +31,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
   - chat
+  - help-desk
 bestFor:
   - Support teams that want a full ticketing system for email, chat, phone and social channels on
     their own servers.

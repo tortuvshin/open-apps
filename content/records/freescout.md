@@ -31,8 +31,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
   - productivity
+  - help-desk
 bestFor:
   - Small teams replacing Help Scout or Zendesk with a shared inbox on cheap hosting.
   - Unlimited agents and mailboxes without per-seat fees.

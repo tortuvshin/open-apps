@@ -27,7 +27,6 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - developer-tools
   - privacy
   - chat
 bestFor:

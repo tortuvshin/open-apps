@@ -34,7 +34,7 @@ tags:
   - foss-alternative
   - self-hosted
   - privacy
-  - web-app
+  - web-analytics
 bestFor:
   - Replacing Google Analytics with a self-hosted tool that also does funnels, journeys and
     retention.

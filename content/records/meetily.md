@@ -30,7 +30,6 @@ distribution:
 tags:
   - self-hosted
   - offline-first
-  - desktop-app
   - privacy
   - notes
 bestFor:

@@ -17,7 +17,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - tamper-detection
+  - photo-comparison
+  - security
 bestFor: []
 whyListed: []
 caveats: []

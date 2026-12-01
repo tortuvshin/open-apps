@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - parcel-tracking
+  - package-tracking
+  - privacy
 bestFor: []
 whyListed: []
 caveats: []

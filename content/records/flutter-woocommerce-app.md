@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - e-commerce
+  - woocommerce
+  - app-template
 bestFor: []
 whyListed: []
 caveats: []

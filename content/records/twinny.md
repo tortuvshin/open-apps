@@ -31,7 +31,7 @@ distribution:
       url: https://docs.twinny.dev/teams/overview/
       verified: true
 tags:
-  - developer-tools
+  - code-completion
   - self-hosted
   - privacy
   - foss-alternative

@@ -27,7 +27,6 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - developer-tools
   - chat
 bestFor:
   - Teams that want more than one agent in a channel, each with a defined role.

@@ -12,6 +12,11 @@ platforms:
   - macos
   - windows
   - linux
+tags:
+  - ai-agents
+  - lead-generation
+  - browser-automation
+  - workflow-automation
 licenses:
   - apache-2.0
 links: {}

@@ -21,6 +21,8 @@ distribution:
 tags:
   - objc
   - native
+  - git-client
+  - version-control
 bestFor: []
 whyListed:
   - Shows the whole commit graph as an editable map instead of list views, and lets you undo

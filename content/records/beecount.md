@@ -23,7 +23,10 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - expense-tracker
+  - personal-finance
+  - self-hosted
+  - privacy
 bestFor: []
 whyListed: []
 caveats: []

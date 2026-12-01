@@ -24,6 +24,8 @@ distribution:
 tags:
   - emulator
   - hacktoberfest
+  - linux-shell
+  - terminal
 bestFor: []
 whyListed: []
 caveats: []

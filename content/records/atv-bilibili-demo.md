@@ -20,6 +20,8 @@ distribution:
 tags:
   - swift
   - native
+  - tvos
+  - video-player
 bestFor: []
 whyListed:
   - One of the few public, full-featured Apple TV clients for a major video service.

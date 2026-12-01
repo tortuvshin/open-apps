@@ -30,7 +30,10 @@ distribution:
       url: https://github.com/rainbow-me/rainbow/releases
       verified: false
 tags:
-  - cross-platform
+  - wallet
+  - cryptocurrency
+  - ethereum
+  - nft
 bestFor: []
 whyListed: []
 caveats: []

@@ -32,7 +32,6 @@ tags:
   - foss-alternative
   - self-hosted
   - chat
-  - web-app
 bestFor:
   - Replacing Intercom's live chat and shared inbox on your own servers.
   - Teams that answer customers on WhatsApp, Instagram, email and website chat in one place.

@@ -26,7 +26,6 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
   - developer-tools
 bestFor:
   - Teams that want to assign issues to AI agents the same way they assign them to people.

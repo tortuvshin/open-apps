@@ -33,7 +33,6 @@ distribution:
 tags:
   - self-hosted
   - security
-  - developer-tools
   - foss-alternative
 bestFor:
   - Adding single sign-on to your own applications without paying per monthly active user.

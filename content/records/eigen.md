@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - art
+  - auctions
+  - marketplace
 bestFor: []
 whyListed: []
 caveats: []

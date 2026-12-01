@@ -28,6 +28,8 @@ distribution:
 tags:
   - objc
   - native
+  - media-center
+  - home-theater
 bestFor: []
 whyListed:
   - One of the longest-running open-source media centers, available on Android, iOS, tvOS, macOS,

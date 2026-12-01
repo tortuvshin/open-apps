@@ -31,7 +31,10 @@ distribution:
       url: https://github.com/berty/berty/releases
       verified: false
 tags:
-  - cross-platform
+  - messenger
+  - peer-to-peer
+  - end-to-end-encryption
+  - offline-first
 bestFor: []
 whyListed: []
 caveats: []

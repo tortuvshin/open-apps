@@ -30,7 +30,9 @@ distribution:
       url: https://github.com/mattermost/mattermost-mobile/releases
       verified: false
 tags:
-  - cross-platform
+  - team-chat
+  - chat
+  - self-hosted
 bestFor: []
 whyListed: []
 caveats: []

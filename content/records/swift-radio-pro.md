@@ -22,6 +22,8 @@ distribution:
 tags:
   - swift
   - native
+  - internet-radio
+  - app-template
 bestFor: []
 whyListed:
   - A complete, MIT-licensed starting point for a station app, with lock-screen and CarPlay

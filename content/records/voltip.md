@@ -16,7 +16,6 @@ tags:
   - dictation
   - speech-to-text
   - voice-typing
-  - cross-platform
 bestFor:
   - Dictating into any app on Windows, macOS or Linux with one hotkey, a single key or a mouse button.
   - Chinese and English dictation with on-device Qwen3-ASR, SenseVoice or Paraformer models.

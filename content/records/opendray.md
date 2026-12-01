@@ -27,8 +27,9 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - developer-tools
   - privacy
+  - ai-coding-agent
+  - remote-control
 bestFor:
   - Keeping a long Claude Code or Codex session alive when your laptop sleeps.
   - Checking on and replying to a running coding agent from your phone or Telegram.

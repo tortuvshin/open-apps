@@ -36,7 +36,6 @@ tags:
   - self-hosted
   - privacy
   - notes
-  - productivity
 bestFor:
   - Asking questions across your own notes and documents and the web in one place.
   - Obsidian and Emacs users who want an assistant inside their editor.

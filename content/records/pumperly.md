@@ -46,7 +46,6 @@ distribution:
 tags:
   - self-hosted
   - privacy
-  - web-app
   - maps
   - fuel-prices
   - ev-charging

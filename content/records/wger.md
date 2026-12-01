@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - workout-tracker
+  - fitness
+  - self-hosted
 bestFor: []
 whyListed: []
 caveats: []

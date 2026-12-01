@@ -31,7 +31,10 @@ distribution:
       url: https://github.com/karakeep-app/karakeep/releases
       verified: false
 tags:
-  - cross-platform
+  - bookmark-manager
+  - read-it-later
+  - self-hosted
+  - ai-tagging
 bestFor: []
 whyListed: []
 caveats: []

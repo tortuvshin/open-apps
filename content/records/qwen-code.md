@@ -30,8 +30,8 @@ distribution:
       verified: true
 tags:
   - cli
-  - developer-tools
   - foss-alternative
+  - ai-coding-agent
 bestFor:
   - A Claude Code-style terminal agent that can run Qwen, other hosted models or local ones.
   - Driving a coding agent from Telegram, DingTalk, WeChat or Feishu.

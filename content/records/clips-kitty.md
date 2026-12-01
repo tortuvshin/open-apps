@@ -38,7 +38,6 @@ tags:
   - foss-alternative
   - local-first
   - privacy
-  - desktop-app
   - video-clipping
   - captions
   - whisper

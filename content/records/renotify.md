@@ -25,7 +25,6 @@ tags:
   - jetpack-compose
   - privacy
   - offline-first
-  - mobile-app
 bestFor:
   - Android users who want to read notifications they dismissed or that were deleted later.
   - Hiding or silencing notifications by app, keyword and time of day.

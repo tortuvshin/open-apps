@@ -20,7 +20,10 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - photo-backup
+  - photo-management
+  - self-hosted
+  - foss-alternative
 bestFor: []
 whyListed: []
 caveats: []

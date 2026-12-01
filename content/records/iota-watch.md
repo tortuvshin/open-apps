@@ -17,7 +17,6 @@ tags:
   - miner-monitoring
   - mining-dashboard
   - multilingual
-  - open-source
   - quantus
 licenses:
   - mit

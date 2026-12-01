@@ -33,7 +33,7 @@ tags:
   - foss-alternative
   - self-hosted
   - privacy
-  - web-app
+  - web-analytics
 bestFor:
   - Replacing Google Analytics with one simple page of stats that needs no training.
   - Sites that want no cookies, no personal data and no IP addresses stored.

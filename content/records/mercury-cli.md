@@ -16,7 +16,9 @@ links:
   docs: https://github.com/Whq02/MercuryCLI/tree/main/docs
 tags:
   - cli
-  - developer-tools
+  - ai-coding-agent
+  - agent-orchestration
+  - git-worktrees
 seo:
   title: "Mercury CLI: Open Source Terminal Coding Agent"
 addedAt: 2026-11-01

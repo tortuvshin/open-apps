@@ -21,7 +21,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - emoji-picker
+  - symbols
+  - offline-first
 bestFor: []
 whyListed: []
 caveats: []

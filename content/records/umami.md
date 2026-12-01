@@ -33,7 +33,7 @@ tags:
   - foss-alternative
   - self-hosted
   - privacy
-  - web-app
+  - web-analytics
 bestFor:
   - Replacing Google Analytics on your own server with a small Node.js app and one PostgreSQL
     database.

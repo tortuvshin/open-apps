@@ -25,7 +25,11 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - notes
+  - to-do
+  - end-to-end-encryption
+  - sync
+  - foss-alternative
 bestFor: []
 whyListed: []
 caveats: []

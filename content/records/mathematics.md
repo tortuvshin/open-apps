@@ -21,7 +21,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - math
+  - quiz
+  - worksheet-generator
 bestFor: []
 whyListed: []
 caveats: []

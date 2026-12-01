@@ -35,7 +35,10 @@ distribution:
       url: https://github.com/keybase/client/releases
       verified: false
 tags:
-  - cross-platform
+  - chat
+  - file-sharing
+  - end-to-end-encryption
+  - identity-verification
 bestFor: []
 whyListed: []
 caveats: []

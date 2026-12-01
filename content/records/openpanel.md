@@ -34,7 +34,7 @@ tags:
   - foss-alternative
   - self-hosted
   - privacy
-  - web-app
+  - web-analytics
 bestFor:
   - Product teams that want Mixpanel-style events, funnels and cohorts plus web analytics in one
     self-hosted tool.

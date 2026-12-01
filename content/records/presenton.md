@@ -33,8 +33,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
   - privacy
+  - presentations
 bestFor:
   - Generating decks from a prompt or a document without a Gamma subscription.
   - Teams that must deliver editable PowerPoint files, on their own templates.

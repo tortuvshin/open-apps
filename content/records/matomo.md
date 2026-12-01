@@ -33,7 +33,7 @@ tags:
   - foss-alternative
   - self-hosted
   - privacy
-  - web-app
+  - web-analytics
 bestFor:
   - Organisations replacing Google Analytics that need a comparable breadth of reports.
   - Teams that can run PHP and MySQL but not ClickHouse or Kubernetes.

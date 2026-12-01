@@ -31,8 +31,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
   - privacy
+  - surveys
 bestFor:
   - Product teams that want in-app and website surveys targeted at specific user groups.
   - Replacing a hosted survey tool while keeping responses on your own servers.

@@ -31,7 +31,9 @@ distribution:
       url: https://github.com/linkwarden/linkwarden/releases
       verified: false
 tags:
-  - cross-platform
+  - bookmark-manager
+  - web-archiving
+  - self-hosted
 bestFor: []
 whyListed: []
 caveats: []

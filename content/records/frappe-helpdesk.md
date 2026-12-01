@@ -31,8 +31,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
   - productivity
+  - help-desk
 bestFor:
   - Support teams that want SLAs, assignment rules and a customer portal without a per-agent bill.
   - Companies already running ERPNext or other Frappe apps.

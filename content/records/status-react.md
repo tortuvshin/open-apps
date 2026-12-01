@@ -19,7 +19,11 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - messenger
+  - wallet
+  - ethereum
+  - web3-browser
+  - privacy
 bestFor: []
 whyListed: []
 caveats: []

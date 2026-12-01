@@ -14,7 +14,12 @@ licenses:
   - gpl-3.0
 links:
   github: https://github.com/Demizo/Daily_You
-tags: []
+tags:
+  - journaling
+  - diary
+  - mood-tracker
+  - privacy
+  - offline-first
 seo:
   title: "Daily You Review: Private Journal App"
   description: Daily You is a private journaling app for daily entries, moods, photos and Markdown

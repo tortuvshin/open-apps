@@ -18,7 +18,13 @@ licenses:
   - mit
 links:
   github: https://github.com/abdulmominsakib/localmind
-tags: []
+tags:
+  - ai-chat
+  - local-llm
+  - ollama
+  - mcp
+  - privacy
+  - offline-first
 seo:
   title: "LocalMind Review: Offline AI Chat for Your Phone"
   description: LocalMind is a privacy-first mobile AI chat app that runs models on-device or talks to Ollama, LM Studio and OpenAI-compatible servers. MIT, no analytics.

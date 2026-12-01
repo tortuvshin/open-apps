@@ -28,7 +28,6 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - developer-tools
   - security
 bestFor:
   - Teams that want one shared agent in Slack instead of everyone's own local setup.

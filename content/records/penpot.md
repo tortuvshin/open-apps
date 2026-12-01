@@ -33,7 +33,6 @@ tags:
   - design-tools
   - foss-alternative
   - self-hosted
-  - web-app
 bestFor:
   - Product teams moving interface design and prototyping off Figma onto software they can host.
   - Design systems that need design tokens, components and variants shared with developers.

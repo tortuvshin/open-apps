@@ -27,7 +27,8 @@ tags:
   - foss-alternative
   - self-hosted
   - privacy
-  - web-app
+  - ai-search
+  - search-engine
 bestFor:
   - A private Perplexity-style answer engine on your own server, started with one Docker command.
   - Cited answers from a local model, with web search that does not identify you.

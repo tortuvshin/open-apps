@@ -19,7 +19,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - barcode-scanner
+  - nutrition
+  - food-database
 bestFor: []
 whyListed: []
 caveats: []

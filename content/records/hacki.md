@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - hacker-news
+  - news-reader
+  - offline-reading
 bestFor: []
 whyListed: []
 caveats: []

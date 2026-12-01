@@ -33,7 +33,7 @@ distribution:
       url: https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Docker.md
       verified: true
 tags:
-  - media
+  - image-generation
   - design-tools
   - self-hosted
   - offline-first

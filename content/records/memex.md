@@ -23,7 +23,10 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - journaling
+  - ai
+  - local-first
+  - timeline
 bestFor: []
 whyListed: []
 caveats: []

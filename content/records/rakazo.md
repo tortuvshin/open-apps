@@ -32,7 +32,7 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
+  - ai-agents
 bestFor:
   - Bots that keep working on a server with their own browser, terminal and files while you are away.
   - Choosing the sandbox — local Docker, or E2B, Daytona, CreateOS or Box in the cloud.

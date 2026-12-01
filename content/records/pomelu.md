@@ -31,7 +31,6 @@ tags:
   - self-hosted
   - privacy
   - chat
-  - open-source
 bestFor:
   - Hermes Agent users who want their bots on a phone, foldable or tablet
   - Answering agent questions and approving commands from the phone

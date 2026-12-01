@@ -20,6 +20,8 @@ distribution:
 tags:
   - swiftui
   - native
+  - email
+  - email-client
 bestFor: []
 whyListed:
   - The official iOS email client from the Thunderbird project, developed in the open under

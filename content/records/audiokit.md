@@ -23,6 +23,8 @@ distribution:
 tags:
   - swift
   - native
+  - audio
+  - audio-synthesis
 bestFor: []
 whyListed:
   - Gives Apple-platform apps a high-level Swift audio API while keeping access to a real-time C++

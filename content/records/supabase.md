@@ -31,7 +31,6 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - developer-tools
   - foss-alternative
   - sync
 bestFor:

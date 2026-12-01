@@ -1,91 +1,71 @@
 # Curated tag vocabulary. Each entry is a concept that is:
-#   - useful as a discovery facet (e.g. "self-hosted" tells the
-#     reader something they cannot infer from category / stack /
-#     platform alone),
+#   - useful as a discovery facet: it tells the reader something
+#     they cannot see from the category, stack or platform chips,
 #   - short enough to render as a chip,
 #   - stable enough that consumers can rely on the id across
 #     imports.
 #
-# Records can still carry arbitrary tags on disk (e.g. one-off
-# GitHub topics inherited from the awesome-list source). The
-# browse dropdown + submit-form suggestions filter to this list
-# so the dropdown stays scannable. The full tag list continues to
-# power the detail-page chips and the text search.
+# Records can still carry other tags on disk. The browse dropdown and
+# the submit-form suggestions filter to this list so the dropdown stays
+# scannable; the full tag list powers the app-page chips and search.
 #
-# Canonical ids:
-#   - `open-source` is the canonical id for "the project is open
-#     source." The legacy `foss` id is treated as an alias and is
-#     not enumerated here; if a record's source data lists `foss`,
-#     remap it to `open-source` on import.
-#   - `foss-alternative` is a distinct concept ("FOSS alternative
-#     to a proprietary tool") and is kept as its own id.
+# Not tags: anything every listed app is (open source), anything the
+# platform chips already say (desktop, mobile, web, cross-platform), and
+# category or stack names.
+#
+#   - `foss-alternative` means "a FOSS alternative to a proprietary
+#     tool"; the alternative itself is a relation, not a tag.
+
+# Traits
 - id: self-hosted
   name: Self-hosted
-- id: cross-platform
-  name: Cross-platform
-- id: open-source
-  name: Open source
 - id: foss-alternative
   name: FOSS alternative to a proprietary tool
-- id: offline-first
-  name: Offline-first
-- id: mobile-app
-  name: Mobile app
-- id: desktop-app
-  name: Desktop app
-- id: web-app
-  name: Web app
-- id: cli
-  name: Command-line
-- id: library
-  name: Library / SDK
-- id: framework
-  name: Framework
-- id: real-app
-  name: Production application
-- id: demo
-  name: Demo
-- id: template
-  name: Template
-- id: documentation
-  name: Documentation
-- id: tutorial
-  name: Tutorial
-- id: developer-tools
-  name: Developer tools
-- id: design-tools
-  name: Design tools
-- id: productivity
-  name: Productivity
 - id: privacy
   name: Privacy
-- id: security
-  name: Security
-- id: encryption
-  name: Encryption
+- id: offline-first
+  name: Offline-first
+- id: local-first
+  name: Local-first
+- id: end-to-end-encryption
+  name: End-to-end encryption
 - id: sync
   name: Sync
-- id: backup
-  name: Backup
+- id: cli
+  name: Command-line
+- id: mcp
+  name: MCP server
+
+# What it does
+- id: ai-agents
+  name: AI agents
+- id: ai-coding-agent
+  name: AI coding agent
+- id: ai-chat
+  name: AI chat
+- id: dictation
+  name: Dictation
+- id: speech-to-text
+  name: Speech to text
 - id: notes
   name: Notes
+- id: journaling
+  name: Journaling
+- id: project-management
+  name: Project management
+- id: kanban
+  name: Kanban
 - id: chat
   name: Chat / messaging
-- id: finance
-  name: Finance
-- id: media
-  name: Media
-- id: education
-  name: Education
-- id: games
-  name: Games
-- id: health
-  name: Health
-- id: travel
-  name: Travel
-- id: shopping
-  name: Shopping
-- id: news
-  name: News
-- id: social
-  name: Social
+- id: personal-finance
+  name: Personal finance
+- id: wallet
+  name: Crypto wallet
+- id: point-of-sale
+  name: Point of sale
+- id: web-analytics
+  name: Web analytics
+- id: design-tools
+  name: Design tools
+- id: security
+  name: Security

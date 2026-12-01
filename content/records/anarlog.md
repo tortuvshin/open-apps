@@ -34,7 +34,6 @@ distribution:
 tags:
   - foss-alternative
   - offline-first
-  - desktop-app
   - privacy
   - notes
 bestFor:

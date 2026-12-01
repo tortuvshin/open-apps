@@ -12,6 +12,10 @@ platforms:
   - macos
   - windows
   - linux
+tags:
+  - ai-agents
+  - agent-orchestration
+  - local-first
 licenses:
   - mit
 links:

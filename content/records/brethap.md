@@ -16,7 +16,11 @@ licenses:
   - gpl-3.0
 links:
   github: https://github.com/jithware/brethap
-tags: []
+tags:
+  - breathing-exercises
+  - meditation
+  - timer
+  - wellbeing
 seo:
   title: "Brethap Review: Breathing and Meditation Timer"
   description: Brethap is a breathing and meditation timer with custom breathing patterns, tones,

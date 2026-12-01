@@ -8,6 +8,10 @@ sourceDescription: "Command completion menus and history-based autosuggestions f
 platforms:
   - macos
   - linux
+tags:
+  - cli
+  - shell-autocomplete
+  - terminal
 links:
   website: https://tamia6.github.io/rfig/
 whyListed:

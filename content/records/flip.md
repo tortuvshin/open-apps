@@ -19,7 +19,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - reversi
+  - board-game
+  - single-player
 bestFor: []
 whyListed: []
 caveats: []

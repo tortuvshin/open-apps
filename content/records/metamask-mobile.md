@@ -31,7 +31,10 @@ distribution:
       url: https://github.com/MetaMask/metamask-mobile/releases
       verified: false
 tags:
-  - cross-platform
+  - wallet
+  - cryptocurrency
+  - ethereum
+  - web3-browser
 bestFor: []
 whyListed: []
 caveats: []

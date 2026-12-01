@@ -21,6 +21,8 @@ distribution:
 tags:
   - swift
   - native
+  - learn-to-code
+  - programming-education
 bestFor: []
 whyListed:
   - A free Swift-learning app whose full source is public, so learners can study a shipping iPhone app.

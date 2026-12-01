@@ -28,7 +28,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
+  - ai-agents
+  - workflow-automation
 bestFor:
   - Turning a job you repeat into a small app with its own interface and data, built by the agent.
   - A persistent personal agent you reach from Telegram, Discord or WhatsApp.

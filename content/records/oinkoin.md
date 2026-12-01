@@ -18,7 +18,12 @@ licenses:
   - gpl-3.0
 links:
   github: https://github.com/emavgl/oinkoin
-tags: []
+tags:
+  - expense-tracker
+  - budget-tracker
+  - personal-finance
+  - offline-first
+  - privacy
 seo:
   title: "Oinkoin Review: Offline Expense Tracker"
   description: Oinkoin is an offline, ad-free expense tracker that keeps spending, income and budgets on your device, with charts, CSV import and biometric lock. GPL-3.0.

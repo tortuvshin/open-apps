@@ -28,7 +28,11 @@ distribution:
       url: https://github.com/BlueWallet/BlueWallet/releases
       verified: false
 tags:
-  - cross-platform
+  - bitcoin
+  - lightning-network
+  - cryptocurrency
+  - wallet
+  - privacy
 bestFor: []
 whyListed: []
 caveats: []

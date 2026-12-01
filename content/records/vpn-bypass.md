@@ -34,7 +34,6 @@ distribution:
       url: https://github.com/GeiserX/homebrew-vpn-bypass
       verified: true
 tags:
-  - desktop-app
   - menu-bar
   - routing
   - split-tunneling

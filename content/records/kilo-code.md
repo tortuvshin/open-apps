@@ -35,9 +35,10 @@ distribution:
       url: https://github.com/Kilo-Org/kilocode/releases
       verified: true
 tags:
-  - developer-tools
   - foss-alternative
   - cli
+  - ai-coding-agent
+  - code-completion
 bestFor:
   - Cursor-style agent work and tab-to-accept autocomplete inside VS Code or a JetBrains IDE.
   - Switching between 500+ models mid-task and paying provider rates.

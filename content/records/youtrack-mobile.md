@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - issue-tracker
+  - project-management
+  - agile-boards
 bestFor: []
 whyListed: []
 caveats: []

@@ -37,7 +37,6 @@ tags:
   - notes
   - privacy
   - cli
-  - desktop-app
 bestFor:
   - Asking your coding agent what was decided in last month's meetings.
   - Keeping meeting notes as plain Markdown in an Obsidian or Logseq vault.

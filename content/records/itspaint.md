@@ -12,9 +12,10 @@ platforms:
 licenses:
   - mit
 tags:
-  - desktop-app
   - design-tools
   - privacy
+  - screenshot-annotation
+  - offline-first
 bestFor:
   - Numbering the steps on a screenshot and covering a password or token with a filled shape before it goes into a bug report
   - Studying how an NSDocument app keeps its drawing engine in a separate SwiftPM package with no AppKit

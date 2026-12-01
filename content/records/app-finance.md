@@ -18,7 +18,7 @@ tags:
   - budget-tracker
   - finance-management
   - money-manager
-  - personal-finances
+  - personal-finance
 seo:
   title: "Fingrom Review: Ad-Free Personal Finance App"
   description: Fingrom is an ad-free personal finance app with multi-currency accounts, budgets,

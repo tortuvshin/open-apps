@@ -20,7 +20,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - team-chat
+  - chat
+  - self-hosted
 bestFor: []
 whyListed: []
 caveats: []

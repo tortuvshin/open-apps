@@ -33,8 +33,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
   - privacy
+  - surveys
 bestFor:
   - Academic research, field studies and employee surveys with complex branching.
   - Multilingual surveys for international audiences.

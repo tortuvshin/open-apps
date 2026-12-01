@@ -24,7 +24,10 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - invoice
+  - expense-tracker
+  - time-tracking
+  - payments
 bestFor:
   - Real commercial product with open codebase
   - Subscription & payment integration patterns

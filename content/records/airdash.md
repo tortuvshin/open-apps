@@ -22,7 +22,9 @@ links:
 distribution:
   channels: []
 tags:
-  - cross-platform
+  - file-sharing
+  - file-transfer
+  - peer-to-peer
 bestFor: []
 whyListed: []
 caveats: []

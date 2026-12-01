@@ -26,7 +26,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
+  - ai-search
+  - search-engine
 bestFor:
   - A multi-user AI search app with accounts, history and shareable result links.
   - Answers that come back as rich layouts rather than plain text.

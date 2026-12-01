@@ -32,7 +32,10 @@ distribution:
       url: https://github.com/streetwriters/notesnook/releases
       verified: false
 tags:
-  - cross-platform
+  - notes
+  - end-to-end-encryption
+  - privacy
+  - foss-alternative
 bestFor: []
 whyListed: []
 caveats: []

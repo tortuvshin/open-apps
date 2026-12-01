@@ -22,7 +22,7 @@ links:
 tags:
   - finance-management
   - money-manager
-  - personal-finances
+  - personal-finance
   - material-design
 seo:
   title: "Monekin Review: Offline Personal Finance App"
