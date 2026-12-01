@@ -39,9 +39,19 @@ tags:
   - file-sharing
   - end-to-end-encryption
   - identity-verification
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - People who want others to check that their Keybase account belongs to the same person as their
+    GitHub, Reddit or personal website.
+  - Small groups that want encrypted chat and shared encrypted folders under one identity.
+whyListed:
+  - Ties encrypted chat and file sharing to identities proven with signed public posts, which
+    mainstream messengers do not do.
+  - KBFS mounts private, public and team folders as a normal drive on macOS, Linux and Windows.
+  - One client covers chat, files and the command line across desktop and mobile.
+caveats:
+  - The server is run by Keybase, owned by Zoom since 2020, and cannot be self-hosted.
+  - Many former users have moved to Signal and Matrix, so fewer contacts are likely to be on it.
+  - Past phishing and proof-verification incidents hit users, though not the underlying crypto.
 seo:
   title: "Keybase Review: Encrypted Chat and Identity"
   description: Keybase ties encrypted chat and file sharing to verified social identities. The product wound down in 2024; its Go client stays open source. BSD-3-Clause.

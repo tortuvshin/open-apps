@@ -21,6 +21,18 @@ tags:
   - notes
   - minimalist
   - offline-first
+bestFor:
+  - People who want a private daily journal on their phone.
+  - Day One users looking for a simpler free alternative.
+whyListed:
+  - Entries stay on your device behind a PIN or biometric lock, with Google Drive backup optional.
+  - One timeline with mood tags, photos and on-this-day throwbacks.
+  - The core diary is free; paid extras are a one-time purchase.
+caveats:
+  - Templates, writing stats, markdown export, auto-backup and other extras need the paid Pro purchase.
+  - Firebase analytics and crash reporting are built in even if you never turn on cloud backup.
+  - No folders or notebooks; everything lives on one timeline.
+  - The macOS version reuses the mobile layout.
 seo:
   title: "StoryPad Review: Private Diary and Journal App"
   description: StoryPad is an offline diary on a timeline, with mood tags, photos, PIN or biometric lock

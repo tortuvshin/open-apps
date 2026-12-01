@@ -36,9 +36,17 @@ tags:
   - end-to-end-encryption
   - privacy
   - foss-alternative
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - People leaving Evernote or Notion who want notes the provider cannot read.
+  - Anyone who writes on both phone and computer and wants private sync between them.
+whyListed:
+  - Notes and attachments are encrypted on your device before they sync, so the server only stores ciphertext.
+  - One account syncs the same notes across Android, iOS, web and desktop.
+  - The sync server can be self-hosted.
+caveats:
+  - There is no password recovery; lose the password without a backup and the notes cannot be decrypted.
+  - Sync always goes through a server, hosted or self-hosted; there is no peer-to-peer mode.
+  - Some features and storage limits depend on a paid plan.
 relations:
   - type: alternative-to
     to: evernote

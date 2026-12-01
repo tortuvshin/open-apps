@@ -22,11 +22,19 @@ tags:
   - nuke
   - keychainaccess
   - native
-bestFor: []
+bestFor:
+  - iPhone and iPad owners who want apps that are not on the App Store without jailbreaking.
+  - People with a Mac, Windows PC or Linux machine on the same network as their phone.
 whyListed:
   - Keeps sideloaded apps working past Apple's 7-day signing limit by refreshing them in the
     background through a desktop companion.
-caveats: []
+caveats:
+  - Needs the AltServer companion running on a computer on the same network, or apps stop launching
+    after seven days.
+  - Depends on Apple continuing to issue free signing profiles, and Apple limits how many apps a
+    free Apple ID can keep active.
+  - Sideloaded apps are not reviewed by Apple and cannot use App Store-only features such as
+    in-app purchases or Sign in with Apple.
 seo:
   title: "AltStore Review: Sideload Apps on iPhone"
   description: AltStore lets you sideload apps on iPhone without a jailbreak, re-signing them with

@@ -34,9 +34,20 @@ tags:
   - bookmark-manager
   - web-archiving
   - self-hosted
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Researchers and writers who need saved pages to stay readable after the original site changes.
+  - Teams or families that want shared bookmark collections on their own server.
+whyListed:
+  - Saves a screenshot, PDF and full HTML copy of every bookmarked page, so links keep working after
+    the original disappears.
+  - Shared collections with per-member permissions, plus a reader view with highlights and
+    annotations.
+  - Comes with a browser extension and iOS and Android apps.
+caveats:
+  - Needs your own server with PostgreSQL and Meilisearch; archiving each page runs a headless
+    Chromium.
+  - The archive grows quickly, so plan for plenty of disk space.
+  - AI tagging sends page content to an outside provider unless you use a local Ollama model.
 seo:
   title: "Linkwarden Review: Self-Hosted Bookmark Archive"
   description: Linkwarden is a self-hosted bookmark manager that saves every page as a screenshot, PDF and HTML snapshot against link rot, with mobile apps. AGPL-3.0.

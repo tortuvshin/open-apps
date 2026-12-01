@@ -33,9 +33,18 @@ tags:
   - team-chat
   - chat
   - self-hosted
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Teams that already run a Mattermost server and want chat on their phones.
+  - Organisations that need team chat data kept on their own servers.
+whyListed:
+  - The official iOS and Android client for Mattermost, with channels, threads, direct messages and
+    calls.
+  - Supports SSO, MFA and enterprise mobile management out of the box.
+  - Ships monthly releases on the App Store and Google Play.
+caveats:
+  - Only useful with a Mattermost server; you need one to connect to.
+  - Each release requires a minimum server version, so older servers may need an upgrade first.
+  - If you build the app yourself, you must also run your own push notification proxy.
 relations:
   - type: alternative-to
     to: slack

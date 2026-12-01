@@ -23,9 +23,17 @@ tags:
   - emulation
   - qemu
   - jailbreak
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Mac users who need a Linux or Windows virtual machine without a paid hypervisor.
+  - Running old or non-ARM operating systems for testing or retro computing.
+whyListed:
+  - Runs Windows, Linux and older operating systems as virtual machines on Mac, iPhone and iPad.
+  - On a Mac it can use Apple's built-in virtualization for fast ARM guests, or QEMU to emulate other architectures.
+  - A graphical VM manager, so you do not have to write QEMU command lines.
+caveats:
+  - The Mac App Store version is paid; the same app is a free download from GitHub.
+  - On iPhone and iPad, the App Store edition (UTM SE) has no JIT and is slow; the full version needs sideloading and a JIT workaround.
+  - Emulating x86 on Apple Silicon is much slower than running ARM guests.
 seo:
   title: "UTM Review: Virtual Machines for Mac and iPad"
   description: UTM runs virtual machines on iOS and macOS, so you can boot Windows, Linux and retro

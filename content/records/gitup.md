@@ -23,11 +23,17 @@ tags:
   - native
   - git-client
   - version-control
-bestFor: []
+bestFor:
+  - Mac developers who rewrite history often and want to squash, split and reorder commits visually.
+  - People working in large repositories where other Git clients slow down.
 whyListed:
   - Shows the whole commit graph as an editable map instead of list views, and lets you undo
     history edits.
-caveats: []
+  - Stays responsive on large repositories thanks to its own Git engine and background updates.
+caveats:
+  - macOS only, with no Windows, Linux or iPad version.
+  - Development is slow, so fixes for new macOS releases can take a while.
+  - Focused on local history editing, with no built-in pull request or code review features.
 seo:
   title: "GitUp Review: Visual Git Client for Mac"
   description: GitUp is a fast native Git client for macOS with a live commit graph and its own rebase engine, built to stay quick on large repositories. GPL-3.0.

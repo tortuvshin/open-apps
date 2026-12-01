@@ -25,6 +25,17 @@ tags:
   - rdp
   - vnc
   - rust
+bestFor:
+  - Technical users and small teams replacing TeamViewer or AnyDesk with a server they control.
+  - Homelabs that want remote access to their machines without a third-party service.
+whyListed:
+  - Screen sharing, file transfer and unattended access through your own ID and relay server.
+  - Connects peer-to-peer when it can and falls back to a relay that only sees encrypted traffic.
+  - Clients for Windows, macOS, Linux, Android and iOS.
+caveats:
+  - User management, address book sync, audit logs, SSO and the web console are in the paid Pro server.
+  - Self-hosting means keeping the server updated and firewalled; it has had serious security bugs before.
+  - Setup is harder for non-technical users than TeamViewer or AnyDesk.
 relations:
   - type: alternative-to
     to: teamviewer

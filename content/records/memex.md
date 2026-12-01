@@ -27,9 +27,18 @@ tags:
   - ai
   - local-first
   - timeline
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - People who want to journal in quick fragments and let AI sort them into a timeline.
+  - Users who want their journal as Markdown files they own, with the AI provider of their choice.
+whyListed:
+  - Turns quick text, photo and voice notes into timeline cards and a Markdown knowledge base.
+  - Every entry is a Markdown file on the phone, and AI requests go straight to your chosen provider
+    with no Memex server in between.
+  - Works with many AI providers, including local models through Ollama.
+caveats:
+  - Phone only; there is no web or desktop version.
+  - You need an AI provider key or a local model, and results depend on the model you pick.
+  - The Android download is large because offline voice models ship inside the app.
 seo:
   title: "Memex Review: Local-First AI Journal"
   description: Memex is a local-first AI journal for iOS and Android that turns text, photo and voice notes into a timeline and Markdown notes with your own LLM. GPL-3.0.

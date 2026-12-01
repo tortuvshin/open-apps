@@ -35,9 +35,18 @@ tags:
   - read-it-later
   - self-hosted
   - ai-tagging
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Pocket or Raindrop users who want their saved links, notes and PDFs on their own server.
+  - People who save a lot and want automatic tags and full-text search instead of manual filing.
+whyListed:
+  - Saves links, notes, images and PDFs in one searchable archive, with full-page copies.
+  - Captures from iOS and Android apps, browser extensions, RSS feeds and a bookmark importer.
+  - AI tagging and summaries work with OpenAI-compatible providers, including local Ollama.
+caveats:
+  - Needs your own server running the app, a headless Chrome container and Meilisearch.
+  - Files live on the local disk; there is no native S3 storage.
+  - Tag quality depends on the AI model you connect, and cheap models give noisy tags.
+  - The crawler has been the source of several security fixes, so keep it updated.
 seo:
   title: "Karakeep Review: Self-Hosted Bookmark Manager"
   description: Karakeep is a self-hosted bookmark manager that saves links, notes, images and PDFs, tags them with AI, with mobile apps and browser extensions. AGPL-3.0.

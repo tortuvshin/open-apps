@@ -21,6 +21,19 @@ tags:
   - meditation
   - timer
   - wellbeing
+whyListed:
+  - Lets you tune each inhale, hold and exhale phase in tenth-of-a-second steps, with presets such
+    as 4-7-8 and box breathing.
+  - Paces breathing with tones, vibration, optional spoken cues and an expanding circle at the same
+    time.
+  - Logs every session on the device with calendar and monthly views and CSV export.
+bestFor:
+  - Android and Wear OS users who want a configurable breathing timer without an account.
+  - People who practise breathing exercises daily and want a simple record of their sessions.
+caveats:
+  - Small community and a single maintainer, so updates and fixes depend on one person.
+  - No native iOS or macOS app; Apple users get the reduced web build.
+  - No cloud sync; CSV export is the only way to move history to another device.
 seo:
   title: "Brethap Review: Breathing and Meditation Timer"
   description: Brethap is a breathing and meditation timer with custom breathing patterns, tones,

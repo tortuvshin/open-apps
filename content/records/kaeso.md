@@ -23,6 +23,17 @@ tags:
   - self-hosted
   - ai-gateway
   - llm
+whyListed:
+  - Puts one OpenAI- and Anthropic-compatible API in front of the AI providers and model servers you
+    already use.
+  - Adds single sign-on, budgets and request logs on top, with no paid edition.
+bestFor:
+  - Teams that want to control and track how their apps and staff spend on AI providers.
+  - Self-hosters who want an AI gateway on their own server or Kubernetes cluster.
+caveats:
+  - "Young project (first release October 2026): expect frequent changes between versions."
+  - Needs a server with Docker, plus PostgreSQL, ClickHouse and Valkey, which the installer sets up.
+  - It routes requests only; you still need accounts with the AI providers or your own model servers.
 submittedBy: dvnold
 seo:
   title: "Kaeso: Open Source Self-Hosted AI Gateway"

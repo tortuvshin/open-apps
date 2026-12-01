@@ -22,11 +22,17 @@ tags:
   - swift
   - swiftui
   - native
-bestFor: []
+bestFor:
+  - Mastodon users on iPhone, iPad and Mac who want one native app across all of their devices.
+  - People who prefer a free, open-source client over paid ones like Ivory.
 whyListed:
   - One of the most complete native Mastodon apps, running on iPhone, iPad, Mac and Vision Pro from
     one SwiftUI codebase.
-caveats: []
+caveats:
+  - Apple platforms only; there is no Android, Windows or web version.
+  - Built almost entirely by one developer, so feature work and triage can pause for stretches.
+  - The App Store build can lag behind the main branch by weeks, and betas are closed.
+  - The Vision Pro version mostly reuses the iPad layout rather than a spatial design.
 seo:
   title: "Ice Cubes Review: Mastodon App for iPhone & Mac"
   description: Ice Cubes is a native SwiftUI Mastodon client for iPhone, iPad, Mac and Vision Pro, built and maintained mostly by one developer. AGPL-3.0.

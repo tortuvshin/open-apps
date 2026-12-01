@@ -28,9 +28,17 @@ tags:
   - tor
   - anonymity
   - privacy
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - iPhone and iPad users who need to reach .onion sites or hide their browsing from their network.
+  - People on networks that block Tor and need bridges to connect.
+whyListed:
+  - Routes browsing through Tor on a stock iPhone or iPad, with no jailbreak.
+  - Has been on the App Store since 2012 and is still updated.
+  - Supports Tor bridges for networks that block the public Tor relays.
+caveats:
+  - Apple requires its WebKit engine, so it cannot match the fingerprinting protection of Tor Browser on desktop.
+  - Tor hides the network path only; logging into accounts or keeping cookies can still identify you.
+  - Distribution depends on the App Store, so a policy change could affect it.
 seo:
   title: "Onion Browser Review: Tor Browser for iPhone"
   description: Onion Browser is a privacy-focused web browser for iPhone and iPad that routes your browsing through the Tor anonymity network. Available on the App Store.

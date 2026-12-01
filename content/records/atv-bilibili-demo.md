@@ -22,10 +22,20 @@ tags:
   - native
   - tvos
   - video-player
-bestFor: []
+bestFor:
+  - Bilibili viewers who want to watch on Apple TV with the Siri Remote.
+  - Apple TV owners comfortable sideloading and re-signing their own builds.
 whyListed:
   - One of the few public, full-featured Apple TV clients for a major video service.
-caveats: []
+  - Covers QR login, feeds, following, history, live streams, danmaku and subtitles in a
+    remote-first interface.
+caveats:
+  - Not on the App Store or TestFlight, so you have to build it or sideload an unsigned nightly IPA
+    and manage certificate expiry.
+  - Unofficial client built on undocumented Bilibili endpoints that can change or break without
+    notice.
+  - Despite the name it is a full app, but the maintainers present it as a demo with no production
+    support.
 seo:
   title: "ATV Bilibili Review: Bilibili for Apple TV"
   description: ATV Bilibili is an open-source Bilibili video client for Apple TV, built in UIKit

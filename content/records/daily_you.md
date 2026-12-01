@@ -20,6 +20,18 @@ tags:
   - mood-tracker
   - privacy
   - offline-first
+whyListed:
+  - Keeps your journal, moods and photos on the device with no account, ads or data collection.
+  - Brings back past entries from the same day in earlier years as flashbacks.
+  - Imports entries from other journal apps and makes backups you can restore elsewhere.
+bestFor:
+  - Android users who want a private daily diary and mood tracker without a subscription.
+  - People leaving a hosted journal service who want their entries in their own hands.
+caveats:
+  - Ready-made builds are Android only, through F-Droid, IzzyOnDroid and GitHub Releases.
+  - No sync server of its own; moving entries between devices goes through backup files or your own
+    storage.
+  - One journal per install, with no support for several journals or users.
 seo:
   title: "Daily You Review: Private Journal App"
   description: Daily You is a private journaling app for daily entries, moods, photos and Markdown

@@ -19,6 +19,17 @@ tags:
   - diary
   - video-diary
   - journaling
+bestFor:
+  - People who want a one-second-a-day video habit without a subscription.
+  - Keeping separate diaries, such as personal and family, on one phone through profiles.
+whyListed:
+  - Records one short clip a day and builds the compilation movie on the phone, with no account or upload.
+  - Free, with no ads, payments or analytics.
+  - Daily reminders, per-clip trimming and optional location subtitles.
+caveats:
+  - Android only in practice; iOS has to be built from source and has documented gaps.
+  - No cloud backup or sync; clips live in the phone's DCIM folder.
+  - Maintained by a single developer, so releases come at an irregular pace.
 seo:
   title: "One Second Diary Review: Daily Video Diary"
   description: One Second Diary records a one-to-ten second video each day and stitches your clips into a shareable movie of your life. MIT-licensed, built with Flutter.

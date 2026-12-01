@@ -23,6 +23,19 @@ tags:
   - portfolio-tracker
   - stock-portfolio
   - stock-tracker
+whyListed:
+  - Records each trade and works out positions, cost basis, gains and allocation from them.
+  - Keeps your trade history in a local database instead of a hosted account.
+  - Imports activity statements from Interactive Brokers and Tiger Brokers.
+bestFor:
+  - Investors who want to track a stock portfolio across several accounts without signing up for a
+    service.
+  - Interactive Brokers or Tiger Brokers customers who want their trades in a private tracker.
+caveats:
+  - Small community and a single maintainer, so expect slower fixes than larger finance apps.
+  - Prices come from Yahoo Finance and can be delayed, incomplete or unavailable.
+  - Data stays on one device, so you need to export CSV files yourself for backups or transfers.
+  - CSV import only covers the two supported brokers; other exports need converting first.
 seo:
   title: "MarketMonk Review: Stock Portfolio Tracker"
   description: MarketMonk is a desktop and mobile stock portfolio tracker with ticker lookups, broker CSV imports and gain views, keeping your trades local. MIT, Flutter.

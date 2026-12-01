@@ -30,6 +30,19 @@ tags:
   - offline-first
   - privacy
   - webdav
+whyListed:
+  - Tracks habits to build and habits to break with separate scores, shown as growth curves instead of
+    streaks that reset to zero.
+  - Keeps data on the device with no account, and syncs through any WebDAV server such as Nextcloud.
+  - Available for Android, iOS, Windows, macOS and Linux, including F-Droid and Flathub.
+bestFor:
+  - People who find streak counters discouraging and want progress that survives a missed day.
+  - Loop Habit Tracker users looking for a cross-platform replacement that can import their data.
+caveats:
+  - Sync needs your own WebDAV server; there is no hosted option.
+  - One user per install, with no shared or household mode.
+  - Home-screen widgets are planned but not available yet.
+  - Maintained by a single developer.
 seo:
   title: "Table Habit Review: Habit Tracker with Sync"
   description: Table Habit (mhabit) tracks good and bad habits with growth-curve scores, keeps data on your device and syncs over WebDAV, e.g. Nextcloud. Apache-2.0.

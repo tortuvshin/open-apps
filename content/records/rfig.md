@@ -14,6 +14,9 @@ tags:
   - terminal
 links:
   website: https://tamia6.github.io/rfig/
+bestFor:
+  - Terminal users on macOS or Linux who want completion menus without a cloud account.
+  - People who rerun the same commands in each project directory and want history suggestions scoped to it.
 whyListed:
   - "Adds progressive completion menus and history suggestions to existing shells without a cloud account."
   - "Its Rust engine and shell adapters are useful examples of interactive terminal integration."

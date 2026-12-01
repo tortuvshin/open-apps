@@ -24,17 +24,21 @@ distribution:
       platform: android
       label: Play Store
       url: https://play.google.com/store/apps/details?id=com.brandbuilder.openpos
-      verified: false
+      verified: true
     - type: app-store
       platform: ios
       label: App Store
       url: https://apps.apple.com/app/open-pos-offline/id6761003751
-      verified: false
+      verified: true
+bestFor:
+  - Small shops, cafes, food trucks and market stands running a single register.
+  - Sellers who need a till that keeps working when the connection drops.
 whyListed:
   - "Works fully offline; the app's own code makes no network calls"
   - "Free and MIT-licensed, with no account, subscription or ads"
   - "Live on Google Play and the App Store, built with Flutter"
 caveats:
+  - Young project (created March 2026), listed as an exception to the 50-star guideline because it is a complete offline point-of-sale app published on Google Play and the App Store.
   - "One device is one register; there is no sync between devices"
   - "Does not process card payments; card sales taken on your own reader are recorded"
 addedAt: 2026-11-25

@@ -27,6 +27,20 @@ tags:
   - litecoin
   - solana
   - polygon
+whyListed:
+  - One of the most widely used open-source Monero wallets, with subaddresses, multiple accounts and
+    view-only wallets.
+  - Holds Monero, Bitcoin, Litecoin, Ethereum, Solana and other chains in one app without an
+    account.
+  - Lets you use Tor and your own node, and sign with Ledger, Trezor or BitBox hardware wallets.
+bestFor:
+  - Monero users who want a self-custody wallet on their phone or desktop.
+  - People who hold several cryptocurrencies and want one non-custodial wallet for all of them.
+caveats:
+  - In-app exchange and buy/sell go through third-party partners, which may ask for identity
+    verification.
+  - Building from source is complex because of the native Monero and crypto libraries; use the
+    prebuilt releases.
 seo:
   title: "Cake Wallet Review: Monero and Bitcoin Wallet"
   description: Cake Wallet is a non-custodial crypto wallet for Monero, Bitcoin, Ethereum, Litecoin,

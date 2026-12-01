@@ -34,9 +34,17 @@ tags:
   - cryptocurrency
   - ethereum
   - nft
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Ethereum users who want a self-custodial wallet on their phone.
+  - People who hold NFTs or move tokens across Ethereum layer-2 networks.
+whyListed:
+  - Swaps, an NFT gallery and a browser for crypto apps in one mobile wallet.
+  - Handles Ethereum mainnet and many layer-2 networks from the same screens.
+  - Works with Ledger hardware wallets and WalletConnect.
+caveats:
+  - A hot wallet on a phone, not a replacement for cold storage.
+  - No desktop app; on a computer there is only the browser extension.
+  - Product direction is set by the company behind it rather than by outside contributors.
 seo:
   title: "Rainbow Review: Ethereum Wallet App"
   description: Rainbow is a multi-chain Ethereum wallet for iOS and Android with token swaps, an NFT gallery and a dapp browser. GPL-3.0, built with React Native.

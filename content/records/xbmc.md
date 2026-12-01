@@ -30,11 +30,17 @@ tags:
   - native
   - media-center
   - home-theater
-bestFor: []
+bestFor:
+  - Playing a local or network media library on a TV, TV box or computer.
+  - Home-theater setups that want artwork, metadata and control from a phone remote app.
 whyListed:
   - One of the longest-running open-source media centers, available on Android, iOS, tvOS, macOS,
     Windows and Linux.
-caveats: []
+caveats:
+  - Kodi plays media you already have; streaming services rely on third-party add-ons that often break.
+  - The interface is built for a TV and remote and is awkward on a phone.
+  - The iOS and tvOS versions are not on the App Store and have to be sideloaded.
+  - Remote control from a phone needs a separate app such as Kore or Yatse.
 seo:
   title: "Kodi Review: Free Home Theater Media Center"
   description: Kodi is a free media center that plays local and streamed video and music and organizes

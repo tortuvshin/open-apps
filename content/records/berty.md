@@ -35,9 +35,20 @@ tags:
   - peer-to-peer
   - end-to-end-encryption
   - offline-first
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - People who need to message nearby contacts during internet shutdowns or with no cellular
+    coverage.
+  - Privacy-minded users who do not want to give a phone number or create an account.
+whyListed:
+  - Sends encrypted messages directly between phones with no central server to trust.
+  - Keeps working offline over Bluetooth or the local network, and can route over Tor.
+  - Needs no account, phone number or email to start chatting.
+caveats:
+  - Constant scanning on several transports drains the battery faster than a regular messenger.
+  - Messages wait in the outbox until both devices can reach each other, as there is no
+    store-and-forward server.
+  - The mobile app interface is in maintenance mode while work focuses on the protocol, so expect
+    few new features.
 seo:
   title: "Berty Review: Peer-to-Peer Encrypted Messenger"
   description: Berty is a peer-to-peer encrypted messenger for iOS and Android that works without a

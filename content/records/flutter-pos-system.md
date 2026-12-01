@@ -20,6 +20,19 @@ tags:
   - offline-first
   - restaurant
   - inventory-management
+whyListed:
+  - Runs a full counter workflow on one phone or tablet, from menu and orders to stock and the daily
+    cash balance, without internet.
+  - Prints receipts on common 58mm and 80mm Bluetooth thermal printers.
+  - Needs no server, account or subscription, and can export sales to Google Sheets.
+bestFor:
+  - Small cafes, food stalls and shops that run checkout from a single Android device.
+  - Owners who want sales and customer charts without paying for a hosted POS.
+caveats:
+  - Android only for now; an iOS release is still pending.
+  - One device per shop, with no multi-user or multi-store sync.
+  - Includes Firebase analytics and crash reporting, so some usage data leaves the device.
+  - The interface is available in English and Chinese only.
 seo:
   title: "Flutter POS System Review: Offline Shop POS"
   description: Flutter POS System is an offline point-of-sale app for small shops and restaurants, keeping menus, orders, stock and receipts on-device. Apache-2.0.

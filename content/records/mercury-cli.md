@@ -19,6 +19,21 @@ tags:
   - ai-coding-agent
   - agent-orchestration
   - git-worktrees
+whyListed:
+  - Runs several coding-agent sessions side by side and hands subtasks to helpers working in separate
+    git worktrees.
+  - Works with many hosted model providers or local models through Ollama, LM Studio, vLLM or
+    llama.cpp.
+  - Ships ready-to-run builds for macOS, Linux and Windows.
+bestFor:
+  - Developers who want a terminal coding agent that is not tied to one AI company.
+  - People who split larger coding tasks across parallel agents in one repository.
+caveats:
+  - Young project (first release September 2026) with a small community, listed as an exception to
+    the 50-star guideline because it is an actively released, installable tool with documented
+    builds for all three desktop platforms.
+  - You need your own provider accounts or a local model server; model costs are yours.
+  - The agent edits files and runs shell commands, so review its permissions before use.
 seo:
   title: "Mercury CLI: Open Source Terminal Coding Agent"
 addedAt: 2026-11-01

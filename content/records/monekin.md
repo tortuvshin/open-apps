@@ -24,6 +24,18 @@ tags:
   - money-manager
   - personal-finance
   - material-design
+whyListed:
+  - Tracks accounts, budgets, savings goals, investments and debts without an account or internet
+    connection.
+  - Handles many currencies with custom exchange rates, plus recurring transactions for bills and
+    subscriptions.
+  - No ads, with CSV import and export for moving data in and out.
+bestFor:
+  - People who want a private budget app on Android that keeps every transaction on the phone.
+  - Users who manage money in more than one currency.
+caveats:
+  - Android and Windows only; there is no iOS, macOS, Linux or web version.
+  - No sync between devices; moving to a new phone means exporting and restoring a backup file.
 seo:
   title: "Monekin Review: Offline Personal Finance App"
   description: Monekin is an offline finance app for accounts, budgets, goals, investments and debts in 50+ currencies, with no account, ads or internet needed. AGPL-3.0.

@@ -24,6 +24,13 @@ tags:
   - peercoin
   - proof-of-stake
   - electrumx
+bestFor:
+  - Peercoin holders who want a self-custodial wallet on their phone or in the browser.
+  - Developers who need to test Peercoin transactions on testnet.
+whyListed:
+  - The official Peercoin wallet, available on F-Droid, Google Play, the App Store and the web.
+  - You hold your own keys, backed up with a seed phrase.
+  - A light client that talks to ElectrumX servers, so there is no blockchain to download.
 caveats:
   - Small community, listed as an exception to the 50-star guideline because it is the official Peercoin wallet, with five years of releases and outside contributors.
   - Development slowed in 2026; the last release was in July 2026.

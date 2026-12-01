@@ -23,7 +23,22 @@ tags:
   - screen-recorder
   - loom
   - nextjs
-bestFor: []
+bestFor:
+  - People who send quick product demos, bug reports or walkthroughs as video links instead of
+    meetings.
+  - Teams that want a Loom-style tool they can self-host with their own storage.
+whyListed:
+  - Records screen, camera and microphone together and gives you a share link the moment you stop.
+  - Studio Mode adds a local editor with backgrounds, zoom-on-click, trimming, captions and MP4 or
+    GIF export.
+  - The web app and share viewer can be self-hosted with Docker or pointed at your own S3 storage.
+caveats:
+  - Free use of the desktop app is for personal use; commercial use needs a paid Desktop License.
+  - AI titles and transcripts, custom domains, password-protected links and viewer analytics are
+    paid Cap Pro features on the hosted service.
+  - No mobile recorder; it is desktop-only.
+  - Self-hosting runs several services (web app, media server, MySQL and S3 storage) and the
+    default passwords must be changed.
 relations:
   - type: alternative-to
     to: loom

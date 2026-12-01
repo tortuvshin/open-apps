@@ -24,6 +24,17 @@ tags:
   - personal-finance
   - offline-first
   - privacy
+bestFor:
+  - Android users who want an offline expense tracker with no account.
+  - People who log spending by hand and want budgets and category charts.
+whyListed:
+  - Keeps every record in a local database and works without an internet connection.
+  - No ads, and the free build covers daily expense and income tracking with charts.
+  - Desktop builds for Windows and Linux alongside the Android app.
+caveats:
+  - Backups, recurring records, tags and custom date ranges need the paid PRO unlock, which is free in the F-Droid build.
+  - No sync between devices; data moves only through backup files.
+  - No iOS or macOS release.
 seo:
   title: "Oinkoin Review: Offline Expense Tracker"
   description: Oinkoin is an offline, ad-free expense tracker that keeps spending, income and budgets on your device, with charts, CSV import and biometric lock. GPL-3.0.

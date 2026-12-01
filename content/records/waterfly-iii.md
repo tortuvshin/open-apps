@@ -21,6 +21,17 @@ tags:
   - personal-finance
   - budget-tracker
   - material-design-3
+bestFor:
+  - People who already run a Firefly III server and want to log spending from their phone.
+whyListed:
+  - A phone app for Firefly III, whose own interface is web-only.
+  - Can prefill transactions from banking-app notifications.
+  - No analytics or trackers, with a biometric lock.
+caveats:
+  - Needs your own Firefly III server; it does nothing on its own.
+  - An unofficial client, maintained separately from Firefly III.
+  - Released for Android only.
+  - Small team with no fixed release schedule.
 seo:
   title: "Waterfly III Review: Firefly III App for Android"
   description: Waterfly III is an unofficial Android app for your self-hosted Firefly III server, with

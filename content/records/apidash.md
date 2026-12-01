@@ -43,6 +43,21 @@ relations:
       url: https://github.com/foss42/apidash
       quote: alternative to postman/insomnia
       checkedAt: 2026-09-22
+whyListed:
+  - Generates ready-to-paste request code for 20+ languages and libraries, from curl to Rust and
+    Swift.
+  - Imports Postman, Insomnia, cURL, OpenAPI and HAR files, so existing collections come with you.
+  - Runs as a native app on macOS, Windows, Linux and iOS with no account required.
+bestFor:
+  - Developers who want a free, local Postman or Insomnia alternative for HTTP, GraphQL and SSE
+    requests.
+  - People who often turn a working request into client code in another language.
+caveats:
+  - Still pre-1.0, so expect rough edges in newer features such as workspaces and environment
+    variables.
+  - WebSocket, MQTT and gRPC support is not finished yet.
+  - No team workspace sync like the paid tiers of Postman.
+  - The DashBot assistant needs your own OpenAI-compatible endpoint or local model.
 seo:
   title: "API Dash Review: Cross-Platform API Client"
   description: API Dash builds and tests HTTP, GraphQL and SSE requests and generates code in 20+

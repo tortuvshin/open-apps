@@ -22,6 +22,18 @@ tags:
   - roxum
   - vscode
   - vscode-mobile
+bestFor:
+  - Developers who want to make real edits and commits from an Android phone or tablet.
+  - Learners who code on an Android device without a computer.
+whyListed:
+  - A file tree, terminal, Git and language-server completions in one Android app, with no root needed.
+  - Offline AI chat and completion with on-device GGUF models, or your own key for hosted models.
+  - Free on Google Play, with APKs on GitHub for regions without Play access.
+caveats:
+  - Android only; there is no iOS build.
+  - The bundled toolchain needs a few hundred megabytes of storage, and language servers and models add more.
+  - Heavier workflows depend on Termux packages being up to date.
+  - Maintained by a single developer.
 seo:
   title: "Roxum IDE Review: Code Editor for Android"
   description: Roxum IDE turns an Android phone into a coding workspace with a file tree, terminal, LSP

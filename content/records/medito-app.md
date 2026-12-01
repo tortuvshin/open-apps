@@ -25,6 +25,19 @@ tags:
   - meditation
   - mindfulness
   - wellbeing
+whyListed:
+  - Guided meditations, multi-day courses and themed packs with no ads, sign-up or paywall.
+  - Run by a nonprofit foundation, so there are no subscriptions or in-app purchases.
+  - Audio keeps playing with the screen off and can mix in background sounds like rain.
+bestFor:
+  - Beginners who want to start meditating without paying for Headspace or Calm.
+  - Regular meditators who want a free library and a private log of their sessions.
+caveats:
+  - Android and iOS only; there is no web or desktop version.
+  - The meditation content is licensed separately from the AGPL code, and some of it comes from
+    third parties.
+  - Sessions stream from Medito's servers, so a fork cannot show the real library without their
+    API access.
 seo:
   title: "Medito Review: Free Meditation App, No Ads"
   description: Medito is a free meditation app for Android and iOS with guided sessions, multi-day courses and themed packs, from the Medito Foundation. AGPL-3.0.

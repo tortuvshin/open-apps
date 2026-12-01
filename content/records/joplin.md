@@ -30,9 +30,20 @@ tags:
   - end-to-end-encryption
   - sync
   - foss-alternative
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - People who already pay for Nextcloud, WebDAV, Dropbox, OneDrive or S3 storage and want encrypted
+    notes on top of it.
+  - Users who want Markdown notes they can export and read without the app.
+whyListed:
+  - Runs on Windows, macOS, Linux, Android and iOS with the same notes everywhere.
+  - Syncs through many targets, including Joplin Cloud, Nextcloud, WebDAV, Dropbox, OneDrive and a
+    local folder.
+  - Optional end-to-end encryption works on top of any sync target.
+caveats:
+  - The encryption master password cannot be recovered; lose it and the notes are unreadable.
+  - The mobile apps get slow with very large libraries.
+  - Joplin Server is under a proprietary personal-use licence; commercial hosting needs a paid plan.
+  - No real-time collaboration or database views; conflicting edits go to a conflict notebook.
 seo:
   title: "Joplin Review: Encrypted Note-Taking App"
   description: Joplin is an end-to-end encrypted note-taking and to-do app for desktop and mobile that syncs through Joplin Cloud, Nextcloud, Dropbox, OneDrive or WebDAV.

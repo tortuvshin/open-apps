@@ -24,6 +24,15 @@ tags:
   - task-scheduling
 whyListed:
   - A Tauri desktop codebase that combines per-workspace agent runtimes with scheduled tasks and persistent run history.
+bestFor:
+  - People who run AI agents on recurring work and want schedules and run history in one desktop app.
+  - Users who switch between Claude, Codex and DeepSeek agent runtimes on different projects.
+caveats:
+  - macOS and Windows only; there is no Linux build.
+  - The app is free, but models need your own subscription sign-in or API key, which may cost extra.
+  - Handing work between your computers needs a MyAgents account.
+  - Still before version 1.0 and updated often; much of the documentation and screenshots are in
+    Chinese.
 addedAt: 2026-11-22
 submittedBy: hAcKlyc
 seo:

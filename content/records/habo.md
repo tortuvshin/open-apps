@@ -22,6 +22,17 @@ tags:
   - sync
   - backup
   - minimalist
+whyListed:
+  - Works fully offline with no account, keeping habits, notes and streaks on the phone.
+  - Tracks both yes/no and numeric habits, with cue, routine and reward fields from Atomic Habits.
+  - Optional sync is end-to-end encrypted and can run on your own Supabase server.
+bestFor:
+  - People who want a simple habit tracker without gamification or an account.
+  - Self-hosters who want encrypted habit sync across phones on their own backend.
+caveats:
+  - Maintained by one person, so releases and fixes depend on a single developer.
+  - Syncing between devices needs the paid Habo Sync subscription or your own Supabase project.
+  - Designed for phones, with no web version and little desktop or tablet polish.
 seo:
   title: "Habo Review: Privacy-First Habit Tracker"
   description: Habo is a privacy-first habit tracker for iOS and Android that keeps habits and streaks on your device, with optional end-to-end encrypted sync. GPL-3.0.

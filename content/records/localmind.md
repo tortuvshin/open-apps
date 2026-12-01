@@ -25,6 +25,18 @@ tags:
   - mcp
   - privacy
   - offline-first
+whyListed:
+  - Runs AI models fully offline on an Android or iOS phone once a model is downloaded.
+  - Also connects to your own Ollama, LM Studio or any OpenAI-compatible server, with no account or
+    analytics in between.
+  - Supports MCP tools, voice input and output, and image attachments for vision models.
+bestFor:
+  - People who run Ollama or LM Studio at home and want a phone client for it.
+  - Privacy-minded users who want AI chat that stays on their own device.
+caveats:
+  - On-device models are slow on mid-range phones, and older phones may not run useful models at all.
+  - A personal app with no shared accounts or team workspaces.
+  - A misconfigured MCP server can give a model access to files or a shell.
 seo:
   title: "LocalMind Review: Offline AI Chat for Your Phone"
   description: LocalMind is a privacy-first mobile AI chat app that runs models on-device or talks to Ollama, LM Studio and OpenAI-compatible servers. MIT, no analytics.

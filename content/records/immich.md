@@ -24,9 +24,21 @@ tags:
   - photo-management
   - self-hosted
   - foss-alternative
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Individuals or families leaving Google Photos who can run a small Docker setup at home.
+  - People who want face recognition and natural-language photo search without sending their library
+    to a cloud service.
+whyListed:
+  - Automatic photo and video backup from iPhone and Android to a server you control.
+  - Face recognition, search by description, OCR and duplicate detection run on your own hardware.
+  - The timeline, albums and mobile apps come close to Google Photos in everyday use.
+caveats:
+  - You need your own server; the maintainers recommend at least 6 GB of RAM, and the machine-learning
+    container needs more.
+  - There is no native S3 storage and no encryption at rest; uploads are plain files on disk.
+  - Fast release pace; some major upgrades have needed manual database steps.
+  - External libraries have a single owner, so a family cannot pool libraries the way Apple Family
+    Sharing does.
 relations:
   - type: alternative-to
     to: google-photos

@@ -14,6 +14,9 @@ tags:
   - swiftui
 links:
   website: https://tamia6.github.io/AppDuo/
+bestFor:
+  - Mac users who keep work and personal accounts in separate copies of the same app.
+  - People who want clones with their own names and icons so they are easy to tell apart.
 whyListed:
   - "Provides a native SwiftUI workflow for creating and managing separate app instances."
   - "Its Swift engine, CLI and app-specific recipes are useful examples of macOS bundle and process handling."

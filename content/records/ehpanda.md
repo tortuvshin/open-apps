@@ -23,10 +23,17 @@ tags:
   - combine
   - adult
   - native
-bestFor: []
+bestFor:
+  - Adult E-Hentai and ExHentai readers who want a native iPhone and iPad client.
+  - iOS developers looking for a large real-world SwiftUI and Composable Architecture codebase.
 whyListed:
   - A large, shipping app written entirely in SwiftUI, with no UIKit view layer to fall back on.
-caveats: []
+caveats:
+  - Adult content of varying legality by country, and the app does no moderation of its own.
+  - Not on the App Store; you sideload the IPA with AltStore or SideStore, or build it in Xcode.
+  - Unofficial client that scrapes HTML pages, so site changes can break features until an update
+    ships.
+  - Maintenance comes in bursts, with long quiet stretches between releases.
 seo:
   title: "EhPanda Review: E-Hentai Client for iPhone"
   description: EhPanda is an unofficial iPhone and iPad client for the E-Hentai and ExHentai galleries,

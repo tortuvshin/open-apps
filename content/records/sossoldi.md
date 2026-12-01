@@ -20,6 +20,17 @@ tags:
   - personal-finance
   - wealth-management
   - expense-tracker
+bestFor:
+  - People who track net worth in a spreadsheet and want an app instead.
+  - Users who want a finance tracker without bank connections or an account.
+whyListed:
+  - Tracks net worth, expenses and income with all data kept on the device.
+  - Free and community-maintained, published on the App Store, Google Play and F-Droid.
+caveats:
+  - Still early; some planned features, including bank connections, are not shipped yet.
+  - Balances are entered by hand.
+  - No sync between devices; data moves through import and export.
+  - Built for one person's finances, not a shared household.
 seo:
   title: "Sossoldi Review: Net Worth and Finance Tracker"
   description: Sossoldi tracks net worth, expenses, income and investments on iOS, Android, desktop and

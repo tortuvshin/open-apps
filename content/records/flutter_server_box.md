@@ -21,6 +21,20 @@ tags:
   - ssh
   - vps
   - server
+whyListed:
+  - Combines live CPU, memory, disk, network, GPU and sensor charts with an SSH terminal and SFTP in
+    one app.
+  - Manages Docker containers, systemd services and processes and checks disk S.M.A.R.T. health over
+    plain SSH, with no agent required.
+  - Runs on iOS, Android, macOS, Linux and Windows, with a watchOS companion.
+bestFor:
+  - Self-hosters and homelab owners who check on a VPS, NAS or Raspberry Pi from their phone.
+  - Developers who want one SSH client and status dashboard across phone and desktop.
+caveats:
+  - Push alerts and background widget refresh need the separate ServerBoxMonitor agent installed on
+    each host.
+  - Status data comes from standard Linux command-line tools, so non-Linux hosts show less.
+  - A personal tool with credentials stored on each device, with no shared team vault.
 seo:
   title: "ServerBox Review: Server Monitor & SSH Client"
   description: ServerBox monitors and manages servers over SSH with live charts, a terminal, SFTP and

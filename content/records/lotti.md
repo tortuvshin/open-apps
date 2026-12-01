@@ -20,6 +20,19 @@ tags:
   - journaling
   - local-first
   - end-to-end-encryption
+whyListed:
+  - Keeps tasks, time tracking, journal entries, habits and health data in one private logbook on
+    your own devices.
+  - Syncs between devices with end-to-end encryption, so the relay only ever holds ciphertext.
+  - Optional AI agents summarise your records and propose changes that wait for your approval.
+bestFor:
+  - People who want to compare what they planned with how they actually spent their time.
+  - Privacy-minded users who want journaling and health tracking without a cloud account.
+caveats:
+  - Sync runs through a Matrix homeserver that you need to set up or have access to.
+  - AI features need your own provider key or a local model server, and data sent to a provider
+    follows that provider's terms.
+  - There is no ready-made Windows build; Windows users have to build from source.
 seo:
   title: "Lotti: Private Logbook and Habit Tracker"
   description: Lotti is a private logbook for tasks, time tracking, journaling, habits and health data, with end-to-end encrypted sync and optional AI agents. GPL-3.0.

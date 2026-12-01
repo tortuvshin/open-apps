@@ -33,9 +33,17 @@ tags:
   - cryptocurrency
   - wallet
   - privacy
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Bitcoin holders who want a self-custody mobile wallet with keys kept on the phone.
+  - People who pair a hardware wallet with a phone for watching balances and signing.
+whyListed:
+  - Private keys stay on your device, with encrypted storage and a plausible-deniability mode.
+  - Holds several separate wallets side by side, including watch-only and multisig vaults.
+  - Works with hardware wallets so the seed never has to touch the phone.
+caveats:
+  - Bitcoin only, with no support for other cryptocurrencies.
+  - Lightning setup takes more steps than on-chain payments and is not one-tap yet.
+  - Some features differ between the iOS and Android builds.
 seo:
   title: "BlueWallet Review: Bitcoin and Lightning Wallet"
   description: BlueWallet is a privacy-focused Bitcoin wallet for iOS and Android with on-chain

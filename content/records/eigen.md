@@ -23,9 +23,18 @@ tags:
   - art
   - auctions
   - marketplace
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Art collectors and enthusiasts who follow artists and galleries from their phone.
+  - People bidding in Artsy's online auctions who want lot countdowns and bid alerts on mobile.
+whyListed:
+  - The official, store-released Artsy app is developed fully in the open under the MIT licence.
+  - Brings browsing, following, saving and live auction bidding for a large art marketplace into one
+    mobile app.
+caveats:
+  - Only works with Artsy's own service; following, bidding and buying need an Artsy account.
+  - Covers art only, not general shopping.
+  - Building it yourself requires Artsy API keys, so most people should install it from the App
+    Store or Google Play.
 seo:
   title: "Artsy Review: Fine Art Marketplace App"
   description: Artsy is the official iOS and Android app for discovering fine art, following artists

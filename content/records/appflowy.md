@@ -40,9 +40,19 @@ tags:
   - documentation
   - note-taking
   - notion-alternative
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Individuals or small teams who want Notion-style pages and databases with their data kept locally.
+  - People who prefer a native desktop and mobile app over a browser-only workspace.
+whyListed:
+  - Combines a block editor with Grid, Board and Calendar database views in one workspace.
+  - Writes go to a local database first, so notes stay on your device and sync is optional.
+  - One app runs on macOS, Windows, Linux, iOS and Android.
+caveats:
+  - The free self-hosted server covers one user seat plus a few guests; more seats need a paid
+    commercial license.
+  - Sync has a history of data-loss reports, so keep your own backups.
+  - Notion import brings over pages but not Notion databases.
+  - Hosted data uses server-side encryption, not end-to-end encryption.
 relations:
   - type: alternative-to
     to: notion

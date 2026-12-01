@@ -21,6 +21,19 @@ tags:
   - writing
   - onenote
   - customizable
+whyListed:
+  - Mixes handwriting, text, shapes, images and imported PDFs on an infinite canvas with pages and
+    layers.
+  - Works offline with local files, and syncs through any WebDAV server such as Nextcloud with no
+    account required.
+  - Imports OneNote and Xournal++ notes and exports to PDF, SVG and images.
+bestFor:
+  - Stylus users who want a free OneNote-style notebook on Android, Windows, Linux or the web.
+  - Students and note-takers who sketch diagrams alongside written notes.
+caveats:
+  - Multi-device sync needs your own WebDAV server or the self-hosted sync server.
+  - Live collaboration is still marked experimental.
+  - The native file format can change between minor versions.
 seo:
   title: "Butterfly Review: Infinite Canvas Notes App"
   description: Butterfly is a note-taking and drawing app with an infinite canvas for ink, text,
