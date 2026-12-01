@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "slug": "tale",
   "repoUrl": "https://github.com/tale-project/tale",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T17:02:05.515Z",
   "partialFailures": [
     {
@@ -12,6 +12,16 @@
     },
     {
       "at": "2026-12-01T14:51:23.791Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:39:49.268Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:39:49.268Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -59,8 +69,8 @@
     "latestReleaseAt": "2026-12-01T11:50:43Z",
     "homepage": "https://tale.dev",
     "sync": {
-      "syncedAt": "2026-12-01T17:02:05.515Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:39:49.268Z",
+      "source": "html"
     },
     "html": {
       "license": "MIT",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "slug": "orbi",
   "repoUrl": "https://github.com/orbi-build/orbi",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T16:59:39.511Z",
   "partialFailures": [
     {
@@ -12,6 +12,16 @@
     },
     {
       "at": "2026-12-01T14:49:48.927Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:38:12.307Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:38:12.307Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -58,8 +68,8 @@
     "latestReleaseAt": "2026-12-01T05:54:28Z",
     "homepage": "https://orbi.build",
     "sync": {
-      "syncedAt": "2026-12-01T16:59:39.511Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:38:12.307Z",
+      "source": "html"
     },
     "html": {
       "license": "AGPL-3.0",

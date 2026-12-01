@@ -2,11 +2,21 @@
   "schemaVersion": 1,
   "slug": "solidping",
   "repoUrl": "https://github.com/fclairamb/solidping",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T17:01:20.561Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:57.465Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:39:21.999Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:39:21.999Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -54,8 +64,13 @@
     "latestReleaseAt": "2026-12-01T11:31:16Z",
     "homepage": "https://www.solidping.io",
     "sync": {
-      "syncedAt": "2026-12-01T17:01:20.561Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:39:21.999Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "AGPL-3.0",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

@@ -2,11 +2,21 @@
   "schemaVersion": 1,
   "slug": "voltip",
   "repoUrl": "https://github.com/sunerpy/voltip",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T17:03:05.416Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:52:06.146Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:40:31.250Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:40:31.250Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -54,8 +64,13 @@
     "latestReleaseAt": "2026-12-01T02:46:19Z",
     "homepage": "https://voltip.firlab.app/",
     "sync": {
-      "syncedAt": "2026-12-01T17:03:05.416Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:40:31.250Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "AGPL-3.0",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

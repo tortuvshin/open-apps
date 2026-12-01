@@ -2,11 +2,21 @@
   "schemaVersion": 1,
   "slug": "patzer",
   "repoUrl": "https://github.com/SikamikanikoBG/patzer",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T16:59:52.090Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:49:58.721Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:38:22.127Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:38:22.127Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -52,10 +62,15 @@
     },
     "latestReleaseAt": "2026-12-01T04:52:00Z",
     "sync": {
-      "syncedAt": "2026-12-01T16:59:52.090Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:38:22.127Z",
+      "source": "html"
     },
-    "homepage": "https://sikamikanikobg.github.io/patzer/"
+    "homepage": "https://sikamikanikobg.github.io/patzer/",
+    "html": {
+      "license": "MIT",
+      "language": null,
+      "topics": []
+    }
   },
   "health": {
     "status": "active",

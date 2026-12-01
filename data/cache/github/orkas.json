@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "slug": "orkas",
   "repoUrl": "https://github.com/Orkas-AI/Orkas",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T16:59:44.526Z",
   "partialFailures": [
     {
@@ -12,6 +12,16 @@
     },
     {
       "at": "2026-12-01T14:49:52.820Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:38:16.007Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:38:16.007Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -59,8 +69,8 @@
     "latestReleaseAt": "2026-11-26T14:22:49Z",
     "homepage": "https://orkas.ai?source=gh-orkas",
     "sync": {
-      "syncedAt": "2026-12-01T16:59:44.526Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:38:16.007Z",
+      "source": "html"
     },
     "html": {
       "license": "MIT",

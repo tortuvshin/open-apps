@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "slug": "open-reports",
   "repoUrl": "https://github.com/varaprasadreddy9676/open-reports",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-12-01T16:58:52.030Z",
   "partialFailures": [
     {
@@ -12,6 +12,16 @@
     },
     {
       "at": "2026-12-01T14:49:17.568Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    },
+    {
+      "at": "2026-12-01T17:37:42.241Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T17:37:42.241Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
@@ -59,8 +69,8 @@
     "latestReleaseAt": "2026-10-04T16:20:55Z",
     "homepage": "https://open-reports-demo.onrender.com",
     "sync": {
-      "syncedAt": "2026-12-01T16:58:52.030Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T17:37:42.241Z",
+      "source": "html"
     },
     "html": {
       "license": "MIT",
