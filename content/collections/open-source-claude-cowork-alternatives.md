@@ -4,18 +4,17 @@ Claude Cowork is Anthropic's desktop app for handing Claude real work: you give 
 
 ## How to choose
 
-| | [OpenWork](/apps/openwork/) | [Eigent](/apps/eigent/) | [Open Cowork](/apps/open-cowork/) | [OpenWorker](/apps/openworker/) | [NextCoWork](/apps/nextcowork/) |
-|---|---|---|---|---|---|
-| Platforms | macOS, Windows, Linux | macOS, Windows, Linux | Apple Silicon Mac, Windows | macOS, Windows | macOS, Windows, Linux |
-| Licence | MIT app, commercial `ee/` | Apache-2.0 | MIT, Anthropic skills bundled | MIT | Apache-2.0 |
-| Local models | Ollama, OpenAI-compatible | vLLM, Ollama, LM Studio | OpenAI-compatible endpoints | Ollama | Custom endpoints, Ollama |
-| Stand-out | Shares skills and MCP across tools | Parallel agent workforce | Commands in a local VM | Approval gates and audit trail | Editor, terminal and Git built in |
+| | [OpenWork](/apps/openwork/) | [Eigent](/apps/eigent/) | [Open Cowork](/apps/open-cowork/) | [OpenWorker](/apps/openworker/) |
+|---|---|---|---|---|
+| Platforms | macOS, Windows, Linux | macOS, Windows, Linux | Apple Silicon Mac, Windows | macOS, Windows |
+| Licence | MIT app, commercial `ee/` | Apache-2.0 | MIT, Anthropic skills bundled | MIT |
+| Local models | Ollama, OpenAI-compatible | vLLM, Ollama, LM Studio | OpenAI-compatible endpoints | Ollama |
+| Stand-out | Shares skills and MCP across tools | Parallel agent workforce | Commands in a local VM | Approval gates and audit trail |
 
 - **On Linux, or want the closest match?** Start with OpenWork.
 - **Big jobs with independent parts?** Eigent runs agents in parallel.
 - **Worried about the agent touching your system?** Open Cowork, with WSL2 or Lima installed.
 - **Need to show who approved what?** OpenWorker.
-- **Mostly writing code?** NextCoWork.
 
 ## Not listed and why
 

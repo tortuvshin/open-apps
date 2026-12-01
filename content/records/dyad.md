@@ -95,7 +95,7 @@ The README is explicit: everything outside `src/pro` is Apache-2.0; everything i
 
 ## Installing it
 
-Download from dyad.sh or the releases page: `.zip` builds for Apple Silicon and Intel Macs, a Windows `.exe`, and `.deb`, `.rpm` or `.AppImage` for Linux. Open it, add a model key or point it at Ollama, and describe your first app. For a coding agent that works on existing repositories instead, see [OpenWork](/apps/openwork/) or [NextCoWork](/apps/nextcowork/).
+Download from dyad.sh or the releases page: `.zip` builds for Apple Silicon and Intel Macs, a Windows `.exe`, and `.deb`, `.rpm` or `.AppImage` for Linux. Open it, add a model key or point it at Ollama, and describe your first app. For a coding agent that works on existing repositories instead, see [OpenWork](/apps/openwork/).
 
 ## Verified sources
 

@@ -74,10 +74,6 @@ the body for the notes. GitHub metadata and health signals live in
 hand-editing them unless the change specifically fixes bad automation
 output.
 
-Four apps (`onionbrowser`, `swiftterm`, `tura`, `utm`) are still
-`data/records/<slug>.yml` while #287 decides what happens to their notes
-files; edit those in the YAML.
-
 If a repository moved, verify the canonical replacement before changing its
 URL. For removal, open an issue or pull request with the reason. Security,
 malware, copyright, and takedown concerns should follow `SECURITY.md`.

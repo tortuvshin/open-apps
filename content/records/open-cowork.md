@@ -94,11 +94,11 @@ Under the hood it is an Electron app using the Pi coding agent packages, with su
 
 ## How it compares
 
-| | Open Cowork | [OpenWork](/apps/openwork/) | [NextCoWork](/apps/nextcowork/) | [OpenWorker](/apps/openworker/) |
-|---|---|---|---|---|
-| Command isolation | WSL2 / Lima VM | Not described in the README | Per-call approval | Approval gates, optional container sandbox |
-| Platforms | Apple Silicon Mac, Windows | macOS, Windows, Linux | macOS, Windows, Linux | macOS, Windows |
-| Licence | MIT, Anthropic skills bundled | MIT app, commercial `ee/` | Apache-2.0 | MIT |
+| | Open Cowork | [OpenWork](/apps/openwork/) | [OpenWorker](/apps/openworker/) |
+|---|---|---|---|
+| Command isolation | WSL2 / Lima VM | Not described in the README | Approval gates, optional container sandbox |
+| Platforms | Apple Silicon Mac, Windows | macOS, Windows, Linux | macOS, Windows |
+| Licence | MIT, Anthropic skills bundled | MIT app, commercial `ee/` | MIT |
 
 More options, with a verdict on each, in [open-source Claude Cowork alternatives](/collections/open-source-claude-cowork-alternatives/).
 

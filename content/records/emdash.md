@@ -87,7 +87,7 @@ Emdash solves the problem that appears once you use coding agents daily: running
 **Look elsewhere**
 
 - You want a single agent inside your editor — see [Cline](/apps/cline/).
-- You want agents in tabbed workspaces with an editor, terminal and browser — see [NextCoWork](/apps/nextcowork/); for agent sessions that survive on an always-on host, see [opendray](/apps/opendray/).
+- You want agent sessions that survive on an always-on host — see [opendray](/apps/opendray/).
 
 ## Privacy
 

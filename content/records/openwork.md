@@ -106,12 +106,12 @@ Two things set it apart from the other apps in this space:
 
 ## How it compares
 
-| | OpenWork | [Eigent](/apps/eigent/) | [Open Cowork](/apps/open-cowork/) | [NextCoWork](/apps/nextcowork/) |
-|---|---|---|---|---|
-| Platforms | macOS, Windows, Linux | macOS, Windows, Linux | macOS (Apple Silicon), Windows | macOS, Windows, Linux |
-| Licence | MIT app, commercial `ee/` | Apache-2.0 | MIT, bundled Anthropic skills | Apache-2.0 |
-| Local models | Ollama, OpenAI-compatible | vLLM, Ollama, LM Studio | OpenAI-compatible endpoints | Custom endpoints, Ollama |
-| Built on | OpenCode | CAMEL-AI | Pi coding agent | Own agent kernel |
+| | OpenWork | [Eigent](/apps/eigent/) | [Open Cowork](/apps/open-cowork/) |
+|---|---|---|---|
+| Platforms | macOS, Windows, Linux | macOS, Windows, Linux | macOS (Apple Silicon), Windows |
+| Licence | MIT app, commercial `ee/` | Apache-2.0 | MIT, bundled Anthropic skills |
+| Local models | Ollama, OpenAI-compatible | vLLM, Ollama, LM Studio | OpenAI-compatible endpoints |
+| Built on | OpenCode | CAMEL-AI | Pi coding agent |
 
 The full comparison, with a verdict on each, is in [open-source Claude Cowork alternatives](/collections/open-source-claude-cowork-alternatives/).
 

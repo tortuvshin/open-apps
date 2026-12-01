@@ -20,12 +20,10 @@ entries:
     note: Best for keeping the agent away from your host system on Windows. Shell commands run in a WSL2 or Lima VM when one is installed. Apple Silicon and x64 Windows only, last release in May, and the bundled document skills are Anthropic's, not MIT.
   - slug: openworker
     note: Best for work that needs an audit trail. Approval gates the agent cannot talk its way past, a log of who approved each action, and security-review coworkers first. MIT, macOS and Windows, open beta since July 2026. The editor's match — it does not call itself a Cowork alternative.
-  - slug: nextcowork
-    note: Best for developers. An agent workspace with editor, terminal, Git and browser in one window, per-call approval and plugins, on all three platforms. Young, with three contributors.
 ranking:
   preset: curated
 editorial:
-  introduction: Five desktop apps that do what Claude Cowork does — an agent working in folders on your computer — with a model you pick and code you can read. OpenWork is the closest match on every platform; Eigent adds parallel agents; Open Cowork sandboxes commands in a VM; OpenWorker adds governance; NextCoWork is built for code.
+  introduction: Four desktop apps that do what Claude Cowork does — an agent working in folders on your computer — with a model you pick and code you can read. OpenWork is the closest match on every platform; Eigent adds parallel agents; Open Cowork sandboxes commands in a VM; OpenWorker adds governance.
   selectionNote: >-
     Desktop apps that let an AI agent act on local files, with an OSI-approved
     licence for the application, a downloadable build and commits in the last
@@ -35,14 +33,14 @@ editorial:
   lastReviewedAt: "2026-09-28"
 faq:
   - q: Is there an open-source Claude Cowork alternative for Linux?
-    a: OpenWork, Eigent and NextCoWork all publish Linux builds. Open Cowork and OpenWorker cover macOS and Windows only.
+    a: OpenWork and Eigent both publish Linux builds. Open Cowork and OpenWorker cover macOS and Windows only.
   - q: Can I use a local model instead of Claude?
-    a: Yes. OpenWork documents Ollama and other OpenAI-compatible servers, Eigent's local deployment names vLLM, Ollama and LM Studio, and OpenWorker supports Ollama. NextCoWork accepts custom endpoints and Ollama in its settings.
+    a: Yes. OpenWork documents Ollama and other OpenAI-compatible servers, Eigent's local deployment names vLLM, Ollama and LM Studio, and OpenWorker supports Ollama.
   - q: Are these apps fully open source?
-    a: Eigent, NextCoWork and OpenWorker are. OpenWork's desktop app is MIT, but its organisation control plane under ee/ is source-available and needs a subscription above five users. Open Cowork's code is MIT, but it bundles Anthropic's document skills, which are not.
+    a: Eigent and OpenWorker are. OpenWork's desktop app is MIT, but its organisation control plane under ee/ is source-available and needs a subscription above five users. Open Cowork's code is MIT, but it bundles Anthropic's document skills, which are not.
   - q: Do I need an account?
-    a: Not for OpenWork, Open Cowork or OpenWorker. Eigent's quick start uses its cloud and an account unless you run the included local backend. NextCoWork's own model gateway needs an account; your own endpoint does not.
+    a: Not for OpenWork, Open Cowork or OpenWorker. Eigent's quick start uses its cloud and an account unless you run the included local backend.
 seo:
   index: true
   title: "Open Source Claude Cowork Alternatives: Local & Any Model"
-  description: OpenWork, Eigent, Open Cowork, OpenWorker and NextCoWork compared — desktop AI agents that work on your files with any model, on macOS, Windows and Linux.
+  description: OpenWork, Eigent, Open Cowork and OpenWorker compared —desktop AI agents that work on your files with any model, on macOS, Windows and Linux.
