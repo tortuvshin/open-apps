@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "slug": "terax-ai",
+  "repoUrl": "https://github.com/crynta/terax-ai",
+  "source": "html",
+  "lastSuccessAt": null,
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:51:29.884Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T14:51:29.884Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
+  "github": {
+    "html": {
+      "license": "Apache-2.0",
+      "language": null,
+      "topics": []
+    },
+    "sync": {
+      "syncedAt": "2026-12-01T14:51:29.884Z",
+      "source": "html"
+    }
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/terax-ai-bin",
+        "facts": {
+          "repository": "aur",
+          "package": "terax-ai-bin",
+          "version": "0.9.0",
+          "project": "terax-ai",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/terax-ai/versions",
+          "fetchedAt": "2026-12-01T14:51:28.371Z"
+        }
+      }
+    ],
+    "logos": [],
+    "screenshots": []
+  }
+}

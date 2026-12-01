@@ -2,9 +2,20 @@
   "schemaVersion": 1,
   "slug": "relaticle",
   "repoUrl": "https://github.com/relaticle/relaticle",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-11-30T03:26:20.795Z",
-  "partialFailures": [],
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:50:35.364Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T14:50:35.364Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
   "sourceDescription": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud.",
   "github": {
     "repository": {
@@ -46,8 +57,13 @@
     "latestReleaseAt": "2026-11-29T22:27:29Z",
     "homepage": "https://relaticle.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:26:20.795Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T14:50:35.364Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "AGPL-3.0",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

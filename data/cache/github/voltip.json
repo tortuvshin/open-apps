@@ -3,18 +3,24 @@
   "slug": "voltip",
   "repoUrl": "https://github.com/sunerpy/voltip",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:21.441Z",
-  "partialFailures": [],
+  "lastSuccessAt": "2026-12-01T14:52:06.146Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:52:06.146Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
   "sourceDescription": "Push-to-talk voice typing for Windows, macOS, Linux and Android. On-device or cloud speech recognition, AI polish with presets, a dictionary, rules and scenes, long recordings with subtitles; the phone works on its own or pairs end-to-end encrypted as the computer's microphone and keyboard.",
   "github": {
     "repository": {
       "full_name": "sunerpy/voltip",
-      "stargazers_count": 142,
-      "forks_count": 12,
-      "open_issues_count": 13,
+      "stargazers_count": 145,
+      "forks_count": 13,
+      "open_issues_count": 10,
       "language": "Rust",
-      "pushed_at": "2026-11-30T02:52:39Z",
-      "updated_at": "2026-11-30T01:46:29Z",
+      "pushed_at": "2026-12-01T09:34:42Z",
+      "updated_at": "2026-12-01T13:10:40Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -45,10 +51,10 @@
         "voice-typing"
       ]
     },
-    "latestReleaseAt": "2026-11-10T02:30:52Z",
+    "latestReleaseAt": "2026-12-01T02:46:19Z",
     "homepage": "https://voltip.firlab.app/",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:21.441Z",
+      "syncedAt": "2026-12-01T14:52:06.146Z",
       "source": "api"
     }
   },

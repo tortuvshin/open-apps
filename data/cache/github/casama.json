@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "slug": "casama",
+  "repoUrl": "https://github.com/casama-ai/casama",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T14:44:15.263Z",
+  "partialFailures": [],
+  "sourceDescription": "Casama AI: AI bots with their own computers. The open apps (iOS, Android, Mac, Windows, Linux, web, watch), browser extension, SDKs, CLI, MCP server and safety rules. The Casama Engine runs on Casama Cloud.",
+  "github": {
+    "repository": {
+      "full_name": "casama-ai/casama",
+      "stargazers_count": 4,
+      "forks_count": 1,
+      "open_issues_count": 6,
+      "language": "Dart",
+      "pushed_at": "2026-12-01T05:18:40Z",
+      "updated_at": "2026-11-30T14:43:33Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "agents",
+        "ai-agents",
+        "ai-assistant",
+        "browser-extension",
+        "casama",
+        "flutter",
+        "mcp"
+      ]
+    },
+    "latestReleaseAt": "2026-11-27T10:18:56Z",
+    "homepage": "https://casama.ai",
+    "sync": {
+      "syncedAt": "2026-12-01T14:44:15.263Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [
+      {
+        "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/client/web/icons/Icon-512.png",
+        "path": "client/web/icons/Icon-512.png",
+        "blobSha": "4afc115322d8923a468f7110f27116a0b750692a",
+        "format": "png",
+        "bytes": 298052,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/client/web/manifest.json",
+          "fetchedAt": "2026-12-01T14:44:10.950Z"
+        }
+      },
+      {
+        "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/client/assets/branding/casama_icon_1024.png",
+        "path": "client/assets/branding/casama_icon_1024.png",
+        "blobSha": "b5d00a469c8fcc9e98bf72d1fafce8a2912e2b75",
+        "format": "png",
+        "bytes": 1173790,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/client/assets/branding/casama_icon_1024.png",
+          "fetchedAt": "2026-12-01T14:44:10.950Z"
+        }
+      },
+      {
+        "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/client/web/icons/Icon-192.png",
+        "path": "client/web/icons/Icon-192.png",
+        "blobSha": "c0bd0ee23589f96eab6defb816297fef7c25401c",
+        "format": "png",
+        "bytes": 47119,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/client/web/icons/Icon-192.png",
+          "fetchedAt": "2026-12-01T14:44:10.950Z"
+        }
+      },
+      {
+        "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/docs-site/public/logo.png",
+        "path": "docs-site/public/logo.png",
+        "blobSha": "608a193d608ca2c1fdce5157f76bf60eff20033d",
+        "format": "png",
+        "bytes": 24033,
+        "width": 128,
+        "height": 128,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/casama-ai/casama/blob/2eedf6bc72bd6509e688c4ec458503227da5876c/docs-site/public/logo.png",
+          "fetchedAt": "2026-12-01T14:44:10.950Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

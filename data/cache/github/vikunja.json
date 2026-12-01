@@ -3,7 +3,7 @@
   "slug": "vikunja",
   "repoUrl": "https://github.com/go-vikunja/vikunja",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:06.989Z",
+  "lastSuccessAt": "2026-12-01T14:51:56.249Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:19:14.863Z",
@@ -19,18 +19,23 @@
       "at": "2026-09-30T16:20:53.326Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T14:51:56.249Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
   "sourceDescription": "The task manager you actually own.",
   "github": {
     "repository": {
       "full_name": "go-vikunja/vikunja",
-      "stargazers_count": 6208,
-      "forks_count": 872,
-      "open_issues_count": 265,
+      "stargazers_count": 6229,
+      "forks_count": 878,
+      "open_issues_count": 270,
       "language": "Go",
-      "pushed_at": "2026-11-30T02:03:23Z",
-      "updated_at": "2026-11-29T22:03:41Z",
+      "pushed_at": "2026-12-01T12:53:36Z",
+      "updated_at": "2026-12-01T12:51:33Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -52,7 +57,7 @@
     "latestReleaseAt": "2026-11-05T20:44:21Z",
     "homepage": "https://vikunja.io",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:06.989Z",
+      "syncedAt": "2026-12-01T14:51:56.249Z",
       "source": "api"
     }
   },
@@ -178,12 +183,12 @@
           "version": "2.8.0",
           "project": "vikunja",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vikunja/versions",
-          "fetchedAt": "2026-11-15T10:39:14.153Z"
+          "fetchedAt": "2026-12-01T14:51:54.645Z"
         }
       },
       {
@@ -197,12 +202,12 @@
           "version": "2.8.0",
           "project": "vikunja",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vikunja/versions",
-          "fetchedAt": "2026-11-08T10:05:45.254Z"
+          "fetchedAt": "2026-12-01T14:51:54.645Z"
         }
       }
     ],

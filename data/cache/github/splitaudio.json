@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "slug": "splitaudio",
+  "repoUrl": "https://github.com/monarchsofchaos004-gif/splitaudio",
+  "source": "html",
+  "lastSuccessAt": null,
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:51:03.499Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T14:51:03.499Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
+  "github": {
+    "html": {
+      "license": "MIT",
+      "language": null,
+      "topics": []
+    },
+    "sync": {
+      "syncedAt": "2026-12-01T14:51:03.499Z",
+      "source": "html"
+    }
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [],
+    "screenshots": []
+  }
+}

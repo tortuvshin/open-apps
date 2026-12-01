@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "purr",
+  "repoUrl": "https://github.com/iamarunbrahma/purr",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T14:50:23.097Z",
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:50:23.097Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
+  "sourceDescription": "Free, open-source dictation app for Mac. Offline voice to text in any app, plus private meeting notes. A local alternative to Wispr Flow and Superwhisper.",
+  "github": {
+    "repository": {
+      "full_name": "iamarunbrahma/purr",
+      "stargazers_count": 110,
+      "forks_count": 10,
+      "open_issues_count": 5,
+      "language": "Swift",
+      "pushed_at": "2026-11-27T18:07:55Z",
+      "updated_at": "2026-11-29T12:36:06Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "dictation",
+        "granola-alternative",
+        "macos",
+        "meeting-notes",
+        "menu-bar-app",
+        "offline",
+        "on-device",
+        "otter-alternative",
+        "parakeet",
+        "privacy",
+        "speech-to-text",
+        "superwhisper-alternative",
+        "swift",
+        "transcription",
+        "voice-typing",
+        "whisper",
+        "wispr-flow-alternative"
+      ]
+    },
+    "latestReleaseAt": "2026-11-03T04:22:49Z",
+    "homepage": "https://purr.arunbrahma.com",
+    "sync": {
+      "syncedAt": "2026-12-01T14:50:23.097Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/purr",
+        "facts": {
+          "repository": "aur",
+          "package": "purr",
+          "version": "1.3.0",
+          "project": "purr",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/purr/versions",
+          "fetchedAt": "2026-12-01T14:50:21.745Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "macos",
+        "label": "Homebrew",
+        "url": "https://formulae.brew.sh/formula/purr",
+        "facts": {
+          "repository": "homebrew",
+          "package": "purr",
+          "version": "HEAD",
+          "project": "purr",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/purr/versions",
+          "fetchedAt": "2026-12-01T14:50:21.745Z"
+        }
+      }
+    ],
+    "logos": [],
+    "screenshots": []
+  }
+}
