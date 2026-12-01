@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "openmeld",
+  "repoUrl": "https://github.com/amplifthq/openmeld",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:21:51.193Z",
+  "partialFailures": [],
+  "sourceDescription": "The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud agents, Codex, Claude Code, Grok, Grok Bot, OpenCode, Antigravity, and Cursor.",
+  "github": {
+    "repository": {
+      "full_name": "amplifthq/openmeld",
+      "stargazers_count": 1439,
+      "forks_count": 88,
+      "open_issues_count": 21,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-30T22:06:09Z",
+      "updated_at": "2026-11-30T15:51:00Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "agent-client-protocol",
+        "agent-orchestration",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "grok",
+        "grok-bot",
+        "human-ai-collaboration",
+        "knowledge-base",
+        "mcp",
+        "multi-agent",
+        "opencode",
+        "openmeld",
+        "task-management",
+        "team-collaboration",
+        "workflow-automation"
+      ]
+    },
+    "latestReleaseAt": "2026-10-16T10:27:02Z",
+    "homepage": "https://openmeld.ai",
+    "sync": {
+      "syncedAt": "2026-12-01T18:21:51.193Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [
+      {
+        "url": "https://github.com/amplifthq/openmeld/blob/dc66e0ff73aaf60e95aa47562cc39a8b13699489/clients/desktop/resources/icon.png",
+        "path": "clients/desktop/resources/icon.png",
+        "blobSha": "4179e837d100d7091880d921ad569c330c201ac3",
+        "format": "png",
+        "bytes": 84038,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/amplifthq/openmeld/blob/dc66e0ff73aaf60e95aa47562cc39a8b13699489/clients/desktop/resources/icon.png",
+          "fetchedAt": "2026-12-01T18:21:46.666Z"
+        }
+      },
+      {
+        "url": "https://github.com/amplifthq/openmeld/blob/dc66e0ff73aaf60e95aa47562cc39a8b13699489/packages/ui/public/icon-192.png",
+        "path": "packages/ui/public/icon-192.png",
+        "blobSha": "6cbc67472e1f6e0616ef9a6f64c13c0e6b72239e",
+        "format": "png",
+        "bytes": 7250,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/amplifthq/openmeld/blob/dc66e0ff73aaf60e95aa47562cc39a8b13699489/packages/ui/public/icon-192.png",
+          "fetchedAt": "2026-12-01T18:21:46.666Z"
+        }
+      },
+      {
+        "url": "https://github.com/amplifthq/openmeld/blob/dc66e0ff73aaf60e95aa47562cc39a8b13699489/packages/ui/public/icon-512.png",
+        "path": "packages/ui/public/icon-512.png",
+        "blobSha": "c564a3bae0e7169f693ff91217e1ce0aa5a08ab9",
+        "format": "png",
+        "bytes": 25968,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/amplifthq/openmeld/blob/dc66e0ff73aaf60e95aa47562cc39a8b13699489/packages/ui/public/icon-512.png",
+          "fetchedAt": "2026-12-01T18:21:46.666Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

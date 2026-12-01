@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "pt-tools",
   "repoUrl": "https://github.com/sunerpy/pt-tools",
-  "source": "html",
-  "lastSuccessAt": null,
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T18:21:56.074Z",
   "partialFailures": [
     {
       "at": "2026-12-01T17:38:42.292Z",
@@ -16,6 +16,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
+  "sourceDescription": "PT 站点自动化管理：RSS 下载、刷流、IYUU 辅种、媒体库订阅与整理、签到与保号提醒、数据统计，统一管理 qBittorrent 和 Transmission；手机 App 远程查看和操作，也可以在 QQ、Telegram 里控制。",
   "github": {
     "html": {
       "license": "MIT",
@@ -23,13 +24,144 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:38:42.292Z",
-      "source": "html"
-    }
+      "syncedAt": "2026-12-01T18:21:56.074Z",
+      "source": "api"
+    },
+    "repository": {
+      "full_name": "sunerpy/pt-tools",
+      "stargazers_count": 219,
+      "forks_count": 30,
+      "open_issues_count": 13,
+      "language": "Go",
+      "pushed_at": "2026-12-01T17:50:55Z",
+      "updated_at": "2026-12-01T13:38:07Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "auto-checkin",
+        "chatops",
+        "cross-seed",
+        "docker",
+        "flutter",
+        "golang",
+        "iyuu",
+        "mcp",
+        "media-library",
+        "nas",
+        "onebot",
+        "private-tracker",
+        "pt",
+        "qbittorrent",
+        "rss",
+        "seedbox",
+        "self-hosted",
+        "telegram-bot",
+        "torrent",
+        "transmission"
+      ]
+    },
+    "latestReleaseAt": "2026-11-30T11:42:43Z",
+    "homepage": "https://firlab.app/pt-tools/"
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
   },
   "candidates": {
-    "channels": [],
-    "logos": [],
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/sunerpy/pt-tools/releases/latest",
+        "facts": {
+          "tag": "v1.2.0",
+          "assets": [
+            "pt-tools-app-arm64-v8a.apk",
+            "pt-tools-app-armeabi-v7a.apk",
+            "pt-tools-app-x86_64.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/sunerpy/pt-tools/releases/tag/v1.2.0",
+          "fetchedAt": "2026-12-01T18:21:51.814Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/apps/mobile/web/icons/Icon-512.png",
+        "path": "apps/mobile/web/icons/Icon-512.png",
+        "blobSha": "32e58edd9e7cab28873a35bdaaf0c2cf9f1ecfbf",
+        "format": "png",
+        "bytes": 30628,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/apps/mobile/web/manifest.json",
+          "fetchedAt": "2026-12-01T18:21:51.814Z"
+        }
+      },
+      {
+        "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/scripts/brand/app-icon.svg",
+        "path": "scripts/brand/app-icon.svg",
+        "blobSha": "22a1228f3fb62447672bbbfab1c028e300b4882f",
+        "format": "svg",
+        "bytes": 14986,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/scripts/brand/app-icon.svg",
+          "fetchedAt": "2026-12-01T18:21:51.814Z"
+        }
+      },
+      {
+        "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/web/frontend/public/logo-dark.svg",
+        "path": "web/frontend/public/logo-dark.svg",
+        "blobSha": "09e36170ddd537265168a85c9f42ecc02eb0a937",
+        "format": "svg",
+        "bytes": 23236,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/web/frontend/public/logo-dark.svg",
+          "fetchedAt": "2026-12-01T18:21:51.814Z"
+        }
+      },
+      {
+        "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/web/frontend/public/logo-mono.svg",
+        "path": "web/frontend/public/logo-mono.svg",
+        "blobSha": "3fbb55d4aa36a419777e3fa0329913755e3a8111",
+        "format": "svg",
+        "bytes": 9444,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/sunerpy/pt-tools/blob/6c9b52ccf0a9278be0800565dd3b717a793b5ed5/web/frontend/public/logo-mono.svg",
+          "fetchedAt": "2026-12-01T18:21:51.814Z"
+        }
+      }
+    ],
     "screenshots": []
   }
 }
