@@ -71,7 +71,7 @@ The repository is a useful read for anyone building a large cross-platform Flutt
 product where the limits on what the agent may do need to be inspectable. Bots can use Casama Cloud or
 a server you host yourself, and the self-hosted setup supports local models.
 
-Listing note: the repository has fewer than 50 stars because it was opened to the public in November
+Listing note: the repository is below the 50-star guideline because it was opened to the public in November
 2026; the apps it builds are already published on Google Play and the Microsoft Store.
 
 Submitted by the maker.

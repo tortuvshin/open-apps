@@ -128,8 +128,8 @@ feel instant.
 - **GPL v3 only.** Any app that links GitUpKit inherits the GPL
   terms, which is why almost every third-party user is a personal
   tool rather than a closed-source commercial client.
-- **Unmaintained-looking cadence.** The repo shows 1–13 commits per
-  month in 2026 with 369 open issues and only 2 open PRs, so bug
+- **Unmaintained-looking cadence.** The repo shows only a handful of commits
+  per month in 2026, a large open-issue backlog and few open PRs, so bug
   fixes for new macOS releases can lag.
 
 ## Deployment notes

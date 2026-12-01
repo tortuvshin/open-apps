@@ -33,7 +33,7 @@ whyListed:
   - Shows the direction, loudness and type of sounds from other apps as an overlay, an accessibility tool few open-source projects offer.
   - Everything runs on the device; the app has no internet permission and never saves or sends audio.
 caveats:
-  - Young project (first release September 2026) with 7 stars, listed as an exception to the 50-star guideline because it is a complete, actively developed accessibility app for deaf and hard-of-hearing users.
+  - Young project (first release September 2026), listed as an exception to the 50-star guideline because it is a complete, actively developed accessibility app for deaf and hard-of-hearing users.
   - Phones show left and right only, and the classifier can mislabel sounds when many overlap.
   - Some apps block other apps from capturing their audio, and nothing is captured when the media volume is zero.
   - Distributed as an APK on GitHub Releases and on ONE store in Korea; it is not on Google Play.

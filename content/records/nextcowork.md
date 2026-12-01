@@ -37,7 +37,7 @@ whyListed:
   - Frequent releases for all three desktop platforms on both Apple Silicon and Intel Macs.
   - Tool calls go through a per-call approval chain, with plan mode and subagents.
 caveats:
-  - Young and small — created in February 2026, three contributors, 640 stars when checked.
+  - Young and small — created in February 2026, with few contributors.
   - The project's website sells a pay-per-use model gateway; custom Anthropic- or OpenAI-compatible
     endpoints and Ollama are supported in the code but not documented in the README.
   - Aimed at software work rather than general office tasks.
@@ -69,7 +69,7 @@ curation:
   lenses: []
 visibility: keep
 ---
-NextCoWork calls itself an open-source Claude Cowork in its repository description, but the app is closer to an IDE built around agents: tabbed workspaces, parallel agent sessions, an editor, a real terminal, Git and a browser in one window. It is Apache-2.0 and ships builds for macOS, Windows and Linux. It is also young and small — three contributors, created in February 2026 — so treat it as a promising pick rather than a safe default. Verified against the repository on 28 September 2026, at release v2.2.12.
+NextCoWork calls itself an open-source Claude Cowork in its repository description, but the app is closer to an IDE built around agents: tabbed workspaces, parallel agent sessions, an editor, a real terminal, Git and a browser in one window. It is Apache-2.0 and ships builds for macOS, Windows and Linux. It is also young and small — few contributors, created in February 2026 — so treat it as a promising pick rather than a safe default. Verified against the repository on 28 September 2026, at release v2.2.12.
 
 ## What it does
 

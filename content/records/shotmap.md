@@ -27,7 +27,7 @@ whyListed:
   - Automatic picks give the editor a starting grid, and manual picks stay in place when the remaining slots are filled.
   - The source and tutorials show the same end-to-end workflow from frame analysis to image composition and export.
 caveats:
-  - Young project (first release September 2026) with 11 stars, listed as an exception to the 50-star guideline because it is a complete, regularly released Mac app for a task few open-source tools cover.
+  - Young project (first release September 2026), listed as an exception to the 50-star guideline because it is a complete, regularly released Mac app for a task few open-source tools cover.
   - The stable Mac app requires macOS 13 or later. The DMGs are split by architecture and lack Apple notarization.
   - The separate Windows 11 x64 build is an unsigned preview.
 seo:

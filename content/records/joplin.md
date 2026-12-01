@@ -128,8 +128,8 @@ platform's UX expectations.
 ## A decade of one-maintainer stewardship
 
 Joplin is functionally maintained by **Laurent Cozic** (`laurent22`) with
-a small set of recurring contributors. The repo has 11,670,490 lines of
-TypeScript, 619 open issues, and 20 open PRs. A pinned issue from June
+a small set of recurring contributors. The repo has a large TypeScript
+codebase and a large open-issue backlog. A pinned issue from June
 2026, **#15625 ("Pull requests from new contributors are temporarily
 paused")**, is an open admission of capacity constraints.
 

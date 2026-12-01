@@ -87,7 +87,7 @@ caveats:
   - HumeAI TADA is built on Llama 3.2 and inherits the Llama 3.2 Community License's "Built with
     Llama" attribution and 700M MAU clause — anyone shipping TADA-derived audio at scale needs
     Llama's separate grant.
-  - Solo-developer project with 646 open issues and 154 open PRs; maintainer responsiveness is thin
+  - Solo-developer project with a large backlog of open issues and PRs; maintainer responsiveness is thin
     (zero comments on sampled open issues).
   - The `$VOICEBOX` Solana token sparked community controversy about long-term sustainability and
     whether future sync features will become a paywall behind Voicebox Cloud.
@@ -194,7 +194,7 @@ The decision is **cloud-everything convenience vs. local-first sovereignty, scop
 
 ## The 0.5.0 release at a glance
 
-Shipped 2026-04-25, ~50,987 stars on GitHub, 1.3M downloads, MIT-licensed. The Capture release turned Voicebox from a voice-cloning studio into a full voice studio: dictation with global hotkey, an MCP server, personality-driven voice profiles, and a local LLM that doubles as the refinement model. The maintainer's own `docs/PROJECT_STATUS.md` is the most honest piece of project documentation in the open-source voice-tool space — it lists regressions, frames the funding gap, names the PR backlog, and is itself a public accountability document. Seven TTS engines, Whisper STT, Qwen3 LLM, FastAPI backend, Tauri (Rust) shell, React frontend, PyInstaller sidecar binaries. Apple Silicon is the smooth path; Windows and Linux are at least partially broken today.
+Shipped 2026-04-25, more than 1M downloads, MIT-licensed. The Capture release turned Voicebox from a voice-cloning studio into a full voice studio: dictation with global hotkey, an MCP server, personality-driven voice profiles, and a local LLM that doubles as the refinement model. The maintainer's own `docs/PROJECT_STATUS.md` is the most honest piece of project documentation in the open-source voice-tool space — it lists regressions, frames the funding gap, names the PR backlog, and is itself a public accountability document. Seven TTS engines, Whisper STT, Qwen3 LLM, FastAPI backend, Tauri (Rust) shell, React frontend, PyInstaller sidecar binaries. Apple Silicon is the smooth path; Windows and Linux are at least partially broken today.
 
 If Voicebox fixes the 0.5.0 regression cluster and the GPU pain matures, it becomes the only consumer-facing desktop app worth the install for the entire voice I/O loop. Until then, the Apple Silicon path is the safe one — and the architectural lesson in the sidecar handshake is worth studying regardless of platform.
 

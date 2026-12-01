@@ -27,7 +27,7 @@ whyListed:
   - Opens straight from Finder and pages through the folder with the arrow keys, no import or library step.
   - Plays animated GIF and WebP and keeps the reading position in PDFs, in a ~2 MB native app.
 caveats:
-  - Young project (first release October 2026) with 21 stars, listed as an exception to the 50-star guideline because it is a polished native viewer with 13 releases and separate Apple silicon and Intel builds.
+  - Young project (first release October 2026), listed as an exception to the 50-star guideline because it is a polished native viewer with regular releases and separate Apple silicon and Intel builds.
   - Requires macOS 12 or later and a DMG for your Mac's architecture.
   - Current downloads are ad-hoc signed and lack Apple notarization.
 seo:

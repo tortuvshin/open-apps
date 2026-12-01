@@ -27,7 +27,7 @@ whyListed:
   - The Flutter app pairs by QR code and reaches the server directly or through a relay, end to end encrypted with Noise; the relay has a Go and a Cloudflare Workers implementation that share one conformance suite.
   - A built-in AI assistant and an MCP endpoint share one set of tools; the assistant asks before every change, and MCP write tools only return a preview unless called with confirm=true.
 caveats:
-  - Small community (about 220 stars), though actively developed since late 2024 with frequent releases.
+  - Small community, though actively developed since late 2024 with frequent releases.
   - The web interface is in Chinese; the documentation is in Chinese and English.
   - Seed boosting and automated check-ins may be against some trackers' rules; check before enabling them.
   - Most of the 76 built-in sites are Chinese private trackers, and you need accounts on them.

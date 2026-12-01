@@ -45,8 +45,7 @@ whyListed:
   - Ships without application telemetry or analytics, and needs no cloud account for local models.
   - Actively developed, with thousands of commits and frequent releases.
 caveats:
-  - Small — 88 stars and five contributors when checked, so the community and outside testing are
-    limited.
+  - Small — few contributors, so the community and outside testing are limited.
   - The feature list is very broad for a project this size; expect some areas to be less mature than
     others.
   - Docker is required only for the sandboxed Work environments.
@@ -79,7 +78,7 @@ curation:
   lenses: []
 visibility: keep
 ---
-Libre WebUI is a small, actively developed self-hosted AI workspace: chat with local models through Ollama or with cloud providers, search your documents, generate artifacts, and give agent tasks a sandboxed project environment. It is Apache-2.0 and ships with no application telemetry. It is also a small project — 88 stars and five contributors when checked — so this is a short record rather than a full review. Verified against the repository on 28 September 2026, at release v0.38.0.
+Libre WebUI is a small, actively developed self-hosted AI workspace: chat with local models through Ollama or with cloud providers, search your documents, generate artifacts, and give agent tasks a sandboxed project environment. It is Apache-2.0 and ships with no application telemetry. It is also a small project with few contributors, so this is a short record rather than a full review. Verified against the repository on 28 September 2026, at release v0.38.0.
 
 ## What it does
 

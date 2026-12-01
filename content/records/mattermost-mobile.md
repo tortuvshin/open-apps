@@ -80,8 +80,8 @@ shell with native iOS and Android bridges.
   localized in 21 languages and supports SSO, MFA, Intune enrollment,
   and Mattermost Enterprise Mobility Management (`@mattermost/react-native-emm`)
   out of the box.
-- **Production-grade scale.** Around 2,700 stars, 1,600+ forks, monthly
-  releases, and 219+ contributors. The project ships on the App Store
+- **Production-grade scale.** Monthly releases, 1,600+ forks
+  and more than 200 contributors. The project ships on the App Store
   and Google Play Store, with a parallel TestFlight / Play beta track
   via Fastlane.
 

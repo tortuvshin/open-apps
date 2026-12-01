@@ -48,7 +48,7 @@ and watch budgets without opening a browser tab.
 ## Why it matters
 
 - **The official Firefly III experience is a web app.** Waterfly III is
-  the de facto mobile companion for the project, with ~690 stars and
+  the de facto mobile companion for the project, with
   active releases on Google Play, F-Droid-adjacent GitHub builds, and an
   open beta channel. The README explicitly says the design is inspired
   by Bluecoins and that the app goes beyond a thin REST wrapper.

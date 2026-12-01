@@ -65,7 +65,7 @@ whyListed:
   - First-class portable brand contract (`DESIGN.md`); SKILL.md reuse from Claude Code as-is
   - HyperFrames (HTML→MP4 via headless Chrome + FFmpeg) — only realistic-shortlist member that ships
     MP4 from an agent pipeline
-  - 14 releases in 30 days; ~33k stars gained in ~10 weeks (June → August 2026)
+  - Very frequent releases and fast community growth (June → August 2026)
 caveats:
   - v0.18.1+ forces a mandatory cloud sign-in on launch (#6599, 19+ comments); community fork
     `tony-box/open-design` removes the gate
@@ -282,7 +282,7 @@ Self-host caveats worth knowing in advance:
   `deploy/` directory and the Sealos App Store, but reproducible builds
   depend on the published Docker image, not first-party build
   artifacts.
-- **No shipped Linux desktop.** ≥9 issues ask for Linux support; the
+- **No shipped Linux desktop.** Several issues ask for Linux support; the
   AppImage either does not ship or fails to boot; the Flatpak PR
   remains draft.
 - **Self-hosting behind an enterprise / VPN-internal model gateway

@@ -66,7 +66,7 @@ the fediverse community.
   a dedicated sidebar UI on iPad and Mac. The multi-platform targets
   share the network, model, and design-system packages verbatim, so
   feature parity is the default rather than a porting exercise.
-- **A real single-maintainer story.** With ~7k GitHub stars, ~150
+- **A real single-maintainer story.** With more than 100
   contributors on paper, but the bulk of recent commits and release
   work going through Dimillian, IceCubesApp is a useful counterpoint
   to the corporate-backed Ivory (Tapestry) and the official

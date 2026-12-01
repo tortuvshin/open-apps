@@ -73,7 +73,7 @@ GitHub API client on top of clean-architecture boundaries.
 - **Largely a reference project today.** Activity has slowed: the
   monthly commit count has been near zero through 2026 outside a
   brief push in February, the last release tag (`v1.10.0`, "RxSwift
-  6.x support") shipped in October 2021, and 27 open issues sit
+  6.x support") shipped in October 2021, and open issues sit
   unanswered. Treat it as a maintained-but-quiet architectural
   reference rather than a living product.
 
@@ -112,7 +112,7 @@ swiped in for in-app debugging on debug builds.
 
 - **Maintenance is light.** As of mid-2026 the repo has had no
   GitHub release since `v1.10.0` in October 2021, the monthly commit
-  count is essentially zero, and 27 issues are open with no recent
+  count is essentially zero, and open issues get no recent
   triage. The codebase compiles against the iOS toolchains in
   Xcode 13+ era but is not actively tracking new SwiftUI or
   Swift Concurrency APIs.

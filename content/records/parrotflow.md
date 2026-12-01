@@ -55,7 +55,7 @@ caveats:
   - Speech recognition and cleanup cover English and French.
   - Rules and scripts are written in a config file, not in a settings window.
   - A young project, first released in 2026, by one maintainer.
-  - "22 stars as of 2026-10-28 (below the 50-star guideline): exception requested. It is actively maintained (v0.18.0 on 2026-10-12, 391 commits since July 2026), GPL-3.0, installs with Homebrew, and takes a distinct approach: names are corrected from the text on screen, and every cleanup step is a rule or script you can read and change."
+  - "Below the 50-star guideline: exception requested. It is actively maintained (v0.18.0 on 2026-10-12, steady commits since July 2026), GPL-3.0, installs with Homebrew, and takes a distinct approach: names are corrected from the text on screen, and every cleanup step is a rule or script you can read and change."
 relations:
   - type: alternative-to
     to: wispr-flow

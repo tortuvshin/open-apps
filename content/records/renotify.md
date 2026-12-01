@@ -35,7 +35,7 @@ whyListed:
   - Notification content stays in a local database; the open source build opens no network connection unless a statistics server is configured and the user agrees.
   - Six languages, dark mode, widgets and auto-delete after 1 to 90 days.
 caveats:
-  - Young repository (opened October 2026) with 6 stars, listed as an exception to the 50-star guideline because it is a complete, released app with signed APKs; the public repository is updated in release-sized commits.
+  - Young repository (opened October 2026), listed as an exception to the 50-star guideline because it is a complete, released app with signed APKs; the public repository is updated in release-sized commits.
   - The Google Play version is a separate build with a one-time Pro purchase.
   - Only text is stored, no images, and notifications from before the app got notification access cannot be recovered.
   - A resent notification opens its original target only for about six hours and until the phone restarts.

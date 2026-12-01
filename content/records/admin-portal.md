@@ -307,7 +307,7 @@ dimensions.
 
 ## Watch this one
 
-- The new `invoiceninja/flutter` repo (27 stars, pushed 2026-08-16) is a candidate successor to
+- The new `invoiceninja/flutter` repo (pushed 2026-08-16) is a candidate successor to
   `admin-portal`. Not yet canonical; worth a re-check in ninety days.
 - The late-2023 recharacterization of self-hosted "lifetime" licenses as 2-year terms is the
   most consequential governance event in the project's recent history. Anyone evaluating

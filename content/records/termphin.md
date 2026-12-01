@@ -35,7 +35,7 @@ whyListed:
 bestFor:
   - "People who manage servers or a homelab over SSH from their phone, or check on long-running jobs and coding agents while away from the desk."
 caveats:
-  - Young project (first release October 2026) with 20 stars, listed as an exception to the 50-star guideline because it is a polished app on Google Play and the App Store with an active release history.
+  - Young project (first release October 2026), listed as an exception to the 50-star guideline because it is a polished app on Google Play and the App Store with an active release history.
   - "Session persistence needs a small open-source helper on the server. Push notifications and end-to-end encrypted sync are part of the paid Pro plan."
 seo:
   title: "Termphin: Open Source Persistent SSH Client"

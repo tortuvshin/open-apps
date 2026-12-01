@@ -38,7 +38,7 @@ whyListed:
     off.
   - One static Go binary with PostgreSQL, no telemetry, cosign-signed releases and an SBOM.
 caveats:
-  - Early-stage and small — the repository was created in May 2026 and had 67 stars when checked.
+  - Early-stage and small — the repository was created in May 2026.
   - Needs PostgreSQL and a host that stays on; Docker is not a supported deployment for v2.
   - Pooling several accounts on one host may conflict with your AI provider's terms — check them
     before sharing a subscription.

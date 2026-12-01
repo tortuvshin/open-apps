@@ -83,7 +83,7 @@ React Native codebase in the crypto wallet space.
 - **Production-grade surface area.** ~76M lines of TypeScript
   dominated, with mature test infra (Jest, Detox E2E, Storybook),
   Expo Dev Build support, and OTA updates via `ota.config.js`. The
-  latest tagged release is 8.3.0 and ~300 contributors have touched
+  latest tagged release is 8.3.0 and hundreds of contributors have touched
   the tree.
 
 ## How it works

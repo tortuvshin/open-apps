@@ -24,7 +24,7 @@ whyListed:
   - "The LLM never analyses — the server computes the facts (what a move allows, hangs or wins, your recurring mistakes) and the model only turns them into coaching, so a small local model is enough and a hallucinated piece is impossible."
   - "Family-ready: multi-user with an admin console, per-profile language, kid mode and piece names for the youngest; English-first with Bulgarian, Spanish, German and Russian out of the box."
 caveats:
-  - "41 stars as of 2026-10-17 (below the 50-star guideline): exception requested — actively maintained (v7.18.1, pushed 2026-10-16), MIT-licensed, Docker one-click, five languages, and a distinctive 'LLM never analyses' design that makes local AI coaching reliable."
+  - "Below the 50-star guideline: exception requested — actively maintained (v7.18.1, pushed 2026-10-16), MIT-licensed, Docker one-click, five languages, and a distinctive 'LLM never analyses' design that makes local AI coaching reliable."
 seo:
   title: "Patzer: Self-Hosted Chess.com Alternative"
   description: Patzer is a self-hosted Chess.com alternative that reviews your Chess.com and Lichess games, lets you play Stockfish and adds an AI coach on your Ollama.

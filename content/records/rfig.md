@@ -14,7 +14,7 @@ whyListed:
   - "Adds progressive completion menus and history suggestions to existing shells without a cloud account."
   - "Its Rust engine and shell adapters are useful examples of interactive terminal integration."
 caveats:
-  - Young project (first release September 2026) with 29 stars, listed as an exception to the 50-star guideline because it ships versioned releases, a Homebrew tap and prebuilt binaries for three shells, with outside bug reports fixed in releases.
+  - Young project (first release September 2026), listed as an exception to the 50-star guideline because it ships versioned releases, a Homebrew tap and prebuilt binaries for three shells, with outside bug reports fixed in releases.
   - "Requires Bash 4.4+ or Fish 3.6+ for those integrations."
   - "Completion coverage depends on installed definitions; history suggestions replace the shell or plugin equivalents while enabled."
 addedAt: 2026-10-24

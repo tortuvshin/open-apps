@@ -46,7 +46,7 @@ whyListed:
   - Bots run on your machine or your server with your own CLI logins; no SwarmHub account or cloud.
   - Bundles a local stdio MCP server that gives the supported agent CLIs typed tools for handoffs and helpers.
 caveats:
-  - Young project (created October 2026) with 5 stars, listed as an exception to the 50-star guideline because it is an actively developed, signed and notarized app with frequent releases, a Homebrew cask and full architecture docs.
+  - Young project (created October 2026), listed as an exception to the 50-star guideline because it is an actively developed, signed and notarized app with frequent releases, a Homebrew cask and full architecture docs.
   - Setup installs Herdr Core and the SwarmHub workspace service on the Mac or server that runs the bots.
   - The app is macOS 14+ only; Linux is supported only as an SSH server for bots.
   - Needs a supported agent CLI (Claude Code, Codex, Gemini CLI (beta) or OpenCode) installed and signed in;
