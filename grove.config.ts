@@ -216,7 +216,7 @@ export default defineConfig({
       "",
       "Every entry is one human-curated Markdown file in `content/records/`,",
       "kept fresh by weekly GitHub metadata syncs. To add an app, use the",
-      "[submission form](https://openappscout.com/submit) or open a pull",
+      "[submission form](https://openappscout.com/submit/) or open a pull",
       "request — see [CONTRIBUTING.md](CONTRIBUTING.md).",
     ].join("\n"),
   },

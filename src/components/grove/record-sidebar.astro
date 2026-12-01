@@ -1,7 +1,7 @@
 ---
 import siteConfig from '@grove/generated/site-config.json';
 import type { RecordDetailModel } from '@grove-dev/astro/server';
-import { withRef } from '@grove-dev/core';
+import { hrefForFilters, withRef } from '@grove-dev/core';
 import { taxonomyLabel } from '@grove-dev/astro/server';
 import { getInstallChannels } from '../../lib/channels.ts';
 /**
@@ -381,7 +381,7 @@ function row(label: string, value: unknown) {
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {tags.map((t) => (
               <li>
-                <a href={`/${detail.slug}?tag=${encodeURIComponent(t)}`} rel="nofollow" class="rounded-full border border-ink-200 px-2 py-0.5 text-2xs font-medium text-ink-700 no-underline dark:border-ink-800 dark:text-ink-300">
+                <a href={hrefForFilters({ tags: [t] }, `/${detail.slug}`)} rel="nofollow" class="rounded-full border border-ink-200 px-2 py-0.5 text-2xs font-medium text-ink-700 no-underline dark:border-ink-800 dark:text-ink-300">
                   {taxonomyLabel("topics", t)}
                 </a>
               </li>

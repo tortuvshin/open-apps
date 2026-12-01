@@ -69,7 +69,7 @@ const description = seo.description;
   image={seo.image}
   jsonLd={page > 1 ? undefined : seo.jsonLd}
   site={siteConfig}
-  submitHref="/submit"
+  submitHref="/submit/"
   submitLabel={`Submit ${itemLabel()}`}
 >
   <DirectoryBrowseView routePage={routePage}>
@@ -103,7 +103,7 @@ const description = seo.description;
         <p class="m-0 max-w-2xl text-sm text-ink-500 dark:text-ink-400">
           {`Open a pull request with a YAML file. We review every submission against the bar — no marketing, no tutorials.`}
         </p>
-        <Button href="/submit" variant="primary" size="sm" class="mt-2">
+        <Button href="/submit/" variant="primary" size="sm" class="mt-2">
           {`Submit ${itemLabel()}`}
         </Button>
 

@@ -102,12 +102,12 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
       totalStars: stats.stars,
     }}
     itemsLabel={itemPlural}
-    searchHref={`/${slug}`}
+    searchHref={`/${slug}/`}
     searchPlaceholder={`Search ${itemPlural}, stacks, or categories...`}
     quickFilters={[
       { label: "Trending", href: `/collections/${TRENDING_SLUG}/` },
-      { label: "Recently added", href: `/${slug}?sort=recently-added` },
-      { label: "Most starred", href: `/${slug}?sort=most-starred` },
+      { label: "Recently added", href: `/${slug}/?sort=recently-added` },
+      { label: "Most starred", href: `/${slug}/?sort=most-starred` },
     ]}
     ctas={[
       { label: `Browse ${itemPlural}`, href: `/${slug}/`, variant: "primary" },
@@ -159,7 +159,7 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     items={newList}
     limit={6}
     hrefFor={(r) => `/${slug}/${r.slug}/`}
-    viewAllHref={`/${slug}?sort=recently-added`}
+    viewAllHref={`/${slug}/?sort=recently-added`}
     viewAllLabel={`View all recently added`}
   />
 
@@ -185,6 +185,6 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
   <FinalCta
     itemLabel={itemSingular}
     itemsLabel={itemPlural}
-    browseHref={`/${slug}`}
+    browseHref={`/${slug}/`}
   />
 </BaseLayout>

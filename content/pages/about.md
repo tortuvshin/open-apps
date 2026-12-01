@@ -43,7 +43,7 @@ is no proprietary backend and no opaque database.
 
 ## How to contribute
 
-- **Suggest a new app** — open the [submission page](/submit) or send
+- **Suggest a new app** — open the [submission page](/submit/) or send
   a pull request that adds one `content/records/<slug>.md` file.
 - **Fix incorrect metadata** — each record file holds the human-curated
   fields; GitHub data lives in `data/cache/github/`, and the weekly

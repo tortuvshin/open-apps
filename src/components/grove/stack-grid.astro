@@ -1,5 +1,5 @@
 ---
-import { formatCount } from '@grove-dev/core';
+import { formatCount, hrefForFilters } from '@grove-dev/core';
 import Icon from './icon.astro';
 
 /**
@@ -68,8 +68,7 @@ const Heading = `h${level}` as 'h1' | 'h2';
 
 function buildHref(slug: string): string {
   if (hrefFor) return hrefFor(slug);
-  const base = pathPrefix.replace(/\/$/, '');
-  return `${base}?stack=${encodeURIComponent(slug)}`;
+  return hrefForFilters({ stacks: [slug] }, pathPrefix);
 }
 
 function statusLabel(s: StackEntry['status']): string | null {

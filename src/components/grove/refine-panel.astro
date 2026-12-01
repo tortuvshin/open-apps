@@ -193,7 +193,8 @@ const groups = groupModels.map((group) => ({
       const params = new URLSearchParams(location.search);
       params.set("sort", (event.target as HTMLSelectElement).value);
       params.delete("page");
-      go(params.toString() ? `${pathPrefix}?${params}` : pathPrefix);
+      const base = pathPrefix.endsWith("/") ? pathPrefix : `${pathPrefix}/`;
+      go(params.toString() ? `${base}?${params}` : base);
     });
   });
 </script>

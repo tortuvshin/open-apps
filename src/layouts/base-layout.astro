@@ -313,7 +313,7 @@ const favicon =
       <Header
         site={site}
         submitLabel={submitLabel ?? (site.blueprintConfig ? `Submit ${site.blueprintConfig.labelSingular ?? "item"}` : undefined)}
-        submitHref={submitHref ?? (site.blueprintConfig ? "/submit" : undefined)}
+        submitHref={submitHref ?? (site.blueprintConfig ? "/submit/" : undefined)}
       />
     </slot>
 
@@ -335,7 +335,7 @@ const favicon =
           heading: "Discover",
           items: [
             ...(site.stats?.totalApps
-              ? [{ label: "Browse all", href: directoryPath }]
+              ? [{ label: "Browse all", href: `${directoryPath.replace(/\/$/, "")}/` }]
               : []),
             { label: "Community", href: "/community/" },
             ...(site.stats?.originalRepo

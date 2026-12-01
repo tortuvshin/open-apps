@@ -16,7 +16,7 @@ understanding what each one is worth your time for.
 
 Every entry is one human-curated Markdown file in `content/records/`,
 kept fresh by weekly GitHub metadata syncs. To add an app, use the
-[submission form](https://openappscout.com/submit) or open a pull
+[submission form](https://openappscout.com/submit/) or open a pull
 request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
@@ -50,6 +50,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Authier](https://openappscout.com/apps/authier/) - An experimental password manager with encrypted sync, 2FA codes, browser extensions and mobile apps. ([Source](https://github.com/authier-pm/authier))
 - [Baserow](https://openappscout.com/apps/baserow/) - A self-hostable no-code database with spreadsheet tables, forms, kanban views and apps. ([Source](https://github.com/baserow/baserow))
 - [Butterfly](https://openappscout.com/apps/butterfly/) - Take notes and sketch on an infinite canvas with ink, text, shapes and images, with WebDAV sync. ([Source](https://github.com/LinwoodDev/Butterfly))
+- [Casama](https://openappscout.com/apps/casama/) - AI teammates with their own sandboxed computers, editable memory and approval before risky actions. ([Source](https://github.com/casama-ai/casama))
 - [Daily You](https://openappscout.com/apps/daily_you/) - A private daily journal with moods, photos and Markdown notes, stored on your device with no account. ([Source](https://github.com/Demizo/Daily_You))
 - [Eigent](https://openappscout.com/apps/eigent/) - A desktop app that splits your work across a team of AI agents running in parallel, with any model. ([Source](https://github.com/eigent-ai/eigent))
 - [Excalidraw](https://openappscout.com/apps/excalidraw/) - A hand-drawn-style whiteboard for diagrams and sketches, with encrypted live collaboration. ([Source](https://github.com/excalidraw/excalidraw))
@@ -85,7 +86,9 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Memex](https://openappscout.com/apps/memex/) - Local-first AI journal for iOS and Android that turns text, photo and voice notes into a timeline. ([Source](https://github.com/memex-lab/memex))
 - [Minutes](https://openappscout.com/apps/minutes/) - Meeting and voice-memo recorder that transcribes on your computer and saves Markdown your AI tools can search. ([Source](https://github.com/silverstein/minutes))
 - [Morphic](https://openappscout.com/apps/morphic/) - Self-hosted AI search engine that answers with cited sources, using the model and search provider you choose. ([Source](https://github.com/miurla/morphic))
+- [MyAgents](https://openappscout.com/apps/myagents/) - Desktop workspace for running AI agents with different runtimes and scheduling recurring tasks. ([Source](https://github.com/hAcKlyc/MyAgents))
 - [Notesnook](https://openappscout.com/apps/notesnook/) - End-to-end encrypted notes app and Evernote alternative for mobile, desktop and web. ([Source](https://github.com/streetwriters/notesnook))
+- [Off Grid AI Desktop](https://openappscout.com/apps/off-grid-ai-desktop/) - Run open AI models on your own computer for chat, images, voice and document search, with no account. ([Source](https://github.com/off-grid-ai/OGAD))
 - [Open Cowork](https://openappscout.com/apps/open-cowork/) - Desktop AI agent for Windows and Mac that works on your files and runs its commands in a safe local VM. ([Source](https://github.com/OpenCoworkAI/open-cowork))
 - [OpenLess](https://openappscout.com/apps/openless/) - Voice typing for Windows, Mac, Linux and Android that turns speech into polished text in the style you choose. ([Source](https://github.com/Open-Less/openless))
 - [OpenMausBot](https://openappscout.com/apps/openmausbot/) - Desktop chat app where each contact is an AI bot with its own computer, using your local Claude or Codex. ([Source](https://github.com/milind-soni/OpenMausBot))
@@ -100,6 +103,8 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Plainsay](https://openappscout.com/apps/plainsay/) - Free on-device dictation for Mac that pastes text where you type, with no account or telemetry. ([Source](https://github.com/conrader/plainsay))
 - [Plane](https://openappscout.com/apps/plane/) - Self-hostable project management and issue tracker, a Linear and Jira alternative. ([Source](https://github.com/makeplane/plane))
 - [Presenton](https://openappscout.com/apps/presenton/) - AI presentation maker that exports editable PowerPoint files, self-hosted or desktop, with any model. ([Source](https://github.com/presenton/presenton))
+- [Purr](https://openappscout.com/apps/purr/) - Mac dictation and bot-free meeting notes, with speech recognition and summaries running on your own computer. ([Source](https://github.com/iamarunbrahma/purr))
+- [Quock](https://openappscout.com/apps/quock/) - iPhone chat client for Ollama Cloud models, with streaming replies, web search and photo and PDF attachments. ([Source](https://github.com/matteocelani/quock))
 - [Rakazo](https://openappscout.com/apps/rakazo/) - Self-hosted AI teammates with their own memory and computer, used from web, desktop or mobile. ([Source](https://github.com/elie222/rakazo))
 - [Rome](https://openappscout.com/apps/rome/) - A self-hosted AI agent that turns repeated work into small scheduled apps you reach from chat. ([Source](https://github.com/rome-os/rome))
 - [Sol](https://openappscout.com/apps/sol/) - A Mac launcher with app search, window management, clipboard history and many built-in utilities. ([Source](https://github.com/ospfranco/sol))
@@ -157,6 +162,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Helm](https://openappscout.com/apps/helm/) - Fifteen Mac monitoring and cleanup tools in one window, from storage and hardware stats to clipboard history. ([Source](https://github.com/devShakib015/helm))
 - [IOTA Watch](https://openappscout.com/apps/iota-watch/) - A read-only web dashboard for activity and rewards on IOTA Train at Home, xCoin XID and Quantus. ([Source](https://github.com/molimao/iota))
 - [ItsPaint](https://openappscout.com/apps/itspaint/) - Paint and mark up screenshots on your Mac, fully offline. ([Source](https://github.com/joshlin2201/itspaint))
+- [Kilobat CLI](https://openappscout.com/apps/kilobat-cli/) - A macOS command-line tool for inspecting Wi-Fi, traffic and network connection problems. ([Source](https://github.com/seifip/kilobat-cli))
 - [LayoutKeeper](https://openappscout.com/apps/layoutkeeper/) - macOS menu bar app that saves window layouts per external monitor and restores positions, sizes, and Spaces on reconnect. ([Source](https://github.com/tumingke0/LayoutKeeper))
 - [MangoDisk](https://openappscout.com/apps/mangodisk/) - Find what fills your disk on Mac and Windows and review every file before it is removed. ([Source](https://github.com/harry0703/MangoDisk))
 - [NO SUS](https://openappscout.com/apps/no-sus/) - Student privacy toolkit to open files on a borrowed PC via phone QR and send self-destructing notes. ([Source](https://github.com/https-shubhamsahu/NON_SUS))
@@ -194,6 +200,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Kilo Code](https://openappscout.com/apps/kilo-code/) - An AI coding agent and autocomplete for VS Code, JetBrains and the terminal, with any model. ([Source](https://github.com/Kilo-Org/kilocode))
 - [Local Codex & Claude Analytics Ledger](https://openappscout.com/apps/codex-claude-analytics-ledger/) - See your Codex and Claude Code sessions, token usage and API-equivalent cost on a local dashboard. ([Source](https://github.com/imnakul/codex-analytics))
 - [LoopTroop](https://openappscout.com/apps/looptroop/) - Run AI coding agents in parallel on your repo, compare their plans and approve each pull request. ([Source](https://github.com/looptroop-ai/LoopTroop))
+- [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 22 model providers or local models. ([Source](https://github.com/Whq02/MercuryCLI))
 - [NextCoWork](https://openappscout.com/apps/nextcowork/) - Desktop app for Mac, Windows and Linux that runs AI coding agents side by side and asks before each action. ([Source](https://github.com/AIDotNet/NextCoWork))
 - [Oh My Android](https://openappscout.com/apps/oh-my-android/) - Mac control panel for the Android Emulator and phones, with an MCP server for AI coding agents. ([Source](https://github.com/ateymoori/oh-my-android))
 - [Open Reports](https://openappscout.com/apps/open-reports/) - Self-hostable web app to design invoices, statements and other business reports and render them via an API. ([Source](https://github.com/varaprasadreddy9676/open-reports))
@@ -214,6 +221,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Supabase](https://openappscout.com/apps/supabase/) - A Firebase-style app backend with a Postgres database, auth, APIs, realtime and storage, hosted or self-hosted. ([Source](https://github.com/supabase/supabase))
 - [SwiftHub](https://openappscout.com/apps/swifthub/) - A GitHub app for iPhone to browse repositories, issues, pull requests and users. ([Source](https://github.com/khoren93/SwiftHub))
 - [SwiftTerm](https://openappscout.com/apps/swiftterm/) - A Swift terminal emulator library for adding an Xterm/VT100 terminal to iOS and macOS apps. ([Source](https://github.com/migueldeicaza/SwiftTerm))
+- [terax-ai](https://openappscout.com/apps/terax-ai/) - Lightweight (7MB) terminal-first AI-native development environment. ([Source](https://github.com/crynta/terax-ai))
 - [ToolJet](https://openappscout.com/apps/tooljet/) - A low-code builder for internal tools, admin panels and dashboards, self-hosted or in the cloud. ([Source](https://github.com/ToolJet/ToolJet))
 - [Tracexy](https://openappscout.com/apps/tracexy/) - A Mac app that captures live network traffic and opens PCAP files for analysis, all locally. ([Source](https://github.com/RockxyApp/Tracexy))
 - [Tura](https://openappscout.com/apps/tura/) - A coding agent for desktop and terminal built to finish tasks in fewer tokens and model turns. ([Source](https://github.com/Tura-AI/tura))
@@ -247,6 +255,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [InvoiceFlowAI](https://openappscout.com/apps/invoiceflowai/) - Collect emailed invoices, read them with OCR and export an Excel expense summary, on Windows and Mac. ([Source](https://github.com/EthanYoQ/Invoice-Downloader))
 - [Matomo](https://openappscout.com/apps/matomo/) - Full-featured web and app analytics on your own server, a Google Analytics alternative. ([Source](https://github.com/matomo-org/matomo))
 - [Mise](https://openappscout.com/apps/mise/) - Self-hosted restaurant POS for Mac with a till, kitchen display, QR table ordering and back office. ([Source](https://github.com/devShakib015/mise))
+- [Open POS](https://openappscout.com/apps/openpos/) - A free point-of-sale app and cash register for small shops, cafes, food trucks and market stands. It works without internet, with no account, subscription or ads. ([Source](https://github.com/onepiece92/openPOS))
 - [OpenPanel](https://openappscout.com/apps/openpanel/) - Self-hostable web and product analytics, a Mixpanel and Google Analytics alternative with funnels and replay. ([Source](https://github.com/Openpanel-dev/openpanel))
 - [OpenPost](https://openappscout.com/apps/openpost/) - Self-hosted social media scheduler to prepare, review, schedule and track posts across networks. ([Source](https://github.com/getopenpost/openpost))
 - [Orvaket](https://openappscout.com/apps/orvaket/) - Browser app that turns an invoice CSV export into a follow-up plan for unpaid invoices. ([Source](https://github.com/Akam1123/orvaket))
@@ -268,12 +277,15 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [AudioKit](https://openappscout.com/apps/audiokit/) - A Swift framework for audio synthesis, processing and analysis in iOS, macOS and tvOS apps. ([Source](https://github.com/AudioKit/AudioKit))
 - [Buzz](https://openappscout.com/apps/buzz/) - Offline transcription and translation of audio and video with Whisper, on Mac, Windows and Linux. ([Source](https://github.com/chidiwilliams/buzz))
+- [Clips Kitty](https://openappscout.com/apps/clips-kitty/) - Free desktop app that cuts long videos and streams into captioned vertical clips on your own PC. ([Source](https://github.com/ColinGPT9/clips-studio))
 - [ComfyUI](https://openappscout.com/apps/comfyui/) - Generate images, video and audio with open AI models on your own GPU by wiring nodes into a workflow. ([Source](https://github.com/Comfy-Org/ComfyUI))
 - [EhPanda](https://openappscout.com/apps/ehpanda/) - An unofficial iPhone and iPad client for browsing and reading the E-Hentai galleries. ([Source](https://github.com/EhPanda-Team/EhPanda))
 - [Immich](https://openappscout.com/apps/immich/) - Back up photos and videos from your phone to your own server, a self-hosted Google Photos alternative. ([Source](https://github.com/immich-app/immich))
 - [Invoke](https://openappscout.com/apps/invokeai/) - Generate and edit images on your own GPU with Stable Diffusion, Flux and other open models. ([Source](https://github.com/invoke-ai/InvokeAI))
 - [Kodi](https://openappscout.com/apps/xbmc/) - A free home theater and media center that plays and organizes your video and music on almost any device. ([Source](https://github.com/xbmc/xbmc))
 - [One Second Diary](https://openappscout.com/apps/one_second_diary/) - Video diary for Android that records one short clip a day and stitches them into a movie of your life. ([Source](https://github.com/KyleKun/one_second_diary))
+- [ShotMap](https://openappscout.com/apps/shotmap/) - Turn each video into a grid of timecoded screenshots to review footage before editing. ([Source](https://github.com/ixiehao/ShotMap))
+- [SplitAudio](https://openappscout.com/apps/splitaudio/) - Keeps the music app on Bluetooth and sends every other app to the phone speaker, on Android phones without root. ([Source](https://github.com/monarchsofchaos004-gif/splitaudio))
 - [SwarmUI](https://openappscout.com/apps/swarmui/) - A beginner-friendly web app for generating AI images and video locally, built on ComfyUI. ([Source](https://github.com/mcmonkeyprojects/SwarmUI))
 - [Swift Radio Pro](https://openappscout.com/apps/swift-radio-pro/) - An iPhone radio station app template with live streams, now-playing info, album art and CarPlay controls. ([Source](https://github.com/analogcode/Swift-Radio-Pro))
 - [Vibe](https://openappscout.com/apps/vibe/) - Offline transcription for audio and video on Mac, Windows and Linux, with speaker labels and subtitles. ([Source](https://github.com/thewh1teagle/vibe))
@@ -330,7 +342,7 @@ contributor credits.
 
 ## Add or update an app
 
-The fastest path is the [web form](https://openappscout.com/submit): it
+The fastest path is the [web form](https://openappscout.com/submit/): it
 fetches a public GitHub repository, asks a few questions and opens a pull
 request with one file, `content/records/<slug>.md`. Add your GitHub username
 and the app page credits you.

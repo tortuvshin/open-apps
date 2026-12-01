@@ -101,7 +101,7 @@ const { hrefForResultPage } = model;
         still works when JavaScript never arrives. */}
     <form
       method="get"
-      action={pathPrefix}
+      action={pathPrefix.endsWith("/") ? pathPrefix : `${pathPrefix}/`}
       id="search-form"
       class:list={["flex flex-col gap-2 sm:flex-row", Astro.slots.has("header") && "mt-6"]}
       role="search"

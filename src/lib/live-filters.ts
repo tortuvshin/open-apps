@@ -94,7 +94,9 @@ export function hrefForGroupSelection(
   params.delete('page');
   for (const value of values) if (value) params.append(paramKey, value);
   const query = params.toString();
-  return query ? `${pathPrefix}?${query}` : pathPrefix;
+  // The list is `/apps/`; `/apps` is only a redirect to it.
+  const base = pathPrefix === '' || pathPrefix.endsWith('/') ? pathPrefix : `${pathPrefix}/`;
+  return query ? `${base}?${query}` : base;
 }
 
 /**

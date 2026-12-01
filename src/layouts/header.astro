@@ -72,14 +72,14 @@ interface Props {
 }
 
 const { site, submitLabel, submitHref, repoLabel = 'Star', class: className = '' } = Astro.props;
-const directoryPath = `/${site.blueprintConfig?.routeSlug ?? 'items'}`;
+const directoryPath = `/${site.blueprintConfig?.routeSlug ?? 'items'}/`;
 const defaultNavItems = site.blueprintConfig
   ? [
       { label: 'Recently added', href: `${directoryPath}?sort=recently-added` },
       { label: 'Trending', href: `${directoryPath}?label=hot` },
-      { label: 'Categories', href: '/categories' },
-      { label: 'Stacks', href: '/stacks' },
-      { label: 'About', href: '/about' },
+      { label: 'Categories', href: '/categories/' },
+      { label: 'Stacks', href: '/stacks/' },
+      { label: 'About', href: '/about/' },
     ]
   : [];
 const navItems = site.nav?.length ? site.nav : defaultNavItems;

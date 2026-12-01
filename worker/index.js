@@ -3,6 +3,13 @@
  * binding; this runs only for the routes listed in wrangler.jsonc
  * `run_worker_first`).
  *
+ * Permanent redirects. Pages build as `/apps/vane/index.html`, so
+ * `/apps/vane/` is the page. The assets binding answers `/apps/vane` and
+ * `/apps/vane/index.html` with a 307 Temporary Redirect, which leaves the
+ * variant URL in search results next to the real one; these are 301s.
+ * `http://` is redirected here too, for the routes this Worker runs on —
+ * the zone's "Always Use HTTPS" setting covers the rest.
+ *
  * Filter, sort and search URLs (`/apps/?sort=…&stack=…`) serve the same HTML
  * as the page without the query string. The page already points its
  * canonical at the clean URL and flips `meta robots` in the browser, but the
@@ -11,8 +18,12 @@
  */
 export default {
   async fetch(request, env) {
-    const response = await env.ASSETS.fetch(request);
     const url = new URL(request.url);
+
+    const redirect = permanentRedirect(url);
+    if (redirect) return Response.redirect(redirect, 301);
+
+    const response = await env.ASSETS.fetch(request);
     if (!url.search) return response;
     const type = response.headers.get("content-type") ?? "";
     if (!type.includes("text/html")) return response;
@@ -25,3 +36,17 @@ export default {
     });
   },
 };
+
+/** The canonical form of `url` when it differs, else null. */
+export function permanentRedirect(url) {
+  const next = new URL(url);
+  if (next.protocol === "http:") next.protocol = "https:";
+  const last = next.pathname.split("/").pop() ?? "";
+  if (last === "index.html") {
+    next.pathname = next.pathname.slice(0, -last.length);
+  } else if (last && !last.includes(".")) {
+    // A last segment without a dot is a page, not a file.
+    next.pathname += "/";
+  }
+  return next.href === url.href ? null : next.href;
+}

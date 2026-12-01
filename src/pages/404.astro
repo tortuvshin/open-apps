@@ -43,7 +43,7 @@ const description = `That page doesn't exist on ${siteConfig.name}.`;
       <form
         class="mx-auto mt-8 flex max-w-xl flex-col gap-2 sm:flex-row sm:items-center"
         role="search"
-        action={`/${slug}`}
+        action={`/${slug}/`}
         method="get"
       >
         <SearchField class="flex-1" label="Search" placeholder={`Search ${slug}...`} id="not-found-search" />
