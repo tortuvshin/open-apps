@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "mhabit",
   "repoUrl": "https://github.com/FriesI23/mhabit",
-  "source": "html",
-  "lastSuccessAt": "2026-11-30T03:23:46.867Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:58:04.477Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:52.946Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:48:41.831Z",
-      "source": "html"
+      "syncedAt": "2026-12-01T16:58:04.477Z",
+      "source": "api"
     },
     "repository": {
       "full_name": "FriesI23/mhabit",
-      "stargazers_count": 1725,
+      "stargazers_count": 1731,
       "forks_count": 103,
       "open_issues_count": 96,
       "language": "Dart",
-      "pushed_at": "2026-11-28T11:58:48Z",
-      "updated_at": "2026-11-30T01:51:39Z",
+      "pushed_at": "2026-12-01T01:12:29Z",
+      "updated_at": "2026-12-01T16:40:07Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -107,14 +107,14 @@
         "url": "https://f-droid.org/packages/io.github.friesi23.mhabit/",
         "facts": {
           "appId": "io.github.friesi23.mhabit",
-          "suggestedVersionCode": 209,
-          "evidence": "https://github.com/FriesI23/mhabit/blob/d54493c59eceae4aca8f9f585a41c2189c910aa9/android/app/build.gradle",
+          "suggestedVersionCode": 214,
+          "evidence": "https://github.com/FriesI23/mhabit/blob/4a0cde7d036a4276f494b935b29ed388809082d7/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/io.github.friesi23.mhabit",
-          "fetchedAt": "2026-11-30T03:23:45.062Z"
+          "fetchedAt": "2026-12-01T16:58:02.376Z"
         }
       },
       {
@@ -124,12 +124,13 @@
         "url": "https://flathub.org/apps/io.github.friesi23.mhabit",
         "facts": {
           "appId": "io.github.friesi23.mhabit",
-          "match": "appstream-urls"
+          "match": "metainfo",
+          "evidence": "https://github.com/FriesI23/mhabit/blob/4a0cde7d036a4276f494b935b29ed388809082d7/flatpak/io.github.friesi23.mhabit.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/io.github.friesi23.mhabit",
-          "fetchedAt": "2026-12-01T14:48:40.335Z"
+          "fetchedAt": "2026-12-01T16:58:02.376Z"
         }
       },
       {

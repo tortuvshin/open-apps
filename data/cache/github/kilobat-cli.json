@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "kilobat-cli",
   "repoUrl": "https://github.com/seifip/kilobat-cli",
-  "source": "html",
-  "lastSuccessAt": null,
+  "source": "api",
+  "lastSuccessAt": "2026-12-01T16:56:50.195Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:47:48.546Z",
@@ -16,6 +16,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
+  "sourceDescription": "macOS network diagnostics CLI and MCP server",
   "github": {
     "html": {
       "license": "GPL-3.0",
@@ -23,9 +24,54 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T14:47:48.546Z",
-      "source": "html"
-    }
+      "syncedAt": "2026-12-01T16:56:50.195Z",
+      "source": "api"
+    },
+    "repository": {
+      "full_name": "seifip/kilobat-cli",
+      "stargazers_count": 7,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "language": "Swift",
+      "pushed_at": "2026-11-28T19:37:22Z",
+      "updated_at": "2026-11-23T15:59:50Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GPL-3.0"
+      },
+      "topics": [
+        "ai-agents",
+        "cli",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "network-diagnostics",
+        "network-monitor",
+        "project-spot",
+        "swift",
+        "wifi"
+      ]
+    },
+    "latestReleaseAt": "2026-11-02T15:33:54Z",
+    "homepage": "https://kilobat.app"
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
   },
   "candidates": {
     "channels": [],
