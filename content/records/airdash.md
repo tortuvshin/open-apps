@@ -25,9 +25,16 @@ tags:
   - file-sharing
   - file-transfer
   - peer-to-peer
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - "Moving photos and files between an iPhone and a Windows or Linux PC, or an Android phone and a Mac, where AirDrop and Quick Share do not reach."
+  - "Sending a file to your own computer at home while you are somewhere else."
+whyListed:
+  - "Free transfers of any size between phones and computers on different networks, with apps in the official store for each platform."
+  - "Files are encrypted and go directly between your devices over WebRTC instead of being uploaded to a cloud drive first."
+caveats:
+  - "Development has slowed: the last tagged release dates from September 2024, with only occasional commits since."
+  - "Pairing and connection setup go through the developer's Firebase backend, and the app includes Mixpanel analytics and Sentry error reporting."
+  - "Building it yourself requires your own Firebase project and the pairing function from the repo."
 seo:
   title: "Airdash: Send Files Between Any Devices"
   description: Airdash sends photos and files of any size between iOS, Android, Mac, Windows and
@@ -49,3 +56,9 @@ curation:
     - good-to-learn
 visibility: keep
 ---
+
+Airdash sends photos and files from one of your devices to another, even when they are not on the same Wi-Fi or anywhere near each other. On a phone you start a transfer from the system share sheet; on a computer you drag the file onto the window. There is no size limit and no charge for sending, and files are encrypted and travel directly between the two devices rather than sitting on a server.
+
+It fills the gap AirDrop and Quick Share leave between ecosystems: an iPhone can send to a Windows laptop, an Android phone to a Mac. Apps are in the App Store for iOS and macOS, Google Play, the Microsoft Store and the Snap Store, and Mac users can also install it with Homebrew. The app picks the best connection available, whether Wi-Fi, mobile data or Ethernet.
+
+Under the hood it is a Flutter app that uses WebRTC for the transfer and Firebase for pairing and signalling. That matters if you want to run your own build, because you need your own Firebase project and the small pairing function from the repo.

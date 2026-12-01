@@ -71,3 +71,9 @@ curation:
   lenses: []
 visibility: keep
 ---
+
+Loofah records your meetings on a Mac and transcribes them on the machine itself, so the audio does not go to a transcription service and no bot joins the call. Each session is saved as Markdown in a vault folder, which you can search, edit, back up or sync like any other notes. Transcripts are kept as structured JSON, and you can export a session when you want the transcript in Markdown too.
+
+You download a signed, notarized build for Apple Silicon Macs on macOS 15 or later from the website or GitHub Releases. There is no account, subscription, billing or telemetry. Summaries are optional and use the model you pick: OpenAI, Anthropic, Gemini, OpenRouter, or a local model through Ollama or LM Studio. A Windows 11 port is in preview.
+
+The main difference from hosted notetakers such as Granola is that your notes stay readable without the app. The bundled `loof` CLI can create notes, import recordings and save agent work into the vault, and its MCP server gives scripts and coding agents read-only access to past meetings.

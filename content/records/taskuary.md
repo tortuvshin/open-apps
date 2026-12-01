@@ -49,7 +49,7 @@ whyListed:
   - Supports installation through a Windows executable, Python package, or Docker, with a browser
     demo for evaluation.
 caveats:
-  - The project is pre-1.0 and breaking changes are still possible.
+  - Young project (first release August 2026) and still pre-1.0, so breaking changes are possible.
   - AI features require a configured provider or local model; coding agents require a supported CLI
     and its setup.
   - The browser demo uses fictional data and cannot connect to services, send messages, or run
@@ -71,3 +71,9 @@ curation:
   lenses: []
 visibility: keep
 ---
+
+Taskuary gathers email from Gmail and Outlook, chats from Slack, Teams, WhatsApp and Telegram, GitHub notifications, alerts and scheduled reports into one list, sorted into tasks, things that can wait and FYI. Each item opens as a chat in which an AI agent does the work: it reads the thread, looks things up, drafts the reply or builds the spreadsheet, and hands you a card to send, post or pay. Nothing leaves until you press that button.
+
+Windows users can grab an installer from GitHub Releases that needs no admin rights or Python. Elsewhere, `pip install taskuary` or Docker Compose starts it in your browser at a local address. The first run asks for an AI, which can be an API key, Claude Code, Codex, Gemini or a local model, plus at least one inbox. A browser demo shows the interface first.
+
+What sets it apart from AI email assistants is how it limits the model: the step that reads incoming mail can only label it, strangers cannot start agents until you trust them, and saved passwords are typed by Taskuary itself rather than given to the AI. Your data lives in one local file.

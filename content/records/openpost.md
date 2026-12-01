@@ -27,13 +27,15 @@ tags:
   - sveltekit
 bestFor:
   - Running a social publishing workflow on your own server.
-  - Studying a SvelteKit app embedded in a Go server with SQLite by default.
+  - Small teams that want one place to write, schedule and answer posts across social networks.
 whyListed:
   - A usable web app with public releases, self-hosting instructions, and source under the AGPL-3.0
     license.
   - Its Go server embeds the SvelteKit interface and exposes an API, CLI, and MCP server.
 caveats:
   - Connecting social accounts requires provider OAuth configuration when self-hosted.
+  - Posting formats, inbox features and analytics vary by network, and some integrations need provider app approval or publicly reachable media URLs.
+  - Major versions arrive often, and some upgrades come with their own migration guide.
 relations:
   - type: alternative-to
     to: buffer
@@ -58,3 +60,9 @@ curation:
   lenses: []
 visibility: keep
 ---
+
+OpenPost lets you write a post once, adjust the text and media for each account, preview every version and schedule it on a calendar or into a queue. It connects to Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Threads, Bluesky, Mastodon, Pixelfed, Discord, Telegram and several other networks. Comments and direct messages from supported networks land in one inbox, and analytics let you compare how posts did and reuse a good one as a new draft.
+
+You run it with Docker Compose as a single container with PostgreSQL included, and the docs also cover Coolify, Dokploy, Portainer, umbrelOS, NixOS and a plain binary. A hosted version exists, but new signups are on a waitlist while platform approvals finish. AI writing help is optional and uses the provider you configure.
+
+The difference from a scheduler such as Buffer is how much sits in one self-hosted app: an image and carousel editor, a multitrack video editor, and visual workflows that turn GitHub releases or RSS items into drafts for review. Everything is also reachable through an API, a TypeScript SDK, a CLI and an MCP server, so scripts and AI assistants can create and schedule posts.

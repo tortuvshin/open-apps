@@ -17,14 +17,35 @@ licenses:
 links:
   github: https://github.com/openfoodfacts/smooth-app
 distribution:
-  channels: []
+  channels:
+    - type: play-store
+      platform: android
+      label: Google Play
+      url: https://play.google.com/store/apps/details?id=org.openfoodfacts.scanner
+      verified: true
+    - type: fdroid
+      platform: android
+      label: F-Droid
+      url: https://f-droid.org/packages/openfoodfacts.github.scrachx.openfood/
+      verified: true
+    - type: app-store
+      platform: ios
+      label: App Store
+      url: https://apps.apple.com/app/id588797948
+      verified: true
 tags:
   - barcode-scanner
   - nutrition
   - food-database
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - Shoppers who want to check ingredients, allergens and nutrition before they buy.
+  - People who want to add missing products to an open food database while they shop.
+whyListed:
+  - The official app of the Open Food Facts project, free on Google Play, F-Droid, the Amazon Appstore and the App Store.
+  - A scan shows whether a product matches the criteria you set, and a missing product can be photographed straight into the open database.
+caveats:
+  - Results depend on community data, so some products are missing or incomplete until someone adds them.
+  - Desktop builds exist only for development; the app itself is for Android and iOS.
 seo:
   title: "Open Food Facts: Food Barcode Scanner App"
   description: Open Food Facts lets you scan food barcodes on Android and iOS, decode ingredient lists and add new products to the open database. Apache-2.0.
@@ -44,3 +65,9 @@ curation:
   lenses: []
 visibility: keep
 ---
+
+Open Food Facts is the official app for the Open Food Facts database, a collaborative collection of food product data. Point the camera at a barcode and you get the ingredients, nutrition facts, additives, allergens and Nutri-Score. You can also set the criteria you care about, such as allergens, salt or ultra-processed food, and each scan then shows green when the product fits, red when there is a problem, or grey when the database does not know enough yet.
+
+That grey state is where the app differs from a plain lookup tool. It asks you to photograph the product, and those photos feed the same open database the app reads from, so every shopper can fill a gap for the next one. You can also compare products within a food category on your own terms.
+
+The app is free on Google Play, F-Droid, the Amazon Appstore and the App Store, and Google Play offers a beta channel that gets new versions a few days early. It is built in Flutter by the Open Food Facts community, alongside a Dart package that other developers can use to reach the same API.

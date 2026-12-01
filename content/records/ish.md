@@ -20,15 +20,21 @@ distribution:
       platform: ios
       label: App Store
       url: https://apps.apple.com/us/app/ish-shell/id1436902243
-      verified: false
+      verified: true
 tags:
   - emulator
   - hacktoberfest
   - linux-shell
   - terminal
-bestFor: []
-whyListed: []
-caveats: []
+bestFor:
+  - "People who want a local shell on an iPhone or iPad for scripts, text processing and small command-line jobs."
+whyListed:
+  - "Runs an Alpine Linux userland on iPhone and iPad through user-mode x86 emulation, with packages from Alpine's repositories."
+  - "Free, and available through the App Store as well as TestFlight and AltStore."
+caveats:
+  - "Everything runs through an emulator, so it is much slower than native code and heavy jobs are impractical."
+  - "It emulates 32-bit x86, so software has to be available for that architecture."
+  - "The App Store version is old; recent fixes ship as TestFlight and GitHub pre-release builds."
 seo:
   title: "iSH: Linux Shell for iPhone and iPad"
   description: iSH runs a Linux shell on your iPhone and iPad through x86 emulation, so you can use real command-line tools on a mobile device. GPL-3.0.
@@ -49,3 +55,9 @@ curation:
     - production-like
 visibility: keep
 ---
+
+iSH puts a Linux shell on an iPhone or iPad. It runs a small Alpine Linux environment locally on the device, so you get the familiar BusyBox tools for moving and editing files and can install more packages from Alpine's repositories. An extra keyboard row adds Ctrl and the other keys a terminal needs, and on an iPad it becomes a pocket terminal on a bigger screen.
+
+iOS does not let apps run Linux programs directly, so iSH emulates an x86 processor in user mode and translates Linux system calls. The emulator is an interpreter rather than a JIT, so heavier programs feel slow. For quick scripts, text processing and file work it is often all you need.
+
+Get it free from the App Store, through the TestFlight beta or AltStore, or build it with Xcode. The App Store version has not changed in a while; newer builds land in the TestFlight beta and as pre-releases on GitHub.
