@@ -1,8 +1,12 @@
 name: Sync GitHub
 
 on:
+  # The built-in token allows about 1,000 API requests an hour and each
+  # record costs several, so one run cannot refresh the whole directory.
+  # Daily runs take the 100 stalest records not synced in six days; a
+  # push takes up to 20, newly added records first.
   schedule:
-    - cron: "0 3 * * 0"
+    - cron: "0 3 * * *"
   # A record merged on Monday used to wait until Sunday for its first
   # metadata sync. With no stars and no pushedAt it sorted last on every
   # order the directory offers — including "Recently added", where it
@@ -37,7 +41,7 @@ jobs:
       - name: Sync GitHub metadata
         id: sync
         continue-on-error: true
-        run: pnpm exec grove sync github --strict
+        run: pnpm exec grove sync github --strict --max-age ${{ github.event_name == 'push' && '1' || '6' }} --limit ${{ github.event_name == 'push' && '20' || '100' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: peter-evans/create-pull-request@v6
