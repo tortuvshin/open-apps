@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "slug": "off-grid-ai-desktop",
+  "repoUrl": "https://github.com/off-grid-ai/OGAD",
+  "source": "api",
+  "lastSuccessAt": "2026-11-30T03:24:12.588Z",
+  "partialFailures": [],
+  "sourceDescription": "Your private, on-device personal AI assistant for macOS, Windows and Linux. Chat, create, search files, and connect tools with local models. Includes an OpenAI-compatible API. Opt-in Pro sees, remembers, reflects, and acts with your approval, for one payment. No cloud or account.",
+  "github": {
+    "repository": {
+      "full_name": "off-grid-ai/OGAD",
+      "stargazers_count": 180,
+      "forks_count": 33,
+      "open_issues_count": 21,
+      "language": "TypeScript",
+      "pushed_at": "2026-11-29T09:20:02Z",
+      "updated_at": "2026-11-29T21:52:33Z",
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "ai-assistant",
+        "ai-memory",
+        "ai-second-brain",
+        "ambient-ai",
+        "image-generation",
+        "llm",
+        "local-ai",
+        "local-ai-assistant",
+        "local-first",
+        "local-llm",
+        "mcp",
+        "multimodal-ai",
+        "offline-ai",
+        "offline-ai-assistant",
+        "on-device-ai",
+        "openai-compatible",
+        "personal-ai-assistant",
+        "privacy",
+        "private-ai-assistant",
+        "rag"
+      ]
+    },
+    "latestReleaseAt": "2026-11-27T16:58:25Z",
+    "homepage": "getoffgridai.co/pro",
+    "sync": {
+      "syncedAt": "2026-11-30T03:24:12.588Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/off-grid-ai/OGAD/releases/latest",
+        "facts": {
+          "tag": "v0.0.61",
+          "assets": [
+            "OffGrid-latest-amd64.deb",
+            "OffGrid-latest.AppImage",
+            "off-grid-ai-0.0.61.AppImage",
+            "off-grid-ai_0.0.61_amd64.deb"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/off-grid-ai/OGAD/releases/tag/v0.0.61",
+          "fetchedAt": "2026-11-30T03:24:08.968Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/off-grid-ai/OGAD/releases/latest",
+        "facts": {
+          "tag": "v0.0.61",
+          "assets": [
+            "OffGrid-0.0.61.dmg",
+            "OffGrid-latest.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/off-grid-ai/OGAD/releases/tag/v0.0.61",
+          "fetchedAt": "2026-11-30T03:24:08.968Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/off-grid-ai/OGAD/releases/latest",
+        "facts": {
+          "tag": "v0.0.61",
+          "assets": [
+            "OffGrid-latest-setup.exe",
+            "off-grid-ai-0.0.61-setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/off-grid-ai/OGAD/releases/tag/v0.0.61",
+          "fetchedAt": "2026-11-30T03:24:08.968Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/off-grid-ai/OGAD/blob/fe1b086f7cb9855928287dd056614c59d5c9537d/resources/icon.png",
+        "path": "resources/icon.png",
+        "blobSha": "14b8bc205a0a92e7e4ed803cd1fda631afc9b066",
+        "format": "png",
+        "bytes": 211112,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/off-grid-ai/OGAD/blob/fe1b086f7cb9855928287dd056614c59d5c9537d/resources/icon.png",
+          "fetchedAt": "2026-11-30T03:24:08.968Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

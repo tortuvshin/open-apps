@@ -3,7 +3,7 @@
   "slug": "ehpanda",
   "repoUrl": "https://github.com/EhPanda-Team/EhPanda",
   "source": "api",
-  "lastSuccessAt": "2026-11-15T10:31:12.758Z",
+  "lastSuccessAt": "2026-11-30T03:20:13.672Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:09:39.642Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/EhPanda-Team/EhPanda/releases{/id}",
       "deployments_url": "https://api.github.com/repos/EhPanda-Team/EhPanda/deployments",
       "created_at": "2020-10-28T14:32:59Z",
-      "updated_at": "2026-11-15T01:32:48Z",
-      "pushed_at": "2026-11-15T07:15:58Z",
+      "updated_at": "2026-11-29T15:22:38Z",
+      "pushed_at": "2026-11-30T01:15:36Z",
       "git_url": "git://github.com/EhPanda-Team/EhPanda.git",
       "ssh_url": "git@github.com:EhPanda-Team/EhPanda.git",
       "clone_url": "https://github.com/EhPanda-Team/EhPanda.git",
       "svn_url": "https://github.com/EhPanda-Team/EhPanda",
       "homepage": "https://ehpanda.app",
       "size": 78381,
-      "stargazers_count": 4058,
+      "stargazers_count": 4081,
       "watchers_count": 3907,
       "language": "Swift",
       "has_issues": true,
@@ -118,7 +118,7 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 264,
+      "forks_count": 265,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -208,7 +208,7 @@
       "contributorsKnown": 22
     },
     "sync": {
-      "syncedAt": "2026-11-15T10:31:12.758Z",
+      "syncedAt": "2026-11-30T03:20:13.672Z",
       "source": "api"
     },
     "languages": {
@@ -248,6 +248,8 @@
           "tag": "3.0.0",
           "assets": [
             "EhPanda-AltStore.ipa",
+            "EhPanda-AltStorePAL-647d58c8-9641-3e96-9f9f-cce15e24ce2c.ipa",
+            "EhPanda-AltStorePAL-e02d8e15-2647-3a6b-928d-038446b3e5e1.ipa",
             "EhPanda-GitHub.ipa",
             "EhPanda-SideStore.ipa"
           ]
@@ -255,7 +257,7 @@
         "provenance": {
           "source": "github-releases",
           "url": "https://github.com/EhPanda-Team/EhPanda/releases/tag/3.0.0",
-          "fetchedAt": "2026-11-15T10:31:09.925Z"
+          "fetchedAt": "2026-11-30T03:20:11.051Z"
         }
       }
     ],

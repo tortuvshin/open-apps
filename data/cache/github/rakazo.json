@@ -3,7 +3,7 @@
   "slug": "rakazo",
   "repoUrl": "https://github.com/elie222/rakazo",
   "source": "api",
-  "lastSuccessAt": "2026-11-15T10:37:23.520Z",
+  "lastSuccessAt": "2026-11-30T03:26:17.857Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:12:38.204Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "elie222/rakazo",
-      "stargazers_count": 8487,
-      "forks_count": 1538,
-      "open_issues_count": 224,
+      "stargazers_count": 10232,
+      "forks_count": 1838,
+      "open_issues_count": 506,
       "language": "TypeScript",
-      "pushed_at": "2026-11-15T09:57:53Z",
-      "updated_at": "2026-11-15T10:35:21Z",
+      "pushed_at": "2026-11-30T01:04:36Z",
+      "updated_at": "2026-11-30T03:19:51Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -50,20 +50,24 @@
       },
       "topics": [
         "ai-agents",
+        "ai-assistant",
         "chatgpt",
         "docker",
         "electron",
         "expo",
         "grok",
+        "grok-bot",
+        "grok-bot-alternative",
         "llm",
+        "open-source",
         "self-hosted",
         "typescript"
       ]
     },
-    "latestReleaseAt": "2026-11-12T14:44:13Z",
+    "latestReleaseAt": "2026-11-24T16:05:41Z",
     "homepage": "https://rakazo.com",
     "sync": {
-      "syncedAt": "2026-11-15T10:37:23.520Z",
+      "syncedAt": "2026-11-30T03:26:17.857Z",
       "source": "api"
     }
   },
@@ -90,15 +94,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/elie222/rakazo/releases/latest",
         "facts": {
-          "tag": "v0.11.0",
+          "tag": "v0.16.0",
           "assets": [
-            "Rakazo-0.11.0.AppImage"
+            "Rakazo-0.16.0.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/elie222/rakazo/releases/tag/v0.11.0",
-          "fetchedAt": "2026-11-15T10:37:20.877Z"
+          "url": "https://github.com/elie222/rakazo/releases/tag/v0.16.0",
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       },
       {
@@ -107,15 +111,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/elie222/rakazo/releases/latest",
         "facts": {
-          "tag": "v0.11.0",
+          "tag": "v0.16.0",
           "assets": [
-            "Rakazo-0.11.0-universal.dmg"
+            "Rakazo-0.16.0-universal.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/elie222/rakazo/releases/tag/v0.11.0",
-          "fetchedAt": "2026-11-15T10:37:20.877Z"
+          "url": "https://github.com/elie222/rakazo/releases/tag/v0.16.0",
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       },
       {
@@ -124,15 +128,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/elie222/rakazo/releases/latest",
         "facts": {
-          "tag": "v0.11.0",
+          "tag": "v0.16.0",
           "assets": [
-            "Rakazo-Setup-0.11.0.exe"
+            "Rakazo-Setup-0.16.0.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/elie222/rakazo/releases/tag/v0.11.0",
-          "fetchedAt": "2026-11-15T10:37:20.877Z"
+          "url": "https://github.com/elie222/rakazo/releases/tag/v0.16.0",
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       },
       {
@@ -143,7 +147,7 @@
         "facts": {
           "repository": "aur",
           "package": "rakazo-bin",
-          "version": "0.11.0",
+          "version": "0.16.0",
           "project": "rakazo",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -151,51 +155,37 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rakazo/versions",
-          "fetchedAt": "2026-11-15T10:37:20.877Z"
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       }
     ],
     "logos": [
       {
-        "url": "https://github.com/elie222/rakazo/blob/547d45f83252c4c7247b79e0b29336a873f709f3/apps/www/public/icon-512.png",
+        "url": "https://github.com/elie222/rakazo/blob/5697246408fb3578093aba01515ad0e115348116/apps/www/public/icon-512.png",
         "path": "apps/www/public/icon-512.png",
-        "blobSha": "6a4d91e6567d47ea27ef4a78f74b0ec0cb0b44a9",
+        "blobSha": "757f67c692ba540709df097329f61e28f896233c",
         "format": "png",
-        "bytes": 347705,
+        "bytes": 211120,
         "width": 512,
         "height": 512,
         "provenance": {
           "source": "web-manifest",
-          "url": "https://github.com/elie222/rakazo/blob/547d45f83252c4c7247b79e0b29336a873f709f3/apps/www/public/site.webmanifest",
-          "fetchedAt": "2026-10-25T08:18:10.112Z"
+          "url": "https://github.com/elie222/rakazo/blob/5697246408fb3578093aba01515ad0e115348116/apps/www/public/site.webmanifest",
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       },
       {
-        "url": "https://github.com/elie222/rakazo/blob/86b67f58359e4a9966ce9af98d1128921ff794ce/apps/desktop/assets/icon.png",
-        "path": "apps/desktop/assets/icon.png",
-        "blobSha": "7354fc44f04093a34a70249b70b6eb1124d0781f",
+        "url": "https://github.com/elie222/rakazo/blob/5697246408fb3578093aba01515ad0e115348116/apps/exact/assets/logo.png",
+        "path": "apps/exact/assets/logo.png",
+        "blobSha": "f0e2e53979e9544542d716cdb8683f416a806f1d",
         "format": "png",
-        "bytes": 1408793,
-        "width": 1024,
-        "height": 1024,
+        "bytes": 31269,
+        "width": 160,
+        "height": 160,
         "provenance": {
           "source": "repo-asset",
-          "url": "https://github.com/elie222/rakazo/blob/86b67f58359e4a9966ce9af98d1128921ff794ce/apps/desktop/assets/icon.png",
-          "fetchedAt": "2026-10-22T15:09:10.754Z"
-        }
-      },
-      {
-        "url": "https://github.com/elie222/rakazo/blob/72fa5f60ad73392abf0e4b5724e95d4dcf517de7/apps/mobile/assets/icon.png",
-        "path": "apps/mobile/assets/icon.png",
-        "blobSha": "2c0e6df4a507069086387bb545d1ef8c96cf81bb",
-        "format": "png",
-        "bytes": 1011286,
-        "width": 1024,
-        "height": 1024,
-        "provenance": {
-          "source": "repo-asset",
-          "url": "https://github.com/elie222/rakazo/blob/72fa5f60ad73392abf0e4b5724e95d4dcf517de7/apps/mobile/assets/icon.png",
-          "fetchedAt": "2026-09-28T17:12:35.352Z"
+          "url": "https://github.com/elie222/rakazo/blob/5697246408fb3578093aba01515ad0e115348116/apps/exact/assets/logo.png",
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       },
       {
@@ -210,6 +200,20 @@
           "source": "repo-asset",
           "url": "https://github.com/elie222/rakazo/blob/86b67f58359e4a9966ce9af98d1128921ff794ce/apps/web/public/icon-192.png",
           "fetchedAt": "2026-10-22T15:09:10.754Z"
+        }
+      },
+      {
+        "url": "https://github.com/elie222/rakazo/blob/5697246408fb3578093aba01515ad0e115348116/apps/web/public/icon-512.png",
+        "path": "apps/web/public/icon-512.png",
+        "blobSha": "6a4d91e6567d47ea27ef4a78f74b0ec0cb0b44a9",
+        "format": "png",
+        "bytes": 347705,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/elie222/rakazo/blob/5697246408fb3578093aba01515ad0e115348116/apps/web/public/icon-512.png",
+          "fetchedAt": "2026-11-30T03:26:14.914Z"
         }
       }
     ],
