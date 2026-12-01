@@ -42,8 +42,8 @@ tags:
   - foss-alternative
   - offline-first
   - privacy
-  - desktop-app
-  - cross-platform
+  - ai-chat
+  - local-llm
 bestFor:
   - Chatting with an open model on your own laptop, with no account and no internet connection.
   - Trying models from Hugging Face without the command line.

@@ -34,25 +34,14 @@ distribution:
       url: https://github.com/twentyhq/twenty/releases
       verified: true
 tags:
-  - ai
-  - ai-agents
   - crm
-  - docker-compose
-  - foss-alternative
-  - gpt-integration
-  - graphql
-  - mcp
-  - mcp-server
-  - nestjs
-  - open-source
-  - postgres
-  - postgresql
-  - react
   - sales
-  - self-hosted
-  - typescript
-  - web-app
   - workflow
+  - ai-agents
+  - mcp
+  - graphql
+  - self-hosted
+  - foss-alternative
 bestFor:
   - Engineering-led teams (5–200 people) who want to version their CRM schema in git
   - Replacing Salesforce Sales/Service clouds with a self-hostable, programmable alternative

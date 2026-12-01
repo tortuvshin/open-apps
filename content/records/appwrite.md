@@ -30,9 +30,8 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - developer-tools
   - foss-alternative
-  - web-app
+  - backend-as-a-service
 bestFor:
   - Teams that want auth, database, storage, functions and hosting from one self-hosted platform.
   - Mobile apps built with Flutter, Swift, Kotlin or React Native.

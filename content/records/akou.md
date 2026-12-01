@@ -43,8 +43,6 @@ distribution:
 tags:
   - foss-alternative
   - privacy
-  - desktop-app
-  - productivity
   - self-hosted
 bestFor:
   - Recording calls in any app without a bot joining the meeting or a virtual audio driver.

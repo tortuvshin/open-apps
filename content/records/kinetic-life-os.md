@@ -23,12 +23,9 @@ distribution:
       url: https://daoyi2026.github.io/kinetic-life-os/
       verified: true
 tags:
-  - open-source
-  - web-app
   - pwa
   - local-first
   - privacy
-  - productivity
   - project-management
   - calendar
   - journaling

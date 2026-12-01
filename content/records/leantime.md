@@ -32,8 +32,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
-  - web-app
+  - project-management
+  - time-tracking
 bestFor:
   - Small and mid-sized teams leaving Jira who find it too heavy for everyday work.
   - Teams that want goals, strategy canvases and tasks in the same place.

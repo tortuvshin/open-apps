@@ -17,10 +17,9 @@ licenses:
 links:
   github: https://github.com/RIP-Comm/sossoldi
 tags:
-  - dart
-  - flutter
   - personal-finance
   - wealth-management
+  - expense-tracker
 seo:
   title: "Sossoldi Review: Net Worth and Finance Tracker"
   description: Sossoldi tracks net worth, expenses, income and investments on iOS, Android, desktop and

@@ -16,25 +16,11 @@ licenses:
 links:
   github: https://github.com/LinwoodDev/Butterfly
 tags:
-  - android
-  - app
-  - cross-platform
-  - customizable
-  - dart
-  - dartlang
-  - drawing
-  - flutter
-  - linux
-  - note
-  - note-taking
   - notes
-  - notes-app
-  - onenote
-  - opensource
-  - productivity
-  - web
-  - windows
+  - drawing
   - writing
+  - onenote
+  - customizable
 seo:
   title: "Butterfly Review: Infinite Canvas Notes App"
   description: Butterfly is a note-taking and drawing app with an infinite canvas for ink, text,

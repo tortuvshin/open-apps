@@ -34,8 +34,7 @@ tags:
   - foss-alternative
   - offline-first
   - privacy
-  - desktop-app
-  - productivity
+  - dictation
 bestFor:
   - Private, on-device dictation on a recent Mac with no subscription.
   - Different output per app — casual in chat, formal in email — set up once.

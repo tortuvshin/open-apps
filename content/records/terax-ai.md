@@ -9,14 +9,11 @@ platforms:
   - windows
   - linux
 tags:
-  - agents
-  - ai
   - code-editor
+  - ai-agents
+  - ai
   - libghostty
-  - linux
-  - macos
   - reactjs
-  - rust
 licenses:
   - apache-2.0
 links:

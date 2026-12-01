@@ -22,12 +22,8 @@ links:
   website: https://cortexdocs.dev
   docs: https://docs.cortexdocs.dev
 tags:
-  - developer-tools
-  - open-source
-  - cross-platform
   - cli
   - documentation
-  - real-app
   - api-documentation
   - code-generation
   - mcp

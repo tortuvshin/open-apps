@@ -33,10 +33,7 @@ distribution:
       url: https://loofah.io
       verified: true
 tags:
-  - open-source
   - offline-first
-  - desktop-app
-  - productivity
   - privacy
   - notes
   - cli

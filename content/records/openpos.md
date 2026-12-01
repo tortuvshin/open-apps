@@ -9,13 +9,9 @@ platforms:
   - ios
   - android
 tags:
-  - android
-  - ios
-  - flutter
-  - offline-first
   - point-of-sale
-  - pos
   - cash-register
+  - offline-first
   - privacy
 licenses:
   - mit

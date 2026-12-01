@@ -27,9 +27,9 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - productivity
   - self-hosted
+  - ai-agents
+  - multi-agent
 bestFor:
   - Multi-step jobs that split naturally into parallel parts — research, then write, then build.
   - Recurring work that should run on a schedule while you are away.

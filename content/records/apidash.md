@@ -20,21 +20,10 @@ licenses:
 links:
   github: https://github.com/foss42/apidash
 tags:
-  - api
   - api-client
   - api-testing
-  - dart
-  - developer-tools
-  - flutter
-  - flutter-apps
-  - flutter-desktop
   - graphql
-  - graphql-api
-  - graphql-client
-  - gssoc
-  - hacktoberfest
   - http-client
-  - http-requests
   - postman
   - rest-api
   - server-sent-events

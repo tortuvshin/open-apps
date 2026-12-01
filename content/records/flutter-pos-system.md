@@ -16,11 +16,10 @@ licenses:
 links:
   github: https://github.com/evan361425/flutter-pos-system
 tags:
-  - android-app
-  - app
-  - flutter
-  - ios-app
-  - possystem
+  - point-of-sale
+  - offline-first
+  - restaurant
+  - inventory-management
 seo:
   title: "Flutter POS System Review: Offline Shop POS"
   description: Flutter POS System is an offline point-of-sale app for small shops and restaurants, keeping menus, orders, stock and receipts on-device. Apache-2.0.

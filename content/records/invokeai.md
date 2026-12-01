@@ -31,10 +31,9 @@ distribution:
       url: https://github.com/invoke-ai/launcher/releases/latest
       verified: true
 tags:
-  - media
+  - image-generation
   - design-tools
   - offline-first
-  - desktop-app
   - self-hosted
 bestFor:
   - Artists who want to paint, mask, inpaint and outpaint on a canvas rather than wire nodes.

@@ -33,10 +33,8 @@ distribution:
       verified: true
 tags:
   - offline-first
-  - desktop-app
-  - cross-platform
   - privacy
-  - media
+  - transcription
 bestFor:
   - Batch-transcribing a folder of recordings on a laptop GPU.
   - Subtitles sized for videos and reels.

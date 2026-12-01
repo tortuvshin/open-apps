@@ -43,8 +43,8 @@ distribution:
       url: https://casama.ai/self-hosted
 tags:
   - self-hosted
-  - cross-platform
-  - desktop-app
+  - ai-agents
+  - sandbox
 bestFor:
   - Handing browsing, form filling, file work and code to a bot while keeping approval over risky steps.
   - Reading how an agent app's Flutter clients, in-computer agent and safety rules are built.

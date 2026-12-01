@@ -35,8 +35,8 @@ distribution:
 tags:
   - self-hosted
   - privacy
-  - web-app
-  - productivity
+  - ai-chat
+  - ollama
 bestFor:
   - A private chat interface for Ollama that starts with one npx command.
   - Agent tasks that need an isolated workspace with a terminal and live preview.

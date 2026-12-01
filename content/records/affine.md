@@ -42,7 +42,6 @@ tags:
   - notes
   - offline-first
   - self-hosted
-  - desktop-app
 bestFor:
   - Moving notes, wikis and planning off Notion and whiteboarding off Miro into one tool.
   - People who think visually and want to drag the same blocks between a page and a canvas.

@@ -27,8 +27,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - productivity
+  - ai-agents
+  - chat
   - privacy
 bestFor:
   - Using your existing Claude or ChatGPT subscription through their CLIs as a team of bots, with no

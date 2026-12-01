@@ -33,8 +33,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
-  - productivity
+  - no-code
+  - spreadsheet
 bestFor:
   - Moving an Airtable base to your own server with a permissive licence.
   - Building a simple app or portal on top of your tables and publishing it on your own domain.

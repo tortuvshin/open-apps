@@ -21,8 +21,8 @@ distribution:
       url: https://docs.kaeso.app
 tags:
   - self-hosted
-  - web-app
-  - open-source
+  - ai-gateway
+  - llm
 submittedBy: dvnold
 seo:
   title: "Kaeso: Open Source Self-Hosted AI Gateway"

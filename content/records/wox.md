@@ -27,9 +27,9 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - cross-platform
-  - productivity
+  - app-launcher
+  - file-search
+  - plugins
 bestFor:
   - One launcher across Windows, macOS and Linux with the same plugins and keybindings.
   - Writing your own commands as Node.js or Python plugins.

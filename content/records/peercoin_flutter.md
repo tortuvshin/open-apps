@@ -19,16 +19,11 @@ licenses:
 links:
   github: https://github.com/peercoin/peercoin_flutter
 tags:
-  - android
-  - dart
-  - electrumx
-  - flutter
-  - flutter-app
-  - ios
+  - wallet
+  - cryptocurrency
   - peercoin
   - proof-of-stake
-  - web
-  - wallet
+  - electrumx
 seo:
   title: "Peercoin Flutter Review: Peercoin Wallet App"
   description: Peercoin Flutter is a self-custodial light wallet for Peercoin on Android, iOS and the web, with seed phrase backup and testnet support. AGPL-3.0.

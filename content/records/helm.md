@@ -27,8 +27,6 @@ distribution:
       url: https://github.com/devShakib015/helm/releases/latest
       verified: true
 tags:
-  - open-source
-  - desktop-app
   - system-monitor
   - disk-cleaner
   - duplicate-finder

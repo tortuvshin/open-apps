@@ -25,8 +25,7 @@ distribution:
       url: https://github.com/andrewyng/openworker/releases/latest
       verified: true
 tags:
-  - desktop-app
-  - productivity
+  - ai-agents
   - security
   - privacy
 bestFor:

@@ -25,9 +25,6 @@ distribution:
       url: https://github.com/Sutera-Diffusus/WeChat-daily/releases
       verified: false
 tags:
-  - open-source
-  - desktop-app
-  - productivity
   - privacy
   - chat
   - notes

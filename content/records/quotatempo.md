@@ -17,10 +17,9 @@ links:
   github: https://github.com/Ishikawa-Hidekazu/quota-tempo
   website: https://ishikawa.co/en/products/quotatempo/
 tags:
-  - open-source
-  - desktop-app
-  - developer-tools
-  - productivity
+  - menu-bar
+  - codex
+  - claude-code
   - privacy
 bestFor:
   - Mac users who want to pace Codex and Claude capacity across each weekly quota window.

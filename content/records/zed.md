@@ -34,8 +34,8 @@ distribution:
       url: https://github.com/zed-industries/zed/releases/latest
       verified: true
 tags:
-  - desktop-app
-  - developer-tools
+  - code-editor
+  - ai-coding-agent
   - foss-alternative
 bestFor:
   - An AI-capable editor that is not a fork of VS Code.

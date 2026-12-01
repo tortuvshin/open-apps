@@ -24,12 +24,9 @@ distribution:
       url: https://apps.apple.com/us/app/onion-browser/id519296448
       verified: false
 tags:
-  - anonymity
   - browser
-  - mobile
-  - mpl
-  - objective-c
-  - onion
+  - tor
+  - anonymity
   - privacy
 bestFor: []
 whyListed: []

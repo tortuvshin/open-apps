@@ -28,8 +28,6 @@ distribution:
       url: https://github.com/devShakib015/mise/releases/latest
       verified: true
 tags:
-  - open-source
-  - desktop-app
   - restaurant
   - point-of-sale
   - offline-first

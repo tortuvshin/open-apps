@@ -17,11 +17,9 @@ licenses:
 links:
   github: https://github.com/dreautall/waterfly-iii
 tags:
-  - android
-  - application
   - firefly-iii
-  - fireflyiii
-  - flutter
+  - personal-finance
+  - budget-tracker
   - material-design-3
 seo:
   title: "Waterfly III Review: Firefly III App for Android"

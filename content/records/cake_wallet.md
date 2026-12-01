@@ -19,24 +19,14 @@ licenses:
 links:
   github: https://github.com/cake-tech/cake_wallet
 tags:
-  - android
-  - bitcoin
-  - bitcoin-cash
-  - btc
-  - cryptocurrency
-  - ethereum
-  - haven
-  - ios
-  - linux
-  - litecoin
-  - ltc
-  - macos
-  - monero
-  - nano
-  - polygon
-  - solana
   - wallet
-  - xmr
+  - cryptocurrency
+  - bitcoin
+  - monero
+  - ethereum
+  - litecoin
+  - solana
+  - polygon
 seo:
   title: "Cake Wallet Review: Monero and Bitcoin Wallet"
   description: Cake Wallet is a non-custodial crypto wallet for Monero, Bitcoin, Ethereum, Litecoin,

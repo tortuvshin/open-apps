@@ -34,8 +34,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
-  - web-app
+  - project-management
+  - time-tracking
 bestFor:
   - Organisations replacing Jira or MS Project with a self-hosted tool they control.
   - Mixed teams that need both agile boards and classic Gantt scheduling in one place.

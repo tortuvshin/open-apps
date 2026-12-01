@@ -26,8 +26,9 @@ distribution:
       url: https://sol.ospfranco.com
       verified: true
 tags:
-  - desktop-app
-  - productivity
+  - app-launcher
+  - window-management
+  - clipboard-manager
 bestFor:
   - Mac users who want Raycast-style built-ins — window management, clipboard, calendar, emoji — with
     no extensions to install.

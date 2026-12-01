@@ -21,12 +21,9 @@ links:
   github: https://github.com/enrique-lozano/Monekin
 tags:
   - finance-management
-  - flutter-app
-  - hybrid-app
-  - material-design
   - money-manager
-  - open-source
   - personal-finances
+  - material-design
 seo:
   title: "Monekin Review: Offline Personal Finance App"
   description: Monekin is an offline finance app for accounts, budgets, goals, investments and debts in 50+ currencies, with no account, ads or internet needed. AGPL-3.0.

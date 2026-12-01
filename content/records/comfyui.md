@@ -32,11 +32,10 @@ distribution:
       url: https://github.com/Comfy-Org/ComfyUI/releases/latest
       verified: true
 tags:
-  - media
+  - image-generation
   - design-tools
   - offline-first
   - self-hosted
-  - desktop-app
 bestFor:
   - Generating images and video with open models on your own GPU, with full control over every step.
   - Building a repeatable pipeline once and re-running it, locally or through the API.

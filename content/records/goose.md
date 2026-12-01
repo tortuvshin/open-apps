@@ -32,9 +32,9 @@ distribution:
       url: https://goose-docs.ai/docs/getting-started/installation
       verified: true
 tags:
-  - desktop-app
+  - ai-agents
+  - ai-coding-agent
   - cli
-  - developer-tools
   - foss-alternative
 bestFor:
   - An agent that codes but also researches, writes and automates, in one app.

@@ -31,8 +31,7 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
-  - productivity
+  - form-builder
 bestFor:
   - Contact, signup and order forms embedded on your own sites.
   - Teams that want Typeform-style or classic layouts without per-response limits.

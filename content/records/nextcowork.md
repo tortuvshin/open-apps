@@ -27,8 +27,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - developer-tools
+  - ai-coding-agent
+  - agent-orchestration
 bestFor:
   - Developers who want Cowork-style agents next to an editor, terminal and Git in one window.
   - Running several agent sessions side by side on different workspaces.

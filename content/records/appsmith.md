@@ -32,8 +32,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - developer-tools
-  - web-app
+  - internal-tools
+  - low-code
 bestFor:
   - Engineering teams building admin panels and CRUD tools on existing databases.
   - Internal apps that need custom JavaScript between queries and widgets.

@@ -34,8 +34,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
-  - web-app
+  - project-management
+  - kanban
 bestFor:
   - Small teams that find Linear or Jira heavier than they need.
   - A self-hosted tracker whose tasks move when pull requests and commits happen on GitHub or Gitea.

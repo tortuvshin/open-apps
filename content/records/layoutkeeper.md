@@ -9,12 +9,8 @@ platforms:
 licenses:
   - gpl-3.0
 tags:
-  - desktop-app
-  - open-source
-  - productivity
   - window-management
   - multi-monitor
-  - swift
   - swiftui
 bestFor:
   - Restoring window positions, sizes, and Mission Control Spaces when switching between home and office external monitors on a MacBook.

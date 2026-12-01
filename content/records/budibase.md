@@ -31,8 +31,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - developer-tools
-  - web-app
+  - internal-tools
+  - low-code
 bestFor:
   - IT and operations teams handling requests, approvals and issue reports in one place.
   - Internal apps and automations with unlimited users on a self-hosted instance.

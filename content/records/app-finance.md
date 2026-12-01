@@ -15,15 +15,9 @@ links:
   github: https://github.com/lyskouski/app-finance
 tags:
   - accounting
-  - budget-app
   - budget-tracker
-  - finance-app
-  - finance-application
   - finance-management
-  - finance-tracker
-  - flutter-app
   - money-manager
-  - open-source
   - personal-finances
 seo:
   title: "Fingrom Review: Ad-Free Personal Finance App"

@@ -32,10 +32,6 @@ distribution:
       url: https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest
       verified: true
 tags:
-  - open-source
-  - desktop-app
-  - cross-platform
-  - productivity
   - ai
   - local-first
   - creative-writing

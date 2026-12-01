@@ -31,8 +31,7 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - developer-tools
+  - app-builder
   - privacy
 bestFor:
   - Building web apps from prompts without handing your code or ideas to a hosted builder.

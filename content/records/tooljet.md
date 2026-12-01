@@ -35,8 +35,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - developer-tools
-  - web-app
+  - internal-tools
+  - low-code
 bestFor:
   - Internal tools that need a small database of their own beside external sources.
   - Teams that want Python as well as JavaScript inside their apps.

@@ -49,19 +49,11 @@ tags:
   - remote-desktop
   - remote-access
   - remote-control
-  - lan
   - vpn
-  - mdns
-  - privacy
   - homelab
   - self-hosted
+  - privacy
   - rust
-  - flutter
-  - desktop-app
-  - windows
-  - macos
-  - linux
-  - android
 bestFor:
   - Remote control between devices that are already reachable over a LAN or VPN.
   - Home labs, offices, classrooms, and on-site support that do not need Internet rendezvous.

@@ -27,13 +27,11 @@ distribution:
       url: https://manawg.com/en/demo
 tags:
   - self-hosted
-  - open-source
   - pwa
   - nextjs
   - postgresql
   - docker-compose
   - foss-alternative
-  - web-app
 bestFor:
   - Flatmates who want one shared app instead of a split-bill app, a chore app and a group chat
   - Self-hosters who want a Splitwise alternative on a small server

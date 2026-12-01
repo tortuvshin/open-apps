@@ -39,9 +39,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - cross-platform
-  - productivity
+  - dictation
+  - speech-to-text
 bestFor:
   - Dictating names, jargon and product terms that other apps keep misspelling.
   - Switching between polished, verbatim and chat-style output by writing style.

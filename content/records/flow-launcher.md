@@ -24,8 +24,9 @@ distribution:
       url: https://github.com/Flow-Launcher/Flow.Launcher/releases/latest
       verified: true
 tags:
-  - desktop-app
-  - productivity
+  - app-launcher
+  - file-search
+  - plugins
 bestFor:
   - Windows users who want a Raycast- or Alfred-style launcher with deep file search.
   - Searching file contents through Everything or the Windows index.

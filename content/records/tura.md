@@ -35,13 +35,10 @@ distribution:
       url: https://turaai.net/
       verified: true
 tags:
-  - coding-agent
-  - developer-tools
-  - local-first
-  - llm
+  - ai-coding-agent
   - terminal
-  - cross-platform
-  - desktop
+  - llm
+  - local-first
 bestFor:
   - Developers studying a Rust-first coding agent with terminal, TUI, and Tauri desktop surfaces.
   - Teams comparing persistent task state and evidence-backed verification in one local application.

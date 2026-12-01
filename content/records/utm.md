@@ -19,12 +19,10 @@ links:
 distribution:
   channels: []
 tags:
-  - apple
-  - emulation
-  - jailbreak
-  - qemu
-  - utm
   - virtual-machines
+  - emulation
+  - qemu
+  - jailbreak
 bestFor: []
 whyListed: []
 caveats: []

@@ -39,9 +39,8 @@ distribution:
 tags:
   - self-hosted
   - privacy
-  - desktop-app
-  - productivity
-  - cross-platform
+  - ai-chat
+  - ai-agents
 bestFor:
   - A private "ChatGPT over our documents" for a team, with per-user permissions.
   - Running entirely on one computer with a local model and the built-in vector database.

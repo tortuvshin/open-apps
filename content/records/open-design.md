@@ -38,19 +38,13 @@ distribution:
       url: https://open-design.ai/zh/pricing/
       verified: true
 tags:
-  - open-source
   - foss-alternative
   - self-hosted
-  - cross-platform
-  - desktop-app
-  - web-app
   - design-tools
-  - developer-tools
   - ai
   - claude
   - codex
   - mcp
-  - mvp
 bestFor:
   - Teams that want a portable design contract (`DESIGN.md`) checked into git and applied across
     repos

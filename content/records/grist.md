@@ -38,8 +38,7 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
-  - productivity
+  - spreadsheet
 bestFor:
   - Spreadsheet users who need structure, references between tables and fine-grained access rules.
   - Formulas written in Python, with the standard library available.

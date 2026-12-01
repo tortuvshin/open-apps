@@ -39,10 +39,9 @@ distribution:
       verified: true
 tags:
   - offline-first
-  - desktop-app
-  - cross-platform
   - privacy
-  - media
+  - transcription
+  - whisper
 bestFor:
   - Transcribing interviews, lectures and recorded meetings without uploading them.
   - Making subtitles (SRT or VTT) for video.

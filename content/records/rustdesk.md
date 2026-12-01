@@ -17,25 +17,14 @@ licenses:
 links:
   github: https://github.com/rustdesk/rustdesk
 tags:
-  - android
+  - remote-desktop
+  - remote-control
+  - teamviewer
   - anydesk
-  - dart
-  - flatpak
-  - flutter
-  - flutter-apps
-  - ios
-  - linux
-  - macos
   - p2p
   - rdp
-  - remote-control
-  - remote-desktop
-  - rust
-  - rust-lang
-  - teamviewer
   - vnc
-  - wayland
-  - windows
+  - rust
 relations:
   - type: alternative-to
     to: teamviewer

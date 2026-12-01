@@ -17,15 +17,11 @@ licenses:
 links:
   github: https://github.com/xpavle00/Habo
 tags:
-  - android
-  - backup
-  - e2e-encryption
-  - flutter
   - habit-tracker
-  - ios
-  - minimalistic
-  - simple
+  - end-to-end-encryption
   - sync
+  - backup
+  - minimalist
 seo:
   title: "Habo Review: Privacy-First Habit Tracker"
   description: Habo is a privacy-first habit tracker for iOS and Android that keeps habits and streaks on your device, with optional end-to-end encrypted sync. GPL-3.0.

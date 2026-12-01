@@ -35,8 +35,7 @@ tags:
   - foss-alternative
   - offline-first
   - privacy
-  - desktop-app
-  - productivity
+  - dictation
 bestFor:
   - Private dictation into any Mac app with a single hold-to-talk key.
   - Choosing between two local engines, Whisper and Parakeet, on Apple silicon.

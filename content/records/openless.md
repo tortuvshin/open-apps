@@ -30,9 +30,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - cross-platform
-  - productivity
+  - dictation
+  - speech-to-text
 bestFor:
   - Speaking a messy thought and getting a clean, structured prompt for ChatGPT, Claude or Cursor.
   - Chinese and English dictation with Chinese cloud speech providers.

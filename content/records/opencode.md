@@ -30,10 +30,10 @@ distribution:
       url: https://opencode.ai/download
       verified: true
 tags:
+  - ai-coding-agent
   - cli
-  - developer-tools
+  - terminal
   - foss-alternative
-  - desktop-app
 bestFor:
   - A Claude Code-style agent in the terminal that is not tied to one model vendor.
   - Switching between a full-access build agent and a read-only plan agent with one key.

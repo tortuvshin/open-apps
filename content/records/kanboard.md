@@ -29,8 +29,8 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - productivity
-  - web-app
+  - kanban
+  - project-management
 bestFor:
   - A personal or small-team Kanban board that stays out of the way.
   - Running on modest hardware with SQLite, MySQL or PostgreSQL.

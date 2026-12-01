@@ -33,19 +33,14 @@ distribution:
       url: https://github.com/relaticle/relaticle/releases
       verified: true
 tags:
-  - ai
   - crm
-  - docker-compose
-  - foss-alternative
-  - laravel
-  - mcp
-  - mcp-server
-  - open-source
-  - php
-  - postgresql
   - sales
+  - ai
+  - mcp
+  - laravel
+  - postgresql
   - self-hosted
-  - web-app
+  - foss-alternative
 bestFor:
   - Small B2B teams that want their CRM data where their AI tools can reach it
   - Teams replacing HubSpot or Attio with a self-hostable CRM and a flat price per workspace

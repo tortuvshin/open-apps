@@ -41,9 +41,8 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - open-source
-  - web-app
-  - developer-tools
+  - uptime-monitoring
+  - status-page
 bestFor:
   - Watching websites, APIs, databases and TLS certificates and getting alerted when they fail.
   - Publishing a status page for users or a team.

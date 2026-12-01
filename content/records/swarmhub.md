@@ -34,9 +34,8 @@ distribution:
       verified: false
 tags:
   - foss-alternative
-  - desktop-app
-  - developer-tools
-  - productivity
+  - ai-coding-agent
+  - claude-code
 bestFor:
   - Running several coding-agent CLIs as named, always-on bots and passing tasks between them.
   - Keeping bots on your own server over SSH while chatting with them from a Mac.

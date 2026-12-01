@@ -16,13 +16,10 @@ licenses:
 links:
   github: https://github.com/theachoem/storypad
 tags:
-  - cross-platform
   - diary
-  - diary-app
-  - journal-app
-  - journals
+  - journaling
+  - notes
   - minimalist
-  - notes-app
   - offline-first
 seo:
   title: "StoryPad Review: Private Diary and Journal App"

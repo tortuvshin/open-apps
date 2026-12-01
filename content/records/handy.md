@@ -33,9 +33,8 @@ distribution:
 tags:
   - offline-first
   - privacy
-  - desktop-app
-  - cross-platform
-  - productivity
+  - dictation
+  - speech-to-text
 bestFor:
   - Offline dictation on Windows, including Windows on Arm.
   - Anyone who needs push-to-talk speech-to-text that never sends audio anywhere.

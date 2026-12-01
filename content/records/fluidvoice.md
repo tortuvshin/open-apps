@@ -28,8 +28,7 @@ tags:
   - foss-alternative
   - offline-first
   - privacy
-  - desktop-app
-  - productivity
+  - dictation
 bestFor:
   - Live English dictation on Apple Silicon where latency matters most.
   - Picking a speech model per language and latency, from a 250 MB streaming model to Whisper Large.

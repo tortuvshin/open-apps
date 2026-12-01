@@ -43,10 +43,7 @@ distribution:
       url: https://microsoftedge.microsoft.com/addons/detail/authier/jahkkkffomngonmmoopccjnhlngjjnll
       verified: true
 tags:
-  - open-source
-  - mobile-app
-  - web-app
-  - productivity
+  - password-manager
   - privacy
   - security
   - encryption

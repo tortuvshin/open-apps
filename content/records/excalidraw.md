@@ -28,8 +28,8 @@ distribution:
       url: https://github.com/excalidraw/excalidraw/blob/master/docker-compose.yml
       verified: true
 tags:
-  - productivity
-  - web-app
+  - whiteboard
+  - diagramming
   - self-hosted
   - offline-first
 bestFor:

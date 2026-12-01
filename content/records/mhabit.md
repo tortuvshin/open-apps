@@ -22,26 +22,14 @@ licenses:
 links:
   github: https://github.com/FriesI23/mhabit
 tags:
-  - android
-  - cross-platform
-  - dart
-  - flutter
-  - goal-tracking
   - habit-tracker
-  - habit-tracking
-  - ios
-  - linux
-  - local-first
-  - macos
-  - material3
+  - goal-tracking
   - micro-habit
-  - offline-first
-  - open-source
-  - privacy-focused
-  - productivity
   - self-improvement
+  - local-first
+  - offline-first
+  - privacy
   - webdav
-  - windows
 seo:
   title: "Table Habit Review: Habit Tracker with Sync"
   description: Table Habit (mhabit) tracks good and bad habits with growth-curve scores, keeps data on your device and syncs over WebDAV, e.g. Nextcloud. Apache-2.0.

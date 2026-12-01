@@ -23,14 +23,8 @@ links:
   website: https://www.looptroop.ovh
   docs: https://www.looptroop.ovh/docs/core-philosophy
 tags:
-  - developer-tools
-  - open-source
   - self-hosted
-  - cross-platform
-  - web-app
   - cli
-  - productivity
-  - real-app
   - agent-orchestration
   - git-worktrees
   - ai-agents

@@ -32,9 +32,9 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - developer-tools
   - foss-alternative
-  - web-app
+  - ai-coding-agent
+  - agent-orchestration
 bestFor:
   - Handing whole engineering tasks to an agent that keeps running when your laptop is shut.
   - Scheduled or event-driven agent work — reports to Slack, splitting GitHub issues into tasks.

@@ -32,8 +32,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
-  - productivity
+  - form-builder
+  - surveys
 bestFor:
   - Typeform-style conversational forms on your own server.
   - Quizzes, polls and feedback forms with conditional logic and branding.

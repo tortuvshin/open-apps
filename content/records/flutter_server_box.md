@@ -17,14 +17,10 @@ licenses:
 links:
   github: https://github.com/lollipopkit/flutter_server_box
 tags:
-  - android
-  - dart
-  - flutter
-  - ios
-  - server
+  - server-monitoring
   - ssh
-  - status
   - vps
+  - server
 seo:
   title: "ServerBox Review: Server Monitor & SSH Client"
   description: ServerBox monitors and manages servers over SSH with live charts, a terminal, SFTP and

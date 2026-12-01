@@ -29,9 +29,6 @@ distribution:
       url: https://github.com/off-grid-ai/OGAD/releases/latest
       verified: true
 tags:
-  - open-source
-  - desktop-app
-  - cross-platform
   - ai
   - local-first
   - offline-first

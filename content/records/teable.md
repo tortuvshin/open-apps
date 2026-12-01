@@ -33,8 +33,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
-  - productivity
+  - spreadsheet
+  - no-code
 bestFor:
   - Teams that want Airtable-style tables backed by a real PostgreSQL database.
   - Large tables — the README says it handles millions of rows.

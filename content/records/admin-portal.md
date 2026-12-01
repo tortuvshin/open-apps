@@ -65,19 +65,10 @@ distribution:
       url: https://flathub.org/en/apps/com.invoiceninja.InvoiceNinja
       verified: true
 tags:
-  - android
-  - cross-platform
-  - desktop-app
-  - flutter
   - invoice
-  - ios
-  - linux
-  - macos
-  - mobile-app
-  - redux
+  - time-tracking
   - self-hosted
-  - web-app
-  - windows
+  - redux
 bestFor:
   - Self-hosting the full Invoice Ninja v5 feature surface without paying per feature
   - Operating an invoicing business across iOS, Android, Windows, macOS, and Linux from one codebase

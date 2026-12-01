@@ -33,8 +33,6 @@ distribution:
       url: https://github.com/harry0703/MangoDisk/releases/latest
       verified: true
 tags:
-  - open-source
-  - desktop-app
   - local-first
   - disk-cleaner
   - disk-space-analyzer
@@ -42,10 +40,7 @@ tags:
   - app-uninstaller
   - startup-manager
   - system-maintenance
-  - rust
   - vue
-  - macos
-  - windows
 bestFor:
   - Studying how a Tauri application keeps filesystem-heavy business logic in reusable Rust crates
     while sharing a Vue interface across macOS and Windows.

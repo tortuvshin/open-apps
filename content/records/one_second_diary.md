@@ -16,10 +16,9 @@ licenses:
 links:
   github: https://github.com/KyleKun/one_second_diary
 tags:
-  - android
   - diary
-  - flutter
-  - flutter-app
+  - video-diary
+  - journaling
 seo:
   title: "One Second Diary Review: Daily Video Diary"
   description: One Second Diary records a one-to-ten second video each day and stitches your clips into a shareable movie of your life. MIT-licensed, built with Flutter.

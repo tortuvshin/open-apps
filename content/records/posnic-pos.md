@@ -40,21 +40,14 @@ distribution:
       url: https://github.com/Posnic/POS/releases/tag/v1.6.1
       verified: true
 tags:
-  - open-source
-  - desktop-app
-  - offline-first
-  - self-hosted
   - point-of-sale
-  - pos-system
-  - billing-software
   - inventory-management
+  - billing-software
   - restaurant
   - retail
+  - offline-first
+  - self-hosted
   - electron
-  - mongodb
-  - windows
-  - macos
-  - linux
 bestFor:
   - Studying an offline-first POS and billing desktop app that keeps checkout usable with a local
     database.

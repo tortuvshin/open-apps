@@ -31,8 +31,8 @@ distribution:
       url: https://emdash.sh/download
       verified: true
 tags:
-  - desktop-app
-  - developer-tools
+  - ai-coding-agent
+  - agent-orchestration
   - privacy
 bestFor:
   - Trying several fixes or features at once with different agents and keeping the best diff.

@@ -30,8 +30,9 @@ distribution:
       verified: true
 tags:
   - self-hosted
-  - productivity
-  - web-app
+  - project-management
+  - scrum
+  - kanban
 bestFor:
   - Agile teams that switch between Scrum and Kanban and want both done well.
   - Replacing Jira Software's boards and backlogs for a product team.

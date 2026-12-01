@@ -32,9 +32,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - productivity
   - self-hosted
+  - ai-agents
 bestFor:
   - Handing an agent real work on local files — documents, spreadsheets, folders — without a Claude
     subscription.

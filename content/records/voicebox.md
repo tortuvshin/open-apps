@@ -24,32 +24,14 @@ links:
   download: https://voicebox.sh/download
   linux_install: https://voicebox.sh/linux-install
 tags:
-  - tauri
-  - rust
-  - python
-  - fastapi
-  - react
-  - typescript
-  - ai
-  - voice
-  - tts
-  - stt
   - voice-cloning
+  - text-to-speech
+  - speech-to-text
   - dictation
-  - mcp
-  - mcp-server
-  - desktop-app
-  - offline-first
-  - self-hosted
-  - open-source
-  - foss-alternative
-  - privacy
-  - qwen3
   - whisper
-  - kokoro
-  - chatterbox
-  - luxtts
-  - hume
+  - mcp
+  - offline-first
+  - privacy
 bestFor:
   - Local-first voice cloning with Qwen3-TTS quality without sending audio to ElevenLabs
   - Giving any MCP-aware agent (Claude Code, Cursor, Cline) a voice via a tool call

@@ -34,9 +34,7 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - web-app
-  - chat
-  - productivity
+  - ai-chat
 bestFor:
   - One ChatGPT-style interface for a team that uses several model providers at once.
   - Organisations that need OAuth2, LDAP or email login, roles, groups and token spend controls.

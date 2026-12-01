@@ -20,14 +20,9 @@ links:
   github: https://github.com/CapSoftware/Cap
   website: https://cap.so
 tags:
-  - app
-  - cap
-  - coss
+  - screen-recorder
   - loom
-  - mac
   - nextjs
-  - nextjs15
-  - open-source
 bestFor: []
 relations:
   - type: alternative-to

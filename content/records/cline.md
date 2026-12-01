@@ -30,10 +30,9 @@ distribution:
       url: https://github.com/cline/cline/releases
       verified: true
 tags:
-  - developer-tools
+  - ai-coding-agent
   - foss-alternative
   - cli
-  - desktop-app
 bestFor:
   - Adding an AI agent to the VS Code you already use instead of switching editors.
   - Reviewing every file edit as a diff and approving each command before it runs.

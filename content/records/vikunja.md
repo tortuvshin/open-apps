@@ -38,8 +38,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
-  - web-app
+  - task-management
+  - project-management
 bestFor:
   - Moving personal or household to-dos off Todoist onto your own server.
   - Small teams that want Trello-style boards plus lists and a Gantt chart.

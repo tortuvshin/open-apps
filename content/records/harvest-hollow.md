@@ -24,8 +24,6 @@ distribution:
       url: https://github.com/KrasimirKralev/harvest-hollow#play-it-in-2-minutes
 tags:
   - self-hosted
-  - open-source
-  - web-app
   - multiplayer
   - threejs
   - pwa

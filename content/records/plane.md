@@ -32,8 +32,8 @@ distribution:
 tags:
   - foss-alternative
   - self-hosted
-  - productivity
-  - web-app
+  - project-management
+  - issue-tracker
 bestFor:
   - Replacing Linear or Jira on your own servers with a mature, widely used tool.
   - Cycles, modules and saved views for software teams that plan in sprints.

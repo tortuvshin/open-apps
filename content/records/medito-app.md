@@ -22,13 +22,7 @@ licenses:
 links:
   github: https://github.com/meditohq/medito-app
 tags:
-  - android
-  - flutter
-  - ios
   - meditation
-  - meditation-app
-  - meditation-practice
-  - medito-foundation
   - mindfulness
   - wellbeing
 seo:

@@ -37,8 +37,7 @@ distribution:
 tags:
   - foss-alternative
   - offline-first
-  - desktop-app
-  - productivity
+  - dictation
 bestFor:
   - Dictation that formats itself differently for email, chat and code editors.
   - Mac and Windows users, including Windows on Arm.

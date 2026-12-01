@@ -26,11 +26,9 @@ distribution:
       label: App Store
       url: https://apps.apple.com/app/quock/id6785608333
 tags:
-  - mobile-app
   - ai-chat
   - llm-client
   - ollama
-  - react-native
   - expo
 bestFor:
   - Chatting with Ollama Cloud models from an iPhone.

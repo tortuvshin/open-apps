@@ -27,9 +27,9 @@ distribution:
       url: https://github.com/vicinaehq/vicinae/releases/latest
       verified: true
 tags:
-  - desktop-app
-  - cross-platform
-  - productivity
+  - app-launcher
+  - raycast
+  - plugins
 bestFor:
   - Bringing a Raycast workflow to Linux, extensions included.
   - A fast native launcher with clipboard history, snippets and window switching built in.

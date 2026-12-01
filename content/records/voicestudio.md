@@ -29,8 +29,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - media
+  - voice-cloning
+  - dictation
   - offline-first
   - privacy
 bestFor:

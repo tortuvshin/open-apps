@@ -27,8 +27,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - productivity
+  - ai-agents
+  - sandbox
   - security
 bestFor:
   - Windows users who want agent file work with commands confined to a WSL2 Linux VM.

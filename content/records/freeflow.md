@@ -26,8 +26,8 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - productivity
+  - dictation
+  - speech-to-text
 bestFor:
   - The fastest free path to Wispr Flow-style cleanup on a Mac, using a free Groq key.
   - Rewriting highlighted text by voice — "make this shorter", "turn this into bullets".

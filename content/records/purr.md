@@ -33,13 +33,10 @@ distribution:
       label: purr.arunbrahma.com
       url: https://purr.arunbrahma.com
 tags:
+  - notes
   - offline-first
   - privacy
-  - desktop-app
-  - productivity
   - native
-  - swift
-  - notes
 bestFor:
   - Dictating into any Mac app without audio leaving the machine.
   - Meeting notes with speaker labels when a bot joining the call isn't an option.

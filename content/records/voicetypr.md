@@ -34,9 +34,8 @@ distribution:
 tags:
   - foss-alternative
   - offline-first
-  - desktop-app
   - privacy
-  - productivity
+  - dictation
 bestFor:
   - Local dictation on Windows 10 or 11, including from the Microsoft Store.
   - Transcribing audio and video files as well as live speech.

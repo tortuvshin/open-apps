@@ -30,10 +30,9 @@ distribution:
       verified: true
 tags:
   - foss-alternative
-  - desktop-app
-  - cross-platform
   - privacy
-  - productivity
+  - dictation
+  - transcription
 bestFor:
   - One app for dictation and meeting transcripts on Windows, Mac or Linux.
   - Offline dictation with Whisper or Parakeet on your own hardware.

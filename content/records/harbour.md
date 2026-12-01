@@ -26,11 +26,8 @@ distribution:
       verified: false
 tags:
   - docker-client
-  - ios-app
-  - ios-swift
-  - ios18
+  - portainer
   - ipados
-  - ipados-app
 bestFor: []
 whyListed: []
 caveats: []

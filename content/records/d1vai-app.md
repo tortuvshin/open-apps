@@ -26,9 +26,9 @@ distribution:
       url: https://github.com/d1vai/d1vai_app/releases
       verified: false
 tags:
-  - mobile-app
-  - developer-tools
-  - open-source
+  - ai-coding-agent
+  - deployments
+  - companion-app
 bestFor:
   - Studying a production Flutter client for AI-assisted project workflows
   - Monitoring remote project, preview, and deployment state from a phone

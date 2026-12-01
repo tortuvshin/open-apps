@@ -9,12 +9,8 @@ platforms:
   - macos
 tags:
   - app-cloner
-  - macos
   - mihomo
   - multi-account
-  - open-source
-  - productivity
-  - swift
   - swiftui
 links:
   website: https://tamia6.github.io/AppDuo/

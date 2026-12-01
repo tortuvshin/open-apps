@@ -34,9 +34,8 @@ distribution:
 tags:
   - foss-alternative
   - offline-first
-  - desktop-app
-  - cross-platform
   - privacy
+  - dictation
 bestFor:
   - Offline dictation that can also draft a reply or email from a spoken instruction.
   - Linux users who want a Wispr-style writer on x86_64 or ARM64.
