@@ -2,9 +2,20 @@
   "schemaVersion": 1,
   "slug": "pomelu",
   "repoUrl": "https://github.com/ateymoori/pomelu",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-11-30T03:25:56.326Z",
-  "partialFailures": [],
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:50:14.787Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T14:50:14.787Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
   "sourceDescription": "Pomelu: open-source Android & iOS app for Hermes Agent (Nous Research). Chat with your self-hosted AI agent on phone, foldable and tablet: voice, files, approvals, Bot Screen.",
   "github": {
     "repository": {
@@ -48,8 +59,13 @@
     "latestReleaseAt": "2026-11-21T13:57:02Z",
     "homepage": "https://royan.se/pomelu/",
     "sync": {
-      "syncedAt": "2026-11-30T03:25:56.326Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T14:50:14.787Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "Apache-2.0",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

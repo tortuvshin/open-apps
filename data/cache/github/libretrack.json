@@ -2,19 +2,9 @@
   "schemaVersion": 1,
   "slug": "libretrack",
   "repoUrl": "https://github.com/proninyaroslav/libretrack",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-11-30T03:22:56.656Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:10:57.671Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
-    {
-      "at": "2026-09-28T17:35:11.225Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T18:15:12.119Z",
       "source": "candidates",
@@ -29,6 +19,16 @@
       "at": "2026-09-30T16:17:03.305Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T14:48:00.932Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T14:48:00.932Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
   "sourceDescription": "Private, cross-platform package tracking app",
@@ -191,8 +191,8 @@
       "contributorsKnown": 6
     },
     "sync": {
-      "syncedAt": "2026-11-30T03:22:56.656Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T14:48:00.932Z",
+      "source": "html"
     },
     "languages": {
       "Dart": 1910458,
@@ -308,12 +308,12 @@
           "version": "1.7.0",
           "project": "libretrack",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/libretrack/versions",
-          "fetchedAt": "2026-10-03T08:39:01.906Z"
+          "fetchedAt": "2026-12-01T14:47:59.479Z"
         }
       }
     ],

@@ -2,9 +2,20 @@
   "schemaVersion": 1,
   "slug": "nyxiontech-pdf-tools",
   "repoUrl": "https://github.com/jurecki007/nyxiontech-tools",
-  "source": "api",
+  "source": "html",
   "lastSuccessAt": "2026-11-30T03:24:08.443Z",
-  "partialFailures": [],
+  "partialFailures": [
+    {
+      "at": "2026-12-01T14:48:59.716Z",
+      "source": "api",
+      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
+    },
+    {
+      "at": "2026-12-01T14:48:59.716Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
+    }
+  ],
   "sourceDescription": "Free, open-source PDF and image tools that run entirely in your browser. Edit, sign, merge, OCR, redact and convert, with no uploads. Also as a Windows app.",
   "github": {
     "repository": {
@@ -48,8 +59,13 @@
     "latestReleaseAt": "2026-11-12T14:48:54Z",
     "homepage": "https://tools.nyxiontech.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:24:08.443Z",
-      "source": "api"
+      "syncedAt": "2026-12-01T14:48:59.716Z",
+      "source": "html"
+    },
+    "html": {
+      "license": "AGPL-3.0",
+      "language": null,
+      "topics": []
     }
   },
   "health": {

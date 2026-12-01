@@ -3,7 +3,7 @@
   "slug": "vicinae",
   "repoUrl": "https://github.com/vicinaehq/vicinae",
   "source": "api",
-  "lastSuccessAt": "2026-11-30T03:28:03.816Z",
+  "lastSuccessAt": "2026-12-01T14:51:53.729Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:37:47.336Z",
@@ -24,18 +24,23 @@
       "at": "2026-09-30T16:20:50.658Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-01T14:51:53.729Z",
+      "source": "candidates",
+      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
   "sourceDescription": "A focused launcher for your desktop - native, fast, extensible",
   "github": {
     "repository": {
       "full_name": "vicinaehq/vicinae",
-      "stargazers_count": 10761,
-      "forks_count": 361,
-      "open_issues_count": 292,
+      "stargazers_count": 10787,
+      "forks_count": 362,
+      "open_issues_count": 298,
       "language": "C++",
-      "pushed_at": "2026-11-29T15:23:08Z",
-      "updated_at": "2026-11-30T03:22:15Z",
+      "pushed_at": "2026-11-30T12:40:20Z",
+      "updated_at": "2026-12-01T13:21:08Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,10 +62,10 @@
         "windows"
       ]
     },
-    "latestReleaseAt": "2026-11-15T23:52:48Z",
+    "latestReleaseAt": "2026-11-30T12:58:44Z",
     "homepage": "https://vicinae.com",
     "sync": {
-      "syncedAt": "2026-11-30T03:28:03.816Z",
+      "syncedAt": "2026-12-01T14:51:53.729Z",
       "source": "api"
     }
   },
@@ -141,15 +146,15 @@
         "facts": {
           "repository": "aur",
           "package": "vicinae",
-          "version": "0.30.1",
+          "version": "0.31.0",
           "project": "vicinae",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vicinae/versions",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "fetchedAt": "2026-12-01T14:51:52.304Z"
         }
       },
       {
@@ -163,12 +168,12 @@
           "version": "0.30.1",
           "project": "vicinae",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vicinae/versions",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "fetchedAt": "2026-12-01T14:51:52.304Z"
         }
       },
       {
@@ -179,15 +184,15 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "vicinae",
-          "version": "0.30.1",
+          "version": "0.31.0",
           "project": "vicinae",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vicinae/versions",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "fetchedAt": "2026-12-01T14:51:52.304Z"
         }
       },
       {
@@ -198,15 +203,15 @@
         "facts": {
           "repository": "scoop",
           "package": "vicinae",
-          "version": "0.30.1",
+          "version": "0.31.0",
           "project": "vicinae",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vicinae/versions",
-          "fetchedAt": "2026-11-30T03:28:01.708Z"
+          "fetchedAt": "2026-12-01T14:51:52.304Z"
         }
       }
     ],
