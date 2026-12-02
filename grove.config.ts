@@ -76,7 +76,7 @@ export default defineConfig({
         "open-source-linear-alternatives",
         "open-source-airtable-alternatives",
         "open-source-google-analytics-alternatives",
-        "trending-open-source-apps",
+        "open-source-wispr-flow-alternatives",
         "top-flutter-apps",
         "top-ios-apps",
       ],
