@@ -1,21 +1,26 @@
 slug: cross-platform-mobile
 kind: curated
 title: Cross-Platform Mobile Apps
-description: Production apps shipping on both iOS and Android from a single codebase.
+description: Open-source apps built once with Flutter, React Native or Kotlin Multiplatform and shipped to iPhone and Android.
 query:
-  stacks: [react-native, flutter, capacitor, kmp]
-  excludeStatuses: [archived]
+  stacks: [react-native, flutter, kmp]
+  # Every app here ships to both phones from one codebase.
+  allPlatforms: [ios, android]
+  minStars: 100
+  excludeStatuses: [archived, stale, needs_review]
+  excludeTags: [adult]
 ranking:
   preset: quality
 editorial:
-  lastReviewedAt: "2026-08-11"
-  selectionNote: |
-    Stack is one of `react-native`, `flutter`, `capacitor`, `kmp` (each
-    ships to both iOS and Android from a single codebase). Archived
-    records are excluded. Ranked by adoption
-    (GitHub stars, log scale) multiplied by recent activity (releases,
-    pushes and commits).
+  lastReviewedAt: "2026-12-03"
+  introduction: Apps built once with Flutter, React Native or Kotlin Multiplatform and shipped to both iPhone and Android from that codebase. Immich, a Flutter photo-backup app, and Joplin, a React Native notes app with encryption, show the two biggest frameworks at full size. Karakeep and Linkwarden save links to your own server, BlueWallet is a Bitcoin wallet, and Mattermost and Rocket.Chat are team chat. If you are choosing a framework, open two apps from the same category and compare how each handles navigation, offline storage and notifications.
+  selectionNote: >-
+    Built with Flutter, React Native or Kotlin Multiplatform, available on
+    both iPhone and Android, with at least 100 GitHub stars. Archived,
+    stale and unreviewed-health projects and apps for adult sites are left
+    out. Ordered by adoption (GitHub stars on a log scale) multiplied by
+    recent releases, pushes and commits.
 seo:
   index: true
   title: Cross-Platform Open Source Mobile Apps
-  description: Open-source apps that ship to both iOS and Android from one codebase — Flutter, React Native and Kotlin Multiplatform in production.
+  description: Open-source apps built once with Flutter, React Native or Kotlin Multiplatform and shipped to both iPhone and Android, from photo backup to team chat.
