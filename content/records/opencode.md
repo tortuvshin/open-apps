@@ -74,7 +74,7 @@ curation:
   lenses: []
 visibility: keep
 ---
-OpenCode gives you Claude Code's way of working — an agent in the terminal that reads the repository, edits files and runs commands — without tying you to one model vendor. It is MIT-licensed, had over 200,000 GitHub stars when checked, and other tools build on it: [OpenWork](/apps/openwork/) is built on OpenCode, and the [Kilo Code](/apps/kilo-code/) CLI is a fork of it. Verified against the repository on 29 September 2026, at release v1.18.33.
+OpenCode gives you Claude Code's way of working — an agent in the terminal that reads the repository, edits files and runs commands — without tying you to one model vendor. It is MIT-licensed and other tools build on it: [OpenWork](/apps/openwork/) is built on OpenCode, and the [Kilo Code](/apps/kilo-code/) CLI is a fork of it. Verified against the repository on 29 September 2026, at release v1.18.33.
 
 ## What it does
 

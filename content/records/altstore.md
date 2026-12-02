@@ -77,7 +77,7 @@ apps on demand.
   separates AltStore from TestFlight (90-day builds, app-controlled)
   and from the official App Store (App-Review-gated, no third-party
   distribution).
-- **Mature iOS reference code.** 14k+ stars, ~2.1M lines of Swift, an
+- **Mature iOS reference code.** A large Swift codebase, an
   AGPL-3.0 license, and a clean split between the iOS app, the
   AltKit / AltSign shared frameworks, and the macOS companion.
 

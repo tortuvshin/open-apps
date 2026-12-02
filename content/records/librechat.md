@@ -40,8 +40,8 @@ bestFor:
   - Organisations that need OAuth2, LDAP or email login, roles, groups and token spend controls.
   - Building shared agents with MCP servers, file search and code execution.
 whyListed:
-  - One of the most established self-hosted AI chat platforms — public since February 2023, MIT, with
-    more than 100 commits in September 2026 alone.
+  - One of the most established self-hosted AI chat platforms, public since February 2023 under MIT
+    and still developed every week.
   - Works with cloud providers and with local models through Ollama and other OpenAI-compatible
     servers, without a proxy.
   - Imports conversations exported from ChatGPT.
@@ -77,7 +77,7 @@ curation:
   lenses: []
 visibility: keep
 ---
-LibreChat is the pick for a team that wants its own ChatGPT on its own servers: a familiar chat interface in front of OpenAI, Anthropic, Google, AWS Bedrock, Azure, Ollama and any OpenAI-compatible endpoint, with multi-user login and an admin panel. It is MIT-licensed, public since February 2023 and very actively developed — more than 100 commits in September 2026. The trade-off is weight — the standard deployment is a Docker Compose stack of several services. Verified against the repository on 29 September 2026, at release v0.8.7.
+LibreChat is the pick for a team that wants its own ChatGPT on its own servers: a familiar chat interface in front of OpenAI, Anthropic, Google, AWS Bedrock, Azure, Ollama and any OpenAI-compatible endpoint, with multi-user login and an admin panel. It is MIT-licensed, public since February 2023 and very actively developed. The trade-off is weight — the standard deployment is a Docker Compose stack of several services. Verified against the repository on 29 September 2026, at release v0.8.7.
 
 ## What it does
 

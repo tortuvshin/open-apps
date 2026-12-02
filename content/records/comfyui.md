@@ -41,7 +41,7 @@ bestFor:
   - Building a repeatable pipeline once and re-running it, locally or through the API.
   - Trying newly released open models, which usually arrive as ComfyUI workflows.
 whyListed:
-  - More than 130,000 GitHub stars, in active development since 2023 with releases every few weeks.
+  - In active development since 2023, with releases every few weeks.
   - Runs fully offline; the core downloads nothing unless you ask it to.
   - Covers image, image editing, video, audio and 3D models in one tool.
 caveats:

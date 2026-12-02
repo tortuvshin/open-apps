@@ -117,7 +117,7 @@ the user jump straight to "new transaction" from the launcher icon.
   package, which carries a commercial license for some uses. The
   community fork is shipped as a fallback, but downstream repackagers
   should review the Syncfusion license terms.
-- **Active but small project.** 4,000+ commits on master and a steady
+- **Active but small project.** Years of steady commits and a steady
   open-beta cadence, but the contributor count is low and the project
   explicitly has no fixed release schedule.
 
