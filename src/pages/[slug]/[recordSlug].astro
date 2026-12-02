@@ -101,7 +101,8 @@ const notesAfterBody = {
 const hasToc = detail.toc.length > 1;
 
 // A record the health sweep has hidden is off every list and out of
-// the sitemap; its page stays up for old links but is not indexed.
+// the sitemap; its page stays up for old links but is not indexed. Its
+// links are still followed, so the pages it points to keep the signal.
 const hidden = project?.health?.visibility === 'hide';
 
 // Search-intent title: the record's own `seo.title`, else a use-case
@@ -152,7 +153,7 @@ const searchMeta = {
   imageAlt={seo.imageAlt}
   site={siteConfig}
   noindex={seo.noindex || hidden}
-  robots={hidden ? undefined : seo.robots}
+  robots={hidden ? "noindex,follow" : seo.robots}
   type="article"
   jsonLd={seo.jsonLd}
   submitHref="/submit/"
