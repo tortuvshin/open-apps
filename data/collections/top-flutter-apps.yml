@@ -1,21 +1,37 @@
 slug: top-flutter-apps
 kind: curated
-title: Top Open Source Flutter Apps
-description: Mature Flutter apps with significant adoption (≥500 GitHub stars) and a verifiable license.
+title: Popular Open Source Flutter Apps
+description: Open-source Flutter apps with real users and recent commits, with the editors' picks first.
 query:
   stacks: [flutter]
-  excludeStatuses: [archived, stale]
+  excludeStatuses: [archived, stale, needs_review]
   minStars: 500
+# The picks lead, in this order; everything else follows the ranking.
+entries:
+  - slug: immich
+    pinned: true
+    note: Best for backing up the photos on your phone to a server you run, as a self-hosted Google Photos. Needs a small Docker server at home.
+  - slug: rustdesk
+    pinned: true
+    note: Best for remote desktop between your own machines, like TeamViewer without the vendor's cloud. Run your own relay server for full control.
+  - slug: appflowy
+    pinned: true
+    note: Best for a Notion-style workspace of pages, wikis and databases on desktop and phone, with your data on your own devices or server.
+  - slug: flutter_server_box
+    pinned: true
+    note: Best for keeping an eye on Linux servers from your phone or desktop, with live charts, an SSH terminal and SFTP.
 ranking:
   preset: quality
 editorial:
-  lastReviewedAt: "2026-08-11"
-  selectionNote: |
-    Stack is `flutter`. At least 500 GitHub stars. License is detected
-    (i.e. not `NOASSERTION` / `OTHER`). Archived and stale records are
-    excluded. Ranked by adoption (GitHub stars, log scale) multiplied by
-    recent activity (releases, pushes and commits).
+  lastReviewedAt: "2026-12-03"
+  introduction: Open-source apps built with Flutter, with the editors' picks first. Immich backs up photos from your phone to your own server, RustDesk is a self-hostable remote desktop app, AppFlowy is a Notion-style workspace and ServerBox monitors servers over SSH with live charts, a terminal and SFTP. Most of them ship to Android and iOS from one Dart codebase and several also run on desktop, so the list doubles as a set of large, real Flutter codebases to read before you choose the framework for your own app.
+  selectionNote: >-
+    Built with Flutter, at least 500 GitHub stars, and a push to the
+    repository in the last six months. Apps without an OSI-approved licence
+    are left out. The editors' picks come first, each with a note; the rest
+    are ordered by adoption (GitHub stars on a log scale) multiplied by
+    recent releases, pushes and commits.
 seo:
   index: true
-  title: Top Open Source Flutter Apps in 2026
-  description: The most adopted open-source Flutter apps with a verifiable license — production codebases with 500+ stars, ranked by adoption and recent activity.
+  title: Popular Open Source Flutter Apps
+  description: Open-source apps built with Flutter that people use every day, from photo backup and remote desktop to notes, with the editors' picks first.
