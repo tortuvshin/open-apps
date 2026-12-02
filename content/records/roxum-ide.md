@@ -11,6 +11,8 @@ summary: A code editor that turns an Android phone into a coding workspace, with
 description: A code editor for Android phones with a file tree, terminal, code completion, Git and
   offline AI chat.
 sourceDescription: A minimal and powerful IDE/Code editor for Android
+platforms:
+  - android
 licenses:
   - mit
 links:

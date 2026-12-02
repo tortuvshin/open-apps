@@ -13,6 +13,9 @@ description: A net worth and personal finance tracker for accounts, expenses, in
   mobile and desktop.
 sourceDescription: "\"Sossoldi\" is a wealth management / personal finance / Net Worth tracking app,
   made with Flutter."
+platforms:
+  - android
+  - ios
 licenses:
   - mit
 links:

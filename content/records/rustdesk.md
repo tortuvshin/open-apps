@@ -12,6 +12,12 @@ description: A self-hostable remote desktop app for screen sharing, file transfe
   access, like TeamViewer.
 sourceDescription: An open-source remote desktop application designed for self-hosting, as an
   alternative to TeamViewer.
+platforms:
+  - windows
+  - macos
+  - linux
+  - android
+  - ios
 licenses:
   - agpl-3.0
 links:

@@ -11,6 +11,12 @@ summary: A note-taking and drawing app built around an infinite canvas, where yo
   sync and collaboration.
 description: Take notes and sketch on an infinite canvas with ink, text, shapes and images, with WebDAV sync.
 sourceDescription: 🎨 Powerful, minimalistic, cross-platform, opensource note-taking app
+platforms:
+  - android
+  - ios
+  - macos
+  - windows
+  - linux
 licenses:
   - agpl-3.0
 links:

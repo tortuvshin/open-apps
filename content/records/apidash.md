@@ -15,6 +15,11 @@ sourceDescription: API Dash is a beautiful AI-powered open-source cross-platform
   API Client built using Flutter which can help you easily create & customize your HTTP & GraphQL
   API requests, visually inspect responses and generate API integration code. A lightweight
   alternative to postman/insomnia.
+platforms:
+  - macos
+  - windows
+  - linux
+  - ios
 licenses:
   - apache-2.0
 links:

@@ -11,6 +11,9 @@ summary: A private diary that keeps your entries on one timeline with rich text,
 description: A private diary app with a timeline, mood tags, photos, a PIN or biometric lock and
   optional Google Drive sync.
 sourceDescription: An open source diary & journal app with over 100k downloads 🪴
+platforms:
+  - android
+  - ios
 licenses:
   - gpl-3.0
 links:

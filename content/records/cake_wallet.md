@@ -14,6 +14,12 @@ description: A non-custodial wallet for Monero, Bitcoin, Ethereum and more, on i
 sourceDescription: The open source repository for Cake Wallet, a noncustodial multi-currency wallet,
   and Monero.com, a noncustodial Monero-only wallet. Need help? Check out
   https://docs.cakewallet.com
+platforms:
+  - ios
+  - android
+  - macos
+  - windows
+  - linux
 licenses:
   - mit
 links:

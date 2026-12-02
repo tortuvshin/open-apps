@@ -12,6 +12,12 @@ summary: ServerBox turns a phone or laptop into a portable console for your Linu
 description: Monitor and manage your servers over SSH with live charts, a terminal and SFTP, on
   phone and desktop.
 sourceDescription: ServerBox - server status & toolbox
+platforms:
+  - android
+  - ios
+  - macos
+  - windows
+  - linux
 licenses:
   - agpl-3.0
 links:

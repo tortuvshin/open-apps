@@ -11,6 +11,8 @@ summary: An offline point-of-sale app for small restaurants and shops that handl
 description: An offline point-of-sale app for small restaurants and shops, with menus, orders, stock and
   receipt printing.
 sourceDescription: An open-source Flutter POS system designed for small restaurants and businesses.
+platforms:
+  - android
 licenses:
   - apache-2.0
 links:

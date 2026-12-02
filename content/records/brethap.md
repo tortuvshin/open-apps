@@ -12,6 +12,9 @@ summary: A meditation timer that paces your breathing with tones, vibration and 
   monthly-stats views that double as the practice log.
 description: A breathing and meditation timer with custom breathing patterns, tones, vibration and a session log.
 sourceDescription: Brethap — a meditation / breathing-pacing app
+platforms:
+  - android
+  - web
 licenses:
   - gpl-3.0
 links:

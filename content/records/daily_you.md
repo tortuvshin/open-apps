@@ -10,6 +10,8 @@ summary: A private daily journal for writing entries, rating your mood and keepi
   local SQLite database, and ready-made builds are for Android.
 description: A private daily journal with moods, photos and Markdown notes, stored on your device with no account.
 sourceDescription: Daily diary & journaling app
+platforms:
+  - android
 licenses:
   - gpl-3.0
 links:

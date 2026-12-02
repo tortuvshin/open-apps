@@ -12,6 +12,9 @@ summary: A minimalist, privacy-first habit tracker for iOS and Android — an al
 description: A minimalist habit tracker for iOS and Android that keeps your data on the phone, with
   optional encrypted sync.
 sourceDescription: Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.
+platforms:
+  - android
+  - ios
 licenses:
   - gpl-3.0
 links:
