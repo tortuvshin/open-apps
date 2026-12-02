@@ -9,7 +9,8 @@ export function getStaticPaths() {
   const licenses = siteConfig.taxonomy?.licenses ?? [];
   // `seoTitle` / `heading` / `description` in data/taxonomy/licenses.yml are
   // editorial overrides, as for categories and stacks.
-  return licenses.map((term) => ({
+  // A term with no apps gets no page: its URL is a plain 404.
+  return licenses.filter((term) => (term.count ?? 0) > 0).map((term) => ({
     params: { name: term.id },
     props: { displayName: term.name, term: term as TaxonomyTerm },
   }));

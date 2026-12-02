@@ -10,7 +10,8 @@ export function getStaticPaths() {
   const stacks = siteConfig.taxonomy?.stacks ?? [];
   // The whole term travels as a prop: `seoTitle` / `heading` /
   // `description` in `data/taxonomy/stacks.yml` are editorial overrides.
-  return stacks.map((term) => ({
+  // A term with no apps gets no page: its URL is a plain 404.
+  return stacks.filter((term) => (term.count ?? 0) > 0).map((term) => ({
     params: { name: term.id },
     props: { displayName: term.name, term: term as TaxonomyTerm },
   }));

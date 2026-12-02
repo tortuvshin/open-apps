@@ -10,7 +10,8 @@ export function getStaticPaths() {
   const categories = siteConfig.taxonomy?.categories ?? [];
   // The whole term travels as a prop: `seoTitle` / `heading` /
   // `description` in `data/taxonomy/categories.yml` are editorial overrides.
-  return categories.map((term) => ({
+  // A term with no apps gets no page: its URL is a plain 404.
+  return categories.filter((term) => (term.count ?? 0) > 0).map((term) => ({
     params: { name: term.id },
     props: { displayName: term.name, term: term as TaxonomyTerm },
   }));
