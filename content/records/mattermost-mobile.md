@@ -54,7 +54,7 @@ relations:
       quote: Open Source Slack Alternative
       checkedAt: 2026-09-30
 seo:
-  title: "Mattermost Mobile Review: Slack Alternative App"
+  title: "Mattermost Mobile: Slack Alternative App"
   description: Mattermost Mobile is the official iOS and Android app for Mattermost, the self-hostable Slack alternative, with channels, threads and calls. Apache-2.0.
 addedAt: 2026-06-13
 source:

@@ -35,7 +35,7 @@ caveats:
   - Development is slow, so fixes for new macOS releases can take a while.
   - Focused on local history editing, with no built-in pull request or code review features.
 seo:
-  title: "GitUp Review: Visual Git Client for Mac"
+  title: "GitUp: Open Source Visual Git Client for Mac"
   description: GitUp is a fast native Git client for macOS with a live commit graph and its own rebase engine, built to stay quick on large repositories. GPL-3.0.
 addedAt: 2026-06-13
 source:

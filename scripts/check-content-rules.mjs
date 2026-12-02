@@ -55,10 +55,10 @@ export function checkRecord(slug, data, body) {
     if (DATED_TITLE.test(title)) add('error', 'search title', `seo.title has "best", "top" or a year: ${title}`);
     if (TITLE_SEPARATOR.test(title)) add('error', 'search title', `seo.title uses "|" or a dash: ${title}`);
     if (/\breview\b/i.test(title) && !reviewed) {
-      add('warning', 'search title', 'seo.title says "Review" but the record is not reviewed');
+      add('error', 'search title', 'seo.title says "Review" but the record is not reviewed');
     }
     if (/\balternative\b/i.test(title) && !evidencedAlternative) {
-      add('warning', 'search title', 'seo.title says "Alternative" without an alternative-to relation with evidence');
+      add('error', 'search title', 'seo.title says "Alternative" without an alternative-to relation with evidence');
     }
   }
 

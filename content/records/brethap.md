@@ -38,7 +38,7 @@ caveats:
   - No native iOS or macOS app; Apple users get the reduced web build.
   - No cloud sync; CSV export is the only way to move history to another device.
 seo:
-  title: "Brethap Review: Breathing and Meditation Timer"
+  title: "Brethap: Breathing and Meditation Timer"
   description: Brethap is a breathing and meditation timer with custom breathing patterns, tones,
     vibration and a session log, for Android, Wear OS and web. GPL-3.0.
 addedAt: 2026-08-11

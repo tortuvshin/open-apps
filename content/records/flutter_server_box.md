@@ -42,7 +42,7 @@ caveats:
   - Status data comes from standard Linux command-line tools, so non-Linux hosts show less.
   - A personal tool with credentials stored on each device, with no shared team vault.
 seo:
-  title: "ServerBox Review: Server Monitor & SSH Client"
+  title: "ServerBox: Server Monitor & SSH Client"
   description: ServerBox monitors and manages servers over SSH with live charts, a terminal, SFTP and
     Docker controls, on iOS, Android and desktop. AGPL-3.0, Flutter.
 addedAt: 2026-08-11

@@ -39,7 +39,7 @@ caveats:
   - Sessions stream from Medito's servers, so a fork cannot show the real library without their
     API access.
 seo:
-  title: "Medito Review: Free Meditation App, No Ads"
+  title: "Medito: Free Meditation App with No Ads"
   description: Medito is a free meditation app for Android and iOS with guided sessions, multi-day courses and themed packs, from the Medito Foundation. AGPL-3.0.
 addedAt: 2026-08-11
 source:

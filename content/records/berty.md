@@ -50,7 +50,7 @@ caveats:
   - The mobile app interface is in maintenance mode while work focuses on the protocol, so expect
     few new features.
 seo:
-  title: "Berty Review: Peer-to-Peer Encrypted Messenger"
+  title: "Berty: Peer-to-Peer Encrypted Messenger"
   description: Berty is a peer-to-peer encrypted messenger for iOS and Android that works without a
     central server, connecting over Bluetooth, the local network or Tor.
 addedAt: 2026-06-13

@@ -64,7 +64,7 @@ caveats:
   - No team workspace sync like the paid tiers of Postman.
   - The DashBot assistant needs your own OpenAI-compatible endpoint or local model.
 seo:
-  title: "API Dash Review: Cross-Platform API Client"
+  title: "API Dash: Open Source Cross-Platform API Client"
   description: API Dash builds and tests HTTP, GraphQL and SSE requests and generates code in 20+
     languages, on macOS, Windows, Linux and iOS. Apache-2.0, Flutter.
 addedAt: 2026-08-11

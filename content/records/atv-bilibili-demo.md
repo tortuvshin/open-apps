@@ -38,7 +38,7 @@ caveats:
   - Despite the name it is a full app, but the maintainers present it as a demo with no production
     support.
 seo:
-  title: "ATV Bilibili Review: Bilibili for Apple TV"
+  title: "ATV Bilibili: Bilibili App for Apple TV"
   description: ATV Bilibili is an open-source Bilibili video client for Apple TV, built in UIKit
     around the tvOS focus-driven interface. GPL-2.0 licensed.
 addedAt: 2026-06-13

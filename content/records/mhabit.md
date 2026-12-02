@@ -44,7 +44,7 @@ caveats:
   - Home-screen widgets are planned but not available yet.
   - Maintained by a single developer.
 seo:
-  title: "Table Habit Review: Habit Tracker with Sync"
+  title: "Table Habit (mhabit): Habit Tracker with Sync"
   description: Table Habit (mhabit) tracks good and bad habits with growth-curve scores, keeps data on your device and syncs over WebDAV, e.g. Nextcloud. Apache-2.0.
 addedAt: 2026-08-11
 source:

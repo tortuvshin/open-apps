@@ -33,7 +33,7 @@ caveats:
   - Released for Android only.
   - Small team with no fixed release schedule.
 seo:
-  title: "Waterfly III Review: Firefly III App for Android"
+  title: "Waterfly III: Firefly III App for Android"
   description: Waterfly III is an unofficial Android app for your self-hosted Firefly III server, with
     accounts, budgets, bills and charts. MIT, made in Flutter.
 addedAt: 2026-08-11

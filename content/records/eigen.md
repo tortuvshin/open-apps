@@ -36,7 +36,7 @@ caveats:
   - Building it yourself requires Artsy API keys, so most people should install it from the App
     Store or Google Play.
 seo:
-  title: "Artsy Review: Fine Art Marketplace App"
+  title: "Artsy: Open Source Fine Art Marketplace App"
   description: Artsy is the official iOS and Android app for discovering fine art, following artists
     and galleries and bidding in live auctions. MIT, React Native.
 addedAt: 2026-06-07

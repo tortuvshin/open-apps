@@ -37,7 +37,7 @@ caveats:
   - No sync between devices; data moves only through backup files.
   - No iOS or macOS release.
 seo:
-  title: "Oinkoin Review: Offline Expense Tracker"
+  title: "Oinkoin: Offline Expense Tracker"
   description: Oinkoin is an offline, ad-free expense tracker that keeps spending, income and budgets on your device, with charts, CSV import and biometric lock. GPL-3.0.
 addedAt: 2026-08-11
 source:

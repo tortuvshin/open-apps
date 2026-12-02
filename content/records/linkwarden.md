@@ -49,7 +49,7 @@ caveats:
   - The archive grows quickly, so plan for plenty of disk space.
   - AI tagging sends page content to an outside provider unless you use a local Ollama model.
 seo:
-  title: "Linkwarden Review: Self-Hosted Bookmark Archive"
+  title: "Linkwarden: Self-Hosted Bookmark Archive"
   description: Linkwarden is a self-hosted bookmark manager that saves every page as a screenshot, PDF and HTML snapshot against link rot, with mobile apps. AGPL-3.0.
 addedAt: 2026-06-13
 source:

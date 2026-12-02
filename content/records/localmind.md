@@ -55,7 +55,7 @@ caveats:
   - A personal app with no shared accounts or team workspaces.
   - A misconfigured MCP server can give a model access to files or a shell.
 seo:
-  title: "LocalMind Review: Offline AI Chat for Your Phone"
+  title: "LocalMind: Offline AI Chat for Your Phone"
   description: LocalMind is a privacy-first mobile AI chat app that runs models on-device or talks to Ollama, LM Studio and OpenAI-compatible servers. MIT, no analytics.
 addedAt: 2026-08-11
 source:

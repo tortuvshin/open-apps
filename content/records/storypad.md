@@ -37,7 +37,7 @@ caveats:
   - No folders or notebooks; everything lives on one timeline.
   - The macOS version reuses the mobile layout.
 seo:
-  title: "StoryPad Review: Private Diary and Journal App"
+  title: "StoryPad: Private Diary and Journal App"
   description: StoryPad is an offline diary on a timeline, with mood tags, photos, PIN or biometric lock
     and optional Google Drive sync. GPL-3.0, built with Flutter.
 addedAt: 2026-08-11

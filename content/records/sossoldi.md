@@ -36,7 +36,7 @@ caveats:
   - No sync between devices; data moves through import and export.
   - Built for one person's finances, not a shared household.
 seo:
-  title: "Sossoldi Review: Net Worth and Finance Tracker"
+  title: "Sossoldi: Net Worth and Finance Tracker"
   description: Sossoldi tracks net worth, expenses, income and budgets on iOS, Android and desktop, with
     data stored locally. MIT, built with Flutter.
 addedAt: 2026-08-11

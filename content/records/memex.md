@@ -40,7 +40,7 @@ caveats:
   - You need an AI provider key or a local model, and results depend on the model you pick.
   - The Android download is large because offline voice models ship inside the app.
 seo:
-  title: "Memex Review: Local-First AI Journal"
+  title: "Memex: Local-First AI Journal"
   description: Memex is a local-first AI journal for iOS and Android that turns text, photo and voice notes into a timeline and Markdown notes with your own LLM. GPL-3.0.
 addedAt: 2026-06-07
 source:

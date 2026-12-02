@@ -36,7 +36,7 @@ caveats:
   - Sideloaded apps are not reviewed by Apple and cannot use App Store-only features such as
     in-app purchases or Sign in with Apple.
 seo:
-  title: "AltStore Review: Sideload Apps on iPhone"
+  title: "AltStore: Sideload Apps on iPhone and iPad"
   description: AltStore lets you sideload apps on iPhone without a jailbreak, re-signing them with
     your own Apple ID and refreshing them past the 7-day limit. AGPL-3.0.
 addedAt: 2026-06-13

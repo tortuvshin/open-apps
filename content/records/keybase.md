@@ -53,7 +53,7 @@ caveats:
   - Many former users have moved to Signal and Matrix, so fewer contacts are likely to be on it.
   - Past phishing and proof-verification incidents hit users, though not the underlying crypto.
 seo:
-  title: "Keybase Review: Encrypted Chat and Identity"
+  title: "Keybase: Encrypted Chat, Files and Identity"
   description: Keybase ties encrypted chat and file sharing to verified social identities, with clients for desktop and mobile that are still released. BSD-3-Clause.
 addedAt: 2026-06-13
 source:
