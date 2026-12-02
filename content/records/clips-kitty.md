@@ -54,6 +54,14 @@ caveats:
   - The desktop app is Windows only; the Python engine has no tested macOS or Linux build.
   - Needs 16 GB of RAM and about 20 GB of disk. An NVIDIA RTX 2060 or better is recommended; without a GPU everything runs on the CPU, more slowly.
   - Clips recorded videos and VODs, not streams that are still live.
+relations:
+  - type: alternative-to
+    to: opus-clip
+    evidence:
+      type: self-described
+      url: https://github.com/ColinGPT9/clips-studio
+      quote: Clips Kitty, the free, open-source Opus Clip alternative for chatting, gaming and sports, on your own PC
+      checkedAt: 2026-12-03
 seo:
   title: "Clips Kitty: Open Source Opus Clip Alternative"
   description: Clips Kitty turns long videos and streams into captioned 9:16 clips on your own PC, with local Whisper and a local LLM. AGPL-3.0, free on Windows.
