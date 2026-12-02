@@ -23,6 +23,7 @@ whyListed:
   - Combines Markdown rendering, JSON trees, CSV tables and native document previews.
   - Public app, service and core crates document the desktop architecture.
 caveats:
+  - Young project, public since October 2026 with a small team of contributors.
   - macOS only, with Apple Silicon and Intel downloads.
   - Current installers are not Apple-notarized.
   - Text editing is basic; PDF, Office and image previews are read-only.

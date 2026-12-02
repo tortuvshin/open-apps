@@ -25,8 +25,8 @@ whyListed:
   - The app has no network entitlement, so the sandbox blocks network connections, and the README gives three commands to check that on your own copy
   - Every target builds in Swift 6 language mode with strict concurrency, and the good first issues say whether they need Xcode
 caveats:
-  - Needs macOS 14 Sonoma or later, and the interface is English only
   - Young project, public since July 2026, with one maintainer, and the document format can still change before 1.0
+  - Needs macOS 14 Sonoma or later, and the interface is English only
 seo:
   title: "ItsPaint: Screenshot Markup App for Mac"
   description: ItsPaint is a paint and screenshot-markup app for macOS, built in Swift on a UI-free drawing engine that also ships as a reusable package.

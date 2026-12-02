@@ -24,7 +24,7 @@ const DATED_TITLE = /\b(?:best|top)\b|\b20\d\d\b/i;
 const TITLE_SEPARATOR = /\||\s-\s|[–—]/;
 const BARE_LICENCE_END =
   /\b(?:MIT|GPL-[23]\.0|AGPL-3\.0|LGPL-[23]\.[01]|Apache-2\.0|MPL-2\.0|BSD-[23]-Clause|ISC|AAL)\.?$/;
-const MATURITY_CAVEAT = /young project|small community|first release/i;
+const MATURITY_CAVEAT = /young project|early-stage|small community|first release/i;
 
 function frontmatter(text) {
   const match = text.match(/^---\n([\s\S]*?)\n---/);

@@ -31,6 +31,7 @@ whyListed:
   - Provides a usable hosted task manager and the complete Apache-2.0 application source.
   - Exposes workspace-scoped OAuth MCP tools alongside its browser interface.
 caveats:
+  - Young project, public since July 2026.
   - Self-hosting remains in preview; deployment-provider validation is still in progress.
   - Self-hosting requires PostgreSQL, Redis, S3-compatible storage and operational ownership.
   - Hosted MCP access requires sign-in and workspace-scoped OAuth authorization.

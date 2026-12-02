@@ -27,6 +27,7 @@ bestFor:
   - Working across several folders, drives, archives, or remote locations in one workspace.
   - Studying a cross-platform desktop application's filesystem providers and file operation workflows.
 caveats:
+  - Young project, public since September 2026 and built by one maintainer.
   - Windows 11 x64 is the stable tier. Windows 11 ARM64, Ubuntu 24.04 or 26.04 x64 with GNOME, and macOS 26 or later on Apple silicon are previews.
   - The macOS preview uses an ad hoc signature and has no Apple notarization.
 seo:
