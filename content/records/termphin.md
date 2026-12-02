@@ -39,6 +39,8 @@ caveats:
   - "Session persistence needs a small open-source helper on the server. Push notifications and end-to-end encrypted sync are part of the paid Pro plan."
 seo:
   title: "Termphin: Open Source Persistent SSH Client"
+  description: Termphin is an open-source SSH client for Android and iOS whose sessions survive a
+    locked phone, lost signal or a network change. A young project.
 addedAt: 2026-11-17
 submittedBy: mikolajbadyl
 ---

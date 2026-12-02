@@ -30,6 +30,8 @@ caveats:
   - A pure Wayland session has no global hotkey; bind a compositor shortcut to `voltip-desktop --toggle`.
 seo:
   title: "Voltip: Open Source Voice Typing for Desktop"
+  description: Voltip is a push-to-talk dictation app for Windows, macOS, Linux and Android that
+    types at the cursor, with on-device or cloud speech recognition.
 addedAt: 2026-10-22
 submittedBy: sunerpy
 ---

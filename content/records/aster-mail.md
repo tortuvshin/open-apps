@@ -30,6 +30,8 @@ caveats:
   - The apps are open source, but the backend service is not
 seo:
   title: "Aster Mail: Open Source Encrypted Email Client"
+  description: Aster Mail is an end-to-end encrypted email client with post-quantum protection, PGP,
+    aliases and custom domains. The apps are open source; the backend is not.
 addedAt: 2026-10-23
 submittedBy: findleyl
 ---

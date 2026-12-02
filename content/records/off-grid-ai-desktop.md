@@ -47,7 +47,7 @@ caveats:
 seo:
   title: "Off Grid AI Desktop: Open Source Local AI App"
   description: Off Grid AI Desktop runs open models for chat, image generation, voice and document
-    Q&A on macOS, Windows and Linux, with a local OpenAI-compatible API. AGPL-3.0.
+    Q&A on macOS, Windows and Linux, with a local OpenAI-compatible API.
 addedAt: 2026-11-29
 source:
   type: submit

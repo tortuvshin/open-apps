@@ -57,7 +57,7 @@ caveats:
 seo:
   title: "Relaticle: Open Source CRM with AI and MCP"
   description: Relaticle is an open-source CRM with a built-in AI assistant and an MCP server for Claude
-    and ChatGPT. Self-host with Docker Compose or use Relaticle Cloud. AGPL-3.0.
+    and ChatGPT. Self-host with Docker Compose or use Relaticle Cloud.
 addedAt: 2026-10-31
 submittedBy: ManukMinasyan
 ---

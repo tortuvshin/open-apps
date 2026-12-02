@@ -34,6 +34,8 @@ caveats:
   - Downloads go through your own qBittorrent or Transmission; pt-tools does not download by itself.
 seo:
   title: 'PT Tools: Open Source Private Tracker Manager'
+  description: PT Tools is a self-hosted private tracker manager for RSS downloads, seeding,
+    cross-seeding, show subscriptions and daily check-ins, with an Android app.
 addedAt: 2026-11-24
 submittedBy: sunerpy
 ---

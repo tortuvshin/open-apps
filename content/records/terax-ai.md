@@ -32,6 +32,10 @@ caveats:
   - The AI features need your own API key or a local model; there is no bundled AI service.
   - Development slowed for a few months while the author worked on another project; the README says Terax is back in active development.
   - The Linux AppImage needs FUSE, and some Wayland setups need a rendering workaround.
+seo:
+  title: "Terax: Terminal Workspace with AI and Git"
+  description: Terax is an open-source terminal workspace for macOS, Windows and Linux with an editor,
+    a git graph and an AI panel that runs on your own keys or local models.
 addedAt: 2026-11-16
 submittedBy: mahir29flame
 ---
