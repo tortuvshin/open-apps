@@ -14,8 +14,11 @@
 /pagefind/*
   Cache-Control: public, max-age=3600
 
+# Plain-text guides for AI tools; they are not pages to show in search.
 /llms.txt
   Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex
