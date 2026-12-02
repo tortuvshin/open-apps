@@ -23,6 +23,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { basename } from 'node:path';
 import { loadConfig, loadNormalizedRecords, validateProject } from '@grove-dev/core';
 import { parse as parseYaml } from 'yaml';
+import { checkRecord } from './check-content-rules.mjs';
 
 const args = process.argv.slice(2);
 const outIndex = args.indexOf('--out');
@@ -268,6 +269,21 @@ for (const file of files) {
   );
   if (stale) {
     add('Counts in copy', WARN, `"${stale[0]}" goes stale; the page shows live GitHub numbers`, 'needs human review');
+  }
+
+  // The rest of the copy rules (scripts/check-content-rules.mjs):
+  // "Review" and "Alternative" claims, "best" and years, bare licence
+  // endings, code formatting in the summary.
+  const copyProblems = checkRecord(slug, data, body).filter(
+    (problem) => !['counts in copy', 'maturity caveat'].includes(problem.rule),
+  );
+  if (copyProblems.length > 0) {
+    add(
+      'Copy rules',
+      WARN,
+      copyProblems.map((problem) => problem.message).join(' · '),
+      'needs human review',
+    );
   }
 
   sections.push(

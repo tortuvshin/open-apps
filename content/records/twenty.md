@@ -55,8 +55,7 @@ whyListed:
   - The architecture is a textbook case study of metadata-as-rows cascading into a runtime GraphQL
     pipeline, a custom ORM, and an apps framework
   - The native MCP server is the most defensible AI integration in any open-source CRM today
-  - $5M seed + YC S23 + 280+ contributors + weekly releases through Aug 2026 shows real engineering
-    velocity
+  - A $5M seed, YC S23 and weekly releases through August 2026 show real engineering velocity
   - Licensed AGPLv3 with a Section 7 "Application Exception" that protects app developers from
     copyleft — a deliberate, well-documented licensing stance
 caveats:
