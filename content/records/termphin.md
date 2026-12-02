@@ -38,10 +38,12 @@ caveats:
   - Young project (first release October 2026), listed as an exception to the 50-star guideline because it is a polished app on Google Play and the App Store with an active release history.
   - "Session persistence needs a small open-source helper on the server. Push notifications and end-to-end encrypted sync are part of the paid Pro plan."
 seo:
+  index: false
   title: "Termphin: Open Source Persistent SSH Client"
   description: Termphin is an open-source SSH client for Android and iOS whose sessions survive a
     locked phone, lost signal or a network change. A young project.
 addedAt: 2026-11-17
+updatedAt: 2026-12-03
 submittedBy: mikolajbadyl
 ---
 

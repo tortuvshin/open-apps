@@ -25,10 +25,12 @@ caveats:
   - "Requires Bash 4.4+ or Fish 3.6+ for those integrations."
   - "Completion coverage depends on installed definitions; history suggestions replace the shell or plugin equivalents while enabled."
 addedAt: 2026-10-24
+updatedAt: 2026-12-03
 submittedBy: tamia6
 licenses:
   - mit
 seo:
+  index: false
   title: "rfig: Open Source Terminal Autocomplete"
   description: "Command completion menus and directory-scoped history suggestions for zsh, Bash and Fish on macOS and Linux."
 ---

@@ -134,6 +134,9 @@ For every app:
   community …`). Under 50 stars it also says why the app is listed anyway:
   `Young project (first release May 2026), listed as an exception to the
   50-star guideline because …`.
+- Under 50 stars and not yet reviewed: the record sets `seo.index: false`.
+  The page is listed on the site but not offered to search engines until it
+  is reviewed or passes 50 stars.
 - No counts that change: stars, downloads, forks, commits, contributors and
   open issues are shown live on the page, so leave them out of the copy.
 - No code formatting (backticks) in the summary or description; they are

@@ -31,9 +31,11 @@ caveats:
   - Requires macOS 12 or later and a DMG for your Mac's architecture.
   - Current downloads are ad-hoc signed and lack Apple notarization.
 seo:
+  index: false
   title: "LumaView: Open Source Image Viewer for Mac"
   description: A native macOS viewer for browsing folders, checking EXIF metadata, playing animations and reading PDFs.
 addedAt: 2026-11-30
+updatedAt: 2026-12-03
 submittedBy: ixiehao
 ---
 

@@ -30,10 +30,12 @@ caveats:
   - The F-Droid and GitHub builds need Shizuku
   - Results depend on the phone maker, so check the compatibility list first
 seo:
+  index: false
   title: "SplitAudio: Separate App Sound for Android"
   description: SplitAudio keeps your music app on Bluetooth and sends every other app to the phone
     speaker, on Android phones without root. Open source; needs Shizuku.
 addedAt: 2026-11-06
+updatedAt: 2026-12-03
 submittedBy: monarchsofchaos004-gif
 ---
 
