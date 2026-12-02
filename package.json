@@ -17,7 +17,8 @@
     "astro": "astro",
     "check": "astro check",
     "audit": "grove audit --runs 1",
-    "seo:check": "grove seo && node scripts/check-readme-links.mjs && node scripts/check-page-meta.mjs && node scripts/check-content-rules.mjs"
+    "edge:check": "node scripts/check-edge.mjs",
+    "seo:check":"grove seo && node scripts/check-readme-links.mjs && node scripts/check-page-meta.mjs && node scripts/check-content-rules.mjs"
   },
   "dependencies": {
     "@astrojs/check": "0.9.10",

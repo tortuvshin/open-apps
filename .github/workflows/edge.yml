@@ -1,0 +1,23 @@
+name: Edge check
+
+# Redirects, the 404 page and cache headers are decided by Cloudflare at
+# request time, so the build cannot see them. Once a week, and on demand,
+# ask the live site whether they still behave (scripts/check-edge.mjs).
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      # Exit 2 means the site could not be reached; exit 1 means a rule broke.
+      - run: node scripts/check-edge.mjs

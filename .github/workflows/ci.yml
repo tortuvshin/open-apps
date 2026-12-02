@@ -21,5 +21,6 @@ jobs:
       # ships. Run `pnpm exec grove icons sync --force` to restore it.
       - run: pnpm exec grove icons sync --check
       - run: pnpm exec grove check
+      - run: node --test worker/index.test.js
       - run: pnpm build
       - run: pnpm seo:check
