@@ -57,8 +57,10 @@ const collectionTeaser = getCollectionTeaserModel(allCollections, entries, 3);
 
 // ── Lens sectioning (Trending / New) ────────────────────────────
 const TRENDING_SLUG = "trending-open-source-apps";
+// Apps for adult sites stay in the directory but never headline the
+// home page.
 const projects = ((indexPayload as { records: unknown[] }).records as IndexRecord[]).filter(
-  (record) => record.kind === "project",
+  (record) => record.kind === "project" && !(record.tags ?? []).includes("adult"),
 );
 const projectBySlug = new Map<string, IndexRecord>(projects.map((record) => [record.slug, record]));
 const trending = allCollections.find((collection) => collection.slug === TRENDING_SLUG);
