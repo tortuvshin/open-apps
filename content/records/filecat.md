@@ -33,10 +33,11 @@ seo:
   title: "FileCat: Open Source File Manager"
   description: Explore FileCat, an open-source file manager with multiple panels, tabs, archive browsing, remote access, and built-in viewers.
 addedAt: 2026-12-01
+updatedAt: 2026-12-03
 submittedBy: benny-cz
 ---
 
-## Why it's listed
+## What it does
 
 FileCat is useful for jobs that span several folders, disks, or remote locations. Dockable panels and tabs keep those locations visible. Before a copy or move, FileCat shows the destination, and afterward it reports the outcome for each item. Its built-in viewers and folder comparison help you decide which files to move. Read-only scans can look for deleted files on supported NTFS, FAT, and exFAT sources.
 

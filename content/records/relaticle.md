@@ -63,7 +63,7 @@ updatedAt: 2026-12-03
 submittedBy: ManukMinasyan
 ---
 
-## Why it's listed
+## What it does
 
 Relaticle is a CRM built for teams that already work with AI assistants. The records
 are the usual five: companies, people, opportunities, tasks and notes, each with custom

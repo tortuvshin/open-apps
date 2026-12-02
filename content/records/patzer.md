@@ -41,7 +41,7 @@ updatedAt: 2026-12-03
 submittedBy: SikamikanikoBG
 ---
 
-## Why it's listed
+## What it does
 
 A self-hosted, MIT-licensed alternative to Chess.com that runs in a single Docker container on a Pi, NAS or old laptop. Game review pulls your public Chess.com or Lichess games (or a pasted PGN) and classifies every move with bundled Stockfish — brilliant to blunder — plus accuracy, estimated Elo and an eval graph.
 

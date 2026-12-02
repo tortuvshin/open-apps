@@ -53,10 +53,10 @@ seo:
   description: Purr types what you say into any Mac app and takes meeting notes without a bot, with
     speech recognition and summaries running on the computer. MIT.
 addedAt: 2026-11-16
-updatedAt: 2026-12-02
+updatedAt: 2026-12-03
 submittedBy: iamarunbrahma
 ---
 
-## Why it's listed
+## What it does
 
 Purr is a native Swift menu bar app for people who want dictation and meeting notes on a Mac without sending audio to a server. Hold Right Option, speak and let go, and the text is typed into the app you're in; Smart Typing can type while you're still talking. A vocabulary list helps with names and jargon, and Voice Edit rewrites selected text when you say what to change. The meetings mode records the mic and system audio with no bot in the call, labels speakers with an on-device diarizer and saves Markdown notes, with an optional summary. Speech recognition uses NVIDIA's Parakeet or OpenAI's Whisper through Core ML, and summaries use Gemma through llama.cpp or Apple's Foundation Models. Signed, notarized builds are free on GitHub Releases, and updates come through Sparkle.

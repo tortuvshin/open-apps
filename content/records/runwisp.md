@@ -41,10 +41,10 @@ seo:
   description: RunWisp runs cron jobs and long-running processes from one Go binary and keeps every
     run's exit code, output and duration. Web UI and TUI, GPL-3.0.
 addedAt: 2026-10-29
-updatedAt: 2026-12-02
+updatedAt: 2026-12-03
 submittedBy: riki137
 ---
-## Why it's listed
+## What it does
 
 crond runs your job and forgets it ever happened. RunWisp keeps the exit code, duration,
 timestamps and output of every run in SQLite, and sends an email, Telegram or webhook ping

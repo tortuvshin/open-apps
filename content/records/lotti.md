@@ -66,11 +66,11 @@ seo:
   title: "Lotti: Private Logbook and Habit Tracker"
   description: Lotti is a private logbook for tasks, time tracking, journaling, habits and health data, with end-to-end encrypted sync and optional AI agents. GPL-3.0.
 addedAt: 2026-09-29
-updatedAt: 2026-12-02
+updatedAt: 2026-12-03
 submittedBy: cyberk1ng
 ---
 
-## Why it's listed
+## What it does
 
 Lotti keeps what you planned (tasks, time blocks) and what actually happened
 (tracked time, notes, voice recordings, photos, health measurements) as

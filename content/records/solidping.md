@@ -59,8 +59,8 @@ seo:
   description: SolidPing monitors uptime with 40+ check types, alerts on Slack, Discord or email and
     publishes status pages. Self-hosted or free hosted plan. AGPL-3.0.
 addedAt: 2026-10-12
-updatedAt: 2026-12-02
+updatedAt: 2026-12-03
 ---
-## Why it's listed
+## What it does
 
 SolidPing is a self-hostable uptime monitor. The whole server is one Go binary that stores its data in SQLite, so a small VPS or a Raspberry Pi is enough, and Postgres is there when you outgrow it. It checks much more than HTTP: DNS, TLS expiry, SSH, SMTP and IMAP, seven databases, Kafka, RabbitMQ, MQTT, game servers, a headless browser and custom JavaScript. Failures open incidents that can escalate through on-call schedules, and results feed public status pages. Agents installed inside a private network connect out over a WebSocket, so internal services can be checked without opening a port. The same code runs the hosted version, which has a free plan with 100 monitors.

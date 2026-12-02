@@ -37,7 +37,7 @@ updatedAt: 2026-12-03
 submittedBy: findleyl
 ---
 
-## Why it's listed
+## What it does
 
 Aster Mail is end-to-end encrypted email with post-quantum protection
 between Aster accounts, plus PGP, aliases and custom domains. The free

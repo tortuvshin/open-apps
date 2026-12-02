@@ -54,7 +54,7 @@ updatedAt: 2026-12-03
 submittedBy: royan-agent
 ---
 
-## Why it's listed
+## What it does
 
 Pomelu is a Flutter client for Hermes Agent. Each Hermes profile is a bot in
 the side menu, and each bot has its own chat. Answers stream in as Markdown

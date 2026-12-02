@@ -39,7 +39,7 @@ updatedAt: 2026-12-03
 submittedBy: monarchsofchaos004-gif
 ---
 
-## Why it's listed
+## What it does
 
 Listening to music in the car while a video or game plays on the phone speaker normally needs a feature only some phone makers ship, such as Samsung's Separate app sound. SplitAudio brings that to other Android phones through Shizuku, with no root. It is open source under the MIT license, and its compatibility list is built from reports by owners of each phone.
 
