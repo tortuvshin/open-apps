@@ -44,22 +44,25 @@ interface Props {
 
 const { routePage = 1 } = Astro.props;
 const slug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
-const { total, page, seo } = getDirectoryIndexModel(Astro.url.searchParams, siteConfig, {
-  page: routePage,
-});
+const { total, page, pageHeading, seo } = getDirectoryIndexModel(
+  Astro.url.searchParams,
+  siteConfig,
+  { page: routePage },
+);
 
 // Page 2+ gets a distinct title and skips the ItemList JSON-LD so the
 // list markup isn't duplicated across every paginated route. The
 // per-page description is built inside `getDirectoryIndexModel` so it
 // fits inside the 160-char cap; this view just forwards `seo.title`.
-// Page 1 names the count and the facets people filter by; the package
-// default ("Browse Apps") says nothing a search result can use. Pages 2+
-// stay indexable: they are the crawl path to records past page 1.
+// Page 1 names the facets people filter by; the package default
+// ("Browse Apps") says nothing a search result can use. No count in the
+// title: it changes with every app added. Pages 2+ stay indexable: they
+// are the crawl path to records past page 1.
 const plural = titleCaseFirst(itemLabelPlural());
 const title =
   page > 1
     ? seoTitle(`Open Source ${plural}, Page ${page}`, siteConfig.name)
-    : seoTitle(`All ${total} Open Source ${plural} by Stack & Category`, siteConfig.name);
+    : seoTitle(`All Open Source ${plural} by Stack & Category`, siteConfig.name);
 const description = seo.description;
 ---
 
@@ -76,7 +79,7 @@ const description = seo.description;
     <Fragment slot="header">
       <PageHeader
         eyebrow={slug}
-        title={`Browse ${slug}`}
+        title={pageHeading ?? `Browse ${slug}`}
         description={`Search, filter, and explore ${formatCount(total, { singular: itemLabel(), plural: itemLabelPlural() })} in this directory.`}
       />
 

@@ -4,6 +4,7 @@ title: Trending Open Source Apps
 description: Open-source apps under the most active development right now — ranked by recent commits, releases and pushes, not by total stars.
 query:
   excludeStatuses: [archived, stale, inactive]
+  excludeTags: [adult]
   minStars: 100
 ranking:
   preset: active
