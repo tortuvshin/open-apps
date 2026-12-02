@@ -12,7 +12,8 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "run_worker_first": [
-      "/",
+      "/", "/index.html",
+      "/empty", "/empty/*",
       "/apps", "/apps/*",
       "/categories", "/categories/*",
       "/stacks", "/stacks/*",

@@ -7,8 +7,9 @@
  * `/apps/vane/` is the page. The assets binding answers `/apps/vane` and
  * `/apps/vane/index.html` with a 307 Temporary Redirect, which leaves the
  * variant URL in search results next to the real one; these are 301s.
- * `http://` is redirected here too, for the routes this Worker runs on —
- * the zone's "Always Use HTTPS" setting covers the rest.
+ * `http://` is redirected here too, but only for the routes this Worker
+ * runs on; files served straight from the assets binding (images,
+ * scripts, robots.txt, llms.txt) need the zone's "Always Use HTTPS".
  *
  * Filter, sort and search URLs (`/apps/?sort=…&stack=…`) serve the same HTML
  * as the page without the query string. The page already points its
