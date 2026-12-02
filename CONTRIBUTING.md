@@ -78,6 +78,15 @@ If a repository moved, verify the canonical replacement before changing its
 URL. For removal, open an issue or pull request with the reason. Security,
 malware, copyright, and takedown concerns should follow `SECURITY.md`.
 
+When a page goes away, its old address must still answer correctly:
+
+- Renamed or merged into another app: add
+  `/apps/<old>/ /apps/<new>/ 301` (and the same line without the trailing
+  slash) to `public/_redirects`.
+- Removed with no successor: add nothing. The old address shows the
+  not-found page with a 404, which is what it should do. Never redirect a
+  removed app to the home page or a category.
+
 ## Style
 
 - Keep one app per file and use two-space indentation in the frontmatter.

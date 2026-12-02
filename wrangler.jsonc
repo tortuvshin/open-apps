@@ -11,6 +11,10 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
+    // A missing path gets dist/404.html with a 404 status instead of an
+    // empty body. Never "single-page-application": that would answer
+    // every missing URL with 200.
+    "not_found_handling": "404-page",
     "run_worker_first": [
       "/", "/index.html",
       "/empty", "/empty/*",
