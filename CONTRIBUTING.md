@@ -34,7 +34,7 @@ addedAt: 2026-09-26
 submittedBy: your-github-login
 ---
 
-## Why it's listed
+## What it does
 
 The notes shown on the app page.
 ```
@@ -97,27 +97,54 @@ When a page goes away, its old address must still answer correctly:
 - Do not add a new taxonomy value for a single synonym; reuse an existing
   controlled value when it describes the project accurately.
 
-## Search titles
+## Search titles and descriptions
 
-Every record carries a `seo.title` — the line people see in search
-results. People search for what an app *is* ("open source CRM"), not for
-its category, so:
+Every record carries a `seo.title` and a `seo.description`: the two lines
+people see in search results. Most people who find an app page already
+know the app's name, so the two lines have to say what the page adds.
 
-- Write `{Name}: Open Source {what it is}`, 48 characters at most (the
-  site adds " | Open App Scout"): `Habo: Open Source Habit Tracker`.
-- Use the name people know (`Kodi`, not `xbmc`).
-- Say "{X} Alternative" only when the project describes itself that way
-  in its own README or repository description.
-- Name the stack or platform when that is what makes the app worth
-  finding: `Hacki: Open Source Flutter Hacker News Client`.
+Title:
+
+- Write `{Name as people search for it}: {what it is in plain words}`,
+  48 characters at most (the site adds " | Open App Scout"):
+  `Habo: Open Source Habit Tracker`.
+- Use the name people know (`Kodi`, not `xbmc`). When the name is a common
+  word, add what makes it findable: `Twenty CRM`, `Rainbow Wallet`,
+  `Linwood Butterfly`.
+- Say "Review" only when the record has `curation.reviewed: true`.
+- Say "{X} Alternative" only when the record has an `alternative-to`
+  relation with evidence: the project describes itself that way in its own
+  README or repository description.
+- No "best", "top", year, `|` or dashes.
+
+Description, 120–155 characters:
+
+- Start with the name and what it does for the person using it, then where
+  it runs.
+- Add one thing the repository page does not say up front: how to install
+  it, what is free and what is paid, or the main limitation.
+- Mention that it is open source, or the licence, once and inside the
+  sentence. Never end on a bare licence id such as "MIT.".
+- Say "free" only when the record says the app is free.
+
+For every app:
+
 - Under 100 stars, or a repository younger than six months: the first
   caveat says so (`Young project (first release May 2026) …` or `Small
   community …`). Under 50 stars it also says why the app is listed anyway:
   `Young project (first release May 2026), listed as an exception to the
   50-star guideline because …`.
-- No counts that change: stars, downloads, forks, contributors and open
-  issues are shown live on the page, so leave them out of the copy.
-- One plain phrase. No keyword lists, no "best", no year.
+- No counts that change: stars, downloads, forks, commits, contributors and
+  open issues are shown live on the page, so leave them out of the copy.
+- No code formatting (backticks) in the summary or description; they are
+  shown as plain text in search results and share cards.
+- Link another listed app the first time the notes mention it
+  (`[AppFlowy](/apps/appflowy/)`), and its comparison page once when the
+  app has one. About five links per page is plenty.
+
+Notes for a young or small app, kept short: `## What it does`,
+`## Install` and `## Compared with`, 150–250 words in all. Do not start
+the notes with "Why it's listed": the page header already says that.
 
 ## Local checks
 

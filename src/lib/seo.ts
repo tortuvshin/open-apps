@@ -32,9 +32,9 @@ function titleCase(value: string): string {
 }
 
 /**
- * `{name} Review: {use case} | {site}` for a reviewed record, `{name}:
- * {use case} | {site}` otherwise. The record's `seo.title` holds the part
- * before the suffix (≤ 48 chars, so the suffix always fits).
+ * `{name}: {what it is} | {site}`. The record's `seo.title` holds the
+ * part before the suffix (≤ 48 chars, so the suffix always fits); it may
+ * say "Review" only when the record has been reviewed (CONTRIBUTING.md).
  *
  * Without one: a short first clause of the summary, then the category.
  */
