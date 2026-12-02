@@ -48,8 +48,8 @@ caveats:
   - Tag quality depends on the AI model you connect, and cheap models give noisy tags.
   - The crawler has been the source of several security fixes, so keep it updated.
 seo:
-  title: "Karakeep Review: Self-Hosted Bookmark Manager"
-  description: Karakeep is a self-hosted bookmark manager that saves links, notes, images and PDFs, tags them with AI, with mobile apps and browser extensions. AGPL-3.0.
+  title: "Karakeep: Self-Hosted Bookmark Manager with AI"
+  description: Karakeep saves links, notes, images and PDFs to your own server, with AI tags and full-text search. Open source, for Pocket or Raindrop users who self-host.
 addedAt: 2026-06-13
 source:
   type: import

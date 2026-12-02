@@ -37,8 +37,8 @@ caveats:
   - Android and Windows only; there is no iOS, macOS, Linux or web version.
   - No sync between devices; moving to a new phone means exporting and restoring a backup file.
 seo:
-  title: "Monekin Review: Offline Personal Finance App"
-  description: Monekin is an offline finance app for accounts, budgets, goals, investments and debts in 50+ currencies, with no account, ads or internet needed. AGPL-3.0.
+  title: "Monekin: Offline Budget & Money Manager App"
+  description: Monekin is an open-source, ad-free money manager for Android and Windows, with budgets, goals and debts in many currencies. Offline; no iOS app or sync.
 addedAt: 2026-08-11
 source:
   type: github-topic

@@ -71,9 +71,9 @@ caveats:
   - Remote-control ports should only be exposed to trusted networks, and first-use fingerprints
     should be verified through a separate trusted channel.
 seo:
-  title: "SubnetDesk: LAN-Only Remote Desktop"
-  description: SubnetDesk is a remote desktop that connects directly over your LAN or VPN, with no
-    public IDs, relays or cloud accounts. Desktop and Android. AGPL-3.0.
+  title: "SubnetDesk: RustDesk-Based LAN Remote Desktop"
+  description: SubnetDesk is an open-source remote desktop that connects only over your LAN or VPN,
+    with no relays, public IDs or accounts. Windows, macOS, Linux and Android.
 addedAt: 2026-09-05
 source:
   type: submit

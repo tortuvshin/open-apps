@@ -46,8 +46,8 @@ caveats:
     a proprietary personal-use licence, so commercial hosting needs a paid plan.
   - No real-time collaboration or database views; conflicting edits go to a conflict notebook.
 seo:
-  title: "Joplin Review: Encrypted Note-Taking App"
-  description: Joplin is an end-to-end encrypted note-taking and to-do app for desktop and mobile that syncs through Joplin Cloud, Nextcloud, Dropbox, OneDrive or WebDAV.
+  title: "Joplin Review: Encrypted Notes & To-Do App"
+  description: Joplin is an open-source, end-to-end encrypted notes and to-do app that syncs via Nextcloud, Dropbox, OneDrive or WebDAV. Joplin Server is not open source.
 addedAt: 2026-06-07
 source:
   type: import

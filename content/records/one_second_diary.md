@@ -31,8 +31,8 @@ caveats:
   - No cloud backup or sync; clips live in the phone's DCIM folder.
   - Maintained by a single developer, so releases come at an irregular pace.
 seo:
-  title: "One Second Diary Review: Daily Video Diary"
-  description: One Second Diary records a one-to-ten second video each day and stitches your clips into a shareable movie of your life. MIT-licensed, built with Flutter.
+  title: "One Second Diary: Daily Video Diary for Android"
+  description: One Second Diary records a short clip each day and stitches them into a movie on your phone, with no account, ads or uploads. Open source (MIT); Android only.
 addedAt: 2026-08-11
 source:
   type: github-topic

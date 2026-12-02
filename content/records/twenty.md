@@ -85,9 +85,9 @@ relations:
       quote: The open alternative to Salesforce, designed for AI.
       checkedAt: 2026-09-22
 seo:
-  title: "Twenty Review: Salesforce Alternative CRM"
-  description: Twenty is a modern CRM with custom objects, AI agents and an MCP server, self-hosted with
-    Docker or on Twenty Cloud. AGPL-3.0, a Salesforce alternative.
+  title: "Twenty CRM Review: Salesforce Alternative"
+  description: Twenty is an open-source CRM for teams leaving Salesforce, with custom objects,
+    workflows and AI agents. Self-host it with Docker or use Twenty Cloud.
 addedAt: 2026-09-01
 source:
   type: github-topic

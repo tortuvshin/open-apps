@@ -38,9 +38,9 @@ caveats:
   - Released builds send anonymized crash reports to Sentry; usage analytics (TelemetryDeck) are opt-in.
   - Maintenance comes in bursts, with long quiet stretches between releases.
 seo:
-  title: "EhPanda Review: E-Hentai Client for iPhone"
-  description: EhPanda is an unofficial iPhone and iPad client for the E-Hentai and ExHentai galleries,
-    written in SwiftUI with The Composable Architecture. MIT.
+  title: "EhPanda: Unofficial E-Hentai Client for iOS"
+  description: EhPanda is an open-source, unofficial client for the adult sites E-Hentai and ExHentai
+    on iPhone and iPad. Not on the App Store; you sideload the IPA.
 addedAt: 2026-06-13
 source:
   type: import

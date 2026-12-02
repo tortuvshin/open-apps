@@ -70,8 +70,8 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "AppFlowy Review: Open Source Notion Alternative"
-  description: AppFlowy is a local-first workspace for pages, wikis, databases and AI, with your data
-    on infrastructure you control. An AGPL-3.0 Notion alternative.
+  description: AppFlowy is a local-first workspace for pages, wikis and databases on desktop, iOS and
+    Android. It falls short of Notion on sync, database import and seats.
 addedAt: 2026-07-06
 source:
   type: import

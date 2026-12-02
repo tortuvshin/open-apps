@@ -46,8 +46,8 @@ caveats:
   - No TLS or QUIC decryption, and no deep HTTP/2, HTTP/3 or WebSocket decoding.
 seo:
   title: "Tracexy: Network Traffic Analyzer for Mac"
-  description: Tracexy is a native, local-first macOS app for capturing live network traffic and
-    investigating PCAP and PCAPNG files. AGPL-3.0, free on GitHub.
+  description: Tracexy is a young, open-source Mac app for capturing live network traffic and
+    inspecting PCAP and PCAPNG files locally. Needs macOS 14; no TLS decryption.
 addedAt: 2026-08-27
 source:
   type: submit

@@ -49,7 +49,7 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "Immich Review: Google Photos Alternative"
-  description: Immich is a self-hosted photo and video backup service that uploads straight from your phone, with first-class iOS and Android apps. AGPL-3.0.
+  description: Immich backs up photos and videos from iPhone and Android to a server you run, with face recognition and search. Open source; the server needs 6 GB of RAM.
 addedAt: 2026-06-07
 source:
   type: import

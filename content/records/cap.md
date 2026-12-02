@@ -49,8 +49,8 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "Cap Review: Open Source Loom Alternative"
-  description: Cap records your screen, microphone and camera at once on macOS, Windows and Linux,
-    then shares a link that plays in any browser. An open Loom alternative.
+  description: Cap (cap.so) records screen, mic and camera and shares a link that plays in any
+    browser. Open source; free for personal use, paid licence for commercial use.
 addedAt: 2026-07-24
 source:
   type: manual

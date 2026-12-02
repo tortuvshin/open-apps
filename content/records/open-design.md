@@ -98,7 +98,7 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "OpenDesign Review: Claude Design Alternative"
-  description: OpenDesign turns coding-agent CLIs into a design tool for HTML prototypes, PDFs, slide decks and videos, on desktop or web. Apache-2.0, bring your own key.
+  description: OpenDesign turns the coding agent you already use into a designer for prototypes, slide decks, PDFs and videos. Open source; recent builds need a cloud sign-in.
 addedAt: 2026-09-01
 source:
   type: github-topic

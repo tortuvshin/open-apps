@@ -35,9 +35,9 @@ caveats:
   - On iPhone and iPad, the App Store edition (UTM SE) has no JIT and is slow; the full version needs sideloading and a JIT workaround.
   - Emulating x86 on Apple Silicon is much slower than running ARM guests.
 seo:
-  title: "UTM Review: Virtual Machines for Mac and iPad"
-  description: UTM runs virtual machines on iOS and macOS, so you can boot Windows, Linux and retro
-    operating systems on Apple devices. Apache-2.0.
+  title: "UTM: Virtual Machines for Mac, iPhone and iPad"
+  description: UTM runs Windows, Linux and retro operating systems as virtual machines on a Mac, iPhone
+    or iPad. Free from GitHub; the Mac App Store copy is paid.
 addedAt: 2026-06-13
 source:
   type: import
