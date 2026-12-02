@@ -55,6 +55,15 @@ interface Props {
   backHref?: string;
   /** Back-link label. */
   backLabel?: string;
+  /**
+   * Editor's guide to the term, from `introduction` in the taxonomy
+   * YAML: a paragraph that names the apps worth starting with.
+   */
+  introduction?: string;
+  /** Apps to start with, each with a one-line note (`picks` in the YAML). */
+  picks?: Array<{ href: string; name: string; note: string }>;
+  /** Comparison pages that cover part of this term (`hubs` in the YAML). */
+  hubs?: Array<{ href: string; title: string }>;
 }
 
 const {
@@ -68,6 +77,9 @@ const {
   pathPrefix,
   backHref = `/${indexSlug()}/`,
   backLabel = `← Back to all ${itemLabelPlural()}`,
+  introduction,
+  picks = [],
+  hubs = [],
 } = Astro.props;
 ---
 
@@ -78,6 +90,31 @@ const {
       {heading ?? `${displayName} ${itemNoun.plural}`}
     </h1>
     <p class="m-0 mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-ink-500 dark:text-ink-400">{lede}</p>
+    {introduction && (
+      <p class="m-0 mt-5 max-w-[72ch] text-base leading-relaxed text-ink-700 dark:text-ink-200">{introduction}</p>
+    )}
+    {picks.length > 0 && (
+      <div class="mt-6 max-w-[72ch]">
+        <h2 class="m-0 text-sm font-semibold text-ink-900 dark:text-ink-100">Start with</h2>
+        <ul class="m-0 mt-2 flex list-none flex-col gap-1.5 p-0">
+          {picks.map((pick) => (
+            <li class="text-[0.9375rem] leading-relaxed text-ink-700 dark:text-ink-200">
+              <a href={pick.href} class="font-medium text-ink-900 underline-offset-2 hover:underline dark:text-ink-100">{pick.name}</a>
+              <span class="text-ink-500 dark:text-ink-400"> · {pick.note}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+    {hubs.length > 0 && (
+      <p class="m-0 mt-5 flex flex-wrap gap-2 text-sm">
+        {hubs.map((hub) => (
+          <a href={hub.href} class="rounded-full border border-border px-3 py-1 text-ink-700 no-underline hover:border-ink-400 hover:text-ink-900 dark:text-ink-200">
+            {hub.title} →
+          </a>
+        ))}
+      </p>
+    )}
   </div>
 </section>
 

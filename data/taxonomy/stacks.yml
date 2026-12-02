@@ -23,6 +23,20 @@
   seoTitle: Open Source iOS Apps Built with Swift
   heading: Open Source Native iOS Apps
   description: Browse native iOS apps with public source code, written in Swift and Objective-C. Study real SwiftUI and UIKit codebases you can build and run.
+  introduction: Native iPhone and iPad apps written in Swift or Objective-C, worth reading if you build for Apple platforms. Ice Cubes is a SwiftUI Mastodon client that ships one codebase to iPhone, iPad, Mac and Vision Pro. UTM puts a native interface on full virtual machines, and iSH runs a Linux userland on the device by emulating an x86 processor. AltStore and Feather show how apps are signed and installed outside the App Store, and Onion Browser routes a full browser through Tor. If you want apps to install rather than code to read, start with the iOS apps list.
+  picks:
+    - slug: icecubesapp
+      note: one SwiftUI codebase for iPhone, iPad, Mac and Vision Pro
+    - slug: utm
+      note: virtual machines behind a native interface
+    - slug: ish
+      note: a Linux shell through an x86 emulator
+    - slug: altstore
+      note: installing apps with your own Apple ID
+    - slug: onionbrowser
+      note: a full browser routed through Tor
+  hubs:
+    - top-ios-apps
   family: native
   languages: [swift, objective-c]
   platforms: [ios]

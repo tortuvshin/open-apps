@@ -5,6 +5,7 @@ import TaxonomyList from '../../components/grove/taxonomy-list.astro';
 import SearchMeta from '../../components/site/search-meta.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
 import { taxonomyDescription, taxonomyHeading, taxonomyTitle, type TaxonomyTerm } from '../../lib/seo';
+import { taxonomyGuide } from '../../lib/taxonomy-guide';
 
 export function getStaticPaths() {
   const stacks = siteConfig.taxonomy?.stacks ?? [];
@@ -26,6 +27,7 @@ const plural = itemLabelPlural();
 const searchable = model.records.length > 0;
 const indexable = searchable && !model.seo.noindex;
 const description = taxonomyDescription('stacks', term, plural);
+const guide = await taxonomyGuide('stacks', name, term);
 ---
 
 <BaseLayout
@@ -57,6 +59,7 @@ const description = taxonomyDescription('stacks', term, plural);
       scope={{ stacks: [name] }}
       count={model.records.length}
       pathPrefix={`/stacks/${name}`}
+      {...guide}
     />
   </div>
 </BaseLayout>

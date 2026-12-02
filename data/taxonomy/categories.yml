@@ -2,9 +2,31 @@
 #   seoTitle     <title> override        (default: the heading)
 #   heading      H1 override             (default: "Open Source {name} Apps")
 #   description  lede + meta description (default: a generic category sentence)
+#   introduction a paragraph under the lede naming the apps to start with
+#   picks        [{ slug, note }]: apps to start with, each in this category
+#   hubs         [collection slug]: comparison pages that cover part of it
 - id: productivity
   name: Productivity
   description: Discover open-source task managers, note apps, calendars, writing tools and productivity software with source code you can inspect and learn from.
+  introduction: Productivity apps here fall into four jobs. For a Notion-style workspace, AppFlowy keeps pages, wikis and databases on your own devices or server, while AFFiNE puts docs, databases and a whiteboard on one local-first canvas. Excalidraw is the quick choice for hand-drawn diagrams with encrypted live collaboration. Plane is a self-hostable issue tracker in the mould of Linear and Jira. Joplin handles encrypted notes and to-dos, synced through Nextcloud, Dropbox or WebDAV. For AI chat that stays on your machine, Jan runs open models offline on Mac, Windows and Linux.
+  picks:
+    - slug: appflowy
+      note: a Notion-style workspace on desktop and phone
+    - slug: affine
+      note: docs, databases and a whiteboard on one canvas
+    - slug: excalidraw
+      note: hand-drawn diagrams with live collaboration
+    - slug: plane
+      note: issue tracking in the mould of Linear and Jira
+    - slug: joplin
+      note: encrypted notes synced through your own storage
+    - slug: jan
+      note: offline AI chat on your computer
+  hubs:
+    - open-source-notion-alternatives
+    - open-source-miro-alternatives
+    - open-source-linear-alternatives
+    - open-source-chatgpt-alternatives
 
 - id: finance
   name: Finance
@@ -27,7 +49,19 @@
 - id: communication
   name: Communication
   seoTitle: Open Source Messaging, Team Chat & Email Apps
-  description: Open-source messengers, team chat and email clients — Mattermost, Rocket.Chat, Berty, Keybase and Thunderbird — with mobile code you can build and audit.
+  description: Open-source team chat, messengers and email, from the Mattermost and Rocket.Chat apps to encrypted chat with Berty and Keybase and email with Aster Mail.
+  introduction: Communication apps here split into team chat, private messaging and email. Mattermost and Rocket.Chat are the official mobile apps for two self-hostable team chat servers, with channels, threads and calls. Berty sends end-to-end encrypted messages peer to peer, even without a server or an internet connection, and Keybase ties encrypted chat and file sharing to identities you prove on your public profiles. Aster Mail is an encrypted email client with PGP, aliases and custom domains; its apps are open source, but its backend is not.
+  picks:
+    - slug: mattermost-mobile
+      note: team chat on your own Mattermost server
+    - slug: rocket-chat-react-native
+      note: team chat on your own Rocket.Chat server
+    - slug: berty
+      note: encrypted messages without a server
+    - slug: keybase
+      note: encrypted chat and files tied to identities you prove
+    - slug: aster-mail
+      note: encrypted email with aliases and custom domains
 
 - id: health-and-fitness
   name: Health and Fitness
@@ -38,6 +72,24 @@
   seoTitle: Open Source Business Software & SaaS Apps
   heading: Open Source Business Software
   description: Discover open-source CRMs, point-of-sale systems, invoicing and other business software you can self-host, with source code you can inspect.
+  introduction: Business software here covers three jobs, answering customers, measuring a website and running sales or a shop. For a shared support inbox, Chatwoot brings live chat, email and WhatsApp into one place, while Zammad and FreeScout are classic self-hosted help desks. Plausible and Umami give you cookie-free website analytics on one simple dashboard, and Matomo is the full-featured option for teams leaving Google Analytics. Twenty is a modern CRM with custom objects and workflows, and Posnic POS runs billing for a shop or restaurant without an internet connection.
+  picks:
+    - slug: chatwoot
+      note: one support inbox for live chat, email and WhatsApp
+    - slug: zammad
+      note: a full help desk with tickets from every channel
+    - slug: plausible
+      note: cookie-free analytics on one dashboard
+    - slug: matomo
+      note: full-featured analytics on your own server
+    - slug: twenty
+      note: a modern CRM with custom objects and workflows
+    - slug: posnic-pos
+      note: offline billing for shops and restaurants
+  hubs:
+    - open-source-zendesk-alternatives
+    - open-source-google-analytics-alternatives
+    - open-source-retool-alternatives
 
 - id: games
   name: Games
@@ -45,7 +97,22 @@
 
 - id: media
   name: Media
-  description: Open-source audio, radio and video-diary apps for iOS and Android, with Swift and Flutter source code you can build, study and adapt.
+  description: Open-source media apps, from local AI image generators, offline transcription and voice cloning to photo backup and the Kodi media center.
+  introduction: Media apps here are mostly tools that run AI models on your own computer, plus a few classics. ComfyUI and InvokeAI generate and edit images with open models on your own GPU. Buzz and Vibe transcribe audio and video offline with Whisper. Voicebox and VoiceStudio clone voices and turn text into speech locally. Immich backs up the photos and videos on your phone to a server you run, and Kodi is the long-running media center for your own video and music library.
+  picks:
+    - slug: comfyui
+      note: images and video from open models, wired as nodes
+    - slug: invokeai
+      note: image generation and editing on your own GPU
+    - slug: buzz
+      note: offline transcription with Whisper
+    - slug: voicebox
+      note: local voice cloning and text-to-speech
+    - slug: immich
+      note: photo and video backup to your own server
+  hubs:
+    - open-source-elevenlabs-alternatives
+    - open-source-otter-alternatives
 
 - id: entertainment
   name: Entertainment
