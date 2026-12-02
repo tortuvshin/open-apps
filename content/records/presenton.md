@@ -59,6 +59,7 @@ seo:
   description: Presenton generates slide decks from a prompt or document, self-hosted or on desktop,
     with editable PPTX export and any model including Ollama. Apache-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

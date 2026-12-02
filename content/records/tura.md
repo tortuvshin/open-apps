@@ -51,6 +51,7 @@ seo:
   description: Tura is a pre-1.0, open-source Rust coding agent with desktop and terminal apps for
     macOS, Windows and Linux, built to finish tasks in fewer turns.
 addedAt: 2026-07-19
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

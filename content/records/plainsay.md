@@ -62,6 +62,7 @@ seo:
   description: Plainsay is a 12 MB native Mac dictation app that transcribes locally with Whisper or
     Parakeet and pastes at your cursor. MIT, free Local mode, no account.
 addedAt: 2026-10-08
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

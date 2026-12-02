@@ -105,6 +105,7 @@ seo:
   description: Invoice Ninja Admin Portal handles quotes, invoices, payments, expenses and time
     tracking on iOS, Android, desktop and web. Built with Flutter.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: invoiceninja

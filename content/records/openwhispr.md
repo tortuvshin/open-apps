@@ -73,6 +73,7 @@ seo:
   title: "OpenWhispr Review: Wispr Flow Alternative"
   description: OpenWhispr types your speech into any app and transcribes meetings with speaker labels, using local Whisper or your own key. MIT; Mac, Windows and Linux.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

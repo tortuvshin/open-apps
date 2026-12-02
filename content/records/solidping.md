@@ -59,6 +59,7 @@ seo:
   description: SolidPing monitors uptime with 40+ check types, alerts on Slack, Discord or email and
     publishes status pages. Self-hosted or free hosted plan. AGPL-3.0.
 addedAt: 2026-10-12
+updatedAt: 2026-12-02
 ---
 ## Why it's listed
 

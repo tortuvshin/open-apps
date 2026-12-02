@@ -52,6 +52,7 @@ seo:
   description: Cake Wallet is a non-custodial wallet for Monero, Bitcoin, Ethereum, Litecoin and Solana
     on iOS, Android and desktop, with Tor, own-node and Ledger support.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: cake-tech

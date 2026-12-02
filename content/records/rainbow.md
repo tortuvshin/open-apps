@@ -49,6 +49,7 @@ seo:
   title: "Rainbow Wallet: Open Source Ethereum Wallet App"
   description: Rainbow is a self-custodial Ethereum wallet for iPhone and Android with swaps, an NFT gallery and layer-2 networks. Works with Ledger; no desktop app.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

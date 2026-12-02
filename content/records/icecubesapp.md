@@ -37,6 +37,7 @@ seo:
   title: "Ice Cubes: Mastodon App for iPhone and Mac"
   description: Ice Cubes is a native SwiftUI Mastodon client for iPhone, iPad, Mac and Vision Pro, built and maintained mostly by one developer. AGPL-3.0.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

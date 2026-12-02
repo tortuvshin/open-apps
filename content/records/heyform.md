@@ -60,6 +60,7 @@ seo:
   description: HeyForm builds conversational forms, surveys, quizzes and polls with logic, themes,
     analytics and webhooks. AGPL-3.0, self-hosted or on the hosted service.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -58,6 +58,7 @@ seo:
   title: "Vibe Review: Offline Audio & Video Transcription"
   description: Vibe transcribes audio, video and system sound offline on Mac, Windows and Linux, with speaker labels, batch jobs, subtitles and summaries. MIT.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

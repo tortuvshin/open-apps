@@ -34,6 +34,7 @@ seo:
   title: "One Second Diary: Daily Video Diary for Android"
   description: One Second Diary records a short clip each day and stitches them into a movie on your phone, with no account, ads or uploads. Open source (MIT); Android only.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: KyleKun

@@ -36,6 +36,7 @@ seo:
   title: "Tale: Team Workspace for AI Agent Tasks"
   description: Assign agent tasks with shared project context and review reports and files in Tale, an MIT-licensed workspace you can self-host.
 addedAt: 2026-10-08
+updatedAt: 2026-12-02
 submittedBy: yannickmonney
 ---
 Tale brings project tasks, shared context and agent work into the same application. A team can prepare a task brief with attachments, start an assigned agent explicitly, and review the reports and files returned to the project workspace.

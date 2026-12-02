@@ -62,6 +62,7 @@ seo:
   description: Teable is a spreadsheet-style database on PostgreSQL with grid, kanban, form and calendar
     views, automations and an API. AGPL core; AI features are paid.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -43,6 +43,7 @@ seo:
   title: "Harness Hollow: Open Source Co-op Farming Game"
   description: Harness Hollow is a free, open-source 3D farming game for two players in the browser. Play on the public host or self-host the Node.js server. MIT licensed.
 addedAt: 2026-11-14
+updatedAt: 2026-12-02
 submittedBy: KrasimirKralev
 ---
 

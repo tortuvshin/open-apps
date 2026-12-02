@@ -66,6 +66,7 @@ seo:
   description: Formbricks runs link, website, in-app and email surveys on your own server, with
     targeting and integrations. AGPL core; enterprise features paid.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

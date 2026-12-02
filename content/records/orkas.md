@@ -32,6 +32,7 @@ seo:
   title: "Orkas: Desktop AI Agent Team"
   description: Orkas is a local-first desktop app where a Commander agent turns goals into plans and runs specialist AI agents in one chat. MIT; Mac, Windows, Linux.
 addedAt: 2026-10-05
+updatedAt: 2026-12-02
 submittedBy: BlueSkyID666
 ---
 

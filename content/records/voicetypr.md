@@ -63,6 +63,7 @@ seo:
   description: Voicetypr transcribes speech locally with Whisper on Windows and macOS and types it at
     your cursor, with optional AI formatting. AGPL-3.0.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -45,6 +45,7 @@ seo:
   description: Vane, formerly Perplexica, is an open-source AI answer engine you host yourself. It
     searches the web and replies with cited sources from local or cloud models.
 addedAt: 2026-09-29
+updatedAt: 2026-12-03
 source:
   type: manual
   provider: github

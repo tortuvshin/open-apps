@@ -50,6 +50,7 @@ seo:
   title: "Open Food Facts: Food Barcode Scanner App"
   description: Open Food Facts lets you scan food barcodes on Android and iOS, decode ingredient lists and add new products to the open database. Apache-2.0.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

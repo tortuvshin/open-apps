@@ -60,6 +60,7 @@ seo:
   description: Leantime is a self-hosted project manager with Kanban, Gantt and calendar views, goals,
     timesheets and wikis, built with ADHD and dyslexia in mind. AGPL.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

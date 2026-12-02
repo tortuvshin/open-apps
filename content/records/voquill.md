@@ -67,6 +67,7 @@ seo:
   title: "Voquill Review: Wispr Flow Alternative"
   description: Voquill dictates into any app on Mac, Windows and Linux with local Whisper or your own API key, cleans up the text and learns your terms. AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

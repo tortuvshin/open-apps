@@ -60,6 +60,7 @@ seo:
   description: OpenCode is an MIT terminal coding agent with build and plan modes and any model,
     including local ones, plus a beta desktop app for Mac, Windows and Linux.
 addedAt: 2026-09-29
+updatedAt: 2026-12-03
 source:
   type: manual
   provider: github

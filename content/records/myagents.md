@@ -35,6 +35,7 @@ caveats:
   - Still before version 1.0 and updated often; much of the documentation and screenshots are in
     Chinese.
 addedAt: 2026-11-22
+updatedAt: 2026-12-02
 submittedBy: hAcKlyc
 seo:
   title: "MyAgents: Open Source AI Agent Workspace"

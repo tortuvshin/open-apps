@@ -62,6 +62,7 @@ seo:
   description: FreeScout is a lightweight self-hosted help desk and shared inbox in PHP, with
     unlimited agents and mailboxes and free or paid modules. AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

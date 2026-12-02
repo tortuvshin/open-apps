@@ -64,6 +64,7 @@ seo:
   description: OpenProject is self-hosted project management with agile boards, Gantt charts,
     roadmaps, time tracking, wikis and meetings. GPL-3.0 Jira alternative.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

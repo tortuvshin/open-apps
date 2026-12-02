@@ -67,6 +67,7 @@ seo:
   description: Grist is a relational spreadsheet with database structure, Python formulas, linked
     widgets, forms and access rules. Apache-2.0, self-hosted or desktop app.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

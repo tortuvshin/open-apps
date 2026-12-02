@@ -35,6 +35,7 @@ seo:
   description: Blink Comparison helps you spot tampering by comparing photos of tamper-evident seals
     by eye. A GPL-3.0 Android app on F-Droid and Google Play.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

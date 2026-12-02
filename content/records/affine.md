@@ -76,6 +76,7 @@ seo:
   description: AFFiNE puts docs, databases and a whiteboard on one canvas, local-first with sync,
     desktop apps and Docker self-hosting. MIT client, open-core server.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -64,6 +64,7 @@ seo:
   description: OpenMeld puts people, a hosted Center Agent and your own Codex or Claude Code agents
     in shared Spaces with tasks and files. MIT-licensed.
 addedAt: 2026-09-28
+updatedAt: 2026-12-03
 source:
   type: manual
   provider: github

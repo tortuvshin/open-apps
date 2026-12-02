@@ -57,6 +57,7 @@ seo:
   description: Rome is a self-hosted agent OS that turns repeated work into git-tracked actions and
     small apps you reach from Telegram, Discord or WhatsApp. MIT.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

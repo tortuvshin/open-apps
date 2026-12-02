@@ -39,6 +39,7 @@ seo:
   description: UTM runs Windows, Linux and retro operating systems as virtual machines on a Mac, iPhone
     or iPad. Free from GitHub; the Mac App Store copy is paid.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

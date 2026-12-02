@@ -41,6 +41,7 @@ seo:
   description: Cortex is a CLI that turns OpenAPI, AsyncAPI, GraphQL, gRPC and Markdown into static
     API docs, typed client SDKs and MCP servers. MIT-licensed, TypeScript.
 addedAt: 2026-09-23
+updatedAt: 2026-12-02
 source:
   type: submit
   provider: github

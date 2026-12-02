@@ -73,6 +73,7 @@ seo:
   description: akou records calls on your Mac, transcribes them on the device with speaker labels,
     and lets Claude Code or Codex query a call live. GPL-3.0, no bot.
 addedAt: 2026-10-11
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

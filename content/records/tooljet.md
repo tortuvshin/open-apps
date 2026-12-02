@@ -63,6 +63,7 @@ seo:
   description: ToolJet builds internal tools and admin panels with 80+ components, a built-in database
     and 90+ data sources. AGPL core; AI features are paid.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

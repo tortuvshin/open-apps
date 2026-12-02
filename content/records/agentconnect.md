@@ -52,6 +52,7 @@ seo:
   description: AgentConnect runs Claude Code, Codex and other agents in Slack, Discord, GitHub and
     Linear with roles, memory and access rules. Self-hosted, Apache-2.0.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -38,6 +38,7 @@ seo:
   title: "Orbit: Task and Project Manager with AI Agents"
   description: Orbit is a free realtime task manager in the browser for issues, boards, sprints, docs and files, with a hosted MCP endpoint for AI agents. Apache-2.0.
 addedAt: 2026-09-24
+updatedAt: 2026-10-22
 source:
   type: submit
   provider: github

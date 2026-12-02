@@ -47,6 +47,7 @@ seo:
   description: Rocket.Chat is the official iOS and Android app for Rocket.Chat team chat, with channels,
     threads, file sharing, calls and end-to-end encryption. MIT.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

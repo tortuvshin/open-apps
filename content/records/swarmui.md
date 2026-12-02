@@ -55,6 +55,7 @@ seo:
   description: SwarmUI is a beginner-friendly web UI for local AI image and video generation on top of
     ComfyUI, with an image editor and grid generator. MIT.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

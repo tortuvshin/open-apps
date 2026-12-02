@@ -64,6 +64,7 @@ seo:
   description: VoiceStudio clones voices, dubs video and makes audiobooks locally on macOS, Windows and
     Linux. AGPL-3.0; check model licences for commercial use.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

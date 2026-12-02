@@ -57,6 +57,7 @@ seo:
   description: wger tracks workouts, body measurements and nutrition on Android, iOS and Linux, synced
     with wger.de or your own server. On Google Play, F-Droid and Flathub.
 addedAt: 2026-06-07
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

@@ -65,6 +65,7 @@ seo:
   description: Chatwoot is a self-hostable support desk with one inbox for live chat, email, WhatsApp,
     social and SMS, plus a help centre. MIT core, some features paid.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

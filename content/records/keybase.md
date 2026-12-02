@@ -56,6 +56,7 @@ seo:
   title: "Keybase: Encrypted Chat, Files and Identity"
   description: Keybase ties encrypted chat and file sharing to verified social identities, with clients for desktop and mobile that are still released. BSD-3-Clause.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

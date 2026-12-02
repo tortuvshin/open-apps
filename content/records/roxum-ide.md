@@ -41,6 +41,7 @@ seo:
   description: Roxum IDE turns an Android phone into a coding workspace with a file tree, terminal, LSP
     completions, Git and GitHub, and offline AI model chat. MIT.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: heckmon

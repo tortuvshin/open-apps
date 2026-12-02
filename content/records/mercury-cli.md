@@ -38,6 +38,7 @@ seo:
   title: "Mercury CLI: Open Source Terminal Coding Agent"
   description: "Mercury CLI is a terminal coding agent that runs parallel sessions and git-worktree crewmates on 20+ model providers or local models. Apache-2.0."
 addedAt: 2026-11-01
+updatedAt: 2026-12-02
 submittedBy: Whq02
 ---
 

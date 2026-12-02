@@ -59,6 +59,7 @@ seo:
   description: Cline is an Apache-2.0 coding agent for VS Code, the terminal and desktop that plans,
     edits and runs commands with your approval, using any model.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

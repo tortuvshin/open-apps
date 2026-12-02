@@ -37,6 +37,7 @@ seo:
   description: Ejimo finds and copies emoji and symbols beyond the system keyboard, offline, on Windows,
     Android and the web. Free and open source under GPL-3.0.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

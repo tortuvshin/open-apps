@@ -23,6 +23,7 @@ caveats:
   - Requires macOS 14 or later; moving windows across Mission Control Spaces requires macOS 26 or later and uses private SkyLight APIs.
   - Supports one external monitor at a time; release builds are self-signed and require right-click > Open on first launch.
 addedAt: 2026-10-26
+updatedAt: 2026-12-02
 submittedBy: tumingke0
 seo:
   title: "LayoutKeeper: Open Source Mac Window Restorer"

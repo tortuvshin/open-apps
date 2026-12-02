@@ -62,6 +62,7 @@ seo:
   description: Humla records meetings on Apple Silicon Macs with no bot, transcribes with local
     Whisper or your own API key and labels speakers offline. MIT, early-stage.
 addedAt: 2026-09-22
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

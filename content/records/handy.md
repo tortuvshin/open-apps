@@ -62,6 +62,7 @@ seo:
   description: Handy types what you say into any app on Windows, macOS and Linux, transcribing
     offline with Whisper or Parakeet. MIT-licensed, x64 and arm64 builds.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

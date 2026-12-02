@@ -54,6 +54,7 @@ seo:
   description: OpenWorker delivers finished work across your files, terminal and 25+ apps on macOS and
     Windows, with approval gates and an audit trail. MIT, any model.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -57,6 +57,7 @@ seo:
   description: Dyad builds apps from prompts on your own computer with your own AI keys or local models,
     on macOS, Windows and Linux. Apache-2.0 core, no sign-up.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

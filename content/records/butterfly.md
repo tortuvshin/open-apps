@@ -44,6 +44,7 @@ seo:
   description: Butterfly by Linwood is an open-source notes app for handwriting, text, shapes and PDFs
     on an infinite canvas. Imports OneNote; syncs over your own WebDAV.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: LinwoodDev

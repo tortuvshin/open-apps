@@ -56,6 +56,7 @@ seo:
   description: RustDesk is an open-source remote desktop for Windows, macOS, Linux, Android and iOS
     that runs through your own server. Team features need the paid Pro server.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: rustdesk

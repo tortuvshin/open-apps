@@ -41,6 +41,7 @@ seo:
   description: RunWisp runs cron jobs and long-running processes from one Go binary and keeps every
     run's exit code, output and duration. Web UI and TUI, GPL-3.0.
 addedAt: 2026-10-29
+updatedAt: 2026-12-02
 submittedBy: riki137
 ---
 ## Why it's listed

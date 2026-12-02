@@ -69,6 +69,7 @@ seo:
   title: "Minutes Review: Granola & Otter Alternative"
   description: Minutes transcribes meetings and voice memos on your device into Markdown files your AI agents can search over MCP. MIT, for Mac and Windows, CLI on Linux.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

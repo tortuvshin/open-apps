@@ -54,6 +54,7 @@ seo:
   description: Sol is a free macOS launcher with app search, window management, clipboard history, a
     calendar and dozens of built-in utilities. MIT-licensed.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

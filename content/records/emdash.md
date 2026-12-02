@@ -53,6 +53,7 @@ seo:
   description: Emdash runs Claude Code, Codex, OpenCode and other agents in parallel Git worktrees
     on macOS, Windows and Linux, with diff review and PRs. Apache-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

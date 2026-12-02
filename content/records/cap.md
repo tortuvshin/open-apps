@@ -52,6 +52,7 @@ seo:
   description: Cap (cap.so) records screen, mic and camera and shares a link that plays in any
     browser. Open source; free for personal use, paid licence for commercial use.
 addedAt: 2026-07-24
+updatedAt: 2026-12-03
 source:
   type: manual
   owner: CapSoftware

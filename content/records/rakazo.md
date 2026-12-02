@@ -59,6 +59,7 @@ seo:
   description: Rakazo runs persistent AI bots with their own browser, terminal and files, self-hosted
     with Docker and used from web, desktop or mobile. Apache-2.0.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

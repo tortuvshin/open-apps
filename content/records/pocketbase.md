@@ -60,6 +60,7 @@ seo:
   description: PocketBase is a backend in one Go file with SQLite, realtime, auth, file storage, an
     admin dashboard and a REST API. Run it standalone or extend it. MIT.
 addedAt: 2026-09-29
+updatedAt: 2026-12-03
 source:
   type: manual
   provider: github

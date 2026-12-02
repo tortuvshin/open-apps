@@ -40,6 +40,7 @@ seo:
   title: "Monekin: Offline Budget & Money Manager App"
   description: Monekin is an open-source, ad-free money manager for Android and Windows, with budgets, goals and debts in many currencies. Offline; no iOS app or sync.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: enrique-lozano

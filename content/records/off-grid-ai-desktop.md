@@ -49,6 +49,7 @@ seo:
   description: Off Grid AI Desktop runs open models for chat, image generation, voice and document
     Q&A on macOS, Windows and Linux, with a local OpenAI-compatible API.
 addedAt: 2026-11-29
+updatedAt: 2026-12-03
 source:
   type: submit
   provider: github

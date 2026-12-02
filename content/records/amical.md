@@ -62,6 +62,7 @@ seo:
   title: "Amical Review: Wispr Flow Alternative"
   description: Amical is a local-first dictation app for macOS and Windows that formats your speech for the app you are in — email, chat or code. MIT, uses Whisper.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

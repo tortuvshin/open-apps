@@ -100,6 +100,7 @@ seo:
   title: "OpenDesign Review: Claude Design Alternative"
   description: OpenDesign turns the coding agent you already use into a designer for prototypes, slide decks, PDFs and videos. Open source; recent builds need a cloud sign-in.
 addedAt: 2026-09-01
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: nexu-io

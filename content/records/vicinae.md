@@ -56,6 +56,7 @@ seo:
   description: Vicinae is a native launcher for Linux, macOS and Windows that runs many Raycast
     extensions, with clipboard history, snippets and file search. GPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

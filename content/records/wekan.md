@@ -60,6 +60,7 @@ seo:
   description: WeKan is a real-time, self-hosted Kanban board with swimlanes, WIP limits and importers
     for Trello, Jira and Asana. MIT, no telemetry.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

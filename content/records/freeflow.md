@@ -53,6 +53,7 @@ seo:
   description: FreeFlow is a free Mac dictation app that cleans up your speech with app context and
     custom vocabulary, via Groq or any OpenAI-compatible provider. MIT.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -51,6 +51,7 @@ seo:
   description: OpenHands runs its own coding agent, Claude Code, Codex or Gemini on your laptop,
     Docker, a VM or the cloud, with scheduled automations. MIT, self-hosted.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

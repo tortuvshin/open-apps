@@ -50,6 +50,7 @@ seo:
   description: Keycloak adds single sign-on, OpenID Connect, OAuth 2.0, SAML, social login and LDAP
     federation to your apps, self-hosted. Apache-2.0, a CNCF project.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

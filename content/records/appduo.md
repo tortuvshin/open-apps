@@ -25,6 +25,7 @@ caveats:
   - "Requires macOS 14 or later."
   - "Compatibility depends on the target app and its version; clone creation does not guarantee every login or notification works."
 addedAt: 2026-10-24
+updatedAt: 2026-12-02
 submittedBy: tamia6
 licenses:
   - gpl-3.0

@@ -63,6 +63,7 @@ seo:
   description: OpenPanel is web and product analytics with funnels, cohorts, user profiles, session
     replay and A/B tests, self-hosted with Docker or on cloud. AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

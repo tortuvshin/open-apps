@@ -52,6 +52,7 @@ seo:
   description: Khoj is a self-hostable personal AI that answers from the web and your own documents
     with local or online models, in a browser, Obsidian or Emacs. AGPL.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

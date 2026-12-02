@@ -52,6 +52,7 @@ seo:
   description: Flow Launcher searches apps, files and file contents on Windows, runs commands and
     previews results, with a large community plugin store. MIT-licensed.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -40,6 +40,7 @@ seo:
   description: Device Hub Pro mirrors and controls Android emulators, Android phones, iOS simulators
     and iPhones side by side in one native macOS window. MIT-licensed.
 addedAt: 2026-10-16
+updatedAt: 2026-10-22
 submittedBy: gitemre
 ---
 

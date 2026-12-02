@@ -32,6 +32,7 @@ seo:
   title: "Oh My Android: Android Emulator Panel for Mac"
   description: Oh My Android is a native macOS control panel for the Android Emulator and Android phones over adb, with a built-in MCP server for AI coding agents.
 addedAt: 2026-09-29
+updatedAt: 2026-10-22
 submittedBy: ateymoori
 ---
 

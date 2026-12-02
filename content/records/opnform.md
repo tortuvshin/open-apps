@@ -56,6 +56,7 @@ seo:
   description: OpnForm is a self-hostable form builder with logic, embeds, file uploads, Slack and
     webhook integrations, analytics and MCP. A Typeform alternative.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

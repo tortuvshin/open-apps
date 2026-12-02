@@ -69,6 +69,7 @@ seo:
   description: Jan runs open models like Llama, Gemma and Qwen offline on macOS, Windows and Linux,
     with optional cloud models and a local OpenAI-style API. Apache-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

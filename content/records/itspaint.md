@@ -31,6 +31,7 @@ seo:
   title: "ItsPaint: Screenshot Markup App for Mac"
   description: ItsPaint is a paint and screenshot-markup app for macOS, built in Swift on a UI-free drawing engine that also ships as a reusable package.
 addedAt: 2026-10-02
+updatedAt: 2026-12-02
 submittedBy: joshlin2201
 ---
 

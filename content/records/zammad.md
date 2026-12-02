@@ -60,6 +60,7 @@ seo:
   description: Zammad is a self-hostable helpdesk that brings email, chat, phone and social media
     tickets into one place, with Docker or package installs. AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

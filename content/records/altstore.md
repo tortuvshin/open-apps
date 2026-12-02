@@ -40,6 +40,7 @@ seo:
   description: AltStore lets you sideload apps on iPhone without a jailbreak, re-signing them with
     your own Apple ID and refreshing them past the 7-day limit. AGPL-3.0.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

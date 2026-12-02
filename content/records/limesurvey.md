@@ -74,6 +74,7 @@ seo:
   description: LimeSurvey is a GPL survey platform with 30+ question types, branching logic, surveys
     in 80+ languages, statistics and an API. Self-hosted or SaaS.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

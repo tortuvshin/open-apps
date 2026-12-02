@@ -49,6 +49,7 @@ seo:
   title: "Joplin Review: Encrypted Notes & To-Do App"
   description: Joplin is an open-source, end-to-end encrypted notes and to-do app that syncs via Nextcloud, Dropbox, OneDrive or WebDAV. Joplin Server is not open source.
 addedAt: 2026-06-07
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

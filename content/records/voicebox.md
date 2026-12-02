@@ -93,6 +93,7 @@ seo:
   description: Voicebox is a local AI voice studio for macOS, Windows and Linux with voice cloning,
     text-to-speech, dictation and an MCP server for agents. MIT.
 addedAt: 2026-09-01
+updatedAt: 2026-12-02
 curation:
   reviewed: true
   reviewedAt: 2026-08-21

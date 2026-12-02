@@ -60,6 +60,7 @@ seo:
   description: VoiceInk transcribes speech on your Mac with local models and adapts the text to each
     app you type in. GPL-3.0; official builds are paid.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

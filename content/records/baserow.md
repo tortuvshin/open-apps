@@ -59,6 +59,7 @@ seo:
   description: Baserow is a self-hostable no-code database with tables, forms, kanban, apps, automations
     and dashboards on PostgreSQL. MIT core; premium features paid.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

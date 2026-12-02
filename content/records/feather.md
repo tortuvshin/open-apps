@@ -40,6 +40,7 @@ seo:
   description: Feather is a free on-device app manager and installer for iPhone and iPad that signs
     apps with Apple Developer Program certificates. GPL-3.0 licensed.
 addedAt: 2026-06-13
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

@@ -61,6 +61,7 @@ seo:
   description: Budibase builds internal apps, automations and AI agents on your databases and business
     systems. GPL-3.0 core, paid features under BSL; self-host or cloud.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

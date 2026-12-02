@@ -43,6 +43,7 @@ seo:
   description: Morphic is a self-hosted AI search engine that answers with cited sources, using your
     choice of model and search provider. Docker Compose, Apache-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

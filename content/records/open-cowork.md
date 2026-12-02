@@ -57,6 +57,7 @@ seo:
   description: Open Cowork is an MIT desktop agent for Windows and Apple Silicon Macs that works in a
     folder you pick and runs commands in a local VM, with your own key.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

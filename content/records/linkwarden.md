@@ -52,6 +52,7 @@ seo:
   title: "Linkwarden: Self-Hosted Bookmark Archive"
   description: Linkwarden is a self-hosted bookmark manager that saves every page as a screenshot, PDF and HTML snapshot against link rot, with mobile apps. AGPL-3.0.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

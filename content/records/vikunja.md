@@ -72,6 +72,7 @@ seo:
   description: Vikunja is a self-hosted to-do and project app with list, Kanban, Gantt and table views
     and importers for Todoist and Trello. AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

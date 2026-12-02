@@ -31,6 +31,7 @@ seo:
   description: YouTrack Mobile is the official JetBrains app for YouTrack on iOS and Android, with issues,
     agile boards, knowledge base and notifications. Apache-2.0.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

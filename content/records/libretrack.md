@@ -36,6 +36,7 @@ seo:
   title: "LibreTrack: Private Package Tracker for Android"
   description: LibreTrack tracks your parcels on Android and Linux straight from carrier accounts, with background refresh, notifications and a barcode scanner. GPL-3.0.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

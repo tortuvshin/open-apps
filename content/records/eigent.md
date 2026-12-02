@@ -58,6 +58,7 @@ seo:
   description: Eigent runs a workforce of AI agents in parallel on macOS, Windows and Linux, with any
     model and a local backend option. Apache-2.0, built on CAMEL-AI.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

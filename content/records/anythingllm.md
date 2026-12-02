@@ -69,6 +69,7 @@ seo:
   description: AnythingLLM lets you chat with your documents and run AI agents with local or cloud
     models, on desktop or a multi-user Docker server. MIT-licensed.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

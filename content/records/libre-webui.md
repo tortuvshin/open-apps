@@ -63,6 +63,7 @@ seo:
   description: Libre WebUI is a self-hosted AI workspace for Ollama and cloud models, with document
     chat, artifacts and sandboxed agent tasks. Apache-2.0, no telemetry.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -54,6 +54,7 @@ seo:
   description: FluidVoice transcribes speech on your Mac with Parakeet, Nemotron or Whisper at very
     low latency, with optional AI cleanup. Free builds, GPL-3.0.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

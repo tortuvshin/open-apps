@@ -60,6 +60,7 @@ seo:
   description: twinny brings code completion, chat, inline edits and code review to VS Code using your
     own model server, such as Ollama. MIT, no telemetry.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

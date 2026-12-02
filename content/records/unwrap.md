@@ -42,6 +42,7 @@ seo:
   description: Unwrap is an iPhone app for learning Swift interactively, itself a native Swift app
     with public source code you can build, read and learn from.
 addedAt: 2026-06-13
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

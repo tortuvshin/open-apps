@@ -42,6 +42,7 @@ seo:
   description: EhPanda is an open-source, unofficial client for the adult sites E-Hentai and ExHentai
     on iPhone and iPad. Not on the App Store; you sideload the IPA.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

@@ -32,6 +32,7 @@ seo:
   title: "AEGIS: Open Source AI Agent Desktop Monitor"
   description: "AEGIS monitors local AI-agent processes, configured file activity and TCP endpoints in a Windows-first desktop app. MIT source and Windows beta."
 addedAt: 2026-10-26
+updatedAt: 2026-12-02
 submittedBy: antropos17
 ---
 

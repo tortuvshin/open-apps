@@ -63,6 +63,7 @@ seo:
   description: Zed is a fast, native code editor with an AI agent panel, edit predictions, your own
     model keys or Ollama, outside agents and live collaboration. GPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

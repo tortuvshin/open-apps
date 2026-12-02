@@ -60,6 +60,7 @@ seo:
   description: Goose is an Apache-2.0 AI agent with a desktop app, CLI and API for macOS, Windows and
     Linux, working with 15+ model providers and 70+ MCP extensions.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

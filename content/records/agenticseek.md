@@ -53,6 +53,7 @@ seo:
   description: AgenticSeek is an autonomous AI agent that browses, writes code and plans tasks on your
     own machine with local models through Ollama. GPL-3.0, no API bill.
 addedAt: 2026-09-29
+updatedAt: 2026-10-22
 source:
   type: manual
   provider: github

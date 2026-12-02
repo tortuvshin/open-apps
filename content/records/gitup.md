@@ -38,6 +38,7 @@ seo:
   title: "GitUp: Open Source Visual Git Client for Mac"
   description: GitUp is a fast native Git client for macOS with a live commit graph and its own rebase engine, built to stay quick on large repositories. GPL-3.0.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

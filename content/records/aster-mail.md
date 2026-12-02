@@ -33,6 +33,7 @@ seo:
   description: Aster Mail is an end-to-end encrypted email client with post-quantum protection, PGP,
     aliases and custom domains. The apps are open source; the backend is not.
 addedAt: 2026-10-23
+updatedAt: 2026-12-03
 submittedBy: findleyl
 ---
 

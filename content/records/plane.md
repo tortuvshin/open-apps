@@ -67,6 +67,7 @@ seo:
   description: Plane is self-hostable project management with work items, cycles, modules, views and
     pages, plus an MCP server. AGPL-3.0 Linear and Jira alternative.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

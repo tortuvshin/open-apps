@@ -65,6 +65,7 @@ seo:
   description: OpenWork runs AI agents on your own files on macOS, Windows and Linux with any model,
     including local ones. MIT; the team control plane is separate.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

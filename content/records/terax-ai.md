@@ -37,6 +37,7 @@ seo:
   description: Terax is an open-source terminal workspace for macOS, Windows and Linux with an editor,
     a git graph and an AI panel that runs on your own keys or local models.
 addedAt: 2026-11-16
+updatedAt: 2026-12-03
 submittedBy: mahir29flame
 ---
 

@@ -48,6 +48,7 @@ seo:
   description: opendray keeps Claude Code, Codex and other coding agent sessions running on your
     server, reattachable from web, mobile or chat. Apache-2.0, one Go binary.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

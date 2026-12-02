@@ -61,6 +61,7 @@ seo:
   description: Supabase pairs a Postgres database with auth, instant APIs, realtime, edge functions and
     storage, hosted or self-hosted with Docker. Apache-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

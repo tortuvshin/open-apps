@@ -42,6 +42,7 @@ seo:
   title: "Harbour: Docker & Portainer App for iPhone & Mac"
   description: Harbour is a Docker and Portainer management app for iPhone, iPad and Mac, so you can look after your containers away from the terminal. AGPL-3.0.
 addedAt: 2026-06-13
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

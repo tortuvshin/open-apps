@@ -56,6 +56,7 @@ seo:
   description: Kanboard is a minimal self-hosted Kanban board with WIP limits, subtasks, automatic
     actions, plugins and LDAP or OAuth2 login. PHP, MIT-licensed.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

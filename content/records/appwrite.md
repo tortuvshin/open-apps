@@ -57,6 +57,7 @@ seo:
   description: Appwrite gives apps auth, databases, storage, functions, hosting, messaging and
     realtime, self-hosted with Docker or on Appwrite Cloud. BSD-3-Clause.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

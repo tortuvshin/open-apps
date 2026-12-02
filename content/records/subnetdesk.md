@@ -75,6 +75,7 @@ seo:
   description: SubnetDesk is an open-source remote desktop that connects only over your LAN or VPN,
     with no relays, public IDs or accounts. Windows, macOS, Linux and Android.
 addedAt: 2026-09-05
+updatedAt: 2026-12-03
 source:
   type: submit
   provider: github

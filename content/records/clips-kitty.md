@@ -66,6 +66,7 @@ seo:
   title: "Clips Kitty: Open Source Opus Clip Alternative"
   description: Clips Kitty turns long videos and streams into captioned 9:16 clips on your own PC, with local Whisper and a local LLM. AGPL-3.0, free on Windows.
 addedAt: 2026-11-15
+updatedAt: 2026-12-03
 submittedBy: ColinGPT9
 ---
 Clips Kitty takes a long video, or a YouTube, Twitch or Kick link, and gives back a folder of finished vertical clips plus an editor to review and fix them before posting. It describes itself as a free, open-source Opus Clip alternative. Nothing is uploaded unless the user publishes a clip to their own channel. Checked against the repository on 15 November 2026, at release v2.1.0.

@@ -66,6 +66,7 @@ seo:
   description: anarlog takes AI meeting notes on macOS, Windows and Linux without a bot in the call,
     keeping audio and transcripts local. MIT, bring your own model.
 addedAt: 2026-09-22
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

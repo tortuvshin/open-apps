@@ -55,6 +55,7 @@ seo:
   description: Orbi turns an ai-ready GitHub issue into a reviewed, merged PR and a tagged release.
     AGPL-3.0, self-hosted on Linux, with an optional hosted cloud.
 addedAt: 2026-10-10
+updatedAt: 2026-12-02
 submittedBy: xqliu
 ---
 Orbi runs on top of a coding agent (Pi by default) and treats GitHub as the task system. You label an issue `ai-ready`; Orbi claims it, works in an isolated worktree, opens a pull request, and starts a second session that reviews the diff against the issue's acceptance criteria and fixes what it finds. Only the reviewed head is merged. Verified against the repository on 10 October 2026, at release v0.6.5.

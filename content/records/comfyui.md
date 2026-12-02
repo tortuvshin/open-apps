@@ -54,6 +54,7 @@ seo:
   description: ComfyUI generates images, video, audio and 3D with open models on your own GPU through
     a node graph, with a desktop app and local API. GPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-03
 source:
   type: manual
   provider: github

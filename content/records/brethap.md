@@ -42,6 +42,7 @@ seo:
   description: Brethap is a breathing and meditation timer with custom breathing patterns, tones,
     vibration and a session log, for Android, Wear OS and web. GPL-3.0.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: jithware

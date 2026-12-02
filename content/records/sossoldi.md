@@ -40,6 +40,7 @@ seo:
   description: Sossoldi tracks net worth, expenses, income and budgets on iOS, Android and desktop, with
     data stored locally. MIT, built with Flutter.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: RIP-Comm

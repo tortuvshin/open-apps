@@ -54,6 +54,7 @@ seo:
   description: VPN Bypass is a macOS menu bar app that routes chosen services and domains around a
     corporate VPN, or only those through it. GPL-3.0, via Homebrew.
 addedAt: 2026-10-12
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

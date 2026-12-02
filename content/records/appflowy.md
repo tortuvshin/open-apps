@@ -73,6 +73,7 @@ seo:
   description: AppFlowy is a local-first workspace for pages, wikis and databases on desktop, iOS and
     Android. It falls short of Notion on sync, database import and seats.
 addedAt: 2026-07-06
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

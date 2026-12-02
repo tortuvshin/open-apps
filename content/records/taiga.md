@@ -60,6 +60,7 @@ seo:
   description: Taiga is a self-hostable agile project manager with Scrum backlogs, sprints, burndown
     charts and Kanban boards with WIP limits. MPL-2.0 and AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

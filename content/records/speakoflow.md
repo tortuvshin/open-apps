@@ -61,6 +61,7 @@ seo:
   description: SpeakoFlow dictates offline into any app on Windows, macOS and Linux, and can draft
     replies or answer questions about your screen by voice. MIT.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

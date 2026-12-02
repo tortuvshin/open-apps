@@ -70,6 +70,7 @@ seo:
   description: Kilo Code is an MIT AI coding agent with autocomplete for VS Code, JetBrains and the
     terminal, using 500+ models, your own keys or local models.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

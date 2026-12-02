@@ -89,6 +89,7 @@ seo:
   description: Twenty is an open-source CRM for teams leaving Salesforce, with custom objects,
     workflows and AI agents. Self-host it with Docker or use Twenty Cloud.
 addedAt: 2026-09-01
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: twentyhq

@@ -58,6 +58,7 @@ seo:
   title: "LocalMind: Offline AI Chat for Your Phone"
   description: LocalMind is a privacy-first mobile AI chat app that runs models on-device or talks to Ollama, LM Studio and OpenAI-compatible servers. MIT, no analytics.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: abdulmominsakib

@@ -30,6 +30,7 @@ seo:
   title: "InvoiceFlowAI: Email Invoice Organizer"
   description: InvoiceFlowAI is a Windows and macOS app that collects emailed invoices, extracts fields with OCR, flags unsure results and exports Excel summaries.
 addedAt: 2026-09-30
+updatedAt: 2026-10-22
 submittedBy: EthanYoQ
 ---
 

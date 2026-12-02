@@ -42,6 +42,7 @@ seo:
   description: ATV Bilibili is an open-source Bilibili video client for Apple TV, built in UIKit
     around the tvOS focus-driven interface. GPL-2.0 licensed.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

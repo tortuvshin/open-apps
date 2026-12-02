@@ -49,6 +49,7 @@ seo:
   description: Tracexy is a young, open-source Mac app for capturing live network traffic and
     inspecting PCAP and PCAPNG files locally. Needs macOS 14; no TLS decryption.
 addedAt: 2026-08-27
+updatedAt: 2026-12-03
 source:
   type: submit
   provider: github

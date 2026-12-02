@@ -37,6 +37,7 @@ seo:
   description: Waterfly III is an unofficial Android app for your self-hosted Firefly III server, with
     accounts, budgets, bills and charts. MIT, made in Flutter.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: dreautall

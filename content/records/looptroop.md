@@ -44,6 +44,7 @@ seo:
   title: "LoopTroop: Coding Agent Orchestrator"
   description: LoopTroop runs AI coding agents in parallel Git worktrees, compares plans across models and adds human approval before merge. MIT, local app and web UI.
 addedAt: 2026-09-22
+updatedAt: 2026-12-02
 source:
   type: submit
   provider: github

@@ -56,6 +56,7 @@ seo:
   description: Wox is a native keyboard launcher for Windows, macOS and Linux with app and file search
     and plugins from a store. GPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -38,6 +38,7 @@ seo:
   title: "Peercoin Flutter Review: Peercoin Wallet App"
   description: Peercoin Flutter is a self-custodial light wallet for Peercoin on Android, iOS and the web, with seed phrase backup and testnet support. AGPL-3.0.
 addedAt: 2026-08-11
+updatedAt: 2026-12-02
 source:
   type: github-topic
   owner: peercoin

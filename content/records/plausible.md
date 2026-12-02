@@ -62,6 +62,7 @@ seo:
   description: Plausible is lightweight, privacy-first web analytics with a one-page dashboard, goals
     and Search Console data. AGPL-3.0 to self-host; extras on cloud.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -58,6 +58,7 @@ seo:
   description: Qwen Code is an Apache-2.0 terminal coding agent with subagents, memory, skills and MCP,
     using Qwen, OpenAI, Anthropic, Gemini or local models.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -60,6 +60,7 @@ seo:
   description: Appsmith builds admin panels, dashboards and internal tools on 25+ databases and any API,
     with Git versioning. Apache-2.0, self-hosted or Appsmith Cloud.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -40,6 +40,7 @@ seo:
   description: Airdash sends photos and files of any size between iOS, Android, Mac, Windows and
     Linux devices, encrypted and from anywhere. MIT-licensed, Flutter.
 addedAt: 2026-06-07
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

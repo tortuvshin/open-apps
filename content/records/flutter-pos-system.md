@@ -39,6 +39,7 @@ seo:
   title: "Flutter POS System: Offline POS App for Android"
   description: Flutter POS System runs menus, orders, stock and Bluetooth receipt printing for a small cafe or shop on one Android device, with no server needed. Open source.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: evan361425

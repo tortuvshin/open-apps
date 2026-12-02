@@ -69,6 +69,7 @@ seo:
   description: Meetily records, transcribes and summarises meetings on your own Mac or Windows PC with
     Whisper, Parakeet and Ollama. MIT community edition, paid PRO tier.
 addedAt: 2026-09-22
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

@@ -61,6 +61,7 @@ seo:
   description: Matomo is a self-hosted web and app analytics platform on PHP and MySQL, formerly
     Piwik, or run on Matomo Cloud. A GPL-3.0 Google Analytics alternative.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

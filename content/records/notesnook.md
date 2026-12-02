@@ -59,6 +59,7 @@ seo:
   title: "Notesnook: Encrypted Evernote Alternative"
   description: Notesnook is an end-to-end encrypted note-taking app for web, desktop, iOS and Android that syncs through a zero-knowledge server. GPL-3.0 licensed.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

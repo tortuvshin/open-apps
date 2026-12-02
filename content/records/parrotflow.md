@@ -68,6 +68,7 @@ seo:
   description: ParrotFlow transcribes on your Mac with Parakeet, fixes names from the text on your
     screen, and formats numbers, dates and links with your rules. GPL-3.0.
 addedAt: 2026-10-28
+updatedAt: 2026-12-02
 submittedBy: znat
 ---
 

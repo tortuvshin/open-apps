@@ -42,6 +42,7 @@ seo:
   description: FeedFlow is a minimalist RSS reader for Android, iOS, macOS, Windows and Linux, built
     with Kotlin Multiplatform, Jetpack Compose and SwiftUI. Apache-2.0.
 addedAt: 2026-06-13
+updatedAt: 2026-12-02
 source:
   type: import
   provider: github

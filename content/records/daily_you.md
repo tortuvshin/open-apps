@@ -39,6 +39,7 @@ seo:
   description: Daily You is an open-source Android diary with moods, photos and flashbacks to past
     entries, kept on your device with no account or ads. On F-Droid and GitHub.
 addedAt: 2026-08-11
+updatedAt: 2026-12-03
 source:
   type: github-topic
   owner: demizo

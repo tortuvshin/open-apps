@@ -72,6 +72,7 @@ seo:
   title: "Posnic POS: Offline POS for Shops & Restaurants"
   description: Posnic POS is open-source, offline-first billing and POS software for shops and restaurants, with inventory, receipts and backups, on Windows, macOS and Linux.
 addedAt: 2026-09-02
+updatedAt: 2026-12-03
 source:
   type: submit
   provider: github

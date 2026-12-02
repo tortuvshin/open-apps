@@ -53,6 +53,7 @@ seo:
   description: Invoke generates and edits images locally with Stable Diffusion, Flux and other open
     models, on a layered canvas with node workflows. Apache-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

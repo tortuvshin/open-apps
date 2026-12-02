@@ -59,6 +59,7 @@ seo:
   description: Penpot is a self-hostable design and prototyping platform with components, design
     tokens, Grid and Flex layouts, code inspect, plugins and MCP. MPL-2.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

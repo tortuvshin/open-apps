@@ -51,6 +51,7 @@ seo:
   title: "Karakeep: Self-Hosted Bookmark Manager with AI"
   description: Karakeep saves links, notes, images and PDFs to your own server, with AI tags and full-text search. Open source, for Pocket or Raindrop users who self-host.
 addedAt: 2026-06-13
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

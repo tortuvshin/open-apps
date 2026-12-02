@@ -51,6 +51,7 @@ seo:
   title: "Immich Review: Google Photos Alternative"
   description: Immich backs up photos and videos from iPhone and Android to a server you run, with face recognition and search. Open source; the server needs 6 GB of RAM.
 addedAt: 2026-06-07
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

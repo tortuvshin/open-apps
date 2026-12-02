@@ -43,6 +43,7 @@ seo:
   title: "Memex: Local-First AI Journal"
   description: Memex is a local-first AI journal for iOS and Android that turns text, photo and voice notes into a timeline and Markdown notes with your own LLM. GPL-3.0.
 addedAt: 2026-06-07
+updatedAt: 2026-12-03
 source:
   type: import
   provider: github

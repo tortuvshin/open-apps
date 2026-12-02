@@ -63,6 +63,7 @@ seo:
   description: LibreChat is a self-hosted, multi-user AI chat app with a ChatGPT-style interface, many
     model providers, agents and MCP. MIT, runs with Docker Compose.
 addedAt: 2026-09-29
+updatedAt: 2026-12-03
 source:
   type: manual
   provider: github

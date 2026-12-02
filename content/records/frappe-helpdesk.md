@@ -57,6 +57,7 @@ seo:
   description: Frappe Helpdesk is a self-hosted ticketing app with agent and customer portals, SLAs
     and a knowledge base, from the makers of ERPNext. AGPL-3.0.
 addedAt: 2026-09-29
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

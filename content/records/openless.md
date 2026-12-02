@@ -59,6 +59,7 @@ seo:
   description: OpenLess turns speech into polished text or an AI prompt at your cursor on Windows,
     macOS, Linux and Android. AGPL-3.0, with providers you choose.
 addedAt: 2026-09-28
+updatedAt: 2026-12-02
 source:
   type: manual
   provider: github

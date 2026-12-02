@@ -53,6 +53,7 @@ seo:
   description: Purr types what you say into any Mac app and takes meeting notes without a bot, with
     speech recognition and summaries running on the computer. MIT.
 addedAt: 2026-11-16
+updatedAt: 2026-12-02
 submittedBy: iamarunbrahma
 ---
 
