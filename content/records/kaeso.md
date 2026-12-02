@@ -17,8 +17,13 @@ links:
 distribution:
   channels:
     - type: self-host
-      label: Docker Compose
-      url: https://docs.kaeso.app
+      label: Self-host with Docker Compose
+      url: https://docs.kaeso.app/get-started/quick-start
+      verified: true
+    - type: web-app
+      label: Kaeso demo
+      url: https://demo.kaeso.app
+      verified: true
 tags:
   - self-hosted
   - ai-gateway

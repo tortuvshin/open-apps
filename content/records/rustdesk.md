@@ -22,6 +22,31 @@ licenses:
   - agpl-3.0
 links:
   github: https://github.com/rustdesk/rustdesk
+distribution:
+  channels:
+    - type: github-releases
+      label: Desktop and Android builds
+      url: https://github.com/rustdesk/rustdesk/releases/latest
+      verified: true
+    - type: app-store
+      label: App Store
+      url: https://apps.apple.com/app/rustdesk-remote-desktop/id1581225015
+      platform: ios
+      verified: true
+    - type: fdroid
+      label: F-Droid
+      url: https://f-droid.org/en/packages/com.carriez.flutter_hbb/
+      platform: android
+      verified: true
+    - type: flathub
+      label: Flathub
+      url: https://flathub.org/apps/com.rustdesk.RustDesk
+      platform: linux
+      verified: true
+    - type: self-host
+      label: Self-host the relay server
+      url: https://rustdesk.com/docs/en/self-host/
+      verified: true
 tags:
   - remote-desktop
   - remote-control

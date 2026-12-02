@@ -19,6 +19,16 @@ licenses:
 links:
   github: https://github.com/CapSoftware/Cap
   website: https://cap.so
+distribution:
+  channels:
+    - type: website
+      label: Desktop apps for macOS, Windows and Linux
+      url: https://cap.so/download
+      verified: true
+    - type: self-host
+      label: Self-host with Docker Compose
+      url: https://cap.so/docs/self-hosting
+      verified: true
 tags:
   - screen-recorder
   - loom

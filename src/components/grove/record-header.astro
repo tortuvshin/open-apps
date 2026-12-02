@@ -4,7 +4,7 @@
  *
  * Everything a reader needs before deciding to scroll, in this order:
  *   - logo + name + owner/repo
- *   - pills: category, curation labels, "Editorially verified" (only for
+ *   - pills: category, licences, curation labels, "Editorially verified" (only for
  *     `curation.reviewed: true`, with the review date), activity badge
  *   - a one-sentence descriptor (the summary's first sentence)
  *   - platforms and stack
@@ -67,6 +67,13 @@ const shots = (screenshots ?? []).filter((shot) => shot?.src && shot.alt).slice(
 const [primaryShot, ...thumbnails] = shots;
 const hasVerdict = Boolean(verdict.verdict || verdict.caveat);
 const submittedBy = (detail.record as { submittedBy?: string }).submittedBy;
+// Licence chips link to the licence page; only terms that have one.
+const licensePages = new Set(
+  (siteConfig.taxonomy?.licenses ?? []).filter((t) => (t.count ?? 0) > 0).map((t) => t.id),
+);
+const licenses = ((detail.record as { licenses?: string[] }).licenses ?? []).filter((id) =>
+  licensePages.has(id),
+);
 ---
 
 <header
@@ -175,6 +182,16 @@ const submittedBy = (detail.record as { submittedBy?: string }).submittedBy;
           {taxonomyLabel("categories", category)}
         </a>
       )}
+      {licenses.map((id) => (
+        <a
+          href={`/licenses/${id}/`}
+          class="rounded-full border border-ink-200 px-2 py-0.5 font-mono text-2xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:border-ink-800 dark:text-ink-300"
+          title="Licence"
+          data-license={id}
+        >
+          {taxonomyLabel("licenses", id)}
+        </a>
+      ))}
       {curationLabels.map((l) => (
         <span class="rounded-full bg-secondary px-2 py-0.5 text-2xs font-medium text-secondary-foreground">
           {l}
