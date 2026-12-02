@@ -22,22 +22,40 @@ migrations, and years of product decisions. That history makes a real
 codebase useful both to developers and to AI tools that need grounded
 implementation examples instead of another blank-slate prompt.
 
-## Mobile first
+## How apps are reviewed
 
-The directory began with Flutter and now includes React Native, native
-iOS, and other mobile or cross-platform stacks. Category, primary
-stack, platform, license, and tags stay separate so broader coverage
-does not make discovery vague. The goal is not to index every
-repository — it is to keep a useful collection of applications worth
-running, studying, comparing, or contributing to.
+Open App Scout is run by Turtuvshin Byambaa
+([turuu.dev](https://turuu.dev), [GitHub](https://github.com/tortuvshin)).
+Every app is one file in the public repository, so every listing and
+every change to it has a history anyone can read.
+
+**Listed.** Anyone can suggest an app, including its own author. A bot
+checks each pull request: taxonomy, duplicates, repository status,
+licence, install links, tags and the page's search title and
+description. The maintainer then reads the notes and decides. An app has
+to be a usable application, not a library, template or demo, with a
+public repository and an OSI-approved licence. Young apps and apps with
+a small community say so in their first caveat.
+
+**Reviewed.** A page marked as reviewed has been checked by hand
+against the repository, its LICENSE file, README and official site, and
+its notes were written or corrected by the maintainer. The page shows
+the date of that review. A page without the mark was checked when it
+was submitted but has not had that deeper review yet.
+
+**Automated data.** Stars, releases and activity are synced from GitHub
+every day and shown live on each page. They are never written into the
+notes, so the notes do not go stale when the numbers change.
+
+**Corrections.** Open an issue or a pull request on
+[GitHub](https://github.com/tortuvshin/open-apps).
 
 ## Open data
 
 Each app is one Markdown file under `content/records/`: a short YAML
 frontmatter for the facts, then the review. Taxonomy, product pages,
 analytics, and deployment configuration also live in this repository.
-Grove supplies reusable contracts, UI, and maintenance commands
-without owning the Open App Scout product. Anyone can suggest an app, fix
+Anyone can suggest an app, fix
 incorrect metadata, or improve curation through a pull request. There
 is no proprietary backend and no opaque database.
 
@@ -46,7 +64,7 @@ is no proprietary backend and no opaque database.
 - **Suggest a new app** — open the [submission page](/submit/) or send
   a pull request that adds one `content/records/<slug>.md` file.
 - **Fix incorrect metadata** — each record file holds the human-curated
-  fields; GitHub data lives in `data/cache/github/`, and the weekly
+  fields; GitHub data lives in `data/cache/github/`, and the daily
   sync opens a reviewable PR when it changes.
 - **Improve the directory** — page copy, taxonomy, and styling all
   live in this repository.
