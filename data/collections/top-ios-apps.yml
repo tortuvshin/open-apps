@@ -1,22 +1,47 @@
 slug: top-ios-apps
 kind: curated
-title: Top Open Source iOS Apps
-description: Mature native iOS apps with ≥1,000 GitHub stars and a verifiable license.
-query:
-  stacks: [ios]
-  excludeStatuses: [archived, stale]
-  minStars: 1000
+title: Open Source iOS Apps
+description: Open-source apps for iPhone and iPad, picked by the editors, with a note on who each one suits.
+# Hand-picked, in this order. No query: an automatic ranking put an app
+# for adult sites first, and "picked" has to mean picked.
+entries:
+  - slug: utm
+    pinned: true
+    note: Best for running Windows, Linux or older systems as virtual machines on a Mac, iPhone or iPad. Free from GitHub; the Mac App Store edition is paid.
+  - slug: ish
+    pinned: true
+    note: Best for a Linux shell and command-line tools on an iPhone or iPad. Everything runs through an emulator, so heavy jobs are slow.
+  - slug: icecubesapp
+    pinned: true
+    note: Best for Mastodon on iPhone, iPad and Mac in one native app that works with any instance.
+  - slug: immich
+    pinned: true
+    note: Best for backing up an iPhone photo library to your own server, like Google Photos. Needs an Immich server; the app alone stores nothing.
+  - slug: joplin
+    pinned: true
+    note: Best for encrypted notes and to-dos that sync between iPhone and desktop through Nextcloud, Dropbox, WebDAV or Joplin Cloud.
+  - slug: notesnook
+    pinned: true
+    note: Best for end-to-end encrypted notes across phone, desktop and web. There is no password recovery, so keep a backup.
+  - slug: bluewallet
+    note: Best for a self-custody Bitcoin and Lightning wallet on iPhone, with hardware-wallet support. Bitcoin only.
+  - slug: onionbrowser
+    note: Best for reaching .onion sites or keeping your browsing hidden from your network, through Tor on iPhone and iPad.
+  - slug: altstore
+    note: Best for installing apps that are not on the App Store with your own Apple ID and no jailbreak. Needs AltServer running on a computer nearby.
+  - slug: feather
+    note: Best for developers with a paid Apple Developer membership who install their own builds on the device.
 ranking:
-  preset: quality
+  preset: curated
 editorial:
-  lastReviewedAt: "2026-08-11"
-  selectionNote: |
-    Stack is `ios`. At least 1,000 GitHub stars. License is detected
-    (i.e. not `NOASSERTION` / `OTHER`). Archived and stale records are
-    excluded. Ranked by adoption
-    (GitHub stars, log scale) multiplied by recent activity (releases,
-    pushes and commits).
+  lastReviewedAt: "2026-12-03"
+  introduction: Open-source apps worth installing on an iPhone or iPad, in the order we would try them. UTM runs Windows and Linux virtual machines, and iSH gives you a Linux shell with command-line tools on the device. Ice Cubes is a fast Mastodon client for iPhone, iPad and Mac. Immich backs up your photos and videos to a server you run, and Joplin and Notesnook keep encrypted notes in sync between phone and desktop. Some picks, such as AltStore, install outside the App Store, so each card says how to get the app. Every pick has a short note on who it suits.
+  selectionNote: >-
+    Picked by the editors from the apps in the directory that run on iPhone
+    or iPad, have an OSI-approved licence and are still maintained. Each pick
+    has a note on who it suits. Apps for adult sites, Apple TV-only apps and
+    archived projects are left out.
 seo:
   index: true
-  title: Top Open Source iOS Apps in 2026
-  description: The most adopted open-source native iOS apps — Swift and Objective-C codebases with 1,000+ stars and a verifiable license.
+  title: Open Source iOS Apps for iPhone and iPad
+  description: Open-source apps for iPhone and iPad picked by the editors, each with a note on who it suits, from virtual machines and a Linux shell to encrypted notes.
