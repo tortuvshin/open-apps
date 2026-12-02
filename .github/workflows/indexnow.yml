@@ -1,0 +1,27 @@
+name: IndexNow
+
+# After the nightly sync has deployed, tell IndexNow engines which pages
+# changed (scripts/indexnow.mjs reads <lastmod> from the live sitemap).
+on:
+  schedule:
+    - cron: "40 4 * * *"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Submit pages changed on or after this date (YYYY-MM-DD)"
+        required: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: node scripts/indexnow.mjs ${SINCE:+--since "$SINCE"}
+        env:
+          SINCE: ${{ inputs.since }}
