@@ -33,7 +33,7 @@ const {
   seo,
   contributorsGraphHref,
   showContributionCount,
-} = getContributorsPageModel(siteConfig);
+} = getContributorsPageModel(siteConfig, { path: Astro.url.pathname });
 
 // Apps each person added (`submittedBy`); the ids are what "Submitted
 // by @login" on an app page links to.

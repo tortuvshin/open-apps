@@ -31,7 +31,7 @@
  * requests with a query string would be the static equivalent (a
  * Cloudflare Transform Rule); that is an infra change, not made here.
  */
-import { type JsonLdNode, siteSchema, validateJsonLd } from '@grove-dev/core';
+import { type JsonLdNode, ogLocale, siteSchema, validateJsonLd } from '@grove-dev/core';
 
 interface Props {
   title: string;
@@ -46,6 +46,8 @@ interface Props {
     locale?: string;
     /** Twitter/X handle (e.g. "@grove") — emitted as twitter:site. */
     twitter?: string;
+    /** Organization identity: a raster logo (≥112 px), profiles, other names. */
+    organization?: { logo?: string; sameAs?: string[]; alternateName?: string };
   };
   searchPath?: string;
   /** Open Graph / Twitter image. Default: /og-image.svg. Should be absolute or root-relative. */
@@ -102,20 +104,23 @@ function truncate(s: string, max: number): string {
 }
 const shortDescription = truncate(description, 200);
 
-// WebSite+Organization identity graph — site-wide signals that appear on
-// every page (Google uses them for site links and the knowledge panel).
-// Built by core's `siteSchema` so the @id graph shape is shared with the
-// rest of the JSON-LD registry.
+// WebSite and Organization nodes — site-wide identity on every page.
+// Built by core's `siteSchema` so the @id graph is shared with the rest
+// of the JSON-LD. The header logo is an SVG, which search engines do not
+// accept as an Organization logo, so only `site.organization.logo` (a
+// raster image) is used for it.
 const bareSiteUrl = siteUrl.toString().replace(/\/$/, '');
-const [siteLd] = siteSchema({
+const organization = siteConfig.organization;
+const siteLd = siteSchema({
   url: bareSiteUrl,
   name: siteConfig.name,
   description: siteConfig.description ?? description,
   inLanguage: locale,
   orgName: siteConfig.name,
   orgUrl: bareSiteUrl,
-  ...(siteConfig.logo ? { orgLogo: new URL(siteConfig.logo, siteUrl).toString() } : {}),
-  ...(siteConfig.repoUrl ? { sameAs: [siteConfig.repoUrl] } : {}),
+  ...(organization?.logo ? { orgLogo: new URL(organization.logo, siteUrl).toString() } : {}),
+  ...(organization?.alternateName ? { orgAlternateName: organization.alternateName } : {}),
+  sameAs: [...(siteConfig.repoUrl ? [siteConfig.repoUrl] : []), ...(organization?.sameAs ?? [])],
 });
 // No SearchAction: Google retired the sitelinks search box on
 // 2024-11-21 and the markup no longer has any effect in Search.
@@ -156,7 +161,7 @@ const perPageLdJson = perPageNodes ? JSON.stringify(perPageNodes) : null;
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content={ogImageAlt} />
 <meta property="og:site_name" content={siteConfig.name} />
-<meta property="og:locale" content={locale} />
+<meta property="og:locale" content={ogLocale(locale)} />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />

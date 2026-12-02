@@ -70,6 +70,7 @@ interface Site {
   locale?: string;
   /** Twitter/X handle (e.g. "@grove") — emitted as twitter:site. */
   twitter?: string;
+  organization?: { logo?: string; sameAs?: string[]; alternateName?: string };
   analytics?: {
     googleAnalyticsId?: string;
   };

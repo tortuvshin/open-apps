@@ -48,6 +48,20 @@ const project = record.kind === 'project' ? record : undefined;
 // Where this page links out to: subject hubs, sibling records, and the
 // collections the record appears in.
 const collections = await loadCollections(process.cwd());
+const similarEligible = new Set(
+  (
+    records as {
+      records: Array<{ slug: string; tags?: string[]; seo?: { index?: boolean }; health?: { visibility?: string } }>;
+    }
+  ).records
+    .filter(
+      (row) =>
+        !(row.tags ?? []).includes('adult') &&
+        row.seo?.index !== false &&
+        row.health?.visibility !== 'hide',
+    )
+    .map((row) => row.slug),
+);
 const context = getRecordContextModel(record, {
   collections,
   entries: recordsToCollectionEntries(
@@ -55,6 +69,12 @@ const context = getRecordContextModel(record, {
     siteConfig,
   ),
   subjects: siteConfig.taxonomy?.subjects ?? [],
+  taxonomy: siteConfig.taxonomy,
+  plural: siteConfig.blueprintConfig?.labelPlural,
+  collectionIndexPolicy: siteConfig.seo?.collectionIndexPolicy,
+  // Similar apps link only to pages offered to search engines, and never
+  // to apps for adult sites.
+  isRelatedEligible: (slug) => similarEligible.has(slug),
 });
 
 // "Alternative to X" only where the relation carries evidence.
@@ -63,9 +83,10 @@ const verifiedSubjects = verifiedRelations.map((relation) => relation.subject.id
 const relatedRecords = context.relatedRecords.filter((group) =>
   verifiedSubjects.includes(group.subject.id),
 );
+// "Featured in" chips only for collections that are themselves indexed.
 const exploreCollections = similarCollections(
   record.slug,
-  context.collectionMembership,
+  context.collectionMembership.filter((membership) => membership.indexable),
   collections,
   verifiedSubjects,
 );
@@ -214,6 +235,7 @@ const searchMeta = {
         <RelatedRecords
           collections={exploreCollections}
           relatedRecords={relatedRecords}
+          similarRecords={context.similarRecords}
           category={record.category
             ? {
                 url: `/categories/${record.category}/`,

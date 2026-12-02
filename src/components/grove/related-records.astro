@@ -18,11 +18,14 @@ import type { SimilarCollection } from '../../lib/record-editorial.ts';
 interface Props {
   collections: SimilarCollection[];
   relatedRecords: RecordContextModel['relatedRecords'];
+  /** Apps in the same category or stack, when subject siblings are few. */
+  similarRecords?: RecordContextModel['similarRecords'];
   category?: { url: string; label: string };
 }
 
-const { collections, relatedRecords, category } = Astro.props;
-const hasAny = collections.length > 0 || relatedRecords.length > 0;
+const { collections, relatedRecords, similarRecords, category } = Astro.props;
+const hasAny =
+  collections.length > 0 || relatedRecords.length > 0 || (similarRecords?.records.length ?? 0) > 0;
 ---
 
 {hasAny && (
@@ -69,6 +72,24 @@ const hasAny = collections.length > 0 || relatedRecords.length > 0;
         </ul>
       </div>
     ))}
+
+    {similarRecords && similarRecords.records.length > 0 && (
+      <div class="mt-7">
+        <h3 class="m-0 text-2xs font-semibold uppercase tracking-wider text-muted-foreground">
+          {similarRecords.label}
+        </h3>
+        <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          {similarRecords.records.map((r) => (
+            <li class="m-0 rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3">
+              <a href={r.url} class="text-sm font-medium text-foreground no-underline hover:underline">{r.title}</a>
+              {r.description && (
+                <p class="m-0 mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</p>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
 
     {category && (
       <p class="m-0 mt-6 text-sm">

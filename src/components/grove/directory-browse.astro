@@ -50,8 +50,8 @@ const { total, page, pageHeading, seo } = getDirectoryIndexModel(
   { page: routePage },
 );
 
-// Page 2+ gets a distinct title and skips the ItemList JSON-LD so the
-// list markup isn't duplicated across every paginated route. The
+// Page 2+ gets a distinct title; every page's ItemList lists only its
+// own cards, so the markup is not duplicated across pages. The
 // per-page description is built inside `getDirectoryIndexModel` so it
 // fits inside the 160-char cap; this view just forwards `seo.title`.
 // Page 1 names the facets people filter by; the package default
@@ -70,7 +70,7 @@ const description = seo.description;
   title={title}
   description={description}
   image={seo.image}
-  jsonLd={page > 1 ? undefined : seo.jsonLd}
+  jsonLd={seo.jsonLd}
   site={siteConfig}
   submitHref="/submit/"
   submitLabel={`Submit ${itemLabel()}`}
