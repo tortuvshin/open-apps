@@ -4,7 +4,7 @@ repoUrl: https://github.com/amplifthq/openmeld
 projectType: real-app
 category: developer-tools
 summary: A shared workspace where people and AI agents work in the same conversations, tasks and
-  files. A hosted Center Agent coordinates the work, and the `openmeld` CLI lets you add Codex,
+  files. A hosted Center Agent coordinates the work, and the openmeld CLI lets you add Codex,
   Claude Code, Cursor CLI or another coding agent running on your own computer.
 description: Shared workspace where people, a hosted coordinator agent and your own coding agents work on the same tasks and files.
 sourceDescription: The open-source collaboration system for people and AI agents. Share context,

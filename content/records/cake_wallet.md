@@ -7,7 +7,7 @@ stack: flutter
 summary: A non-custodial crypto wallet where you hold your own keys for Monero, Bitcoin, Ethereum,
   Litecoin, Solana, Polygon, Nano, Zano, Decred and many more chains, on mobile and desktop. It is a
   single Flutter app; the architecture
-  splits a Dart UI layer over per-chain `cw_*` plugin packages, with the heavy crypto lifting done
+  splits a Dart UI layer over one plugin package per chain, with the heavy crypto lifting done
   in native C/C++ — the monero_c wrapper around monero-project's wallet2, and
   libsecp256k1/zcash/librustzcash-family libraries for the UTXO and EVM chains.
 description: A non-custodial wallet for Monero, Bitcoin, Ethereum and more, on iOS, Android, macOS, Windows and Linux.

@@ -6,7 +6,7 @@ category: tools
 stack: flutter
 summary: A meditation timer that paces your breathing with tones, vibration and an expanding circle,
   and logs every session, on Android, Wear OS and the web. One Flutter app ships all three builds,
-  with a central 100 ms `Timer.periodic` loop that synchronises tone
+  with a central 100 ms timer loop that synchronises tone
   playback, vibration, and an expanding-and-contracting visual circle to the inhale-hold-inhale /
   exhale-hold-exhale phases. Sessions land in a Hive box and surface through list, calendar, and
   monthly-stats views that double as the practice log.

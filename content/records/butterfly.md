@@ -5,10 +5,9 @@ projectType: real-app
 category: productivity
 stack: flutter
 summary: A note-taking and drawing app built around an infinite canvas, where you mix handwriting,
-  text, shapes and images and export to PDF or SVG. It is maintained by Linwood, with a `butterfly_api`
-  package owns the document format and protocol while the Flutter client layers a Bloc/Cubit state machine, perfect-freehand
-  ink rendering, a WebDAV-backed file system, and an optional separately-licensed `api/` server for
-  sync and collaboration.
+  text, shapes and images and export to PDF or SVG. It is made by Linwood. A shared Dart package
+  defines the document format, the Flutter app adds the ink engine and a WebDAV file system, and an
+  optional, separately licensed server handles sync and collaboration.
 description: Take notes and sketch on an infinite canvas with ink, text, shapes and images, with WebDAV sync.
 sourceDescription: 🎨 Powerful, minimalistic, cross-platform, opensource note-taking app
 platforms:
