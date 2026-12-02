@@ -86,6 +86,18 @@ const remainingNotes = {
   bestFor: detail.bestFor,
   caveats: verdict.caveat ? detail.caveats.slice(1) : detail.caveats,
 };
+// After a written article, the notes it does not already cover: a list
+// the article has its own section for ("Who it is for", "Caveats") is
+// left out so the page does not say the same thing twice.
+const bodyHeadings = hasBody ? detail.toc.map((entry) => entry.text.toLowerCase()) : [];
+const bodyCovers = (pattern: RegExp) => bodyHeadings.some((text) => pattern.test(text));
+const notesAfterBody = {
+  whyListed: bodyCovers(/why it'?s listed|why it matters|why it is (useful|worth)/)
+    ? []
+    : remainingNotes.whyListed,
+  bestFor: bodyCovers(/who it is for|best for/) ? [] : remainingNotes.bestFor,
+  caveats: bodyCovers(/caveat|consider before/) ? [] : remainingNotes.caveats,
+};
 const hasToc = detail.toc.length > 1;
 
 // A record the health sweep has hidden is off every list and out of
@@ -181,7 +193,10 @@ const searchMeta = {
             </div>
           )}
           {hasBody ? (
-            <MarkdownBody recordSlug={record.slug} />
+            <>
+              <MarkdownBody recordSlug={record.slug} />
+              <EditorialSummary {...notesAfterBody} />
+            </>
           ) : (
             <EditorialSummary {...remainingNotes} />
           )}
