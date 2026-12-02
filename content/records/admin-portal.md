@@ -8,7 +8,8 @@ summary: The Invoice Ninja app for running an invoicing business — quotes, inv
   billing, payments, expenses, projects and time tracking — on iOS, Android, Windows, macOS, Linux
   and the web. It ships through the Microsoft Store, Mac App Store, Snap, Flatpak and F-Droid, and
   pairs with the most permissive self-host open-core line in the comparison set. It is one Flutter
-  client built on Redux, and its non-OSI license is something the README is silent on.
+  client built on Redux, under the OSI-approved Attribution Assurance License, which the README
+  never mentions.
 description: Invoice Ninja's app for quotes, invoices, payments and time tracking on mobile, desktop and web.
 sourceDescription: "Invoice Ninja: Desktop/mobile admin portal built with Flutter"
 platforms:
@@ -19,7 +20,7 @@ platforms:
   - linux
   - web
 licenses:
-  - noassertion
+  - aal
 links:
   github: https://github.com/invoiceninja/admin-portal
   backend: https://github.com/invoiceninja/invoiceninja
@@ -83,8 +84,9 @@ whyListed:
   - A coherent architectural story worth studying as a real example of a 30+ entity
     Redux/built_value app shipping to five platforms off one codebase
 caveats:
-  - The Flutter admin client and the Laravel backend are both source-available, not OSI-open
-    (Attribution Assurance License on the client; Elastic License 2.0 on the backend)
+  - The Flutter client is under the OSI-approved Attribution Assurance License, which requires a
+    visible Invoice Ninja credit; the Laravel backend is source-available under the Elastic
+    License 2.0, not OSI-open
   - The admin-portal README is silent on its license, and the F-Droid build carries a "Non-Free
     Network Services" anti-feature warning
   - The Flutter Linux desktop client has a long-standing memory leak (upstream
@@ -154,15 +156,16 @@ important caveat we will return to.
 
 ## The licensing story, which the README is silent on
 
-Two repositories, two non-OSI licenses. The Laravel backend
+Two repositories, two licenses, and only the client's is OSI-approved. The Laravel backend
 ([`invoiceninja/invoiceninja`](https://github.com/invoiceninja/invoiceninja)) is under the
 [Elastic License 2.0](https://www.elastic.co/licensing/elastic-license) — source-available, not
 OSI-open, no hosting-as-a-managed-service, no "make a competing SaaS." The Flutter admin client
 ([`invoiceninja/admin-portal`](https://github.com/invoiceninja/admin-portal)) ships an
 `LICENSE.txt` declaring the "Attribution Assurance License (adapted from the original BSD
 license)" — copyright 2021 Hillel Coren — which requires prominent runtime attribution and
-prohibits trademark use of "Invoice Ninja" without written permission. This is materially
-different from the BSD/MIT/Apache the casual reader might assume from "adapted from BSD," and
+prohibits trademark use of "Invoice Ninja" without written permission. The Attribution
+Assurance License is OSI-approved, but its attribution terms are materially different from the
+BSD/MIT/Apache the casual reader might assume from "adapted from BSD," and
 the project's own README is silent on which license applies. F-Droid lists the build under
 "Attribution" with a "Non-Free Network Services" anti-feature warning; the iOS App Store and the
 official site describe the app variously as "100% free" or "100% source-available."
@@ -281,7 +284,7 @@ Windows, macOS, Linux, web) from one codebase, when you want a multi-company mod
 ten companies under one login, or when you want to host a custom-branded client portal on your
 own domain and you are fine with the source-available license.
 
-**Choose something else when** you need a true OSI-approved license (use EspoCRM for AGPL-3.0
+**Choose something else when** you need the server under an OSI-approved license too (use EspoCRM for AGPL-3.0
 plus CRM, or SolidInvoice for MIT); when your organization is in a regulated industry and
 strict data-egress controls make the hard-coded `invoicing.co` endpoints unacceptable without a
 fork; when your business logic really needs offline support (use a local-first ledger like
@@ -290,8 +293,7 @@ invoicing (use EspoCRM); or when you want hosted-only with zero operational over
 FreshBooks, Wave, or InvoiceBerry and accept the recurring subscription).
 
 The central trade-off is this: **Invoice Ninja gives you the broadest self-host feature surface
-across the most platforms, on the condition that you accept a source-available license the
-README does not name, a Linux desktop client the maintainers acknowledge is rough, and a binary
+across the most platforms, on the condition that you accept a source-available backend license, a Linux desktop client the maintainers acknowledge is rough, and a binary
 that ships hard-coded references to invoicing.co even on self-hosted installs.** The
 alternatives that beat Invoice Ninja on any single axis lose on at least one of those three
 dimensions.
@@ -309,7 +311,3 @@ dimensions.
   complaint and could be solved by a one-line client change to read the secret from the login
   URL.
 
-For a deeper look at the `.foss` open-core pattern itself, at the security and data-egress
-profile of the self-host client, or at a side-by-side comparison of self-host invoicing
-licensing on the ELv2 / BSL / MIT / AGPL axis, see the open-apps research archive under
-`.grove/research/invoiceninja/`.
