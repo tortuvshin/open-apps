@@ -8,7 +8,8 @@ query:
 ranking:
   preset: active
 editorial:
-  lastReviewedAt: "2026-09-20"
+  lastReviewedAt: "2026-12-02"
+  introduction: The open-source apps in the directory that are shipping the most right now, across every category. The order comes from how recently each project published a release, pushed code and made commits, not from total stars, so a smaller project that ships every week can rank above a large one that has gone quiet. The order follows GitHub data that is synced every day.
   selectionNote: |
     Every app in the directory with at least 100 GitHub stars, excluding
     archived, stale, and inactive records. Ranked by recent development
@@ -18,8 +19,10 @@ editorial:
     and 30% recency of the last push over a year. This is not a
     star-growth ranking — star history is not tracked yet, so a large,
     quiet project will rank below a smaller one that is shipping weekly.
-    Refreshed by the weekly GitHub metadata sync.
+    Refreshed by the daily GitHub metadata sync.
+# A re-sort of /apps/ that changes every day: kept for people browsing
+# the site, not offered to search engines.
 seo:
-  index: true
+  index: false
   title: Trending Open Source Apps Right Now
   description: The open-source apps under the most active development right now, ranked by recent commits and releases. Real codebases you can run, study and contribute to.
