@@ -150,15 +150,22 @@ const jumpLinks = [
   <div class="border-b border-border bg-surface-sunken/60">
     <Container>
       <header class="max-w-[76ch] py-10 sm:py-14">
-        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-2xs text-muted-foreground">
-          <a href="/collections/" class="text-muted-foreground no-underline hover:text-foreground hover:underline">Collections</a>
-          <span aria-hidden="true">/</span>
+        {/* The visible trail matches the BreadcrumbList markup; the
+            eyebrow pill sits beside it, not inside it. */}
+        <div class="flex flex-wrap items-center gap-2 text-2xs text-muted-foreground">
+          <nav aria-label="Breadcrumb">
+            <ol class="m-0 flex list-none items-center gap-2 p-0">
+              <li><a href="/collections/" class="text-muted-foreground no-underline hover:text-foreground hover:underline">Collections</a></li>
+              <li aria-hidden="true">›</li>
+              <li><span aria-current="page">{finalTitle}</span></li>
+            </ol>
+          </nav>
           {editorial ? (
             <span class="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 font-semibold text-emerald-700 dark:text-emerald-300">{finalEyebrow}</span>
           ) : (
             <span class="inline-flex items-center gap-1.5 rounded-full bg-secondary px-2 py-0.5 font-semibold text-secondary-foreground"><span class="h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true"></span>{finalEyebrow}</span>
           )}
-        </nav>
+        </div>
         <Heading class="m-0 mt-4 text-[2rem] font-semibold leading-[1.1] tracking-tight text-foreground sm:text-[2.625rem]">
           {finalTitle}
         </Heading>
@@ -297,9 +304,13 @@ const jumpLinks = [
                         Source<span class="sr-only"> code of {entry.title}</span>
                       </a>
                     )}
-                    <a href={entry.url} class="ml-auto text-sm font-medium text-muted-foreground no-underline hover:text-foreground hover:underline">
-                      Full review →
-                    </a>
+                    {/* The card title already links to the app page; a second
+                        link is only worth it when there is a review to read. */}
+                    {reviewedAt && (
+                      <a href={entry.url} class="ml-auto text-sm font-medium text-muted-foreground no-underline hover:text-foreground hover:underline">
+                        Read the {entry.title} review →
+                      </a>
+                    )}
                   </div>
                   {reviewedAt && formatDate(reviewedAt) && (
                     <p class="m-0 mt-2 text-2xs text-muted-foreground">Record reviewed <time datetime={reviewedAt}>{formatDate(reviewedAt)}</time></p>

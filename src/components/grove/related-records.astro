@@ -50,8 +50,8 @@ const hasAny = collections.length > 0 || relatedRecords.length > 0;
             Other {group.label.toLowerCase().replace(/ to$/, 's to')} {group.subject.name}
           </h3>
           {group.hub && (
-            <a href={group.hub.url} aria-label={`Compare them all: ${group.hub.title}`} class="text-sm font-medium text-foreground no-underline hover:underline">
-              Compare them all →
+            <a href={group.hub.url} class="text-sm font-medium text-foreground no-underline hover:underline">
+              Compare all {group.subject.name} alternatives →
             </a>
           )}
         </div>
