@@ -1,0 +1,13 @@
+# Reviewer decisions that override the automatic health verdict.
+# Each entry needs a reason a reader of this file can check.
+decisions:
+  - id: pocketbase
+    decision:
+      visibility: keep
+      reason: >-
+        Development moved from GitHub to the maintainer's own Git host
+        (ganigeorgiev.com/pocketbase/pocketbase) in October 2026; the GitHub
+        repository is an archived mirror, so its archived flag says nothing
+        about the project.
+      reviewedBy: Turtuvshin Byambaa
+      reviewedAt: "2026-12-03"

@@ -19,6 +19,7 @@ links:
   github: https://github.com/pocketbase/pocketbase
   website: https://pocketbase.io
   docs: https://pocketbase.io/docs
+  source: https://ganigeorgiev.com/pocketbase/pocketbase
 distribution:
   channels:
     - type: github-releases
@@ -40,6 +41,8 @@ whyListed:
   - MIT-licensed, with no hosted tier or enterprise edition in the repository.
   - Official JavaScript and Dart SDKs cover web, Node.js, React Native and Flutter clients.
 caveats:
+  - Development moved off GitHub in October 2026, to the maintainer's own Git host; the GitHub
+    repository is an archived mirror, so the activity and release data on this page stop there.
   - Still pre-1.0 — the README warns that full backward compatibility is not guaranteed before
     v1.0.0.
   - It does not describe itself as a Firebase alternative; it is listed with them because it covers
