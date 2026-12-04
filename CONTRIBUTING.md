@@ -106,7 +106,8 @@ know the app's name, so the two lines have to say what the page adds.
 Title:
 
 - Write `{Name as people search for it}: {what it is in plain words}`,
-  48 characters at most (the site adds " | Open App Scout"):
+  43 characters at most. The site adds " | Open App Scout", which makes
+  about 60, as much as search results show:
   `Habo: Open Source Habit Tracker`.
 - Use the name people know (`Kodi`, not `xbmc`). When the name is a common
   word, add what makes it findable: `Twenty CRM`, `Rainbow Wallet`,
@@ -120,12 +121,25 @@ Title:
 Description, 120–155 characters:
 
 - Start with the name and what it does for the person using it, then where
-  it runs.
+  it runs. A small or young app may lead with that note instead:
+  `Small community project: Habo tracks …`.
 - Add one thing the repository page does not say up front: how to install
   it, what is free and what is paid, or the main limitation.
-- Mention that it is open source, or the licence, once and inside the
-  sentence. Never end on a bare licence id such as "MIT.".
+- Mention that it is open source, or the license, once and inside the
+  sentence: "open source under the MIT License". Never end on a bare
+  license id such as "MIT." or "AGPL-3.0.".
 - Say "free" only when the record says the app is free.
+
+`whyListed` and `caveats`:
+
+- Each line is a plain sentence that ends with a period.
+- No code formatting (backticks) and no repository paths such as
+  `packages/backend/` or `content/records/<slug>.md`. Say what it means
+  for the person using the app: "The server code is under a separate,
+  non-OSI license."
+
+Records that are not reviewed yet use the same page, marked "Listed, not
+yet reviewed", and their header notes are titled "Listing notes".
 
 For every app:
 

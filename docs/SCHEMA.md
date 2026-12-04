@@ -25,8 +25,9 @@ All fields are **optional** unless otherwise noted.
 | `description` | string | human | One-sentence curator-written summary of what the app does. |
 | `summary` | string | human | **NEW (0.5.0):** Editorial lead paragraph. When set, rendered as the first paragraph on the detail page; otherwise falls back to `description`. Allows curators to write a more expressive introduction distinct from the brief one-liner. |
 | `sourceDescription` | string | human | **NEW (0.5.0):** Preserved original description, typically from the project's README or GitHub repository description. When present and distinct from `summary`, rendered as a secondary "From the project's README:" paragraph on the detail page. Mechanically backfilled from `github.repository.description` where available. |
-| `seo.title` | string | human | The page's search title, written as `{Name} – Open Source {what it is}` (e.g. `Twenty – Open Source CRM & Salesforce Alternative`). Used verbatim as `<title>`, so keep it under 65 characters and unique. See *Search titles* in `CONTRIBUTING.md`. When missing, the page falls back to `{Name} – Open Source {Category} App Built with {Stack}`. |
-| `seo.description` | string | human | Optional meta description override. Only needed when neither `summary` nor `description` reads well as a search snippet. |
+| `seo.title` | string | human | The page's search title, written as `{Name}: {what it is in plain words}` (e.g. `Habo: Open Source Habit Tracker`), 43 characters at most and unique. The site adds ` \| Open App Scout`, about 60 characters in all. "Review" only when `curation.reviewed: true`; "Alternative" only with an evidenced `alternative-to` relation. See *Search titles and descriptions* in `CONTRIBUTING.md`. When missing, the page falls back to `{Name}: {first clause of the summary}`. |
+| `seo.description` | string | human | The search snippet, 120–155 characters. Starts with the name, says what the app does and where it runs, and names the license inside the sentence, never as a bare id at the end. |
+| `seo.index` | boolean | human | `false` keeps the page out of search engines while it stays listed on the site. Required for an app under 50 stars that is not reviewed yet. |
 | `category` | string | human | Single category ID (e.g., `tools`, `productivity`). Must exist in `data/taxonomy/categories.yml`. |
 | `tags` | array of strings | human | Free-form tags/keywords (e.g., `["cross-platform", "offline-first"]`). Tag IDs should be curated against `data/taxonomy/topics.yml` to avoid spam. |
 | `projectType` | string | human | Maturity indicator; typically `real-app` or `experiment`. |
@@ -49,9 +50,9 @@ All fields are **optional** unless otherwise noted.
 | Field | Type | Ownership | Description |
 |-------|------|-----------|-------------|
 | `bestFor` | array of strings | human | What this app is best for (free-form, e.g., `["photo backup", "privacy"]`). |
-| `whyListed` | array of strings | human | Why it belongs in this directory (free-form, e.g., `["good codebase", "well-documented"]`). |
-| `caveats` | array of strings | human | Known limitations or things to be aware of. |
-| `curation.reviewed` | boolean | human | Has a curator reviewed this record? |
+| `whyListed` | array of strings | human | Why it belongs in this directory. Each line is a plain sentence ending with a period, with no code formatting and no repository paths. |
+| `caveats` | array of strings | human | Known limitations or things to be aware of, written the same way as `whyListed`. The first caveat of a young or small app says so. |
+| `curation.reviewed` | boolean | human | Has a curator reviewed this record? Without it the page says "Listed, not yet reviewed" and its header notes are titled "Listing notes". |
 | `curation.reviewedAt` | string (date) | human | When the review happened (ISO 8601). |
 | `curation.reviewedBy` | string | human | Who reviewed it. |
 | `curation.notes` | string | human | Free-form curation notes (internal documentation). |
@@ -164,7 +165,8 @@ relations:
       quote: google-photos-alternative
       checkedAt: 2026-09-22
 seo:
-  title: Immich – Open Source Self-Hosted Photo & Video Backup
+  title: "Immich Review: Google Photos Alternative"
+  description: Immich backs up photos and videos from iPhone and Android to a server you run, with face recognition and search. Open source; the server needs 6 GB of RAM.
 addedAt: 2026-06-07
 source:
   type: import
