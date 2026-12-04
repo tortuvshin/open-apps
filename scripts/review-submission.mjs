@@ -96,7 +96,20 @@ for (const file of files) {
     bump('needs human review');
     continue;
   }
-  const { data, body } = frontmatterOf(file);
+  let parsed;
+  try {
+    parsed = frontmatterOf(file);
+  } catch (error) {
+    // Broken YAML is the submitter's to fix: say where, don't crash.
+    const where = error.linePos?.[0] ? ` (line ${error.linePos[0].line + 1} of the file)` : '';
+    sections.push(
+      `### \`${slug}\`\n\n${FAIL} The frontmatter is not valid YAML${where}: ${String(error.message).split('\n')[0].replace(/ at line \d+, column \d+:?$/, '')}.\n\n` +
+        'A value that contains `: ` needs quotes, e.g. `summary: "A tool: it does X"`.',
+    );
+    bump('blocked');
+    continue;
+  }
+  const { data, body } = parsed;
   if (!data || typeof data !== 'object' || !data.name) {
     // A Markdown file without record frontmatter is a review body for a
     // YAML record, or not a record at all.
