@@ -46,7 +46,7 @@ whyListed:
     other help desks.
 caveats:
   - Many features beyond the core — including WhatsApp and other channels — come as official
-    modules, and most official modules are paid, with a one-time lifetime licence per instance.
+    modules, and most official modules are paid, with a one-time lifetime license per instance.
   - The modules themselves are AGPL-3.0, but you buy them from freescout.net rather than getting
     them in the repository.
 relations:

@@ -42,7 +42,7 @@ tags:
 bestFor:
   - Cursor-style agent work and tab-to-accept autocomplete inside VS Code or a JetBrains IDE.
   - Switching between 500+ models mid-task and paying provider rates.
-  - Running the same agent unattended in CI with `kilo run --auto`.
+  - Running the same agent unattended in CI with its auto-approve mode.
 whyListed:
   - Compares itself directly with Cursor and GitHub Copilot on its own site, and is MIT-licensed.
   - One agent across VS Code, JetBrains and the terminal, with Code, Plan, Ask and Debug modes.

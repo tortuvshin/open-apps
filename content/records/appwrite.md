@@ -38,7 +38,7 @@ bestFor:
   - Letting Claude Code, Cursor or Codex work on a live backend through MCP.
 whyListed:
   - Designed for self-hosting from the start — one Docker command runs the installer.
-  - A permissive BSD-3-Clause licence, in development since 2019 with a very large community.
+  - A permissive BSD-3-Clause license, in development since 2019 with a very large community.
   - Official SDKs for web, Flutter, Apple, Android, React Native and many server languages.
 caveats:
   - It does not describe itself as a Firebase alternative in its README; it is listed with them

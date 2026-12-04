@@ -43,7 +43,7 @@ caveats:
   - The encryption master password cannot be recovered; lose it and the notes are unreadable.
   - The mobile apps get slow with very large libraries.
   - Only the desktop, mobile and terminal clients are open source (AGPL-3.0); Joplin Server is under
-    a proprietary personal-use licence, so commercial hosting needs a paid plan.
+    a proprietary personal-use license, so commercial hosting needs a paid plan.
   - No real-time collaboration or database views; conflicting edits go to a conflict notebook.
 seo:
   title: "Joplin Review: Encrypted Notes & To-Do App"

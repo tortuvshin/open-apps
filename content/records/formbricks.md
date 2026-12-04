@@ -42,8 +42,8 @@ whyListed:
   - Active since 2022, with release 6.0.0 published in September 2026.
   - Self-hostable with Docker without a subscription.
 caveats:
-  - Open-core — code under apps/web/modules/ee (SSO, teams, role management, audit logs, white-labelling,
-    workflows and more) needs a paid Enterprise licence in production.
+  - Open-core — the enterprise code (SSO, teams, role management, audit logs, white-labelling,
+    workflows and more) needs a paid Enterprise license in production.
   - Usage telemetry is sent to Formbricks unless you set TELEMETRY_DISABLED.
   - The README says code contributions are accepted only as an exception for now.
 relations:

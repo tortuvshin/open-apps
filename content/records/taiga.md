@@ -45,9 +45,9 @@ whyListed:
 caveats:
   - It does not describe itself as a Jira alternative; it is listed with them as an agile tracker
     with Scrum and Kanban.
-  - The code is split across repositories — `taiga-back` (MPL-2.0), `taiga-front` (AGPL-3.0) and
-    `taiga-docker` for installation — and has no tagged GitHub releases.
-  - Anonymous telemetry is on by default (`ENABLE_TELEMETRY=True` in the Docker setup).
+  - The code is split across three repositories, the backend (MPL-2.0), the web front end (AGPL-3.0)
+    and the Docker installer, and has no tagged GitHub releases.
+  - Anonymous telemetry is on by default in the Docker setup.
 relations:
   - type: alternative-to
     to: jira

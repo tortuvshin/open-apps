@@ -27,7 +27,7 @@ whyListed:
 caveats:
   - Release builds use a built-in cloud service by default; on-device recognition needs a model download.
   - The Windows installer is not code-signed and the macOS app is not notarized.
-  - A pure Wayland session has no global hotkey; bind a compositor shortcut to `voltip-desktop --toggle`.
+  - A pure Wayland session has no global hotkey; bind a compositor shortcut to Voltip's toggle command instead.
 seo:
   title: "Voltip: Push-to-Talk Voice Typing"
   description: Voltip is an AGPL-3.0 push-to-talk dictation app for Windows, macOS, Linux and Android

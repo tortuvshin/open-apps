@@ -36,15 +36,15 @@ tags:
   - no-code
   - spreadsheet
 bestFor:
-  - Moving an Airtable base to your own server with a permissive licence.
+  - Moving an Airtable base to your own server with a permissive license.
   - Building a simple app or portal on top of your tables and publishing it on your own domain.
   - An API-first database that other tools can read and write.
 whyListed:
-  - The open-source edition, everything outside premium/ and enterprise/, is MIT.
+  - The open-source edition, everything outside the premium and enterprise folders, is MIT.
   - In development since 2020, with release 2.3.4 in September 2026.
   - One Docker command to self-host, plus Helm, Docker Compose and several hosting platforms.
 caveats:
-  - Open-core — code under premium/ and enterprise/ needs a paid subscription in production.
+  - Open-core — code in the premium and enterprise folders needs a paid subscription in production.
   - The project moved from GitLab to GitHub; merged and closed merge requests were not carried over.
 relations:
   - type: alternative-to

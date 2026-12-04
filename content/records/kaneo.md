@@ -39,7 +39,7 @@ tags:
 bestFor:
   - Small teams that find Linear or Jira heavier than they need.
   - A self-hosted tracker whose tasks move when pull requests and commits happen on GitHub or Gitea.
-  - Keeping a permissive MIT licence on everything you deploy.
+  - Keeping a permissive MIT license on everything you deploy.
 whyListed:
   - MIT, with no enterprise edition in the repository.
   - Frequent releases since the repository opened in December 2024.

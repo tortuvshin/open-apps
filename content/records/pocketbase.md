@@ -36,7 +36,7 @@ bestFor:
   - Prototypes that should be able to become production apps on one small server.
   - Go developers who want to add their own business logic and still ship one binary.
 whyListed:
-  - One download and `./pocketbase serve` gives you a database, auth, file storage, realtime and an
+  - One download and a single serve command give you a database, auth, file storage, realtime and an
     admin dashboard.
   - MIT-licensed, with no hosted tier or enterprise edition in the repository.
   - Official JavaScript and Dart SDKs cover web, Node.js, React Native and Flutter clients.

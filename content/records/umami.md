@@ -47,7 +47,7 @@ whyListed:
 caveats:
   - It does not describe itself as a Google Analytics alternative; it is listed with them for doing
     the same job without cookies.
-  - Umami collects anonymous telemetry to improve the app; set `DISABLE_TELEMETRY` to opt out.
+  - Umami collects anonymous telemetry to improve the app; setting DISABLE_TELEMETRY turns it off.
 relations:
   - type: alternative-to
     to: google-analytics

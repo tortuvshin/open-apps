@@ -46,14 +46,14 @@ bestFor:
   - Teams replacing HubSpot or Attio with a self-hostable CRM and a flat price per workspace
   - Studying a Laravel, Livewire and Filament codebase in production, with an MCP server in PHP
 whyListed:
-  - A real open-source CRM in PHP, the other web stack the CRM category runs on next to Twenty's TypeScript
-  - The MCP server and the REST API expose the same records as the UI, with the same workspace permissions
-  - The assistant's proposal and approval flow is a worked example of keeping a human in the loop for agent writes
+  - A real open-source CRM in PHP, the other web stack the CRM category runs on next to Twenty's TypeScript.
+  - The MCP server and the REST API expose the same records as the UI, with the same workspace permissions.
+  - The assistant's proposal and approval flow is a worked example of keeping a human in the loop for agent writes.
 caveats:
-  - No native mobile app; the web app is responsive
-  - Self-hosted installs bring their own OpenAI or Anthropic key for the assistant
-  - Email and calendar sync covers Google and Microsoft 365 accounts
-  - Smaller community than Twenty or EspoCRM
+  - No native mobile app; the web app is responsive.
+  - Self-hosted installs bring their own OpenAI or Anthropic key for the assistant.
+  - Email and calendar sync covers Google and Microsoft 365 accounts.
+  - Smaller community than Twenty or EspoCRM.
 seo:
   title: "Relaticle: Open Source CRM with AI and MCP"
   description: Relaticle is an open-source CRM with an AI assistant and an MCP server for Claude and

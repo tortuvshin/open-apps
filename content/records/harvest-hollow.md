@@ -32,13 +32,13 @@ bestFor:
   - Self-hosters who want a small game server on a Raspberry Pi or a mini-PC, or on Railway, Fly.io or Render
   - Studying a Three.js client with no bundler and one rules engine shared by the browser and the server
 whyListed:
-  - The same JavaScript rules engine runs in the browser to predict each action and on the server to decide it, so play feels instant and the server stays authoritative
-  - A complete farming game with 40 levels, 25 crops, 12 kinds of animals, 18 workshops and 136 recipes; prices, timers and rewards come from one economy model with a simulator for pacing and balance
-  - Works on phones as well as desktops, in English and Bulgarian, and two farmers can use different languages on the same farm
+  - The same JavaScript rules engine runs in the browser to predict each action and on the server to decide it, so play feels instant and the server stays authoritative.
+  - A complete farming game with 40 levels, 25 crops, 12 kinds of animals, 18 workshops and 136 recipes; prices, timers and rewards come from one economy model with a simulator for pacing and balance.
+  - Works on phones as well as desktops, in English and Bulgarian, and two farmers can use different languages on the same farm.
 caveats:
-  - Young project (first release 2026-10-12), listed as an exception to the 50-star guideline because it is a complete, playable app with a public host, install docs and a written design document
-  - The code was written by AI coding agents (mostly Claude Code, with OpenAI Codex for second opinions) under the author's direction, and the illustrations come from an AI image model
-  - Farms on the public host that nobody visits for 7 days are deleted; the in-game helper Harvey works on self-hosted copies only, for now
+  - Young project (first release 2026-10-12), listed as an exception to the 50-star guideline because it is a complete, playable app with a public host, install docs and a written design document.
+  - The code was written by AI coding agents (mostly Claude Code, with OpenAI Codex for second opinions) under the author's direction, and the illustrations come from an AI image model.
+  - Farms on the public host that nobody visits for 7 days are deleted; the in-game helper Harvey works on self-hosted copies only, for now.
 seo:
   index: false
   title: "Harness Hollow: Co-op Farming Game"

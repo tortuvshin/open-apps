@@ -47,7 +47,7 @@ whyListed:
 caveats:
   - The node graph is powerful but takes time to learn; it is not a single prompt box.
   - Needs a capable GPU (or Apple Silicon) for reasonable speed, and large disk space for models.
-  - Models are downloaded separately and each carries its own licence, which may restrict how you use it.
+  - Models are downloaded separately and each carries its own license, which may restrict how you use it.
   - Custom nodes are third-party Python code that runs with your user's permissions.
 seo:
   title: "ComfyUI Review: Local AI Image Generator"

@@ -36,7 +36,7 @@ bestFor:
 whyListed:
   - Every Slack thread runs in its own sandbox with a shell, workspace, git, Python, Node.js and Bun.
   - Agents use approved services without the raw API keys ever entering their environment.
-  - Dual MIT / Apache-2.0 licence, chosen by the user.
+  - Dual MIT / Apache-2.0 license, chosen by the user.
 caveats:
   - Early-stage — the repository was created in May 2026.
   - Needs Kubernetes; locally a k3s cluster on an always-on host. The first boot expects a 1Password

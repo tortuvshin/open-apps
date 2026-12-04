@@ -44,8 +44,8 @@ whyListed:
 caveats:
   - Organisation governance — an Admin Console, advanced permissions and SSO through your identity
     provider — comes with the paid Penpot Enterprise plan, on cloud or self-hosted.
-  - The official Docker Compose file turns on anonymous telemetry; set `PENPOT_TELEMETRY_ENABLED` to
-    false to stop it.
+  - The official Docker Compose setup turns on anonymous telemetry; setting PENPOT_TELEMETRY_ENABLED
+    to false turns it off.
 relations:
   - type: alternative-to
     to: figma

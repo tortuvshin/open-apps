@@ -41,8 +41,8 @@ whyListed:
     2019 with a very large community.
   - Omnichannel inbox, help-centre portal, campaigns and reports are in the MIT-licensed core.
 caveats:
-  - Open-core. Code under the enterprise/ directory has its own licence and needs a paid Chatwoot
-    licence to use in production.
+  - Open-core. The enterprise code has its own license and needs a paid Chatwoot license to use in
+    production.
   - Captain, the AI agent, plus custom branding, roles and permissions, SLA policies and SSO are
     paid-plan features on self-hosted installs.
 relations:

@@ -21,14 +21,14 @@ bestFor:
   - Keeping music on Bluetooth in the car while video or game sound stays on the phone
   - Android phones without a built-in per-app sound setting
 whyListed:
-  - Brings per-app audio output to Android phones without root
-  - Its compatibility list is built from reports by owners of each phone
-  - A small Kotlin codebase that shows how to route app audio through Shizuku
+  - Brings per-app audio output to Android phones without root.
+  - Its compatibility list is built from reports by owners of each phone.
+  - A small Kotlin codebase that shows how to route app audio through Shizuku.
 caveats:
   - Young project (first release October 2026) with a small community, listed as an exception to
     the 50-star guideline because it solves a problem most Android phones have no setting for.
-  - The F-Droid and GitHub builds need Shizuku
-  - Results depend on the phone maker, so check the compatibility list first
+  - The F-Droid and GitHub builds need Shizuku.
+  - Results depend on the phone maker, so check the compatibility list first.
 seo:
   index: false
   title: "SplitAudio: Separate App Sound for Android"

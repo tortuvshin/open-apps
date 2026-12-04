@@ -37,7 +37,7 @@ tags:
 bestFor:
   - Engineering teams building admin panels and CRUD tools on existing databases.
   - Internal apps that need custom JavaScript between queries and widgets.
-  - Keeping a permissive Apache-2.0 licence on the platform you self-host.
+  - Keeping a permissive Apache-2.0 license on the platform you self-host.
 whyListed:
   - The repository is Apache-2.0 throughout, including the folders marked ee.
   - In development since 2020, with release v2.4.2 in September 2026.

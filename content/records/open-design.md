@@ -52,35 +52,36 @@ bestFor:
   - Anyone who wants to bring their own model — Claude, GPT, Gemini, DeepSeek, Ollama — without
     per-vendor lock-in
 whyListed:
-  - The only realistic Apache-2.0 / self-hostable / desktop entry in the AI design-tool shortlist
-    (Claude Design, v0, Lovable, Bolt.new, Figma Make)
-  - 27-agent CLI breadth + BYOK proxy with SSRF guard at the daemon edge, normalized through
-    `RuntimeAgentDef`
-  - First-class portable brand contract (`DESIGN.md`); SKILL.md reuse from Claude Code as-is
-  - HyperFrames (HTML→MP4 via headless Chrome + FFmpeg) — only realistic-shortlist member that ships
-    MP4 from an agent pipeline
-  - Very frequent releases and fast community growth (June → August 2026)
+  - It is the only realistic Apache-2.0, self-hostable desktop option among AI design tools such as
+    Claude Design, v0, Lovable, Bolt.new and Figma Make.
+  - It works with 27 coding-agent command-line tools and lets you bring your own API key through a
+    proxy that blocks requests to internal network addresses.
+  - Brand rules live in one portable design file you keep in git, and skills written for Claude Code
+    work without changes.
+  - Its HyperFrames feature renders HTML to MP4 video, which no other tool on that shortlist does from
+    an agent pipeline.
+  - Releases were very frequent and the community grew fast from June to August 2026.
 caveats:
-  - v0.18.1+ forces a mandatory cloud sign-in on launch (#6599, 19+ comments); community fork
-    `tony-box/open-design` removes the gate
-  - No shipped Linux desktop — README oversells the desktop column; AppImage either doesn't ship or
-    fails to boot
-  - Plan-included unlimited credits at open-design.ai are explicitly locked to the OpenDesign app
-    (cannot be used via MCP/CLI/API); the AMR / Vela Cloud image model is the *default* — BYOK
-    alternative exists but must be opted into
-  - Always-on safety / reliability telemetry bypasses the consent toggle
-    (`apps/daemon/src/analytics.ts:204-220`); disclosed in `PRIVACY.md` but not the README
-  - No `Dockerfile`, `docker-compose.yml`, `mise.toml`, or Nix config checked in — self-host
-    documentation depends on the published Docker image and the Sealos App Store
-  - Dark mode removed in v0.18.0 (PR
-  - Two distinct iframe sandbox policies (live preview `sandbox="allow-scripts allow-forms"`, brand
-    gallery `sandbox=""`) plus a third "powered preview" using cross-origin isolation — README
-    collapses them as "sandboxed iframe"
-  - "Plugin support is narrower than the README frames: project-cwd and legacy SKILL.md tiers
-    deferred to Phase 2A"
-  - p0 BYOK argv-leak disclosure (#2456) fix proposed but not yet merged as of 2026-08-21
-  - No `Dockerfile` / docker-compose / mise.toml / Nix in repo; `@types/node` mismatch (20.19.39 vs
-    runtime `~24`); bot-driven triage (issue creation restricted to collaborators)
+  - Version 0.18.1 and later require a cloud sign-in at launch; a community fork removes this
+    requirement.
+  - There is no working Linux desktop app, although the README lists one; the Linux build is either
+    missing or fails to start.
+  - The unlimited credits in paid plans work only inside the OpenDesign app, not through MCP, the
+    command line or the API. The default image model is a hosted cloud model; using your own key has
+    to be switched on.
+  - Some safety and reliability telemetry is always sent, even when you turn analytics off; the
+    privacy policy says so, the README does not.
+  - The repository has no Docker, Docker Compose, mise or Nix setup of its own, so self-hosting
+    relies on the published Docker image and the Sealos App Store.
+  - Dark mode was removed in version 0.18.0.
+  - Previews use three different sandbox setups, which the README describes as a single sandboxed
+    frame.
+  - Plugin support is narrower than the README suggests; some plugin types are deferred to a later
+    phase.
+  - A high-priority report that your own API key could leak to other programs on the computer had a
+    proposed fix that was not yet merged as of 2026-08-21.
+  - Development tooling is loosely pinned, and issue triage is bot-driven, with new issues limited to
+    collaborators.
 relations:
   - type: alternative-to
     to: claude-design

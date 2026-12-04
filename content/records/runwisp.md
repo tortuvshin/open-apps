@@ -35,7 +35,7 @@ whyListed:
   - Shows how a Go daemon embeds SQLite and a Svelte web UI into one binary.
 caveats:
   - Linux and macOS. Windows only through WSL.
-  - Tasks live in runwisp.toml. The web UI can trigger and stop them, never edit them.
+  - Tasks are defined in a TOML config file. The web UI can trigger and stop them, never edit them.
 seo:
   title: "RunWisp: Cron and Process Supervisor"
   description: RunWisp is a GPL-3.0 Go binary that runs cron jobs and long-running processes and keeps

@@ -43,8 +43,8 @@ whyListed:
   - Runs on a plain PHP and MySQL server or from the official Docker image.
   - LDAP, OIDC and two-factor authentication without a paid tier.
 caveats:
-  - Plugins in `/app/Plugins` may carry other licences, including Leantime's enterprise licence;
-    the core is AGPL-3.0.
+  - Plugins in the app's plugins folder may carry other licenses, including Leantime's enterprise
+    license; the core is AGPL-3.0.
   - Sends anonymous usage statistics to telemetry.leantime.io once a day by default; turn it off in
     the company settings.
 relations:

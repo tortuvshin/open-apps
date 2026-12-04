@@ -21,12 +21,12 @@ bestFor:
   - Studying how an NSDocument app keeps its drawing engine in a separate SwiftPM package with no AppKit
   - Removing a flat background from a logo, product shot or scan without an ML model
 whyListed:
-  - The engine, PaintKit, has no UI and no dependencies, so most drawing changes are tested with `swift test` alone, and on main it also builds for iOS 15
-  - The app has no network entitlement, so the sandbox blocks network connections, and the README gives three commands to check that on your own copy
-  - Every target builds in Swift 6 language mode with strict concurrency, and the good first issues say whether they need Xcode
+  - The engine, PaintKit, has no UI and no dependencies, so most drawing changes are tested with Swift's own test runner alone, and on main it also builds for iOS 15.
+  - The app has no network entitlement, so the sandbox blocks network connections, and the README gives three commands to check that on your own copy.
+  - Every target builds in Swift 6 language mode with strict concurrency, and the good first issues say whether they need Xcode.
 caveats:
-  - Young project, public since July 2026, with one maintainer, and the document format can still change before 1.0
-  - Needs macOS 14 Sonoma or later, and the interface is English only
+  - Young project, public since July 2026, with one maintainer, and the document format can still change before 1.0.
+  - Needs macOS 14 Sonoma or later, and the interface is English only.
 seo:
   title: "ItsPaint: Screenshot Markup App for Mac"
   description: ItsPaint is an MIT-licensed paint and screenshot-markup app for macOS that works fully offline, built in Swift on a drawing engine that ships separately.

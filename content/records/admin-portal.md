@@ -78,28 +78,27 @@ bestFor:
 whyListed:
   - The most permissive self-host open-core line among the eight alternatives surveyed — every
     Pro/Enterprise feature compiles into the self-host binary and only the $40/yr white-label
-    branding requires a paid license
+    branding requires a paid license.
   - The only self-hostable invoicing alternative with an officially maintained cross-platform (iOS +
-    Android + macOS + Windows + Linux + web) Flutter client under the project's own org
+    Android + macOS + Windows + Linux + web) Flutter client under the project's own org.
   - A coherent architectural story worth studying as a real example of a 30+ entity
-    Redux/built_value app shipping to five platforms off one codebase
+    Redux/built_value app shipping to five platforms off one codebase.
 caveats:
   - The Flutter client is under the OSI-approved Attribution Assurance License, which requires a
     visible Invoice Ninja credit; the Laravel backend is source-available under the Elastic
-    License 2.0, not OSI-open
+    License 2.0, not OSI-open.
   - The admin-portal README is silent on its license, and the F-Droid build carries a "Non-Free
-    Network Services" anti-feature warning
+    Network Services" anti-feature warning.
   - The Flutter Linux desktop client has a long-standing memory leak (upstream
     flutter/flutter#73402) that the maintainers defer rather than rewrite; community recommends the
-    web client on Linux
+    web client on Linux.
   - The self-host Flutter binary ships hard-coded references to sentry2.invoicing.co,
     preview.invoicing.co, and OAuth client IDs — self-hosters with strict data-egress controls must
-    fork to remove them
+    fork to remove them.
   - Authentication tokens are base64-obscured in SharedPreferences, not encrypted;
-    flutter_secure_storage is not in the dependency tree
+    flutter_secure_storage is not in the dependency tree.
   - The late-2023 recharacterization of self-hosted "lifetime" licenses as 2-year terms damaged
-    long-term self-hoster trust
-  - The community-consistent
+    long-term self-hoster trust.
 seo:
   title: "Invoice Ninja App Review: Invoices & Quotes"
   description: Invoice Ninja Admin Portal handles quotes, invoices, payments and time tracking on

@@ -38,7 +38,7 @@ tags:
 bestFor:
   - Artists who want to paint, mask, inpaint and outpaint on a canvas rather than wire nodes.
   - Keeping a large body of generated images organised in boards, with prompts recoverable from metadata.
-  - Running Stable Diffusion, Flux and newer open image models locally under a permissive licence.
+  - Running Stable Diffusion, Flux and newer open image models locally under a permissive license.
 whyListed:
   - In development since 2022, with regular releases and an active contributor base.
   - Apache-2.0, so the application itself can be used and modified commercially.
@@ -47,7 +47,7 @@ caveats:
   - The company behind Invoke has closed its hosted platform; the founding team joined Adobe and the
     project is now maintained by long-time community contributors.
   - Needs a capable GPU or Apple Silicon; the macOS launcher is for Apple Silicon only.
-  - Model weights carry their own licences, separate from Invoke's Apache-2.0 licence.
+  - Model weights carry their own licenses, separate from Invoke's Apache-2.0 license.
 seo:
   title: "Invoke Review: Local AI Image Studio"
   description: Invoke generates and edits images locally with Stable Diffusion, Flux and other open

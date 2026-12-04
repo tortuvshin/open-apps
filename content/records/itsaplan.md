@@ -41,7 +41,7 @@ caveats:
     before the first stable release.
   - Instance telemetry is on by default — one daily snapshot; set TELEMETRY_DISABLED=1 or
     DO_NOT_TRACK=1 to stop it.
-  - Contributors sign a contributor licence agreement with the project owner.
+  - Contributors sign a contributor license agreement with the project owner.
 relations:
   - type: alternative-to
     to: linear

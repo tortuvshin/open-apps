@@ -30,11 +30,11 @@ tags:
 bestFor:
   - Mobile developers and QA testing one build on Android and iOS at the same time
 whyListed:
-  - One native window for emulators, phones and simulators with live touch and keyboard input
-  - Controls panel for network, battery, location, appearance, permissions, deep links and push notifications
+  - One native window for emulators, phones and simulators with live touch and keyboard input.
+  - Controls panel for network, battery, location, appearance, permissions, deep links and push notifications.
 caveats:
-  - Needs macOS 26 or later
-  - Young project (public since October 2026)
+  - Needs macOS 26 or later.
+  - Young project (public since October 2026).
 seo:
   title: "Device Hub Pro: Phone Mirroring for Mac"
   description: Device Hub Pro mirrors and controls Android emulators, Android phones, iOS simulators

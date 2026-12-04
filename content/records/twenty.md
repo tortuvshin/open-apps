@@ -51,31 +51,30 @@ bestFor:
   - Studying a metadata-driven CRM architecture in production
 whyListed:
   - The Open App space lacks a real, modern OSS CRM alternative to Salesforce — Twenty is the
-    most-funded, most-starred, and most actively developed option in the category
+    most-funded, most-starred, and most actively developed option in the category.
   - The architecture is a textbook case study of metadata-as-rows cascading into a runtime GraphQL
-    pipeline, a custom ORM, and an apps framework
-  - The native MCP server is the most defensible AI integration in any open-source CRM today
-  - A $5M seed, YC S23 and weekly releases through August 2026 show real engineering velocity
+    pipeline, a custom ORM, and an apps framework.
+  - The native MCP server is the most defensible AI integration in any open-source CRM today.
+  - A $5M seed, YC S23 and weekly releases through August 2026 show real engineering velocity.
   - Licensed AGPLv3 with a Section 7 "Application Exception" that protects app developers from
-    copyleft — a deliberate, well-documented licensing stance
+    copyleft — a deliberate, well-documented licensing stance.
 caveats:
-  - No native CPQ / line-item editor for multi-product quotes — the biggest credibility gap, GitHub
-    Discussion
+  - No native CPQ / line-item editor for multi-product quotes — the biggest credibility gap.
   - No native mobile app; web-only mobile is white-screen on iPhone and rich-text is unusable with a
-    soft keyboard
-  - No email compose-and-send from inside the CRM as of the latest review
+    soft keyboard.
+  - No email compose-and-send from inside the CRM as of the latest review.
   - Workflow builder is still a work-in-progress — missing NOT logic, undo/redo, "IS" operator on
-    text/link fields
+    text/link fields.
   - "Self-hosting is rough: first-boot migration wedge (#24432), v2.31 upgrade failure on instances
-    with apps but no workspaces (#24273), ≥4 GB RAM recommended"
+    with apps but no workspaces (#24273), ≥4 GB RAM recommended."
   - AGPLv3 with a Section 7 Application Exception + Contributor License Agreement — read the LICENSE
-    before forking
+    before forking.
   - Cloud AI features require supplying your own provider key (OpenAI, Anthropic, Google, etc.) — no
-    model ships with the OSS binary
+    model ships with the OSS binary.
   - Customer logos (Bayer, PwC, République Française) appear in the trusted-by bar but are not
-    individually documented in case studies; verified case studies are all SMB
+    individually documented in case studies; verified case studies are all SMB.
   - Multiple maintainers self-reported 7 security advisories in 2026 (2 critical, 2 high, 3
-    moderate), including SQL injection and SSRF
+    moderate), including SQL injection and SSRF.
 relations:
   - type: alternative-to
     to: salesforce

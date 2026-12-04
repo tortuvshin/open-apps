@@ -24,10 +24,10 @@ tags:
 bestFor:
   - People who want encrypted email with aliases and custom domains on desktop, mobile and web
 whyListed:
-  - End-to-end encrypted email with post-quantum protection between Aster accounts
-  - Open-source AGPL-3.0 apps, with a Tauri and TypeScript client for desktop and web
+  - End-to-end encrypted email with post-quantum protection between Aster accounts.
+  - Open-source AGPL-3.0 apps, with a Tauri and TypeScript client for desktop and web.
 caveats:
-  - The apps are open source, but the backend service is not
+  - The apps are open source, but the backend service is not.
 seo:
   title: "Aster Mail: Encrypted Email Client"
   description: Aster Mail is an encrypted email client with post-quantum protection, PGP, aliases and

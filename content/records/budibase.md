@@ -43,9 +43,9 @@ whyListed:
   - In development since 2019, with release v3.47.0 on 28 September 2026.
   - Apps you build are not bound by the GPL — the client and component libraries are MPL-2.0.
 caveats:
-  - Open-core — paid features live in packages/pro under the Business Source License, which is not an
-    open-source licence.
-  - The repository includes a licence for a bundled Structured Query Server binary from a third party,
+  - Open-core — paid features live in a separate Pro package under the Business Source License, which
+    is not an open-source license.
+  - The repository includes a license for a bundled Structured Query Server binary from a third party,
     granted for internal business use only and not open source.
   - The README now leads with AI agents and operations rather than with the app builder.
 relations:

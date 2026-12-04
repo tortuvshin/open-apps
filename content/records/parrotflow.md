@@ -47,7 +47,7 @@ bestFor:
 whyListed:
   - Speech is turned into text on the Mac with Parakeet. No account, no telemetry, and a language
     model only if you add one.
-  - Reads the window you dictate into, so a name on screen, such as `CaretAnchor`, is spelled
+  - Reads the window you dictate into, so a name on screen, such as CaretAnchor, is spelled
     correctly when you say it.
   - Every step is in a YAML config. A rule is a pattern and a replacement, and a script reads text
     on stdin and writes text on stdout.

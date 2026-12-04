@@ -42,8 +42,8 @@ whyListed:
   - Works with the agent CLIs you already use and detects installed ones automatically.
   - Local-first — app state in a local SQLite database, no code or chats sent to Emdash servers.
 caveats:
-  - Sends optional telemetry, which you can turn off in Settings or by launching with
-    `TELEMETRY_ENABLED=false`.
+  - Sends optional telemetry, which you can turn off in Settings or by setting TELEMETRY_ENABLED to
+    false when you launch it.
   - For agents with lifecycle hooks, Emdash writes marker-tagged entries into the agent's user-level
     config to track status and sessions.
   - It orchestrates agents rather than being one; you still need Claude Code, Codex or another agent

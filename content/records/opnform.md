@@ -41,7 +41,7 @@ whyListed:
   - Active since 2022, with release v2.5.0 in September 2026 and commits in the last week.
   - Documented self-hosting and a Docker development setup.
 caveats:
-  - Open-core — features under api/app/Enterprise are under a proprietary Enterprise licence.
+  - Open-core. The Enterprise features are under a proprietary Enterprise license.
   - The repository moved from JhumanJ/OpnForm to OpnForm/OpnForm; old links redirect.
 relations:
   - type: alternative-to

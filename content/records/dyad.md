@@ -41,8 +41,9 @@ whyListed:
   - Self-described v0, Lovable, Replit and Bolt alternative that runs entirely as a desktop app.
   - No sign-up; builds for macOS (Apple Silicon and Intel), Windows and Linux.
 caveats:
-  - Open-core. Code outside src/pro is Apache-2.0; src/pro is under the Functional Source License
-    (FSL-1.1-ALv2), which is not an open-source licence until each release converts to Apache-2.0.
+  - Open-core. Code outside the Pro folder is Apache-2.0; the Pro folder is under the Functional
+    Source License (FSL-1.1-ALv2), which is not an open-source license until each release converts
+    to Apache-2.0.
   - Dyad Pro, a paid plan, adds Pro modes for large codebases and monthly AI credits.
 relations:
   - type: alternative-to

@@ -46,8 +46,8 @@ whyListed:
     differentiating — no other open-source project exposes local voice I/O as MCP tools.
   - The "one local LLM, multiple roles" pattern (refinement + dictation cleanup + personality
     compose/rewrite) is a substantive prompt-engineering case study for small local models.
-  - Maintainer's own PROJECT_STATUS.md is an unusually candid accountability document that openly
-    lists 0.5.0 regressions and the 88-PR backlog.
+  - The maintainer's own project status document is unusually candid and openly lists the 0.5.0
+    regressions and the pull-request backlog.
 caveats:
   - "0.5.0 shipped with multiple acknowledged regressions: macOS Apple Silicon load crashes,
     30-second capture cutoffs, broken paste, refinement silently translating non-English to
@@ -60,18 +60,18 @@ caveats:
   - The "23 languages" claim applies to the bundle, not to any single engine — only Chatterbox
     Multilingual actually ships 23; Qwen3-TTS caps at 10 and TADA-1B/Chatterbox Turbo are
     English-only.
-  - No authentication on the FastAPI REST surface — the project documents this honestly, but binding
-    `--host 0.0.0.0` exposes an open TTS/STT API to the network.
-  - The "end-to-end encrypted backup & sync" copy in the UI describes a future product; shipped
-    `cloud.py` only stores the bearer key in plaintext SQLite.
-  - The `VoiceDesign` ("designed voice") feature is schema-defined but no engine consumes it — a
-    designed voice profile returns a dict that no TTS engine accepts.
+  - The local server API has no authentication. The project documents this, but making the server
+    reachable from other machines opens text-to-speech and speech-to-text to anyone on the network.
+  - The "end-to-end encrypted backup & sync" text in the app describes a future product; the shipped
+    cloud code only stores the access key unencrypted in a local database.
+  - The "designed voice" feature exists in the data model, but no speech engine supports it yet, so a
+    designed voice profile cannot be used to speak.
   - HumeAI TADA is built on Llama 3.2 and inherits the Llama 3.2 Community License's "Built with
     Llama" attribution and 700M MAU clause — anyone shipping TADA-derived audio at scale needs
     Llama's separate grant.
   - Solo-developer project with a large backlog of open issues and PRs; maintainer responsiveness is thin
     (zero comments on sampled open issues).
-  - The `$VOICEBOX` Solana token sparked community controversy about long-term sustainability and
+  - The $VOICEBOX Solana token sparked community controversy about long-term sustainability and
     whether future sync features will become a paywall behind Voicebox Cloud.
 relations:
   - type: alternative-to

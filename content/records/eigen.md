@@ -27,7 +27,7 @@ bestFor:
   - Art collectors and enthusiasts who follow artists and galleries from their phone.
   - People bidding in Artsy's online auctions who want lot countdowns and bid alerts on mobile.
 whyListed:
-  - The official, store-released Artsy app is developed fully in the open under the MIT licence.
+  - The official, store-released Artsy app is developed fully in the open under the MIT license.
   - Brings browsing, following, saving and live auction bidding for a large art marketplace into one
     mobile app.
 caveats:

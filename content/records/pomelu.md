@@ -42,9 +42,9 @@ bestFor:
   - Answering agent questions and approving commands from the phone
   - Studying a Flutter app that talks to a self-hosted streaming API
 whyListed:
-  - Real Flutter app with a public Apache-2.0 repo, CI, signed Android releases and a Play Store listing
-  - No account and no tracking; chats go straight between the phone and your own agent
-  - Layouts for foldables and tablets, with TalkBack and VoiceOver support
+  - Real Flutter app with a public Apache-2.0 repo, CI, signed Android releases and a Play Store listing.
+  - No account and no tracking; chats go straight between the phone and your own agent.
+  - Layouts for foldables and tablets, with TalkBack and VoiceOver support.
 caveats:
   - Young project (first release October 2026), listed as an exception to the 50-star guideline because it ships on Google Play and the App Store and already gets feature requests from outside users.
   - Needs a running Hermes Agent 0.21.5 or newer; it is a client, not a standalone assistant.
