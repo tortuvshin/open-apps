@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "slug": "ai-novel-writer",
   "repoUrl": "https://github.com/EthanYoQ/AI-Novel-Writer",
-  "source": "html",
-  "lastSuccessAt": "2026-12-01T17:31:36.480Z",
+  "source": "api",
+  "lastSuccessAt": "2026-12-04T13:32:38.037Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:11:29.186Z",
@@ -31,16 +31,16 @@
       "reason": "tree: fetch failed (UND_ERR_SOCKET)"
     }
   ],
-  "sourceDescription": "Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) is a free, open-source desktop app for long-form fiction and web novels. Windows and macOS. Bring your own model.",
+  "sourceDescription": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.",
   "github": {
     "repository": {
       "full_name": "EthanYoQ/Pagekin",
-      "stargazers_count": 3013,
-      "forks_count": 369,
-      "open_issues_count": 55,
+      "stargazers_count": 3057,
+      "forks_count": 376,
+      "open_issues_count": 33,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T17:24:49Z",
-      "updated_at": "2026-12-01T14:55:29Z",
+      "pushed_at": "2026-12-04T13:21:21Z",
+      "updated_at": "2026-12-04T11:00:58Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -58,7 +58,6 @@
         "desktop-app",
         "electron",
         "fiction-writing",
-        "llm",
         "local-first",
         "long-form-fiction",
         "novel-writing",
@@ -68,13 +67,20 @@
         "pagekin",
         "web-novel-writing",
         "webnovel",
-        "worldbuilding"
-      ]
+        "worldbuilding",
+        "writing-software"
+      ],
+      "created_at": "2026-06-20T17:27:16Z",
+      "owner": {
+        "login": "EthanYoQ",
+        "type": "User",
+        "html_url": "https://github.com/EthanYoQ"
+      }
     },
     "latestReleaseAt": "2026-11-22T19:47:21Z",
     "sync": {
-      "syncedAt": "2026-12-01T18:32:54.732Z",
-      "source": "html"
+      "syncedAt": "2026-12-04T13:32:38.037Z",
+      "source": "api"
     },
     "homepage": "https://www.orz.md/ai-novel-writer/",
     "html": {

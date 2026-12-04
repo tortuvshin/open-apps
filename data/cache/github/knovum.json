@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "slug": "knovum",
+  "repoUrl": "https://github.com/madebyzan/knovum",
+  "source": "api",
+  "lastSuccessAt": "2026-12-04T13:32:34.760Z",
+  "partialFailures": [],
+  "sourceDescription": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.",
+  "github": {
+    "repository": {
+      "full_name": "madebyzan/knovum",
+      "stargazers_count": 96,
+      "forks_count": 9,
+      "open_issues_count": 25,
+      "language": "Rust",
+      "pushed_at": "2026-12-04T12:09:51Z",
+      "updated_at": "2026-12-04T13:27:03Z",
+      "created_at": "2026-09-09T08:37:54Z",
+      "owner": {
+        "login": "madebyzan",
+        "type": "User",
+        "html_url": "https://github.com/madebyzan"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ai-knowledge-base",
+        "ai-notes",
+        "desktop-app",
+        "heptabase-alternative",
+        "infinite-canvas",
+        "knowledge-graph",
+        "knowledge-management",
+        "local-ai",
+        "local-first",
+        "local-llm",
+        "mcp",
+        "note-taking",
+        "notebooklm-alternative",
+        "notion-alternative",
+        "obsidian-alternative",
+        "offline-first",
+        "pkm",
+        "research",
+        "tauri",
+        "transcription"
+      ]
+    },
+    "latestReleaseAt": "2026-12-03T19:48:03Z",
+    "homepage": "https://madebyzan.github.io/knovum/",
+    "sync": {
+      "syncedAt": "2026-12-04T13:32:34.760Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/madebyzan/knovum/releases/latest",
+        "facts": {
+          "tag": "v0.5.0",
+          "assets": [
+            "Knovum_0.5.0_aarch64.dmg",
+            "Knovum_0.5.0_x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.5.0",
+          "fetchedAt": "2026-12-04T13:32:31.110Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/madebyzan/knovum/releases/latest",
+        "facts": {
+          "tag": "v0.5.0",
+          "assets": [
+            "Knovum_0.5.0_x64-setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.5.0",
+          "fetchedAt": "2026-12-04T13:32:31.110Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/madebyzan/knovum/blob/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/public/app-icon.png",
+        "path": "public/app-icon.png",
+        "blobSha": "1bb1ebb81e1fd0e411c74951d261a7e9b1f61a72",
+        "format": "png",
+        "bytes": 53653,
+        "width": 256,
+        "height": 256,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/madebyzan/knovum/blob/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/public/app-icon.png",
+          "fetchedAt": "2026-12-04T13:32:31.110Z"
+        }
+      },
+      {
+        "url": "https://github.com/madebyzan/knovum/blob/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/src-tauri/icons/icon.png",
+        "path": "src-tauri/icons/icon.png",
+        "blobSha": "756a65542757a6f2c586f23aa73103ceda048f75",
+        "format": "png",
+        "bytes": 181059,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/madebyzan/knovum/blob/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/src-tauri/icons/icon.png",
+          "fetchedAt": "2026-12-04T13:32:31.110Z"
+        }
+      },
+      {
+        "url": "https://github.com/madebyzan/knovum/blob/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/src-tauri/icons/ios/AppIcon-512%402x.png",
+        "path": "src-tauri/icons/ios/AppIcon-512@2x.png",
+        "blobSha": "f342e7497e67493ac401c27298144b2b7d20fa8d",
+        "format": "png",
+        "bytes": 580829,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/madebyzan/knovum/blob/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/src-tauri/icons/ios/AppIcon-512%402x.png",
+          "fetchedAt": "2026-12-04T13:32:31.110Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
