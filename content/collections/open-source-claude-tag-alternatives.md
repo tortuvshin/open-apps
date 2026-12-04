@@ -10,7 +10,7 @@ Claude Tag is Anthropic's way of bringing Claude into a Slack channel: anyone ta
 | Agents | Many, each with a role | One shared agent, any CLI harness |
 | Where work runs | Daemons you add | Kubernetes sandbox per thread |
 | Setup | Docker Compose | k3s or Kubernetes, 1Password |
-| Licence | Apache-2.0 | MIT or Apache-2.0 |
+| License | Apache-2.0 | MIT or Apache-2.0 |
 
 - **Several agents with different jobs?** AgentConnect.
 - **Every request in a clean, isolated machine?** Centaur.
@@ -18,7 +18,7 @@ Claude Tag is Anthropic's way of bringing Claude into a Slack channel: anyone ta
 ## Not listed and why
 
 - **CopilotKit's OpenTag** is a starter application to fork and build your own bot on, not a finished app.
-- **linxidnju/OpenTag** has no clearly detected licence and no commits since July.
+- **linxidnju/OpenTag** has no clearly detected license and no commits since July.
 - **Projects named "open-claude-tag"** have a handful of stars so far; they join when they ship a release.
 
 For agents that work on your desktop rather than in a channel, see [open-source Claude Cowork alternatives](/collections/open-source-claude-cowork-alternatives/). More team software is under [Developer tools](/categories/developer-tools/).

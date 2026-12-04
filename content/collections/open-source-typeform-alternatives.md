@@ -9,7 +9,7 @@ Typeform is a hosted form and survey builder known for its conversational style:
 | Focus | Conversational forms | In-app and web surveys | Everyday web forms | Research surveys |
 | Logic | Conditional logic, redirects | Targeting by user group | Form logic | Skip logic and branching |
 | Stack | Node and React | Next.js | Laravel and Nuxt | PHP |
-| Licence | AGPL-3.0 | AGPL-3.0 core, enterprise directory | AGPL-3.0 core, enterprise directory | GPL-2.0 or later |
+| License | AGPL-3.0 | AGPL-3.0 core, enterprise directory | AGPL-3.0 core, enterprise directory | GPL-2.0 or later |
 | Since | 2024 (current repository) | 2022 | 2022 | 2006 |
 
 - **Want forms that feel like Typeform?** HeyForm.
@@ -19,7 +19,7 @@ Typeform is a hosted form and survey builder known for its conversational style:
 
 ## Not listed and why
 
-- **Typebot** builds chat-style forms and bots, but its licence is the Functional Source License (FSL-1.1, converting to Apache-2.0 later), which is source-available, not open source.
+- **Typebot** builds chat-style forms and bots, but its license is the Functional Source License (FSL-1.1, converting to Apache-2.0 later), which is source-available, not open source.
 - **Form builders with a few dozen stars** join when they have a stable release and a track record.
 
 For the data behind your forms, see [open-source Airtable alternatives](/collections/open-source-airtable-alternatives/). More self-hosted tools are under [Productivity](/categories/productivity/).

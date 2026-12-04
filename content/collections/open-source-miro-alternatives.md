@@ -10,7 +10,7 @@ Miro is a hosted online whiteboard: an infinite canvas where a team adds sticky 
 | Content | Sticky notes, shapes, embeds, databases, slides | Shapes, arrows, free drawing, images |
 | Collaboration | Real-time sync, local-first | Live, end-to-end encrypted |
 | Apps | Web, macOS, Windows, Linux | Web, offline PWA |
-| Licence | MIT client, open-core server | MIT |
+| License | MIT client, open-core server | MIT |
 
 - **Planning, notes and whiteboard in one tool?** AFFiNE.
 - **Diagrams in a meeting, right now?** Excalidraw.

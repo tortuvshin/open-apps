@@ -12,7 +12,7 @@ Wispr Flow is a subscription dictation app: hold a key, speak, and it transcribe
 | Transcription by default | Local | Local | Cloud | Local | Local | Cloud (Groq) |
 | AI cleanup | Optional | Optional | Core | Yes | Optional | Core |
 | Builds | Free | Paid after trial | Free | Paid after trial | Free | Free |
-| Licence | MIT | AGPL-3.0 | AGPL-3.0 | GPL-3.0 | GPL-3.0 | MIT |
+| License | MIT | AGPL-3.0 | AGPL-3.0 | GPL-3.0 | GPL-3.0 | MIT |
 
 - **On Windows and want it offline and free?** Handy.
 - **On Windows and want AI formatting in a polished app?** Voicetypr.
@@ -31,7 +31,7 @@ Four more, added in September 2026:
 | Transcription by default | Local or cloud, your choice | Local or cloud, your choice | Local | Local |
 | AI cleanup | Yes | Yes, with writing styles | Formats by active app | Yes, plus "Hey Flow" drafting |
 | Builds | Free; paid cloud plans | Free; paid cloud plan | Free; paid cloud plan | Free |
-| Licence | MIT | AGPL-3.0 plus enterprise code | MIT | MIT |
+| License | MIT | AGPL-3.0 plus enterprise code | MIT | MIT |
 
 - **Want meeting transcripts from the same app?** OpenWhispr.
 - **Keep fighting misspelt names and jargon?** Voquill's glossary.

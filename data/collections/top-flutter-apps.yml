@@ -24,14 +24,14 @@ ranking:
   preset: quality
 editorial:
   lastReviewedAt: "2026-12-03"
-  introduction: Open-source apps built with Flutter, with the editors' picks first. Immich backs up photos from your phone to your own server, RustDesk is a self-hostable remote desktop app, AppFlowy is a Notion-style workspace and ServerBox monitors servers over SSH with live charts, a terminal and SFTP. Most of them ship to Android and iOS from one Dart codebase and several also run on desktop, so the list doubles as a set of large, real Flutter codebases to read before you choose the framework for your own app.
+  introduction: Open-source apps built with Flutter that people install and use, with the editors' picks first. Most ship to Android and iOS from one Dart codebase, and several also run on desktop.
   selectionNote: >-
     Built with Flutter, at least 500 GitHub stars, and a push to the
-    repository in the last six months. Apps without an OSI-approved licence
+    repository in the last six months. Apps without an OSI-approved license
     are left out. The editors' picks come first, each with a note; the rest
     are ordered by adoption (GitHub stars on a log scale) multiplied by
     recent releases, pushes and commits.
 seo:
   index: true
   title: Popular Open Source Flutter Apps
-  description: Open-source apps built with Flutter that people use every day, from photo backup and remote desktop to notes, with the editors' picks first.
+  description: Immich, RustDesk, AppFlowy and ServerBox lead this list of open-source Flutter apps, with the platforms, license and main catch of each pick.

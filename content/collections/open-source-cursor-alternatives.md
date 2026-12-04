@@ -10,7 +10,7 @@ Cursor is a proprietary code editor built on VS Code with AI throughout: tab com
 | Next-edit completion | Edit predictions | Autocomplete | Not listed in its README |
 | Outside agents | Claude Agent, Codex, OpenCode over ACP | — | — |
 | Local models | Ollama, LM Studio | Yes | Ollama, LM Studio |
-| Licence | GPL-3.0, Apache-2.0 parts | MIT | Apache-2.0 (JetBrains plugin closed) |
+| License | GPL-3.0, Apache-2.0 parts | MIT | Apache-2.0 (JetBrains plugin closed) |
 
 - **Want a fast editor that is not VS Code?** Zed.
 - **Staying in VS Code or JetBrains and want completion too?** Kilo Code.

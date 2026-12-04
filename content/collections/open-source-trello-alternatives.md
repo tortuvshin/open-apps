@@ -10,7 +10,7 @@ Trello is Atlassian's hosted Kanban service: boards of lists and cards that a te
 | Trello import | Yes | Yes | Not listed |
 | Stack | Meteor, MongoDB | Go and Vue | PHP |
 | Development | Several releases a week | Regular releases | Maintenance mode |
-| Licence | MIT | AGPL-3.0 | MIT |
+| License | MIT | AGPL-3.0 | MIT |
 
 - **Want Trello's boards on your own server?** WeKan.
 - **Want to-dos, reminders and a Gantt chart too?** Vikunja.

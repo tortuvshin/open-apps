@@ -11,7 +11,7 @@ GitHub Copilot is GitHub's hosted AI assistant: code completion, next-edit sugge
 | Agents | Inline edit, review, terminal help | Code, Plan, Ask and Debug agents |
 | Where models run | Your machine, your devices, a hosted API or your team gateway | 500+ hosted models, your keys, or local models |
 | Account | None | Kilo account to start; own keys supported |
-| Licence | MIT | MIT |
+| License | MIT | MIT |
 
 - **Code must stay on your network?** twinny.
 - **Using JetBrains, or want an agent as well as completion?** Kilo Code.

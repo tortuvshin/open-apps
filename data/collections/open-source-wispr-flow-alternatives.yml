@@ -15,7 +15,7 @@ entries:
     pinned: true
     note: Best for Windows and Linux, and best free pick overall. Fully offline push-to-talk with Whisper or Parakeet, x64 and arm64 builds for all three platforms, winget and Homebrew. MIT. It transcribes rather than rewrites — the editor's match, not a self-described Wispr clone.
   - slug: voicetypr
-    note: Best polished Windows app. Local Whisper by default, optional AI formatting with your key, file transcription, a Microsoft Store listing and a JSON CLI for agents. AGPL source; the signed builds cost a one-off licence after a trial.
+    note: Best polished Windows app. Local Whisper by default, optional AI formatting with your key, file transcription, a Microsoft Store listing and a JSON CLI for agents. AGPL source; the signed builds cost a one-off license after a trial.
   - slug: openless
     note: Best for the Wispr Flow rewrite experience. Speech becomes polished text in a style you choose, or a structured prompt for a chatbot, on Windows, Mac, Linux and Android. Cloud speech providers by default; local recognition is solid only on macOS. AGPL, months old.
   - slug: voiceink
@@ -37,10 +37,10 @@ entries:
 ranking:
   preset: curated
 editorial:
-  introduction: Eleven open-source apps that do Wispr Flow's core job — hold a key, speak, and text appears in whatever app you are using. Handy and Voicetypr are the strongest on Windows; OpenLess comes closest to Wispr's rewrite-as-you-speak; OpenWhispr adds meeting transcripts; Voquill and Amical focus on vocabulary and context; VoiceInk, FluidVoice and FreeFlow are the Mac picks; SpeakoFlow and Voicebox add an assistant and a voice studio.
+  introduction: Eleven open-source apps that do Wispr Flow's core job — hold a key, speak, and text appears in whatever app you are using. Handy and Voicetypr are the strongest on Windows, OpenLess comes closest to Wispr's rewrite-as-you-speak, and VoiceInk, FluidVoice and FreeFlow are the Mac picks.
   selectionNote: >-
     Desktop dictation apps that insert speech as text into other applications,
-    with an OSI-approved licence and a downloadable build. Each entry says
+    with an OSI-approved license and a downloadable build. Each entry says
     whether transcription is local or cloud by default and whether official
     builds are paid. Each record's relation to Wispr Flow is the project's own
     words or marked as the editor's match. Checked against GitHub on
@@ -58,4 +58,4 @@ faq:
 seo:
   index: true
   title: "Open Source Wispr Flow Alternatives: Windows, Mac & Linux"
-  description: Handy, Voicetypr, OpenLess, VoiceInk, FluidVoice and more compared — dictation apps with local or bring-your-own transcription for Windows, Mac and Linux.
+  description: "Handy, Voicetypr, OpenLess, VoiceInk and more compared: open-source Wispr Flow alternatives for dictation on Windows, Mac and Linux."

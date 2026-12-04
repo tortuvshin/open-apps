@@ -1,6 +1,6 @@
 ## What the AGPL-3.0 lets you do
 
-The GNU Affero General Public License version 3 is the strongest common copyleft licence. You may use, study, modify and self-host the software for any purpose, including inside a business. For self-hosting an app unchanged — the way most people use the apps listed here — it asks nothing more than keeping its notices.
+The GNU Affero General Public License version 3 is the strongest common copyleft license. You may use, study, modify and self-host the software for any purpose, including inside a business. For self-hosting an app unchanged — the way most people use the apps listed here — it asks nothing more than keeping its notices.
 
 ## The network clause
 
@@ -14,9 +14,9 @@ So:
 
 ## Can I use AGPL-3.0 code in a commercial product?
 
-You can run it commercially. You cannot build a closed-source product or service on modified AGPL code without sharing that code with its users. Many AGPL projects are open-core and sell a commercial licence or enterprise edition for exactly this case; their pages here say so.
+You can run it commercially. You cannot build a closed-source product or service on modified AGPL code without sharing that code with its users. Many AGPL projects are open-core and sell a commercial license or enterprise edition for exactly this case; their pages here say so.
 
-## AGPL-3.0 compared with other common licences
+## AGPL-3.0 compared with other common licenses
 
 | | [MIT](/licenses/mit/) | [Apache-2.0](/licenses/apache-2.0/) | [GPL-3.0](/licenses/gpl-3.0/) | AGPL-3.0 |
 |---|---|---|---|---|
@@ -27,6 +27,6 @@ You can run it commercially. You cannot build a closed-source product or service
 
 ## Things to check in the apps listed here
 
-AGPL is common among self-hosted apps with a company behind them: the core is AGPL, while an `ee` or enterprise directory, a cloud service or signed builds are sold separately. Some also ask contributors to sign a contributor licence agreement. Each app's page on Open App Scout notes these under "Licence in practice".
+AGPL is common among self-hosted apps with a company behind them: the core is AGPL, while an `ee` or enterprise directory, a cloud service or signed builds are sold separately. Some also ask contributors to sign a contributor license agreement. Each app's page on Open App Scout notes these under "License in practice".
 
-*This is a plain-language summary, not legal advice. The licence text is at [gnu.org/licenses/agpl-3.0](https://www.gnu.org/licenses/agpl-3.0.html).*
+*This is a plain-language summary, not legal advice. The license text is at [gnu.org/licenses/agpl-3.0](https://www.gnu.org/licenses/agpl-3.0.html).*

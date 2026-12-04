@@ -9,7 +9,7 @@ Google Analytics is a free, hosted analytics service: traffic, acquisition, even
 | Scope | Web analytics | Simple web analytics | Web and product analytics | Full analytics suite | Product and web analytics |
 | Self-host needs | Node.js, PostgreSQL | Elixir, PostgreSQL, ClickHouse | ClickHouse, PostgreSQL, Redis | PHP, MySQL or MariaDB | ClickHouse, PostgreSQL, Redis |
 | Held back from self-hosted | Nothing in repository | Funnels, revenue goals, SSO, sites API | Web Vitals (cloud) | Premium plugins | Nothing in repository |
-| Licence | MIT | AGPL-3.0 CE | AGPL-3.0 | GPL-3.0 | AGPL-3.0 |
+| License | MIT | AGPL-3.0 CE | AGPL-3.0 | GPL-3.0 | AGPL-3.0 |
 | Since | 2020 | 2018 | 2025 | 2011 | 2024 |
 
 - **Just want to know your traffic, with the least to run?** Umami.

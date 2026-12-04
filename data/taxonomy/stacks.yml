@@ -4,8 +4,8 @@
 #   description  lede + meta description (default: a generic stack sentence)
 - id: flutter
   name: Flutter
-  seoTitle: Open Source Flutter Apps for iOS & Android
-  description: Browse production Flutter apps with public source code. Study architecture, packages, activity, releases and real-world implementation patterns.
+  seoTitle: Open Source Flutter Apps to Learn From
+  description: Real Flutter apps with their code on GitHub, from RustDesk, Immich and AppFlowy to small single-purpose tools, for Android, iOS and desktop.
   family: cross-platform
   languages: [dart]
   platforms: [ios, android, web, macos, windows, linux]
@@ -13,7 +13,7 @@
 - id: react-native
   name: React Native
   seoTitle: Open Source React Native Apps for iOS & Android
-  description: Browse production React Native apps with public source code. See how real teams structure navigation, state, native modules and releases.
+  description: Real React Native apps with their code on GitHub, from Joplin, Karakeep and Linkwarden to small single-purpose tools, for iPhone and Android.
   family: cross-platform
   languages: [typescript, javascript]
   platforms: [ios, android]
@@ -22,8 +22,8 @@
   name: Native iOS
   seoTitle: Open Source iOS Apps Built with Swift
   heading: Open Source Native iOS Apps
-  description: Browse native iOS apps with public source code, written in Swift and Objective-C. Study real SwiftUI and UIKit codebases you can build and run.
-  introduction: Native iPhone and iPad apps written in Swift or Objective-C, worth reading if you build for Apple platforms. Ice Cubes is a SwiftUI Mastodon client that ships one codebase to iPhone, iPad, Mac and Vision Pro. UTM puts a native interface on full virtual machines, and iSH runs a Linux userland on the device by emulating an x86 processor. AltStore and Feather show how apps are signed and installed outside the App Store, and Onion Browser routes a full browser through Tor. If you want apps to install rather than code to read, start with the iOS apps list.
+  description: Native iPhone and iPad apps with their code on GitHub, written in Swift and Objective-C, from UTM, iSH and AltStore to the Ice Cubes Mastodon client.
+  introduction: Native iPhone and iPad apps written in Swift or Objective-C, worth reading if you build for Apple platforms. If you want apps to install rather than code to read, start with the iOS apps list.
   picks:
     - slug: icecubesapp
       note: one SwiftUI codebase for iPhone, iPad, Mac and Vision Pro
@@ -44,7 +44,7 @@
 - id: macos
   name: Native macOS
   heading: Open Source Native Mac Apps
-  description: Open-source Mac apps written natively in Swift and Objective-C — a Git client, network debuggers, a firewall and screenshot tools you can build and run.
+  description: Open-source Mac apps written natively in Swift and Objective-C, from a Git client and network traffic inspectors to dictation and screenshot tools.
   family: native
   languages: [swift, objective-c]
   platforms: [macos]
@@ -53,7 +53,7 @@
   name: Native Android
   seoTitle: Open Source Android Apps Built with Kotlin
   heading: Open Source Native Android Apps
-  description: Browse native Android apps with public source code, written in Kotlin and Java. Study real production codebases you can build and run.
+  description: Native Android apps with their code on GitHub, written in Kotlin and Java, that you can build and run on your own phone.
   family: native
   languages: [kotlin, java]
   platforms: [android]
@@ -73,7 +73,7 @@
 - id: tauri
   name: Tauri
   seoTitle: Open Source Tauri Desktop Apps
-  description: Browse open-source desktop apps built with Tauri and Rust. Compare real codebases for macOS, Windows and Linux by activity, license and maturity.
+  description: Real Tauri desktop apps with their code on GitHub, from Voicebox, Jan and Handy to small single-purpose tools, for macOS, Windows and Linux.
   family: cross-platform
   languages: [rust, typescript, javascript]
   platforms: [macos, windows, linux]
@@ -81,7 +81,7 @@
 - id: react
   name: React (web)
   heading: Open Source React Web Apps
-  description: Browse open-source web apps built with React and TypeScript. Production codebases you can self-host, study and contribute to.
+  description: Real React web apps with their code on GitHub, from Excalidraw, AFFiNE and Plane to small tools, to self-host, study and contribute to.
   family: web
   languages: [typescript, javascript]
   platforms: [web]
@@ -107,8 +107,8 @@
 
 - id: rust
   name: Rust
-  seoTitle: Open Source Rust Desktop Apps
-  description: Explore desktop applications written in Rust, with public source code, release information and documented platform support.
+  seoTitle: Open Source Rust Apps
+  description: Open-source apps written in Rust with their code on GitHub, from a Mac file viewer to a self-hosted AI gateway and shell completions.
   family: native
   languages: [rust]
   platforms: [macos, windows, linux]
@@ -116,7 +116,7 @@
 - id: dotnet
   name: .NET
   seoTitle: Open Source .NET Desktop Apps
-  description: Explore desktop applications built with C# and .NET, including Avalonia and WPF, with public source code, releases and documented platform support.
+  description: Open-source desktop apps built with C# and .NET, such as cross-platform Avalonia apps, with their code on GitHub to build and run.
   family: native
   languages: [csharp]
   platforms: [macos, windows, linux]
@@ -124,7 +124,7 @@
 - id: go
   name: Go
   seoTitle: Open Source Go Apps
-  description: Explore self-hosted applications written in Go, with public source code, release information and documented platform support.
+  description: Self-hosted apps written in Go with their code on GitHub, such as a private tracker manager and a cron and process supervisor with a web dashboard.
   family: native
   languages: [go]
   platforms: [macos, windows, linux]

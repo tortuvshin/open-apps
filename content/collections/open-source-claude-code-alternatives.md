@@ -9,7 +9,7 @@ Claude Code is Anthropic's coding agent: it runs in the terminal and in IDEs, re
 | Focus | Coding | Coding | General-purpose, including coding |
 | Interfaces | Terminal, desktop (beta) | Terminal, desktop, IDE plugins, web (experimental), chat apps | Desktop, CLI, API |
 | Models | Many providers, local models, Copilot or ChatGPT sign-in | OpenAI, Anthropic, Gemini, Qwen APIs, Ollama, vLLM | 15+ providers, Ollama, subscriptions via ACP |
-| Licence | MIT | Apache-2.0 | Apache-2.0 |
+| License | MIT | Apache-2.0 | Apache-2.0 |
 
 - **Want a focused terminal agent with any model?** OpenCode.
 - **Want the same features you use in Claude Code, by name?** Qwen Code.

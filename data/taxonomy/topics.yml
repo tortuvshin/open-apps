@@ -20,7 +20,7 @@
 - id: self-hosted
   name: Self-hosted
 - id: foss-alternative
-  name: FOSS alternative to a proprietary tool
+  name: Alternative to proprietary apps
 - id: privacy
   name: Privacy
 - id: offline-first
@@ -69,3 +69,92 @@
   name: Design tools
 - id: security
   name: Security
+
+# Display names for tags whose id would otherwise be title-cased wrong
+# ("Ssh", "Teamviewer"): acronyms and product names.
+- id: ai
+  name: AI
+- id: ai-search
+  name: AI search
+- id: ai-gateway
+  name: AI gateway
+- id: ai-tagging
+  name: AI tagging
+- id: ai-coach
+  name: AI coach
+- id: llm
+  name: LLM
+- id: local-llm
+  name: Local LLM
+- id: mcp-server
+  name: MCP server
+- id: ssh
+  name: SSH
+- id: ssh-client
+  name: SSH client
+- id: sftp
+  name: SFTP
+- id: vps
+  name: VPS
+- id: vpn
+  name: VPN
+- id: rdp
+  name: RDP
+- id: vnc
+  name: VNC
+- id: teamviewer
+  name: TeamViewer
+- id: anydesk
+  name: AnyDesk
+- id: api-client
+  name: API client
+- id: api-testing
+  name: API testing
+- id: api-debugging
+  name: API debugging
+- id: api-documentation
+  name: API documentation
+- id: rest-api
+  name: REST API
+- id: http-client
+  name: HTTP client
+- id: http-proxy
+  name: HTTP proxy
+- id: https-inspection
+  name: HTTPS inspection
+- id: graphql
+  name: GraphQL
+- id: github
+  name: GitHub
+- id: ipados
+  name: iPadOS
+- id: tvos
+  name: tvOS
+- id: swiftui
+  name: SwiftUI
+- id: ios-simulator
+  name: iOS Simulator
+- id: android-ide
+  name: Android IDE
+- id: adb
+  name: ADB
+- id: pgp
+  name: PGP
+- id: pwa
+  name: PWA
+- id: tui
+  name: TUI
+- id: webdav
+  name: WebDAV
+- id: websocket
+  name: WebSocket
+- id: postgresql
+  name: PostgreSQL
+- id: vscode
+  name: VS Code
+- id: firefly-iii
+  name: Firefly III
+- id: ev-charging
+  name: EV charging
+- id: onenote
+  name: OneNote

@@ -9,7 +9,7 @@ Linear is a hosted issue tracker for software teams: fast keyboard-driven issues
 | Scope | Full project management | Tracker with AI agents as members | Lightweight tracker |
 | AI agents | MCP server for outside tools | Internal and external agents take issues | MCP |
 | Git integration | Yes | GitHub, GitLab, Gitea, Forgejo, Bitbucket | GitHub and Gitea rules |
-| Licence | AGPL-3.0 CE, closed Commercial Edition | AGPL-3.0 | MIT |
+| License | AGPL-3.0 CE, closed Commercial Edition | AGPL-3.0 | MIT |
 | Since | 2022 | July 2026 | December 2024 |
 
 - **Replacing Linear for a whole company?** Plane.

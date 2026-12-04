@@ -10,7 +10,7 @@ Airtable is a hosted spreadsheet-database: tables with typed fields and links be
 | Storage | PostgreSQL | PostgreSQL | SQLite file per document |
 | Formulas | Spreadsheet formulas | Spreadsheet formulas | Python and Excel-style |
 | Apps on top | Application builder | Paid AI App Builder | Linked widgets and dashboards |
-| Licence | MIT core, premium and enterprise directories | AGPL-3.0 core, paid features in the image | Apache-2.0 core, proprietary extras |
+| License | MIT core, premium and enterprise directories | AGPL-3.0 core, paid features in the image | Apache-2.0 core, proprietary extras |
 
 - **Replacing Airtable for a whole team?** Baserow.
 - **Want to query the same tables with SQL, at scale?** Teable.
@@ -20,6 +20,6 @@ Airtable is a hosted spreadsheet-database: tables with typed fields and links be
 
 - **NocoDB** describes itself as a free and self-hostable Airtable alternative, but its code is under the Sustainable Use License, which is source-available, not open source.
 - **APITable**, now AITable, is AGPL-3.0 but its public repository receives changes in occasional batches — a gap from January to late July 2026 — so it is left out until development there is steady.
-- **NocoBase** is a no-code platform whose licence adds restrictions, including on offering it as a hosted service, on top of Apache-2.0, so it is not open source.
+- **NocoBase** is a no-code platform whose license adds restrictions, including on offering it as a hosted service, on top of Apache-2.0, so it is not open source.
 
 For forms that feed these databases, see [open-source Typeform alternatives](/collections/open-source-typeform-alternatives/). For internal tools on top of your data, see [open-source Retool alternatives](/collections/open-source-retool-alternatives/).

@@ -19,10 +19,10 @@ entries:
 ranking:
   preset: curated
 editorial:
-  introduction: Two desktop apps that do most of what ElevenLabs does — voice cloning, text-to-speech, dictation, and in one case video dubbing — on your own computer. VoiceStudio covers the most ground; Voicebox is the one to pick when the model licences have to allow commercial use.
+  introduction: Two desktop apps that do most of what ElevenLabs does — voice cloning, text-to-speech, dictation, and in one case video dubbing — on your own computer. VoiceStudio covers the most ground; Voicebox is the one to pick when the model licenses have to allow commercial use.
   selectionNote: >-
     Desktop applications for voice cloning and speech generation that run models
-    locally, with an OSI-approved application licence and a downloadable build.
+    locally, with an OSI-approved application license and a downloadable build.
     Model weights are licensed separately and each entry says how. Each record's
     relation to ElevenLabs is the project's own words. Checked against GitHub
     and the model cards on 28 September 2026.
@@ -31,7 +31,7 @@ faq:
   - q: Is there a free, local ElevenLabs alternative?
     a: VoiceStudio and Voicebox both clone voices and generate speech on your own machine, with no per-character fees. You need a capable GPU or an Apple Silicon Mac for the larger models.
   - q: Can I use the audio commercially?
-    a: It depends on the model, not the app. VoiceStudio's default OmniVoice weights are CC-BY-NC, which rules out commercial use; choose another engine. Voicebox's bundled engines are mostly MIT or Apache-2.0, except HumeAI TADA, which carries the Llama 3.2 community licence.
+    a: It depends on the model, not the app. VoiceStudio's default OmniVoice weights are CC-BY-NC, which rules out commercial use; choose another engine. Voicebox's bundled engines are mostly MIT or Apache-2.0, except HumeAI TADA, which carries the Llama 3.2 community license.
   - q: Which one dubs video?
     a: VoiceStudio has a video dubbing workspace with timed speech. Voicebox focuses on speech generation, dictation and multi-track stories.
   - q: Which works on Windows and Linux?
@@ -39,4 +39,4 @@ faq:
 seo:
   index: true
   title: "Open Source ElevenLabs Alternatives: Local Voice Cloning"
-  description: VoiceStudio and Voicebox compared — desktop apps for local voice cloning, text-to-speech and dubbing, with the model licences that decide commercial use.
+  description: "VoiceStudio and Voicebox compared: open-source ElevenLabs alternatives for voice cloning and text-to-speech on your own computer, model licenses included."

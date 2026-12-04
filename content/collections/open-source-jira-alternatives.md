@@ -9,7 +9,7 @@ Jira is Atlassian's work-tracking platform: issues and custom workflows, Scrum a
 | Focus | Portfolio, agile and classic PM | Software issue tracking | Goals and simple planning | Scrum and Kanban |
 | Stack | Ruby on Rails | Django, React | PHP | Django, AngularJS front end |
 | Paid extras | Enterprise add-ons | Commercial Edition | Enterprise plugins | Hosted service |
-| Licence | GPL-3.0 | AGPL-3.0 CE | AGPL-3.0 | MPL-2.0 and AGPL-3.0 |
+| License | GPL-3.0 | AGPL-3.0 CE | AGPL-3.0 | MPL-2.0 and AGPL-3.0 |
 | Since | 2012 | 2022 | 2015 | 2021 (current repositories) |
 
 - **Replacing Jira and MS Project across an organisation?** OpenProject.

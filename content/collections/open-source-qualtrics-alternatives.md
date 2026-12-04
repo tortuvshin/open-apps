@@ -9,7 +9,7 @@ Qualtrics is an enterprise survey and experience-management platform: questionna
 | Best at | In-app, website and customer surveys | Research questionnaires |
 | Distribution | Link, website, in-app, email | Link, invitations |
 | Stack | Docker | PHP, web server, database |
-| Licence | AGPL core, paid enterprise directory | GPL-2.0 |
+| License | AGPL core, paid enterprise directory | GPL-2.0 |
 
 - **Feedback inside your product?** Formbricks.
 - **Academic or market research?** LimeSurvey.

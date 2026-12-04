@@ -1,20 +1,20 @@
 ## What ElevenLabs does, and what an alternative has to match
 
-ElevenLabs is a hosted voice platform: text-to-speech, voice cloning from a sample, dubbing into other languages and speech-to-text, sold by usage. An open-source alternative has to do the same work on hardware you control — and here the application licence is only half the answer. The model weights these apps download carry their own licences, and those decide whether you may sell what you make.
+ElevenLabs is a hosted voice platform: text-to-speech, voice cloning from a sample, dubbing into other languages and speech-to-text, sold by usage. An open-source alternative has to do the same work on hardware you control — and here the application license is only half the answer. The model weights these apps download carry their own licenses, and those decide whether you may sell what you make.
 
 ## How to choose
 
 | | [VoiceStudio](/apps/voicestudio/) | [Voicebox](/apps/voicebox/) |
 |---|---|---|
 | Platforms | macOS, Windows, Linux | macOS, Windows; Linux from source |
-| App licence | AGPL-3.0 | MIT |
-| Default model licence | OmniVoice weights, CC-BY-NC | Mostly MIT or Apache-2.0 engines |
+| App license | AGPL-3.0 | MIT |
+| Default model license | OmniVoice weights, CC-BY-NC | Mostly MIT or Apache-2.0 engines |
 | Video dubbing | Yes | No |
 | Dictation | Yes | Yes |
 | Agent access | Local API and MCP | Built-in MCP server |
 
 - **Personal or research use, widest feature set?** VoiceStudio.
-- **Audio you will sell or publish commercially?** Voicebox, or VoiceStudio with a non-default engine whose licence allows it.
+- **Audio you will sell or publish commercially?** Voicebox, or VoiceStudio with a non-default engine whose license allows it.
 - **Voices for your coding agents?** Either; Voicebox binds a voice to each MCP client.
 
 ## Not listed and why

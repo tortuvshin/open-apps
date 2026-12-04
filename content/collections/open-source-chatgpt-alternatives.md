@@ -11,7 +11,7 @@ ChatGPT is OpenAI's hosted AI assistant: a chat interface with conversation hist
 | Multi-user | Yes, SSO and admin panel | No | Docker version | Yes |
 | Focus | Multi-provider chat, agents | Private offline chat | Documents and agents | Chat, documents, sandboxed work |
 | Analytics | Operator-configured | Off until allowed | On by default, can be disabled | None |
-| Licence | MIT | Apache-2.0 | MIT | Apache-2.0 |
+| License | MIT | Apache-2.0 | MIT | Apache-2.0 |
 
 - **Replacing ChatGPT seats for a team?** LibreChat.
 - **Want it offline on your own laptop?** Jan.
@@ -20,8 +20,8 @@ ChatGPT is OpenAI's hosted AI assistant: a chat interface with conversation hist
 
 ## Not listed and why
 
-- **Open WebUI** is widely used, but its Open WebUI License adds a condition that forbids removing its branding in deployments with more than 50 users unless you hold permission or an enterprise licence. That is not an OSI-approved licence.
-- **LobeHub** (formerly LobeChat) uses the LobeHub Community License, based on Apache-2.0 but requiring a commercial licence to develop and distribute derivative works. It is source-available rather than open source.
+- **Open WebUI** is widely used, but its Open WebUI License adds a condition that forbids removing its branding in deployments with more than 50 users unless you hold permission or an enterprise license. That is not an OSI-approved license.
+- **LobeHub** (formerly LobeChat) uses the LobeHub Community License, based on Apache-2.0 but requiring a commercial license to develop and distribute derivative works. It is source-available rather than open source.
 - **Llama Coder** calls itself an open-source Claude Artifacts; it is an example app built on Together AI's inference API, not a general chat assistant.
 
 For a private answer engine that cites the web, see [Vane](/apps/vane/), [Morphic](/apps/morphic/) or [Khoj](/apps/khoj/). More AI and workspace apps are under [Productivity](/categories/productivity/).

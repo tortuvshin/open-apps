@@ -9,7 +9,7 @@ Firebase is Google's hosted backend for web and mobile apps: authentication, doc
 | Database | PostgreSQL | Appwrite databases, managed PostgreSQL or MySQL | SQLite |
 | Services | Auth, REST and GraphQL APIs, realtime, functions, storage, vectors | Auth, databases, storage, functions, sites, messaging, realtime | Auth, database, files, realtime |
 | Self-host | Docker Compose; fewer features than hosted | One Docker install command | One executable |
-| Licence | Apache-2.0 | BSD-3-Clause | MIT |
+| License | Apache-2.0 | BSD-3-Clause | MIT |
 | Since | 2019 | 2019 | 2022 |
 
 - **Want relational data and SQL?** Supabase.

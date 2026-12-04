@@ -10,7 +10,7 @@ Figma is a hosted, browser-based design tool: teams design interfaces together i
 | Design systems | Components, variants, design tokens | A `DESIGN.md` brand file |
 | Output | Designs, prototypes, CSS/SVG/HTML inspect | HTML prototypes, PDF, PPTX, images, MP4 |
 | Self-host | Docker, Kubernetes | Local-first desktop and web app |
-| Licence | MPL-2.0 | Apache-2.0 |
+| License | MPL-2.0 | Apache-2.0 |
 | Since | 2015 | April 2026 |
 
 - **Replacing Figma for a design team?** Penpot.

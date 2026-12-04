@@ -1,7 +1,7 @@
 slug: trending-open-source-apps
 kind: generated
-title: Trending Open Source Apps
-description: Open-source apps under the most active development right now — ranked by recent commits, releases and pushes, not by total stars.
+title: Most Active Open Source Apps
+description: Open-source apps under the most active development right now, ranked by recent releases, pushes and commits rather than by total stars.
 query:
   excludeStatuses: [archived, stale, inactive]
   excludeTags: [adult]
@@ -10,7 +10,7 @@ ranking:
   preset: active
 editorial:
   lastReviewedAt: "2026-12-02"
-  introduction: The open-source apps in the directory that are shipping the most right now, across every category. The order comes from how recently each project published a release, pushed code and made commits, not from total stars, so a smaller project that ships every week can rank above a large one that has gone quiet. The order follows GitHub data that is synced every day.
+  introduction: The open-source apps in the directory that are shipping the most right now, across every category. A smaller project that ships every week can rank above a large one that has gone quiet.
   selectionNote: |
     Every app in the directory with at least 100 GitHub stars, excluding
     archived, stale, and inactive records. Ranked by recent development
@@ -25,5 +25,5 @@ editorial:
 # the site, not offered to search engines.
 seo:
   index: false
-  title: Trending Open Source Apps Right Now
-  description: The open-source apps under the most active development right now, ranked by recent commits and releases. Real codebases you can run, study and contribute to.
+  title: Most Active Open Source Apps Right Now
+  description: Open-source apps shipping the most right now, ranked by their latest GitHub releases, pushes and commits rather than by total stars.
