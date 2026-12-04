@@ -1,0 +1,49 @@
+name: Submission review comment
+
+# Posts the review that submission-review.yml wrote as one sticky comment.
+# Runs with write access, so it checks out nothing and treats the artifact
+# as untrusted: the PR number must be digits and must belong to the
+# commit that was reviewed, and review.md is only posted as text.
+on:
+  workflow_run:
+    workflows: ["Submission review"]
+    types: [completed]
+
+permissions:
+  actions: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: submission-review
+          path: out
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check the pull request
+        id: pr
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          number=$(head -c 20 out/pr-number | tr -d '[:space:]')
+          if ! [[ "$number" =~ ^[0-9]+$ ]]; then
+            echo "::error::pr-number is not a number"; exit 1
+          fi
+          head=$(gh pr view "$number" --repo "$GITHUB_REPOSITORY" --json headRefOid -q .headRefOid)
+          if [[ "$head" != "$HEAD_SHA" ]]; then
+            echo "PR #$number has moved on from $HEAD_SHA; a newer review will post."; exit 0
+          fi
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+      - if: steps.pr.outputs.number
+        uses: marocchino/sticky-pull-request-comment@v2
+        with:
+          header: submission-review
+          number: ${{ steps.pr.outputs.number }}
+          path: out/review.md
