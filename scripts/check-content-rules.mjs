@@ -2,7 +2,10 @@
 /**
  * Copy rules from CONTRIBUTING.md ("Search titles and descriptions") that
  * a schema cannot express, checked on every record file and on the built
- * home and collection pages.
+ * home and collection pages: title and description length, bare license
+ * endings, plain sentences (no code or repository paths, a closing
+ * period) in `whyListed` and `caveats`, and no small unreviewed app
+ * offered to search engines.
  *
  * Errors fail `pnpm seo:check`; warnings are printed so they can be fixed
  * over time. `scripts/review-submission.mjs` runs the same rules on the
@@ -22,9 +25,18 @@ const LIVE_COUNT =
   /\b\d[\d,.]*\s?k?\+?\s+(?:GitHub\s+)?(?:stars?|forks|downloads|installs|commits|contributors)\b/i;
 const DATED_TITLE = /\b(?:best|top)\b|\b20\d\d\b/i;
 const TITLE_SEPARATOR = /\||\s-\s|[–—]/;
-const BARE_LICENCE_END =
-  /\b(?:MIT|GPL-[23]\.0|AGPL-3\.0|LGPL-[23]\.[01]|Apache-2\.0|MPL-2\.0|BSD-[23]-Clause|ISC|AAL)\.?$/;
+/** The part before " | Open App Scout"; with the suffix about 60 characters, what Google shows. */
+export const TITLE_MAX = 43;
+export const DESCRIPTION_MIN = 120;
+export const DESCRIPTION_MAX = 155;
+export const BARE_LICENSE_END =
+  /\b(?:MIT|GPL-[23]\.0|AGPL-3\.0|LGPL-[23]\.[01]|Apache-2\.0|MPL-2\.0|BSD-[23]-Clause|ISC|AAL|Unlicense|0BSD)\.?$/;
 const MATURITY_CAVEAT = /young project|early-stage|small community|first release/i;
+/** A description may lead with the maturity note, then the name. */
+const MATURITY_LEAD = /^(?:Small community project|Young project(?: \([^)]*\))?|Early-stage project):\s*/i;
+/** Repository paths (`content/records/x.md`, `src/lib/`) belong in CONTRIBUTING, not on the page. */
+const REPO_PATH =
+  /(?<![\w/:.])[a-z0-9._-]+\/(?:[a-z0-9._-]+\/)+[a-z0-9._-]*|(?<![\w/:.])[\w.-]+\/[\w-]+\.(?:md|ya?ml|json|ts|js|mjs|astro)\b/;
 
 function frontmatter(text) {
   const match = text.match(/^---\n([\s\S]*?)\n---/);
@@ -51,7 +63,7 @@ export function checkRecord(slug, data, body) {
 
   if (!title) add('warning', 'search title', 'no seo.title');
   else {
-    if (title.length > 48) add('error', 'search title', `seo.title is ${title.length} chars (max 48)`);
+    if (title.length > TITLE_MAX) add('error', 'search title', `seo.title is ${title.length} chars (max ${TITLE_MAX})`);
     if (DATED_TITLE.test(title)) add('error', 'search title', `seo.title has "best", "top" or a year: ${title}`);
     if (TITLE_SEPARATOR.test(title)) add('error', 'search title', `seo.title uses "|" or a dash: ${title}`);
     if (/\breview\b/i.test(title) && !reviewed) {
@@ -64,13 +76,35 @@ export function checkRecord(slug, data, body) {
 
   if (!description) add('warning', 'search description', 'no seo.description');
   else {
-    if (description.length > 160) add('error', 'search description', `seo.description is ${description.length} chars (max 160)`);
-    if (description.length < 110) add('warning', 'search description', `seo.description is ${description.length} chars (aim for 120–155)`);
+    if (description.length > DESCRIPTION_MAX || description.length < DESCRIPTION_MIN) {
+      add(
+        'error',
+        'search description',
+        `seo.description is ${description.length} chars (${DESCRIPTION_MIN}–${DESCRIPTION_MAX})`,
+      );
+    }
     if (description.includes('`')) add('error', 'search description', 'seo.description has code formatting');
-    if (BARE_LICENCE_END.test(description)) add('warning', 'search description', 'seo.description ends on a bare licence id');
+    if (BARE_LICENSE_END.test(description)) {
+      add('error', 'search description', 'seo.description ends on a bare license id; name the license inside the sentence');
+    }
+    const name = String(data.name ?? '').trim().toLowerCase();
+    if (name && !description.replace(MATURITY_LEAD, '').toLowerCase().startsWith(name)) {
+      add('warning', 'search description', `seo.description should start with the name (${data.name})`);
+    }
   }
 
   if (String(data.summary ?? '').includes('`')) add('error', 'summary', 'summary has code formatting');
+
+  // Header bullets are shown as plain sentences on the page.
+  for (const field of ['whyListed', 'caveats']) {
+    for (const item of (data[field] ?? []).map(String)) {
+      const short = item.length > 60 ? `${item.slice(0, 57)}…` : item;
+      if (item.includes('`')) add('error', field, `code formatting in "${short}"`);
+      const path = item.match(REPO_PATH);
+      if (path) add('error', field, `repository path "${path[0]}" in "${short}"`);
+      if (!/[.!?]["')\]]?$/.test(item.trim())) add('error', field, `does not end with a period: "${short}"`);
+    }
+  }
 
   const copy = [
     data.summary,
@@ -93,6 +127,12 @@ export function checkRecord(slug, data, body) {
     if (!MATURITY_CAVEAT.test(first)) {
       add('warning', 'maturity caveat', 'under 100 stars: the first caveat should say the project is young or small');
     }
+  }
+  // `recordIndexPolicy: "editorial"` indexes a record with notes unless
+  // it sets `seo.index: false`.
+  const indexed = seo.index !== false && String(body ?? '').trim().length > 0;
+  if (typeof starCount === 'number' && starCount < 50 && !reviewed && indexed) {
+    add('error', 'indexing', 'under 50 stars and not reviewed: set seo.index: false until it is reviewed');
   }
   return problems;
 }

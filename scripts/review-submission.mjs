@@ -23,7 +23,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { basename } from 'node:path';
 import { loadConfig, loadNormalizedRecords, validateProject } from '@grove-dev/core';
 import { parse as parseYaml } from 'yaml';
-import { checkRecord } from './check-content-rules.mjs';
+import { checkRecord, DESCRIPTION_MAX, DESCRIPTION_MIN, TITLE_MAX } from './check-content-rules.mjs';
 
 const args = process.argv.slice(2);
 const outIndex = args.indexOf('--out');
@@ -242,21 +242,22 @@ for (const file of files) {
   }
 
   const title = String(data.seo?.title ?? '');
-  const titleOk = title && !/ [–—-] /.test(title) && title.length <= 48 && !/\|/.test(title);
+  const titleOk = title && !/ [–—-] /.test(title) && title.length <= TITLE_MAX && !/\|/.test(title);
   add(
     'Search title',
     titleOk ? PASS : WARN,
     title
-      ? `${title.length} chars${titleOk ? '' : ' · use "Name: Open Source …", 48 characters at most, no " | Open App Scout"'}`
-      : 'missing `seo.title` ("Name: Open Source …", 48 characters at most)',
+      ? `${title.length} chars${titleOk ? '' : ` · use "Name: Open Source …", ${TITLE_MAX} characters at most, no " | Open App Scout"`}`
+      : `missing \`seo.title\` ("Name: Open Source …", ${TITLE_MAX} characters at most)`,
     titleOk ? undefined : 'needs human review',
   );
   const snippet = String(data.seo?.description ?? data.description ?? '');
-  const snippetOk = snippet.length >= 70 && snippet.length <= 160 && !snippet.includes('`');
+  const snippetOk =
+    snippet.length >= DESCRIPTION_MIN && snippet.length <= DESCRIPTION_MAX && !snippet.includes('`');
   add(
     'Search description',
     snippetOk ? PASS : WARN,
-    `${snippet.length} chars${snippetOk ? '' : ' · keep `seo.description` (or `description`) between 70 and 160 characters, no code spans'}`,
+    `${snippet.length} chars${snippetOk ? '' : ` · keep \`seo.description\` between ${DESCRIPTION_MIN} and ${DESCRIPTION_MAX} characters, starting with the name, no code spans`}`,
     snippetOk ? undefined : 'needs human review',
   );
 
@@ -285,8 +286,8 @@ for (const file of files) {
   }
 
   // The rest of the copy rules (scripts/check-content-rules.mjs):
-  // "Review" and "Alternative" claims, "best" and years, bare licence
-  // endings, code formatting in the summary.
+  // "Review" and "Alternative" claims, "best" and years, bare license
+  // endings, code formatting and paths in the header bullets.
   const copyProblems = checkRecord(slug, data, body).filter(
     (problem) => !['counts in copy', 'maturity caveat'].includes(problem.rule),
   );

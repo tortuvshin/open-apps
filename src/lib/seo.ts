@@ -33,7 +33,8 @@ function titleCase(value: string): string {
 
 /**
  * `{name}: {what it is} | {site}`. The record's `seo.title` holds the
- * part before the suffix (≤ 48 chars, so the suffix always fits); it may
+ * part before the suffix (≤ 43 chars, about 60 with the suffix, so search
+ * results show it whole); it may
  * say "Review" only when the record has been reviewed (CONTRIBUTING.md).
  *
  * Without one: a short first clause of the summary, then the category.
@@ -88,13 +89,13 @@ export function taxonomyTitle(term: TaxonomyTerm, plural: string, siteName: stri
 export function taxonomyDescription(kind: TaxonomyKind, term: TaxonomyTerm, plural: string): string {
   const name = plainName(term);
   const noun = taxonomyHeading(term, plural).replace(/^Open Source /i, '');
-  const each = 'with the source code, licence, platforms and recent activity of each one';
+  const each = 'with the source code, license, platforms and recent activity of each one';
   const fallback =
     kind === 'stacks'
       ? `Open-source ${plural} built with ${name}, ${each}.`
       : kind === 'licenses'
         ? term.id === 'noassertion'
-          ? `Open-source ${plural} whose licence GitHub could not detect. Check each repository's LICENSE file before you reuse the code.`
+          ? `Open-source ${plural} whose license GitHub could not detect. Check each repository's LICENSE file before you reuse the code.`
           : `Open-source ${plural} released under the ${name.replace(/^The /, '')}, ${each}.`
         : `Open-source ${noun.toLowerCase()}, ${each}.`;
   return seoDescription(term.description, fallback);
