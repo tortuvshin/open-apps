@@ -38,7 +38,7 @@ caveats:
   - Designed for phones, with no web version and little desktop or tablet polish.
 seo:
   title: "Habo: Privacy-First Habit Tracker"
-  description: Habo is a privacy-first habit tracker for iOS and Android that keeps habits and streaks on your device, with optional end-to-end encrypted sync. GPL-3.0.
+  description: Habo is a privacy-first, GPL-3.0 habit tracker for iOS and Android that keeps habits and streaks on your phone, with optional end-to-end encrypted sync.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

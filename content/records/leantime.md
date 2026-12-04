@@ -56,9 +56,9 @@ relations:
       quote: Open Source Jira Data Center Alternative
       checkedAt: 2026-09-29
 seo:
-  title: "Leantime Review: Project Management for Non-PMs"
-  description: Leantime is a self-hosted project manager with Kanban, Gantt and calendar views, goals,
-    timesheets and wikis, built with ADHD and dyslexia in mind. AGPL.
+  title: "Leantime Review: Project Tool for Non-PMs"
+  description: Leantime is a self-hosted AGPL-3.0 project manager with Kanban, Gantt and calendar
+    views, goals, timesheets and wikis, made with ADHD and dyslexia in mind.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

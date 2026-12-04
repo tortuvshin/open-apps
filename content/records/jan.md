@@ -66,8 +66,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "Jan Review: Offline ChatGPT Alternative"
-  description: Jan runs open models like Llama, Gemma and Qwen offline on macOS, Windows and Linux,
-    with optional cloud models and a local OpenAI-style API. Apache-2.0.
+  description: Jan is an Apache 2.0 app that runs open models like Llama, Gemma and Qwen offline on
+    macOS, Windows and Linux, with optional cloud models and a local API.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

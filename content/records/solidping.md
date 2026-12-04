@@ -56,8 +56,8 @@ caveats:
   - The dashboard is in English, French, German and Spanish only.
 seo:
   title: "SolidPing: Uptime Monitor and Status Pages"
-  description: SolidPing monitors uptime with 40+ check types, alerts on Slack, Discord or email and
-    publishes status pages. Self-hosted or free hosted plan. AGPL-3.0.
+  description: SolidPing is an AGPL-3.0 uptime monitor with 40+ check types, alerts on Slack, Discord or
+    email and status pages, self-hosted or on a free hosted plan.
 addedAt: 2026-10-12
 updatedAt: 2026-12-03
 ---

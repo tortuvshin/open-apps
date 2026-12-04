@@ -32,7 +32,7 @@ licenses:
 seo:
   index: false
   title: "rfig: Open Source Terminal Autocomplete"
-  description: "Command completion menus and directory-scoped history suggestions for zsh, Bash and Fish on macOS and Linux."
+  description: "rfig is an MIT-licensed terminal add-on that brings completion menus and directory-scoped history suggestions to zsh, Bash and Fish on macOS and Linux."
 ---
 
 ## Why it is worth using or studying

@@ -53,9 +53,9 @@ relations:
       quote: Rome also works as an open source alternative to Grok Bot and Meta's Muse
       checkedAt: 2026-09-28
 seo:
-  title: "Rome Review: Self-Hosted Grok Bot Alternative"
-  description: Rome is a self-hosted agent OS that turns repeated work into git-tracked actions and
-    small apps you reach from Telegram, Discord or WhatsApp. MIT.
+  title: "Rome Review: Grok Bot Alternative"
+  description: Rome is a self-hosted, MIT-licensed agent OS that turns repeated work into git-tracked
+    actions and small apps you reach from Telegram, Discord or WhatsApp.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

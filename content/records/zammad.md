@@ -56,9 +56,9 @@ relations:
       url: https://github.com/zammad/zammad
       checkedAt: 2026-09-29
 seo:
-  title: "Zammad Review: Self-Hosted Zendesk Alternative"
-  description: Zammad is a self-hostable helpdesk that brings email, chat, phone and social media
-    tickets into one place, with Docker or package installs. AGPL-3.0.
+  title: "Zammad Review: Self-Hosted Helpdesk"
+  description: Zammad is a self-hostable AGPL-3.0 helpdesk that brings email, chat, phone and social
+    media tickets into one place, with Docker or package installs.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

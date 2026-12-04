@@ -56,6 +56,7 @@ relations:
       type: editorial
       checkedAt: 2026-09-22
 seo:
+  index: false
   title: "Loofah: Local Meeting Notes App for Mac"
   description: Loofah is a local-first meeting notetaker for macOS that records and transcribes on-device and saves notes as plain Markdown. MIT, no account or telemetry.
 addedAt: 2026-08-31

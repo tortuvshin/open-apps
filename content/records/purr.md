@@ -49,9 +49,9 @@ caveats:
   - Young project, public since June 2026.
   - The interface is in English. Dictation covers about 100 languages with Whisper, and meetings cover 28.
 seo:
-  title: "Purr: Open Source Dictation and Meeting Notes"
-  description: Purr types what you say into any Mac app and takes meeting notes without a bot, with
-    speech recognition and summaries running on the computer. MIT.
+  title: "Purr: Mac Dictation and Meeting Notes"
+  description: Purr is an MIT-licensed Mac app that types what you say into any app and takes meeting
+    notes without a bot, with speech and summaries on device.
 addedAt: 2026-11-16
 updatedAt: 2026-12-03
 submittedBy: iamarunbrahma

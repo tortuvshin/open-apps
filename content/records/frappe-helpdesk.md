@@ -54,8 +54,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "Frappe Helpdesk Review: Zendesk Alternative"
-  description: Frappe Helpdesk is a self-hosted ticketing app with agent and customer portals, SLAs
-    and a knowledge base, from the makers of ERPNext. AGPL-3.0.
+  description: Frappe Helpdesk is an AGPL-3.0, self-hosted ticketing app with agent and customer
+    portals, SLAs and a knowledge base, from the makers of ERPNext.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

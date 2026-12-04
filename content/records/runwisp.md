@@ -37,9 +37,9 @@ caveats:
   - Linux and macOS. Windows only through WSL.
   - Tasks live in runwisp.toml. The web UI can trigger and stop them, never edit them.
 seo:
-  title: "RunWisp: Open Source Cron and Process Supervisor"
-  description: RunWisp runs cron jobs and long-running processes from one Go binary and keeps every
-    run's exit code, output and duration. Web UI and TUI, GPL-3.0.
+  title: "RunWisp: Cron and Process Supervisor"
+  description: RunWisp is a GPL-3.0 Go binary that runs cron jobs and long-running processes and keeps
+    every run's exit code, output and duration, with a web UI and TUI.
 addedAt: 2026-10-29
 updatedAt: 2026-12-03
 submittedBy: riki137

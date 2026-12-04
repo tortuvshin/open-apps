@@ -68,9 +68,9 @@ relations:
       quote: Trello alternative with Kanban, Gantt, list, and table views.
       checkedAt: 2026-09-29
 seo:
-  title: "Vikunja Review: Todoist and Trello Alternative"
-  description: Vikunja is a self-hosted to-do and project app with list, Kanban, Gantt and table views
-    and importers for Todoist and Trello. AGPL-3.0.
+  title: "Vikunja Review: Todoist Alternative"
+  description: Vikunja is a self-hosted AGPL-3.0 to-do and project app with list, Kanban, Gantt and
+    table views and importers for Todoist and Trello.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

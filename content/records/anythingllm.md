@@ -65,7 +65,7 @@ relations:
       quote: lets you build a private, fully-featured ChatGPT—without compromises
       checkedAt: 2026-09-29
 seo:
-  title: "AnythingLLM Review: Private AI for Your Docs"
+  title: "AnythingLLM Review: Chat with Your Docs"
   description: AnythingLLM lets you chat with your documents and run AI agents with local or cloud
     models, on desktop or a multi-user Docker server. MIT-licensed.
 addedAt: 2026-09-28

@@ -59,9 +59,9 @@ relations:
       quote: one of the best Google Analytics replacements
       checkedAt: 2026-09-29
 seo:
-  title: "OpenPanel Review: Mixpanel Alternative"
-  description: OpenPanel is web and product analytics with funnels, cohorts, user profiles, session
-    replay and A/B tests, self-hosted with Docker or on cloud. AGPL-3.0.
+  title: "OpenPanel Review: Web & Product Analytics"
+  description: OpenPanel is AGPL-3.0 web and product analytics with funnels, cohorts, user profiles,
+    session replay and A/B tests, on Docker or in the cloud.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

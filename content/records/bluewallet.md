@@ -45,7 +45,7 @@ caveats:
   - Lightning setup takes more steps than on-chain payments and is not one-tap yet.
   - Some features differ between the iOS and Android builds.
 seo:
-  title: "BlueWallet Review: Bitcoin and Lightning Wallet"
+  title: "BlueWallet Review: Bitcoin Lightning Wallet"
   description: BlueWallet is a privacy-focused Bitcoin wallet for iOS and Android with on-chain
     payments, Lightning Network and hardware-wallet support. MIT-licensed.
 addedAt: 2026-06-13

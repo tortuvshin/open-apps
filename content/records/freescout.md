@@ -59,8 +59,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "FreeScout Review: Help Scout Alternative"
-  description: FreeScout is a lightweight self-hosted help desk and shared inbox in PHP, with
-    unlimited agents and mailboxes and free or paid modules. AGPL-3.0.
+  description: FreeScout is a lightweight, AGPL-3.0 help desk and shared inbox you self-host in PHP,
+    with unlimited agents and mailboxes and free or paid modules.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

@@ -56,9 +56,9 @@ relations:
       url: https://taiga.io
       checkedAt: 2026-09-29
 seo:
-  title: "Taiga Review: Self-Hosted Scrum and Kanban Tool"
-  description: Taiga is a self-hostable agile project manager with Scrum backlogs, sprints, burndown
-    charts and Kanban boards with WIP limits. MPL-2.0 and AGPL-3.0.
+  title: "Taiga Review: Scrum and Kanban Tool"
+  description: Taiga is a self-hostable agile project manager under MPL-2.0 and AGPL-3.0 with Scrum
+    backlogs, sprints, burndown charts and Kanban boards with WIP limits.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

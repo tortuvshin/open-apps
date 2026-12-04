@@ -27,9 +27,9 @@ bestFor: []
 whyListed: []
 caveats: []
 seo:
-  title: "YouTrack Mobile: Issue Tracker for iOS & Android"
-  description: YouTrack Mobile is the official JetBrains app for YouTrack on iOS and Android, with issues,
-    agile boards, knowledge base and notifications. Apache-2.0.
+  title: "YouTrack Mobile: Issue Tracker App"
+  description: YouTrack Mobile is JetBrains' official Apache-2.0 app for YouTrack on iOS and Android,
+    with issues, agile boards, knowledge base and notifications.
 addedAt: 2026-06-07
 updatedAt: 2026-12-02
 source:

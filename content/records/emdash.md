@@ -49,9 +49,9 @@ caveats:
   - It orchestrates agents rather than being one; you still need Claude Code, Codex or another agent
     CLI and its account.
 seo:
-  title: "Emdash Review: Run Coding Agents in Parallel"
-  description: Emdash runs Claude Code, Codex, OpenCode and other agents in parallel Git worktrees
-    on macOS, Windows and Linux, with diff review and PRs. Apache-2.0.
+  title: "Emdash Review: Parallel Coding Agents"
+  description: Emdash is an Apache 2.0 app that runs Claude Code, Codex and other agents in parallel
+    Git worktrees on macOS, Windows and Linux, with diff review and PRs.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

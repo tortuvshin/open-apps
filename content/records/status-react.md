@@ -28,9 +28,9 @@ bestFor: []
 whyListed: []
 caveats: []
 seo:
-  title: "Status: Private Messenger and Ethereum Wallet"
-  description: Status is a secure messenger, Ethereum wallet and Web3 browser for iOS and Android, built
-    on decentralized protocols. MPL-2.0, built with React Native.
+  title: "Status Legacy: Archived Ethereum Messenger"
+  description: Status Legacy is the archived MPL-2.0 code of the Status messenger, Ethereum wallet and
+    Web3 browser for Android and iOS, now replaced by status-app.
 addedAt: 2026-06-07
 updatedAt: 2026-12-02
 source:

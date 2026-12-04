@@ -59,7 +59,7 @@ relations:
       quote: "Enhanced ChatGPT Clone"
       checkedAt: 2026-09-29
 seo:
-  title: "LibreChat Review: Self-Hosted ChatGPT for Teams"
+  title: "LibreChat Review: Self-Hosted ChatGPT"
   description: LibreChat is a self-hosted, multi-user AI chat app with a ChatGPT-style interface, many
     model providers, agents and MCP. MIT, runs with Docker Compose.
 addedAt: 2026-09-29

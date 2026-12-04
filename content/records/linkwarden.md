@@ -50,7 +50,7 @@ caveats:
   - AI tagging sends page content to an outside provider unless you use a local Ollama model.
 seo:
   title: "Linkwarden: Self-Hosted Bookmark Archive"
-  description: Linkwarden is a self-hosted bookmark manager that saves every page as a screenshot, PDF and HTML snapshot against link rot, with mobile apps. AGPL-3.0.
+  description: Linkwarden is an AGPL-3.0 bookmark manager you self-host that saves every page as a screenshot, PDF and HTML copy against link rot, with mobile apps.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

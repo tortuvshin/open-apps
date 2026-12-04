@@ -69,6 +69,7 @@ relations:
       quote: "The open-source alternative to Granola."
       checkedAt: 2026-10-11
 seo:
+  index: false
   title: "akou: Granola Alternative for Mac"
   description: akou records calls on your Mac, transcribes them on the device with speaker labels,
     and lets Claude Code or Codex query a call live. GPL-3.0, no bot.

@@ -39,8 +39,8 @@ caveats:
   - "There is no web version."
 seo:
   title: "FeedFlow: RSS Reader for Mobile and Desktop"
-  description: FeedFlow is a minimalist RSS reader for Android, iOS, macOS, Windows and Linux, built
-    with Kotlin Multiplatform, Jetpack Compose and SwiftUI. Apache-2.0.
+  description: FeedFlow is an Apache 2.0 RSS reader for Android, iOS, macOS, Windows and Linux.
+    Syncing between devices needs a cloud storage account or reader service.
 addedAt: 2026-06-13
 updatedAt: 2026-12-02
 source:

@@ -32,7 +32,7 @@ caveats:
   - The macOS preview uses an ad hoc signature and has no Apple notarization.
 seo:
   title: "FileCat: Open Source File Manager"
-  description: Explore FileCat, an open-source file manager with multiple panels, tabs, archive browsing, remote access, and built-in viewers.
+  description: FileCat is an MIT-licensed file manager with panels, tabs, archive browsing, remote access and viewers, stable on Windows 11, in preview on Mac and Linux.
 addedAt: 2026-12-01
 updatedAt: 2026-12-03
 submittedBy: benny-cz

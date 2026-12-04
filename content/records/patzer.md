@@ -35,7 +35,7 @@ relations:
       checkedAt: 2026-12-03
 seo:
   title: "Patzer: Self-Hosted Chess.com Alternative"
-  description: Patzer is a self-hosted Chess.com alternative that reviews your Chess.com and Lichess games, lets you play Stockfish and adds an AI coach on your Ollama.
+  description: Patzer is a self-hosted, MIT-licensed Chess.com alternative that reviews your Chess.com and Lichess games, plays Stockfish and adds an AI coach on Ollama.
 addedAt: 2026-10-17
 updatedAt: 2026-12-03
 submittedBy: SikamikanikoBG

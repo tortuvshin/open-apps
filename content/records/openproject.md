@@ -60,7 +60,7 @@ relations:
         time tracking
       checkedAt: 2026-09-29
 seo:
-  title: "OpenProject Review: Self-Hosted Jira Alternative"
+  title: "OpenProject Review: Jira Alternative"
   description: OpenProject is self-hosted project management with agile boards, Gantt charts,
     roadmaps, time tracking, wikis and meetings. GPL-3.0 Jira alternative.
 addedAt: 2026-09-29

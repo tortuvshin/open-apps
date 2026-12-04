@@ -57,8 +57,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "OpenMausBot Review: Grok Bot Alternative"
-  description: OpenMausBot turns your local Claude, Codex and Grok CLIs into AI bots you chat with, each
-    with its own computer, on macOS, Windows and Ubuntu. Apache-2.0.
+  description: OpenMausBot is an Apache-2.0 app that turns local Claude, Codex and Grok CLIs into chat
+    bots, each with its own computer, on macOS, Windows and Ubuntu.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

@@ -58,8 +58,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "SpeakoFlow Review: Wispr Flow Alternative"
-  description: SpeakoFlow dictates offline into any app on Windows, macOS and Linux, and can draft
-    replies or answer questions about your screen by voice. MIT.
+  description: SpeakoFlow is MIT-licensed offline dictation for any app on Windows, macOS and Linux that
+    can also draft replies or answer questions about your screen.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

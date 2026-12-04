@@ -89,9 +89,9 @@ relations:
       quote: a free and open-source alternative to ElevenLabs and WisprFlow in one app
       checkedAt: 2026-09-22
 seo:
-  title: "Voicebox Review: Local ElevenLabs Alternative"
-  description: Voicebox is a local AI voice studio for macOS, Windows and Linux with voice cloning,
-    text-to-speech, dictation and an MCP server for agents. MIT.
+  title: "Voicebox Review: ElevenLabs Alternative"
+  description: Voicebox is an MIT-licensed local AI voice studio for macOS, Windows and Linux with voice
+    cloning, text-to-speech, dictation and an MCP server for agents.
 addedAt: 2026-09-01
 updatedAt: 2026-12-02
 curation:

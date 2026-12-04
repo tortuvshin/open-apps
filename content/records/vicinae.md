@@ -52,9 +52,9 @@ relations:
       quote: Run many Raycast extensions and script commands out of the box. Bring your macOS workflow to Linux.
       checkedAt: 2026-09-29
 seo:
-  title: "Vicinae Review: Raycast Alternative for Linux"
-  description: Vicinae is a native launcher for Linux, macOS and Windows that runs many Raycast
-    extensions, with clipboard history, snippets and file search. GPL-3.0.
+  title: "Vicinae Review: Native Launcher for Linux"
+  description: Vicinae is a native GPL-3.0 launcher for Linux, macOS and Windows that runs many Raycast
+    extensions, with clipboard history, snippets and file search.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

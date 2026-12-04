@@ -58,6 +58,7 @@ relations:
       quote: "Plainsay vs Wispr Flow: Free Mac Dictation Alternative"
       checkedAt: 2026-10-08
 seo:
+  index: false
   title: "Plainsay: Wispr Flow Alternative for Mac"
   description: Plainsay is a 12 MB native Mac dictation app that transcribes locally with Whisper or
     Parakeet and pastes at your cursor. MIT, free Local mode, no account.

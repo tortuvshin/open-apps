@@ -40,7 +40,7 @@ caveats:
   - Live collaboration is still marked experimental.
   - The native file format can change between minor versions.
 seo:
-  title: "Linwood Butterfly: Infinite Canvas Notes App"
+  title: "Linwood Butterfly: Infinite Canvas Notes"
   description: Butterfly by Linwood is an open-source notes app for handwriting, text, shapes and PDFs
     on an infinite canvas. Imports OneNote; syncs over your own WebDAV.
 addedAt: 2026-08-11

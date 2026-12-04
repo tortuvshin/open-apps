@@ -39,7 +39,7 @@ updatedAt: 2026-12-02
 submittedBy: hAcKlyc
 seo:
   title: "MyAgents: Open Source AI Agent Workspace"
-  description: MyAgents runs AI agents in desktop workspaces and keeps schedules and run history for recurring work on macOS and Windows.
+  description: MyAgents is an AGPL-3.0 desktop app that runs AI agents in workspaces and keeps schedules and run history for recurring work on macOS and Windows.
 ---
 
 ## Why it's worth listing

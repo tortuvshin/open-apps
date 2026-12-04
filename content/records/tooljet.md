@@ -59,7 +59,7 @@ relations:
       quote: Is ToolJet a Retool alternative that I can self-host for free? Yes.
       checkedAt: 2026-09-29
 seo:
-  title: "ToolJet Review: Self-Hosted Retool Alternative"
+  title: "ToolJet Review: Retool Alternative"
   description: ToolJet builds internal tools and admin panels with 80+ components, a built-in database
     and 90+ data sources. AGPL core; AI features are paid.
 addedAt: 2026-09-29

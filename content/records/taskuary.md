@@ -56,8 +56,8 @@ caveats:
     agents.
 seo:
   title: "Taskuary: Local AI Work Inbox"
-  description: Taskuary pulls email, chat and reports into a local work inbox where AI organizes tasks,
-    drafts replies and hands work to agents for your review. MIT.
+  description: Taskuary is an MIT-licensed local work inbox for email, chat and reports where AI
+    organizes tasks, drafts replies and hands work to agents for review.
 addedAt: 2026-09-14
 updatedAt: 2026-12-02
 source:

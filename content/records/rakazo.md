@@ -56,8 +56,8 @@ relations:
       checkedAt: 2026-09-28
 seo:
   title: "Rakazo Review: Grok Bot Alternative"
-  description: Rakazo runs persistent AI bots with their own browser, terminal and files, self-hosted
-    with Docker and used from web, desktop or mobile. Apache-2.0.
+  description: Rakazo is an Apache-2.0 home for persistent AI bots with their own browser, terminal and
+    files, self-hosted on Docker and used from web, desktop or phone.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

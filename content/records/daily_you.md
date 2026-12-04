@@ -35,9 +35,9 @@ caveats:
     storage.
   - One journal per install, with no support for several journals or users.
 seo:
-  title: "Daily You: Private Journal & Mood Tracker App"
+  title: "Daily You: Private Journal & Mood Tracker"
   description: Daily You is an open-source Android diary with moods, photos and flashbacks to past
-    entries, kept on your device with no account or ads. On F-Droid and GitHub.
+    entries, kept on your device with no account or ads, on F-Droid.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

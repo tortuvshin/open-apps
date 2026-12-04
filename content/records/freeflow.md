@@ -49,9 +49,9 @@ relations:
       quote: Free and open source alternative to Wispr Flow, Superwhisper, and Monologue.
       checkedAt: 2026-09-28
 seo:
-  title: "FreeFlow Review: Wispr Flow Alternative for Mac"
-  description: FreeFlow is a free Mac dictation app that cleans up your speech with app context and
-    custom vocabulary, via Groq or any OpenAI-compatible provider. MIT.
+  title: "FreeFlow Review: Mac Wispr Flow Alternative"
+  description: FreeFlow is a free, MIT-licensed Mac dictation app that cleans up speech with app
+    context and custom words, via Groq or any OpenAI-compatible provider.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

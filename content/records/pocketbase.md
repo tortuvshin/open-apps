@@ -56,9 +56,9 @@ relations:
       url: https://github.com/pocketbase/pocketbase
       checkedAt: 2026-09-29
 seo:
-  title: "PocketBase Review: One-File Firebase Alternative"
-  description: PocketBase is a backend in one Go file with SQLite, realtime, auth, file storage, an
-    admin dashboard and a REST API. Run it standalone or extend it. MIT.
+  title: "PocketBase Review: Backend in One File"
+  description: PocketBase is an MIT-licensed backend in one Go file with SQLite, realtime, auth, file
+    storage, an admin dashboard and a REST API, standalone or extended.
 addedAt: 2026-09-29
 updatedAt: 2026-12-03
 source:

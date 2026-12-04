@@ -38,8 +38,8 @@ caveats:
   - Maintained by a single developer.
 seo:
   title: "Roxum IDE Review: Code Editor for Android"
-  description: Roxum IDE turns an Android phone into a coding workspace with a file tree, terminal, LSP
-    completions, Git and GitHub, and offline AI model chat. MIT.
+  description: Roxum IDE is an MIT-licensed app that turns an Android phone into a coding workspace with
+    a file tree, terminal, LSP completions, Git and offline AI chat.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

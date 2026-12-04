@@ -60,9 +60,9 @@ caveats:
   - Local agents work only while their computer stays connected. Manual CLI installs need Node.js
     22, 24 or 25.
 seo:
-  title: "OpenMeld: Open Source Human-Agent Collaboration"
-  description: OpenMeld puts people, a hosted Center Agent and your own Codex or Claude Code agents
-    in shared Spaces with tasks and files. MIT-licensed.
+  title: "OpenMeld: Human and AI Agent Collaboration"
+  description: OpenMeld is an MIT-licensed workspace putting people, a hosted Center Agent and your own
+    Codex or Claude Code agents in shared Spaces with tasks and files.
 addedAt: 2026-09-28
 updatedAt: 2026-12-03
 source:

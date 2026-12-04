@@ -50,9 +50,9 @@ caveats:
   - Models are downloaded separately and each carries its own licence, which may restrict how you use it.
   - Custom nodes are third-party Python code that runs with your user's permissions.
 seo:
-  title: "ComfyUI Review: Local AI Image & Video Generator"
+  title: "ComfyUI Review: Local AI Image Generator"
   description: ComfyUI generates images, video, audio and 3D with open models on your own GPU through
-    a node graph, with a desktop app and local API. GPL-3.0.
+    a node graph, with a desktop app, under the GPL-3.0 license.
 addedAt: 2026-09-29
 updatedAt: 2026-12-03
 source:

@@ -46,8 +46,8 @@ caveats:
   - No desktop app; on a computer there is only the browser extension.
   - Product direction is set by the company behind it rather than by outside contributors.
 seo:
-  title: "Rainbow Wallet: Open Source Ethereum Wallet App"
-  description: Rainbow is a self-custodial Ethereum wallet for iPhone and Android with swaps, an NFT gallery and layer-2 networks. Works with Ledger; no desktop app.
+  title: "Rainbow Wallet: Ethereum Wallet App"
+  description: Rainbow is a self-custodial GPL-3.0 Ethereum wallet for iPhone and Android with swaps, NFTs and layer-2 networks. It works with Ledger; no desktop app.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

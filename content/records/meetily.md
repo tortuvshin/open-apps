@@ -8,7 +8,7 @@ summary: An AI meeting assistant for macOS and Windows that records meetings, tr
   and writes summaries, with everything processed on your own machine. The community edition is a
   Rust and Tauri desktop app using local Whisper or Parakeet models for transcription and Ollama for
   summaries.
-description: Local AI meeting assistant for Mac and Windows that transcribes live and summarises without a cloud service.
+description: Local AI meeting assistant for Mac, Windows and Linux that transcribes live and summarises without a cloud service.
 sourceDescription: Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live
   transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing.
   no cloud required.
@@ -66,8 +66,8 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "Meetily Review: Local AI Meeting Assistant"
-  description: Meetily records, transcribes and summarises meetings on your own Mac or Windows PC with
-    Whisper, Parakeet and Ollama. MIT community edition, paid PRO tier.
+  description: Meetily records, transcribes and summarises meetings on your own Mac, Windows or Linux
+    PC with Whisper, Parakeet and Ollama. MIT, with a paid PRO tier.
 addedAt: 2026-09-22
 updatedAt: 2026-12-02
 source:

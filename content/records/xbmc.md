@@ -43,7 +43,7 @@ caveats:
   - Remote control from a phone needs a separate app such as Kore or Yatse.
 seo:
   title: "Kodi (XBMC): Free Open Source Media Center"
-  description: Kodi is a free media center that plays local and streamed video and music and organizes
+  description: Kodi is a free GPL-2.0 media center that plays local and streamed media and organizes
     your library, on Android, iOS, tvOS, macOS, Windows and Linux.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03

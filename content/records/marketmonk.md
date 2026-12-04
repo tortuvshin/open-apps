@@ -37,8 +37,8 @@ caveats:
   - Data stays on one device, so you need to export CSV files yourself for backups or transfers.
   - CSV import only covers the two supported brokers; other exports need converting first.
 seo:
-  title: "MarketMonk: Open Source Stock Portfolio Tracker"
-  description: MarketMonk is a desktop and mobile stock portfolio tracker with ticker lookups, broker CSV imports and gain views, keeping your trades local. MIT, Flutter.
+  title: "MarketMonk: Stock Portfolio Tracker"
+  description: MarketMonk is an MIT-licensed stock portfolio tracker for Android and Windows with ticker lookups, broker CSV imports and gain views; trades stay local.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

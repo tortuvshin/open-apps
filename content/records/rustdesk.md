@@ -77,9 +77,9 @@ relations:
         TeamViewer.
       checkedAt: 2026-09-22
 seo:
-  title: "RustDesk: Self-Hosted TeamViewer Alternative"
-  description: RustDesk is an open-source remote desktop for Windows, macOS, Linux, Android and iOS
-    that runs through your own server. Team features need the paid Pro server.
+  title: "RustDesk: TeamViewer Alternative"
+  description: RustDesk is AGPL-3.0 remote desktop for Windows, macOS, Linux, Android and iOS that
+    runs through your own server. Team features need the paid Pro server.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

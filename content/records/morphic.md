@@ -39,9 +39,9 @@ whyListed:
 caveats:
   - More moving parts than a single container — PostgreSQL, Redis and SearxNG run alongside it.
 seo:
-  title: "Morphic Review: Self-Hosted AI Search Engine"
-  description: Morphic is a self-hosted AI search engine that answers with cited sources, using your
-    choice of model and search provider. Docker Compose, Apache-2.0.
+  title: "Morphic Review: Self-Hosted AI Search"
+  description: Morphic is a self-hosted Apache-2.0 AI search engine that answers with cited sources,
+    with your choice of model and search provider, via Docker Compose.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

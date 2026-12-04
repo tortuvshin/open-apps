@@ -31,7 +31,8 @@ licenses:
   - gpl-3.0
 seo:
   title: "AppDuo: Open Source macOS App Cloner"
-  description: "Native macOS app cloner with separate data directories and custom names and icons."
+  description: AppDuo clones Mac apps so work and personal accounts run side by side, each with its
+    own data, name and icon. GPL-3.0 licensed, for macOS 14 and later.
 ---
 
 ## Why it is worth using or studying

@@ -51,9 +51,9 @@ relations:
       quote: Open-source, self-hosted alternative to Linear and Plane.
       checkedAt: 2026-09-29
 seo:
-  title: "It's a Plan Review: Linear Alternative with AI"
-  description: It's a Plan is a self-hosted issue tracker where AI agents take issues like teammates,
-    via Claude Code or Codex, with a REST API and MCP. AGPL-3.0.
+  title: "It's a Plan Review: AI Linear Alternative"
+  description: It's a Plan is a self-hosted AGPL-3.0 issue tracker where AI agents take issues like
+    teammates, via Claude Code or Codex, with a REST API and MCP.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

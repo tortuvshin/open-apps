@@ -33,7 +33,7 @@ caveats:
   - "Each carrier needs your own account credentials; UPS asks for an API access license number."
   - "No new release since December 2024; recent commits are maintenance only."
 seo:
-  title: "LibreTrack: Private Package Tracker for Android"
+  title: "LibreTrack: Package Tracker for Android"
   description: LibreTrack is an open source parcel tracker for Android and Linux that queries UPS, USPS, Russian Post and PostNord with your own carrier credentials.
 addedAt: 2026-06-07
 updatedAt: 2026-12-03

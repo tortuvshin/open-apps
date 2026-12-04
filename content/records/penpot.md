@@ -55,9 +55,9 @@ relations:
       quote: For designers & developers seeking a free open-source alternative.
       checkedAt: 2026-09-29
 seo:
-  title: "Penpot Review: Self-Hosted Figma Alternative"
-  description: Penpot is a self-hostable design and prototyping platform with components, design
-    tokens, Grid and Flex layouts, code inspect, plugins and MCP. MPL-2.0.
+  title: "Penpot Review: Figma Alternative"
+  description: Penpot is a self-hostable MPL-2.0 design and prototyping platform with components,
+    design tokens, Grid and Flex layouts, code inspect, plugins and MCP.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

@@ -52,9 +52,9 @@ relations:
       quote: It is an open-source Raycast / Alfred alternative.
       checkedAt: 2026-09-29
 seo:
-  title: "Wox Review: Cross-Platform Raycast Alternative"
-  description: Wox is a native keyboard launcher for Windows, macOS and Linux with app and file search
-    and plugins from a store. GPL-3.0.
+  title: "Wox Review: Raycast Alternative"
+  description: Wox is a native GPL-3.0 keyboard launcher for Windows, macOS and Linux with app and file
+    search and plugins you install from its store.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

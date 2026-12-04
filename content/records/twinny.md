@@ -56,7 +56,7 @@ relations:
       quote: twinny, a self-hosted GitHub Copilot alternative.
       checkedAt: 2026-09-29
 seo:
-  title: "twinny Review: Self-Hosted Copilot Alternative"
+  title: "twinny Review: Local Copilot Alternative"
   description: twinny brings code completion, chat, inline edits and code review to VS Code using your
     own model server, such as Ollama. MIT, no telemetry.
 addedAt: 2026-09-29

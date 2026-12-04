@@ -53,8 +53,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "OpnForm Review: Typeform Alternative"
-  description: OpnForm is a self-hostable form builder with logic, embeds, file uploads, Slack and
-    webhook integrations, analytics and MCP. A Typeform alternative.
+  description: OpnForm is a self-hostable AGPL-3.0 form builder with logic, embeds, file uploads,
+    Slack and webhook integrations and MCP. A Typeform alternative.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

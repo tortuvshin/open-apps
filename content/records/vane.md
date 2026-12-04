@@ -41,9 +41,9 @@ caveats:
   - The project was renamed from Perplexica; older guides and Docker images use the old name.
   - The last tagged release is v1.12.2 from April 2026; development continues on master.
 seo:
-  title: "Vane (Perplexica) Review: Self-Hosted AI Search"
-  description: Vane, formerly Perplexica, is an open-source AI answer engine you host yourself. It
-    searches the web and replies with cited sources from local or cloud models.
+  title: "Vane (Perplexica) Review: AI Answer Engine"
+  description: Vane, formerly Perplexica, is a self-hosted, MIT-licensed AI answer engine. It searches
+    the web and replies with cited sources from local or cloud models.
 addedAt: 2026-09-29
 updatedAt: 2026-12-03
 source:

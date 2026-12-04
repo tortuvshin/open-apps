@@ -69,8 +69,9 @@ caveats:
   - Windows is the best-tested retail-hardware target; macOS and Linux builds are published but
     tested less.
 seo:
-  title: "Posnic POS: Offline POS for Shops & Restaurants"
-  description: Posnic POS is open-source, offline-first billing and POS software for shops and restaurants, with inventory, receipts and backups, on Windows, macOS and Linux.
+  index: false
+  title: "Posnic POS: Offline Shop & Restaurant POS"
+  description: Posnic POS is AGPL-3.0 offline-first billing and POS software for shops and restaurants, with inventory, receipts and backups for Windows, macOS and Linux.
 addedAt: 2026-09-02
 updatedAt: 2026-12-03
 source:

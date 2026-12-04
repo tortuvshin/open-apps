@@ -29,8 +29,8 @@ caveats:
   - Most system toggles need an emulator or a phone with adb debugging on; some depend on the Android API level
   - Young project (first release September 2026)
 seo:
-  title: "Oh My Android: Android Emulator Panel for Mac"
-  description: Oh My Android is a native macOS control panel for the Android Emulator and Android phones over adb, with a built-in MCP server for AI coding agents.
+  title: "Oh My Android: Emulator Control for Mac"
+  description: Oh My Android is an MIT-licensed macOS control panel for the Android Emulator and Android phones over adb, with a built-in MCP server for AI coding agents.
 addedAt: 2026-09-29
 updatedAt: 2026-12-03
 submittedBy: ateymoori

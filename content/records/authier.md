@@ -68,9 +68,10 @@ caveats:
   - The repository is inspectable, but the current documentation does not present self-hosting as a
     supported deployment path.
 seo:
-  title: "Authier: Password Manager with Encrypted Sync"
+  index: false
+  title: "Authier: Encrypted Password Manager"
   description: Authier is an experimental password manager with encrypted vault sync, TOTP codes,
-    browser extensions, a web vault and mobile apps. AGPL-3.0, TypeScript.
+    browser extensions and a web vault, under the AGPL-3.0 license.
 addedAt: 2026-09-01
 updatedAt: 2026-12-02
 source:

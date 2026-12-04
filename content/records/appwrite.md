@@ -54,8 +54,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "Appwrite Review: Firebase Alternative"
-  description: Appwrite gives apps auth, databases, storage, functions, hosting, messaging and
-    realtime, self-hosted with Docker or on Appwrite Cloud. BSD-3-Clause.
+  description: Appwrite gives apps auth, databases, storage, functions, hosting and realtime under the
+    BSD 3-Clause license, self-hosted with Docker or on Appwrite Cloud.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

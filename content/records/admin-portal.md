@@ -101,9 +101,9 @@ caveats:
     long-term self-hoster trust
   - The community-consistent
 seo:
-  title: "Invoice Ninja Admin Portal Review: Invoicing"
-  description: Invoice Ninja Admin Portal handles quotes, invoices, payments, expenses and time
-    tracking on iOS, Android, desktop and web. Built with Flutter.
+  title: "Invoice Ninja App Review: Invoices & Quotes"
+  description: Invoice Ninja Admin Portal handles quotes, invoices, payments and time tracking on
+    mobile, desktop and web, under the Attribution Assurance License.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

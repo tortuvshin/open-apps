@@ -61,7 +61,7 @@ caveats:
   - Linux is not currently a supported packaged target.
 seo:
   title: "MangoDisk: Disk Cleaner for Mac & Windows"
-  description: MangoDisk is an open-source disk cleaner for Mac and Windows. It finds caches, large files, duplicates and app leftovers and shows each path before deleting.
+  description: MangoDisk is an open-source disk cleaner for Mac and Windows. It finds caches, large files, duplicates and app leftovers, showing each path first.
 addedAt: 2026-09-03
 updatedAt: 2026-12-03
 source:

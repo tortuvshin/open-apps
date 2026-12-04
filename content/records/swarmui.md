@@ -52,8 +52,8 @@ caveats:
   - On macOS it runs only on Apple Silicon; installing needs .NET, Git and Python.
 seo:
   title: "SwarmUI Review: Local AI Image Generator"
-  description: SwarmUI is a beginner-friendly web UI for local AI image and video generation on top of
-    ComfyUI, with an image editor and grid generator. MIT.
+  description: SwarmUI is a beginner-friendly, MIT-licensed web UI for local AI image and video
+    generation on top of ComfyUI, with an image editor and grid generator.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

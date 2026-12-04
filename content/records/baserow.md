@@ -55,7 +55,7 @@ relations:
       quote: Best Airtable alternative.
       checkedAt: 2026-09-29
 seo:
-  title: "Baserow Review: Open Source Airtable Alternative"
+  title: "Baserow Review: Airtable Alternative"
   description: Baserow is a self-hostable no-code database with tables, forms, kanban, apps, automations
     and dashboards on PostgreSQL. MIT core; premium features paid.
 addedAt: 2026-09-29

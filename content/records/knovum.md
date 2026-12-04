@@ -33,8 +33,8 @@ caveats:
   - One anonymous app-start event per install per day is sent by default, with an opt-out in Settings → About.
   - Answers and generation need a model provider you configure, which can be a local endpoint such as Ollama.
 seo:
-  title: "Knovum Open Source Knowledge Workspace"
-  description: "Knovum is a local-first AI knowledge workspace for macOS and Windows that turns notes, PDFs and recordings into connected knowledge and cited answers."
+  title: "Knovum: Local-First AI Knowledge Workspace"
+  description: "Knovum is an MIT-licensed, local-first AI workspace for macOS and Windows that turns notes, PDFs and recordings into connected knowledge and cited answers."
 addedAt: 2026-12-04
 updatedAt: 2026-12-04
 submittedBy: madebyzan

@@ -54,8 +54,8 @@ relations:
       checkedAt: 2026-09-29
 seo:
   title: "Excalidraw Review: Hand-Drawn Whiteboard"
-  description: Excalidraw is a whiteboard for hand-drawn-style diagrams and wireframes, with
-    end-to-end encrypted collaboration, offline use and Docker self-hosting. MIT.
+  description: Excalidraw is an MIT-licensed whiteboard for hand-drawn-style diagrams, with
+    end-to-end encrypted collaboration, offline use and Docker self-hosting.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

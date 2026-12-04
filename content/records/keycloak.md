@@ -46,7 +46,7 @@ whyListed:
 caveats:
   - A Java server you operate yourself, including clustering, upgrades and database backups.
 seo:
-  title: "Keycloak Review: Self-Hosted SSO and Identity"
+  title: "Keycloak Review: Self-Hosted SSO Server"
   description: Keycloak adds single sign-on, OpenID Connect, OAuth 2.0, SAML, social login and LDAP
     federation to your apps, self-hosted. Apache-2.0, a CNCF project.
 addedAt: 2026-09-29

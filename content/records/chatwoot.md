@@ -61,7 +61,7 @@ relations:
       quote: An alternative to Intercom, Zendesk, Salesforce Service Cloud etc.
       checkedAt: 2026-09-29
 seo:
-  title: "Chatwoot Review: Intercom & Zendesk Alternative"
+  title: "Chatwoot Review: Intercom Alternative"
   description: Chatwoot is a self-hostable support desk with one inbox for live chat, email, WhatsApp,
     social and SMS, plus a help centre. MIT core, some features paid.
 addedAt: 2026-09-29

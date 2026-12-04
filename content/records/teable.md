@@ -58,7 +58,7 @@ relations:
       quote: airtable-alternative
       checkedAt: 2026-09-29
 seo:
-  title: "Teable Review: Self-Hosted Airtable Alternative"
+  title: "Teable Review: Airtable Alternative"
   description: Teable is a spreadsheet-style database on PostgreSQL with grid, kanban, form and calendar
     views, automations and an API. AGPL core; AI features are paid.
 addedAt: 2026-09-29

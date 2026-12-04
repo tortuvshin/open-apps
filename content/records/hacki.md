@@ -34,7 +34,7 @@ caveats:
   - "Some features depend on Hacker News web pages, so the site's rate limits can get in the way; the fallback API that works around this has to be self-hosted."
 seo:
   title: "Hacki: Hacker News App for iOS & Android"
-  description: Hacki is a clean Hacker News reader for iOS and Android with offline reading and custom themes, built with Flutter and licensed under GPL-3.0.
+  description: Hacki is a clean Hacker News reader for iOS and Android with login, reply alerts, offline reading and custom themes, open source under the GPL-3.0 license.
 addedAt: 2026-06-07
 updatedAt: 2026-12-02
 source:

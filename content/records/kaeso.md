@@ -42,7 +42,7 @@ caveats:
 submittedBy: dvnold
 seo:
   title: "Kaeso: Open Source Self-Hosted AI Gateway"
-  description: MIT-licensed, self-hosted AI gateway in Rust, with OpenAI- and Anthropic-compatible APIs, SSO, budgets and request logs.
+  description: Kaeso is a self-hosted AI gateway in Rust under the MIT license, with OpenAI- and Anthropic-compatible APIs, SSO, budgets and request logs for your team.
 addedAt: 2026-11-10
 updatedAt: 2026-12-03
 ---

@@ -50,7 +50,7 @@ relations:
       url: https://github.com/ospfranco/sol
       checkedAt: 2026-09-29
 seo:
-  title: "Sol Review: Free Raycast Alternative for Mac"
+  title: "Sol Review: Free App Launcher for Mac"
   description: Sol is a free macOS launcher with app search, window management, clipboard history, a
     calendar and dozens of built-in utilities. MIT-licensed.
 addedAt: 2026-09-29

@@ -55,8 +55,8 @@ relations:
       url: https://github.com/thewh1teagle/vibe
       checkedAt: 2026-09-29
 seo:
-  title: "Vibe Review: Offline Audio & Video Transcription"
-  description: Vibe transcribes audio, video and system sound offline on Mac, Windows and Linux, with speaker labels, batch jobs, subtitles and summaries. MIT.
+  title: "Vibe Review: Offline Audio Transcription"
+  description: Vibe is an MIT-licensed app that transcribes audio, video and system sound offline on Mac, Windows and Linux, with speaker labels, subtitles and summaries.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

@@ -56,7 +56,7 @@ relations:
       url: https://github.com/anomalyco/opencode
       checkedAt: 2026-09-29
 seo:
-  title: "OpenCode Review: Claude Code Alternative"
+  title: "OpenCode Review: Terminal AI Coding Agent"
   description: OpenCode is an MIT terminal coding agent with build and plan modes and any model,
     including local ones, plus a beta desktop app for Mac, Windows and Linux.
 addedAt: 2026-09-29

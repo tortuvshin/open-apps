@@ -60,8 +60,8 @@ relations:
       checkedAt: 2026-09-28
 seo:
   title: "Voicetypr Review: Wispr Flow Alternative"
-  description: Voicetypr transcribes speech locally with Whisper on Windows and macOS and types it at
-    your cursor, with optional AI formatting. AGPL-3.0.
+  description: Voicetypr is an AGPL-3.0 app that transcribes speech locally with Whisper on Windows and
+    macOS and types it at your cursor, with optional AI formatting.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

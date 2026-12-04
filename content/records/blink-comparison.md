@@ -31,7 +31,7 @@ caveats:
   - "Updates are infrequent, with the last version bump in 2025 and occasional maintenance commits since."
   - "It helps your eyes do the comparison; it does not detect changes automatically."
 seo:
-  title: "Blink Comparison: Tamper-Evident Seal Checker"
+  title: "Blink Comparison: Tamper Seal Checker"
   description: Blink Comparison helps you spot tampering by comparing photos of tamper-evident seals
     by eye. A GPL-3.0 Android app on F-Droid and Google Play.
 addedAt: 2026-06-07

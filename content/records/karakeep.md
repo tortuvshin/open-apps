@@ -48,8 +48,8 @@ caveats:
   - Tag quality depends on the AI model you connect, and cheap models give noisy tags.
   - The crawler has been the source of several security fixes, so keep it updated.
 seo:
-  title: "Karakeep: Self-Hosted Bookmark Manager with AI"
-  description: Karakeep saves links, notes, images and PDFs to your own server, with AI tags and full-text search. Open source, for Pocket or Raindrop users who self-host.
+  title: "Karakeep: Self-Hosted AI Bookmark Manager"
+  description: Karakeep saves links, notes, images and PDFs to your own server with AI tags and full-text search, an open-source pick for Pocket or Raindrop users.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

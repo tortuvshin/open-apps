@@ -33,7 +33,7 @@ caveats:
 seo:
   index: false
   title: "LumaView: Open Source Image Viewer for Mac"
-  description: A native macOS viewer for browsing folders, checking EXIF metadata, playing animations and reading PDFs.
+  description: LumaView is a native, MIT-licensed image viewer for macOS for browsing folders with the keyboard, checking EXIF data, playing animations and reading PDFs.
 addedAt: 2026-11-30
 updatedAt: 2026-12-03
 submittedBy: ixiehao

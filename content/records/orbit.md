@@ -36,8 +36,8 @@ caveats:
   - Self-hosting requires PostgreSQL, Redis, S3-compatible storage and operational ownership.
   - Hosted MCP access requires sign-in and workspace-scoped OAuth authorization.
 seo:
-  title: "Orbit: Task and Project Manager with AI Agents"
-  description: Orbit is a free realtime task manager in the browser for issues, boards, sprints, docs and files, with a hosted MCP endpoint for AI agents. Apache-2.0.
+  title: "Orbit: Task Manager with AI Agents"
+  description: Orbit is a free, Apache-2.0 realtime task manager in the browser for issues, boards, sprints, docs and files, with a hosted MCP endpoint for AI agents.
 addedAt: 2026-09-24
 updatedAt: 2026-10-22
 source:

@@ -56,7 +56,7 @@ relations:
       quote: features that are not available on Trello or other alternatives
       checkedAt: 2026-09-29
 seo:
-  title: "WeKan Review: Self-Hosted Trello Alternative"
+  title: "WeKan Review: Trello Alternative"
   description: WeKan is a real-time, self-hosted Kanban board with swimlanes, WIP limits and importers
     for Trello, Jira and Asana. MIT, no telemetry.
 addedAt: 2026-09-29

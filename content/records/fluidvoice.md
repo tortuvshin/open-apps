@@ -50,9 +50,9 @@ relations:
       quote: A local Wispr Flow alternative.
       checkedAt: 2026-09-28
 seo:
-  title: "FluidVoice Review: Mac Wispr Flow Alternative"
+  title: "FluidVoice Review: Wispr Flow Alternative"
   description: FluidVoice transcribes speech on your Mac with Parakeet, Nemotron or Whisper at very
-    low latency, with optional AI cleanup. Free builds, GPL-3.0.
+    low latency, with optional AI cleanup. Free builds, GPL-3.0 licensed.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

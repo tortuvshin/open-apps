@@ -59,8 +59,8 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "Cap Review: Open Source Loom Alternative"
-  description: Cap (cap.so) records screen, mic and camera and shares a link that plays in any
-    browser. Open source; free for personal use, paid licence for commercial use.
+  description: Cap records screen, mic and camera and shares a link that plays in any browser. Open
+    source; free for personal use, paid license for commercial use.
 addedAt: 2026-07-24
 updatedAt: 2026-12-03
 source:

@@ -35,8 +35,9 @@ caveats:
   - You need your own provider accounts or a local model server; model costs are yours.
   - The agent edits files and runs shell commands, so review its permissions before use.
 seo:
-  title: "Mercury CLI: Open Source Terminal Coding Agent"
-  description: "Mercury CLI is a terminal coding agent that runs parallel sessions and git-worktree crewmates on 20+ model providers or local models. Apache-2.0."
+  index: false
+  title: "Mercury CLI: Terminal Coding Agent"
+  description: "Mercury CLI is an Apache-2.0 terminal coding agent that runs parallel sessions and git-worktree crewmates on 20+ model providers or local models."
 addedAt: 2026-11-01
 updatedAt: 2026-12-03
 submittedBy: Whq02

@@ -43,9 +43,9 @@ caveats:
   - "Only useful with a Rocket.Chat workspace: you need a server, your own or one you have an account on."
   - Needs Android 7.0 or iOS 16.4 or later.
 seo:
-  title: "Rocket.Chat: Team Chat App for iOS & Android"
-  description: Rocket.Chat is the official iOS and Android app for Rocket.Chat team chat, with channels,
-    threads, file sharing, calls and end-to-end encryption. MIT.
+  title: "Rocket.Chat: Team Chat for iOS & Android"
+  description: Rocket.Chat is the official MIT-licensed iOS and Android app for Rocket.Chat team chat,
+    with channels, threads, files, calls and end-to-end encryption.
 addedAt: 2026-06-07
 updatedAt: 2026-12-02
 source:

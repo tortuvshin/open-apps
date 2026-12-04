@@ -29,7 +29,7 @@ caveats:
   - Needs macOS 14 Sonoma or later, and the interface is English only
 seo:
   title: "ItsPaint: Screenshot Markup App for Mac"
-  description: ItsPaint is a paint and screenshot-markup app for macOS, built in Swift on a UI-free drawing engine that also ships as a reusable package.
+  description: ItsPaint is an MIT-licensed paint and screenshot-markup app for macOS that works fully offline, built in Swift on a drawing engine that ships separately.
 addedAt: 2026-10-02
 updatedAt: 2026-12-03
 submittedBy: joshlin2201

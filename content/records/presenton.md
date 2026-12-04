@@ -55,9 +55,9 @@ relations:
       quote: Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
       checkedAt: 2026-09-29
 seo:
-  title: "Presenton Review: AI Slides, Gamma Alternative"
-  description: Presenton generates slide decks from a prompt or document, self-hosted or on desktop,
-    with editable PPTX export and any model including Ollama. Apache-2.0.
+  title: "Presenton Review: Gamma Alternative"
+  description: Presenton is an Apache-2.0 app that makes slide decks from a prompt or document,
+    self-hosted or on desktop, with PPTX export and any model, even Ollama.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

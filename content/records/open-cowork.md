@@ -53,7 +53,7 @@ relations:
       quote: Open Cowork is an open-source implementation of Claude Cowork
       checkedAt: 2026-09-28
 seo:
-  title: "Open Cowork Review: Claude Cowork Alternative"
+  title: "Open Cowork: Claude Cowork Alternative"
   description: Open Cowork is an MIT desktop agent for Windows and Apple Silicon Macs that works in a
     folder you pick and runs commands in a local VM, with your own key.
 addedAt: 2026-09-28

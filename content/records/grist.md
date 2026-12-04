@@ -63,7 +63,7 @@ relations:
       quote: Looking for an Airtable alternative? See how Grist compares
       checkedAt: 2026-09-29
 seo:
-  title: "Grist Review: Airtable Alternative Spreadsheet"
+  title: "Grist Review: Airtable Alternative"
   description: Grist is a relational spreadsheet with database structure, Python formulas, linked
     widgets, forms and access rules. Apache-2.0, self-hosted or desktop app.
 addedAt: 2026-09-29

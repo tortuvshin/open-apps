@@ -48,9 +48,9 @@ caveats:
   - Building from source is complex because of the native Monero and crypto libraries; use the
     prebuilt releases.
 seo:
-  title: "Cake Wallet: Open Source Monero & Bitcoin Wallet"
-  description: Cake Wallet is a non-custodial wallet for Monero, Bitcoin, Ethereum, Litecoin and Solana
-    on iOS, Android and desktop, with Tor, own-node and Ledger support.
+  title: "Cake Wallet: Monero & Bitcoin Wallet"
+  description: Cake Wallet is an open-source, non-custodial wallet for Monero, Bitcoin, Ethereum,
+    Litecoin and Solana on mobile and desktop, with Tor and Ledger support.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

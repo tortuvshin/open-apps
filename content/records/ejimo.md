@@ -33,9 +33,9 @@ caveats:
   - "The app shows cross-promotion for the developer's other apps and asks for a store review after regular use."
   - "A Linux package is announced but not yet released."
 seo:
-  title: "Ejimo: Emoji and Symbol Picker for Every Device"
+  title: "Ejimo: Emoji and Symbol Picker"
   description: Ejimo finds and copies emoji and symbols beyond the system keyboard, offline, on Windows,
-    Android and the web. Free and open source under GPL-3.0.
+    Android and web. Free and open source under the GPL-3.0 license.
 addedAt: 2026-06-07
 updatedAt: 2026-12-02
 source:

@@ -33,8 +33,9 @@ tags:
   - project-management
   - ai-agents
 seo:
+  index: false
   title: "Tale: Team Workspace for AI Agent Tasks"
-  description: Assign agent tasks with shared project context and review reports and files in Tale, an MIT-licensed workspace you can self-host.
+  description: Tale is an MIT-licensed workspace you can self-host for assigning tasks to AI agents with shared project context, then reviewing their reports and files.
 addedAt: 2026-10-08
 updatedAt: 2026-12-02
 submittedBy: yannickmonney

@@ -36,8 +36,8 @@ caveats:
   - Includes Firebase analytics and crash reporting, so some usage data leaves the device.
   - The interface is available in English and Chinese only.
 seo:
-  title: "Flutter POS System: Offline POS App for Android"
-  description: Flutter POS System runs menus, orders, stock and Bluetooth receipt printing for a small cafe or shop on one Android device, with no server needed. Open source.
+  title: "Flutter POS System: Offline POS for Android"
+  description: Flutter POS System is an Apache 2.0 app for menus, orders, stock and Bluetooth receipts in a small cafe or shop, on one Android device with no server.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:

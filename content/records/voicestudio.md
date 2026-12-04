@@ -60,9 +60,9 @@ relations:
       quote: VoiceStudio is the open-source, fully-local ElevenLabs alternative
       checkedAt: 2026-09-28
 seo:
-  title: "VoiceStudio Review: Local ElevenLabs Alternative"
+  title: "VoiceStudio Review: ElevenLabs Alternative"
   description: VoiceStudio clones voices, dubs video and makes audiobooks locally on macOS, Windows and
-    Linux. AGPL-3.0; check model licences for commercial use.
+    Linux. AGPL-3.0; check model licenses for commercial use.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

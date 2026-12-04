@@ -52,8 +52,8 @@ relations:
       checkedAt: 2026-09-28
 seo:
   title: "Centaur Review: Claude Tag Alternative"
-  description: Centaur gives a team one shared AI agent in Slack and runs each thread in its own
-    Kubernetes sandbox with shell and git. Self-hosted, MIT or Apache-2.0.
+  description: Centaur, dual-licensed MIT or Apache 2.0, gives a team one shared AI agent in Slack
+    and runs each thread in its own self-hosted Kubernetes sandbox.
 addedAt: 2026-09-28
 updatedAt: 2026-12-02
 source:

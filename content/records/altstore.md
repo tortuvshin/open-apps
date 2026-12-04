@@ -37,8 +37,8 @@ caveats:
     in-app purchases or Sign in with Apple.
 seo:
   title: "AltStore: Sideload Apps on iPhone and iPad"
-  description: AltStore lets you sideload apps on iPhone without a jailbreak, re-signing them with
-    your own Apple ID and refreshing them past the 7-day limit. AGPL-3.0.
+  description: AltStore sideloads apps on iPhone without a jailbreak, re-signing them with your own
+    Apple ID past the 7-day limit. Open source under the AGPL-3.0 license.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

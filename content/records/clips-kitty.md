@@ -63,7 +63,7 @@ relations:
       quote: Clips Kitty, the free, open-source Opus Clip alternative for chatting, gaming and sports, on your own PC
       checkedAt: 2026-12-03
 seo:
-  title: "Clips Kitty: Open Source Opus Clip Alternative"
+  title: "Clips Kitty: Opus Clip Alternative"
   description: Clips Kitty turns long videos and streams into captioned 9:16 clips on your own PC, with local Whisper and a local LLM. AGPL-3.0, free on Windows.
 addedAt: 2026-11-15
 updatedAt: 2026-12-03

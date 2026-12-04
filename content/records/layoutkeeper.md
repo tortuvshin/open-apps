@@ -26,8 +26,9 @@ addedAt: 2026-10-26
 updatedAt: 2026-12-02
 submittedBy: tumingke0
 seo:
-  title: "LayoutKeeper: Open Source Mac Window Restorer"
-  description: "macOS menu bar app that saves window layouts per external monitor and restores positions, sizes, and Spaces on reconnect."
+  index: false
+  title: "LayoutKeeper: Mac Window Layout Restorer"
+  description: "LayoutKeeper is a GPL-3.0 menu bar app for macOS that saves window layouts per external monitor and restores positions, sizes and Spaces on reconnect."
 ---
 
 ## Why it is worth using or studying

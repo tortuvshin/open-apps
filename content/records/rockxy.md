@@ -59,8 +59,8 @@ relations:
       checkedAt: 2026-09-22
 seo:
   title: "Rockxy: HTTP Debugging Proxy for Mac"
-  description: Rockxy is a native macOS debugging proxy for inspecting HTTPS, API, WebSocket and
-    GraphQL traffic, with free builds on GitHub Releases. AGPL-3.0.
+  description: Rockxy is a native AGPL-3.0 macOS debugging proxy for inspecting HTTPS, API, WebSocket
+    and GraphQL traffic, with free builds on GitHub Releases.
 addedAt: 2026-08-27
 updatedAt: 2026-12-02
 source:

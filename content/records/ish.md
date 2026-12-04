@@ -37,7 +37,7 @@ caveats:
   - "The App Store version is old; recent fixes ship as TestFlight and GitHub pre-release builds."
 seo:
   title: "iSH: Linux Shell for iPhone and iPad"
-  description: iSH runs a Linux shell on your iPhone and iPad through x86 emulation, so you can use real command-line tools on a mobile device. GPL-3.0.
+  description: iSH runs a Linux shell on your iPhone and iPad through x86 emulation, so you can use real command-line tools on the go, under the GPL-3.0 license.
 addedAt: 2026-06-13
 updatedAt: 2026-12-02
 source:

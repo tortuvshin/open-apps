@@ -29,7 +29,7 @@ caveats:
   - Text editing is basic; PDF, Office and image previews are read-only.
 seo:
   title: "Glim: Markdown, PDF & Data Viewer for Mac"
-  description: Glim is a free macOS file viewer that opens Markdown, PDFs, images, JSON, CSV and source code in one workspace. Open source under the MIT licence.
+  description: Glim is a free macOS file viewer that opens Markdown, PDFs, images, JSON, CSV and source code in one workspace. Open source under the MIT license.
 addedAt: 2026-10-19
 updatedAt: 2026-12-02
 submittedBy: NeoPanic

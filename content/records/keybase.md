@@ -54,7 +54,7 @@ caveats:
   - Past phishing and proof-verification incidents hit users, though not the underlying crypto.
 seo:
   title: "Keybase: Encrypted Chat, Files and Identity"
-  description: Keybase ties encrypted chat and file sharing to verified social identities, with clients for desktop and mobile that are still released. BSD-3-Clause.
+  description: Keybase ties encrypted chat and file sharing to verified social identities, with BSD 3-Clause desktop and mobile clients that still get new releases.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

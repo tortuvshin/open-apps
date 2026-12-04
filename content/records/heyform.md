@@ -56,7 +56,7 @@ relations:
       quote: The open-source Typeform alternative
       checkedAt: 2026-09-29
 seo:
-  title: "HeyForm Review: Self-Hosted Typeform Alternative"
+  title: "HeyForm Review: Typeform Alternative"
   description: HeyForm builds conversational forms, surveys, quizzes and polls with logic, themes,
     analytics and webhooks. AGPL-3.0, self-hosted or on the hosted service.
 addedAt: 2026-09-29

@@ -56,7 +56,7 @@ relations:
       quote: linear-alternative
       checkedAt: 2026-09-29
 seo:
-  title: "Kaneo Review: Lightweight Linear Alternative"
+  title: "Kaneo Review: Simple Linear Alternative"
   description: Kaneo is a simple, self-hostable project manager with boards, lists, calendars and Gantt
     views, GitHub and Gitea rules, a REST API and MCP. MIT-licensed.
 addedAt: 2026-09-29

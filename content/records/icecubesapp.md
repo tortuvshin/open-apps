@@ -35,7 +35,7 @@ caveats:
   - The Vision Pro version mostly reuses the iPad layout rather than a spatial design.
 seo:
   title: "Ice Cubes: Mastodon App for iPhone and Mac"
-  description: Ice Cubes is a native SwiftUI Mastodon client for iPhone, iPad, Mac and Vision Pro, built and maintained mostly by one developer. AGPL-3.0.
+  description: Ice Cubes is a native AGPL-3.0 Mastodon client for iPhone, iPad, Mac and Vision Pro, built in SwiftUI and maintained mostly by one developer.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

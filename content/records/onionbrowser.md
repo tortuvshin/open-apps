@@ -40,8 +40,8 @@ caveats:
   - Tor hides the network path only; logging into accounts or keeping cookies can still identify you.
   - Distribution depends on the App Store, so a policy change could affect it.
 seo:
-  title: "Onion Browser: Tor Browser for iPhone and iPad"
-  description: Onion Browser is a privacy-focused web browser for iPhone and iPad that routes your browsing through the Tor anonymity network. Available on the App Store.
+  title: "Onion Browser: Tor Browser for iOS"
+  description: Onion Browser is a BSD-licensed web browser for iPhone and iPad that routes your browsing through the Tor anonymity network. Available on the App Store.
 addedAt: 2026-06-13
 updatedAt: 2026-12-03
 source:

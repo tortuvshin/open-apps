@@ -66,7 +66,7 @@ relations:
       quote: How does Kilo Code compare to GitHub Copilot?
       checkedAt: 2026-09-29
 seo:
-  title: "Kilo Code Review: Cursor & Copilot Alternative"
+  title: "Kilo Code Review: Cursor Alternative"
   description: Kilo Code is an MIT AI coding agent with autocomplete for VS Code, JetBrains and the
     terminal, using 500+ models, your own keys or local models.
 addedAt: 2026-09-29

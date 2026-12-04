@@ -64,8 +64,8 @@ relations:
       url: https://github.com/chidiwilliams/buzz
       checkedAt: 2026-09-29
 seo:
-  title: "Buzz Review: Offline Transcription with Whisper"
-  description: Buzz transcribes and translates audio, video and live speech offline with Whisper on Mac, Windows and Linux, with speaker labels and subtitle export. MIT.
+  title: "Buzz Review: Offline Whisper Transcription"
+  description: Buzz is an MIT-licensed app that transcribes and translates audio, video and live speech offline with Whisper on Mac, Windows and Linux, with subtitles.
 addedAt: 2026-09-29
 updatedAt: 2026-12-02
 source:

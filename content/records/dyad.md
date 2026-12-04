@@ -53,7 +53,7 @@ relations:
       quote: Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative
       checkedAt: 2026-09-29
 seo:
-  title: "Dyad Review: Local Lovable and v0 Alternative"
+  title: "Dyad Review: Local Lovable Alternative"
   description: Dyad builds apps from prompts on your own computer with your own AI keys or local models,
     on macOS, Windows and Linux. Apache-2.0 core, no sign-up.
 addedAt: 2026-09-29

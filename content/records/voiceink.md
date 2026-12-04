@@ -56,7 +56,7 @@ relations:
       quote: The best open-source alternative to Superwhisper & Wispr Flow.
       checkedAt: 2026-09-28
 seo:
-  title: "VoiceInk Review: Wispr Flow Alternative for Mac"
+  title: "VoiceInk Review: Wispr Flow Alternative"
   description: VoiceInk transcribes speech on your Mac with local models and adapts the text to each
     app you type in. GPL-3.0; official builds are paid.
 addedAt: 2026-09-28

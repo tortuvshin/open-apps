@@ -45,9 +45,9 @@ caveats:
   - Local models need capable hardware; larger models need more RAM and a good GPU or Apple Silicon.
   - An optional paid Pro tier (screen memory, meetings, dictation) is closed source and not part of the AGPL core.
 seo:
-  title: "Off Grid AI Desktop: Open Source Local AI App"
-  description: Off Grid AI Desktop runs open models for chat, image generation, voice and document
-    Q&A on macOS, Windows and Linux, with a local OpenAI-compatible API.
+  title: "Off Grid AI Desktop: Local AI App"
+  description: "Off Grid AI Desktop is an AGPL-3.0 app for open models: chat, images, voice and document
+    Q&A on Mac, Windows and Linux, with a local OpenAI-style API."
 addedAt: 2026-11-29
 updatedAt: 2026-12-03
 source:

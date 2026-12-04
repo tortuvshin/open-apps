@@ -39,8 +39,8 @@ caveats:
   - Building from source needs the newest Xcode and iOS SDK.
 seo:
   title: "Unwrap: Learn Swift on Your iPhone"
-  description: Unwrap is an iPhone app for learning Swift interactively, itself a native Swift app
-    with public source code you can build, read and learn from.
+  description: Unwrap is an MIT-licensed iPhone app for learning Swift interactively, itself a native
+    Swift app whose source code you can build, read and learn from.
 addedAt: 2026-06-13
 updatedAt: 2026-12-02
 source:

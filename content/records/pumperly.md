@@ -68,8 +68,9 @@ caveats:
   - A self-hosted copy starts with the price map only; routes and address search need Valhalla and
     Photon as well.
 seo:
+  index: false
   title: "Pumperly: Fuel Price and EV Route Planner"
-  description: Pumperly maps fuel prices and EV chargers and plans the cheapest fuel stops on your route, on web, iOS and Android with no account, or self-host. AGPL-3.0.
+  description: Pumperly is an AGPL-3.0 map of fuel prices and EV chargers that plans the cheapest stops on your route, on web, iOS and Android, no account needed.
 addedAt: 2026-10-13
 updatedAt: 2026-12-02
 source:

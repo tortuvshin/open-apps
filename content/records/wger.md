@@ -53,9 +53,9 @@ caveats:
   - Needs an account on a wger server; the default is the public wger.de instance, and self-hosting means running the wger backend.
   - Exercise and ingredient coverage depends on community contributions.
 seo:
-  title: "wger: Open Source Workout & Nutrition Tracker"
-  description: wger tracks workouts, body measurements and nutrition on Android, iOS and Linux, synced
-    with wger.de or your own server. On Google Play, F-Droid and Flathub.
+  title: "wger: Workout and Nutrition Tracker"
+  description: wger is an AGPL-3.0 workout and nutrition tracker for Android, iOS and Linux,
+    synced with wger.de or your server. On Google Play, F-Droid and Flathub.
 addedAt: 2026-06-07
 updatedAt: 2026-12-03
 source:

@@ -39,8 +39,8 @@ caveats:
   - No cloud sync; CSV export is the only way to move history to another device.
 seo:
   title: "Brethap: Breathing and Meditation Timer"
-  description: Brethap is a breathing and meditation timer with custom breathing patterns, tones,
-    vibration and a session log, for Android, Wear OS and web. GPL-3.0.
+  description: Brethap is a breathing and meditation timer with patterns, tones, vibration and a
+    session log on Android, Wear OS and web, under the GPL-3.0 license.
 addedAt: 2026-08-11
 updatedAt: 2026-12-03
 source:
