@@ -20,6 +20,7 @@ distribution:
       platform: macos
       label: Apple silicon and Intel DMGs
       url: https://github.com/ixiehao/LumaView/releases/latest
+      verified: true
 bestFor:
   - Browsing an existing image folder from Finder without importing it.
   - Checking EXIF information and quickly paging through PDFs or animations.

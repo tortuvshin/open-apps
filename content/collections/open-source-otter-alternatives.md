@@ -8,10 +8,10 @@ Otter.ai is a hosted meeting assistant: it transcribes meetings live with speake
 |---|---|---|---|---|---|
 | Main job | Dictation and meetings | Meetings and voice memos | Meetings | Recordings and live mic | Recordings and system audio |
 | Meeting detection | Zoom, Teams, FaceTime | "Call detected" banner (macOS) | PRO edition only | Not a meeting app | Not a meeting app |
-| Speaker labels | Yes | Yes | Planned for PRO | Yes | Yes |
+| Speaker labels | Yes | Yes | PRO edition only | Yes | Yes |
 | Summaries | Local or cloud model | Your chosen provider | Local, through Ollama | Through a plugin | Ollama or Claude API |
-| Platforms | macOS, Windows, Linux | macOS, Windows, Linux CLI | macOS, Windows | macOS, Windows, Linux | macOS, Windows, Linux |
-| Licence | MIT | MIT | MIT | MIT | MIT |
+| Platforms | macOS, Windows, Linux | macOS, Windows, Linux CLI | macOS, Windows, Linux | macOS, Windows, Linux | macOS, Windows, Linux |
+| License | MIT | MIT | MIT | MIT | MIT |
 
 - **Want Otter's whole meeting loop on your own machine?** OpenWhispr.
 - **Want your coding agent to remember your meetings?** Minutes.

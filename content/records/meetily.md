@@ -4,7 +4,7 @@ repoUrl: https://github.com/Zackriya-Solutions/meetily
 projectType: real-app
 category: productivity
 stack: tauri
-summary: An AI meeting assistant for macOS and Windows that records meetings, transcribes them live
+summary: An AI meeting assistant for macOS, Windows and Linux that records meetings, transcribes them live
   and writes summaries, with everything processed on your own machine. The community edition is a
   Rust and Tauri desktop app using local Whisper or Parakeet models for transcription and Ollama for
   summaries.
@@ -15,6 +15,7 @@ sourceDescription: Privacy first, AI meeting assistant with 4x faster Parakeet/W
 platforms:
   - macos
   - windows
+  - linux
   - desktop
 licenses:
   - mit
@@ -38,32 +39,33 @@ bestFor:
     macOS .dmg.
   - People already running Ollama who want summaries from the same local models.
 whyListed:
-  - The most-starred project in the local meeting-notes space, with installers for macOS and Windows
-    on every release.
+  - The most-starred project in the local meeting-notes space, with installers for macOS, Windows and
+    Linux on the latest release.
   - Live transcription and summarisation both run on local models in the community edition.
 caveats:
-  - Speaker diarization is mentioned in the repository description, but the README lists it as a
-    planned PRO feature, not part of the community edition.
-  - It does not describe itself as an Otter alternative; it is listed with them for doing the same
-    job locally.
-  - A paid Meetily PRO tier is promoted in the README for higher accuracy, advanced exports and team
-    features; this record covers the MIT community edition.
-  - The README lists Linux as supported, but the latest release ships macOS and Windows installers
-    only — expect to build from source on Linux.
+  - Speaker identification is mentioned in the repository description, but the README sells it as
+    part of the paid PRO edition, not the community edition.
+  - A paid Meetily PRO tier is promoted in the README for speaker identification, advanced exports,
+    meeting auto-detection and team features; this record covers the MIT community edition.
+  - The macOS build is for Apple Silicon only, and the Linux build needs x86_64 with glibc 2.35 or
+    newer.
   - Local transcription and a local LLM together need real hardware; summaries are only as good as
     the Ollama model you can run.
 relations:
   - type: alternative-to
     to: otter
     evidence:
-      type: editorial
+      type: self-described
       url: https://github.com/Zackriya-Solutions/meetily
-      checkedAt: 2026-09-29
+      quote: Open-source alternative to Granola, Otter and Fireflies.
+      checkedAt: 2026-12-05
   - type: alternative-to
     to: granola
     evidence:
-      type: editorial
-      checkedAt: 2026-09-22
+      type: self-described
+      url: https://github.com/Zackriya-Solutions/meetily
+      quote: Open-source alternative to Granola, Otter and Fireflies.
+      checkedAt: 2026-12-05
 seo:
   title: "Meetily Review: Local AI Meeting Assistant"
   description: Meetily records, transcribes and summarises meetings on your own Mac, Windows or Linux
@@ -84,7 +86,7 @@ curation:
   lenses: []
 visibility: keep
 ---
-Meetily is the most widely adopted open-source meeting assistant that keeps the whole pipeline — capture, live transcription, summary — on your own machine. Pick it if you are on Windows or want the local-only guarantee without configuring providers; be aware that the project also sells a PRO tier, and that Linux users should expect to build from source. Verified against the repository on 22 September 2026, at release v0.4.1.
+Meetily is the most widely adopted open-source meeting assistant that keeps the whole pipeline — capture, live transcription, summary — on your own machine. Pick it if you are on Windows or want the local-only guarantee without configuring providers; be aware that the project also sells a PRO tier, which is where speaker identification lives. Verified against the repository on 22 September 2026, at release v0.4.1; platforms, speaker identification and the PRO tier re-checked on 5 December 2026, at release v0.5.0.
 
 ## Everything local in the community edition
 
@@ -95,20 +97,20 @@ The repository description is blunt about the design: "100% local processing. no
 **A good fit**
 
 - Legal, healthcare, defence or client work where neither the audio nor the transcript may reach a third party.
-- Windows users. Every release ships `.exe` and `.msi` installers alongside the macOS `.dmg`.
+- Windows and Linux users. Release v0.5.0 ships `.exe` and `.msi` installers, a `.deb` and an AppImage alongside the macOS `.dmg`.
 - People who already run Ollama and want meeting summaries from the same models.
 
 **Look elsewhere**
 
 - You want a hosted model to write the summary. [anarlog](/apps/anarlog/) and [Humla](/apps/humla/) let you bring an API key; Meetily's community edition is built around local models.
-- You are on Linux and want an installer. The README lists Linux as supported, but v0.4.1 publishes macOS and Windows artefacts only.
+- You need to know who said what. Speaker identification is a PRO feature, not part of the MIT community edition.
 - Your machine cannot run a useful local LLM. Summary quality is capped by the Ollama model you can fit.
 
 ## How it compares
 
 | | Meetily | [anarlog](/apps/anarlog/) | [Humla](/apps/humla/) |
 |---|---|---|---|
-| Platforms | macOS, Windows | macOS, Windows, Linux | macOS (Apple Silicon) |
+| Platforms | macOS (Apple Silicon), Windows, Linux | macOS, Windows, Linux | macOS (Apple Silicon) |
 | Transcription | Local Whisper / Parakeet | On-device or a chosen provider | Local Whisper or a provider per language |
 | Summaries | Local, through Ollama | Local, your API key, or hosted | OpenAI or a local server |
 | Paid tier | Meetily PRO | Hosted AI and sync | Humla Cloud sync |
@@ -117,7 +119,7 @@ See all of them side by side in [open-source Granola alternatives](/collections/
 
 ## Licence in practice
 
-The community edition is MIT. The README promotes Meetily PRO for "enhanced accuracy, advanced exports, custom summary workflows, and team-ready features", so treat the repository as the free tier of a commercial product: the code you can read is the code you get, and the PRO features are not in it. More Tauri desktop apps are listed under [Tauri](/stacks/tauri/).
+The community edition is MIT. The README promotes Meetily PRO "for users who need speaker identification, API, MCP and other integrations, advanced exports, custom summary workflows, and team-ready features", so treat the repository as the free tier of a commercial product: the code you can read is the code you get, and the PRO features are not in it. More Tauri desktop apps are listed under [Tauri](/stacks/tauri/).
 
 ## Verified sources
 

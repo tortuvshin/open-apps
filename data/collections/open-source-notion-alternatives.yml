@@ -13,27 +13,27 @@ query:
 entries:
   - slug: appflowy
     pinned: true
-    note: Best for a Notion-style workspace everywhere. Pages, databases and AI on macOS, Windows, Linux, iOS and Android, with a guide for self-hosting the sync server. AGPL-3.0.
+    note: Best for a Notion-style workspace everywhere. Pages, databases and AI on macOS, Windows, Linux, iOS and Android, with the apps under AGPL-3.0. Self-hosting uses AppFlowy's closed-source commercial server, free for one user seat plus three guest editors.
   - slug: affine
-    note: Best if you think on a whiteboard as much as in documents. Docs, databases and an edgeless canvas are the same surface, with desktop apps and a Docker server. Open-core — the client is MIT, the server partly under an enterprise licence — and telemetry is on until you turn it off.
+    note: Best if you think on a whiteboard as much as in documents. Docs, databases and an edgeless canvas are the same surface, with desktop and mobile apps and a Docker server. Open-core — the client is MIT, the server partly under an enterprise license — and telemetry is on until you turn it off.
 ranking:
   preset: curated
 editorial:
-  introduction: Two open-source workspaces that cover what most teams use Notion for — pages, wikis and databases — with the data on your own devices or server. AppFlowy is the closest match on every platform; AFFiNE merges documents with a whiteboard.
+  introduction: Two open-source workspaces for pages, wikis and databases, with the data on your own devices or server. AppFlowy is the closest match to Notion; AFFiNE merges documents with a whiteboard.
   selectionNote: >-
     Workspace applications for documents and databases with an OSI-approved
-    licence for the core, downloadable builds and commits in the last 30 days.
+    license for the core, downloadable builds and commits in the last 30 days.
     Each record's relation to Notion is the project's own words or a repository
     topic. Checked against GitHub on 29 September 2026.
   lastReviewedAt: "2026-09-29"
 faq:
   - q: Is there an open-source Notion alternative I can self-host?
-    a: Yes. AppFlowy publishes a self-hosting guide for its server, and AFFiNE runs its server with Docker. Both also work locally without a server.
+    a: Yes, with limits. AFFiNE runs its server with Docker, with some features behind a subscription. AppFlowy's self-hosted server is a closed-source commercial build that is free for one user seat plus three guest editors; more seats need a paid license. Both apps also work locally without a server.
   - q: Which one has mobile apps?
-    a: AppFlowy ships iOS and Android apps alongside macOS, Windows and Linux builds.
+    a: Both. AppFlowy and AFFiNE ship iOS and Android apps alongside their macOS, Windows and Linux builds.
   - q: Are they fully open source?
-    a: AppFlowy is AGPL-3.0. AFFiNE's client is MIT, but parts of its server are under an enterprise licence, and some features need a subscription.
+    a: The apps are. AppFlowy's apps are AGPL-3.0, but its current self-hosted server is closed source. AFFiNE's client is MIT, parts of its server are under an enterprise license, and some features need a subscription.
 seo:
   index: true
   title: "Open Source Notion Alternatives: Self-Hosted & Local-First"
-  description: AppFlowy and AFFiNE compared — open-source, local-first workspaces for docs, wikis and databases that you can self-host instead of Notion.
+  description: "AppFlowy and AFFiNE compared: open-source Notion alternatives for pages, wikis and databases, offline or self-hosted, with seat and license limits noted."

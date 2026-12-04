@@ -6,12 +6,12 @@ Notion is a hosted workspace where pages, wikis and databases live together, wit
 
 | | [AppFlowy](/apps/appflowy/) | [AFFiNE](/apps/affine/) |
 |---|---|---|
-| Platforms | macOS, Windows, Linux, iOS, Android | macOS, Windows, Linux, web (desktop builds and a web app) |
+| Platforms | macOS, Windows, Linux, iOS, Android | macOS, Windows, Linux, iOS, Android, web |
 | Stand-out | Closest to Notion's pages and databases | Docs and whiteboard on one canvas |
-| Self-hosting | Documented server | Docker server |
-| Licence | AGPL-3.0 | MIT client, enterprise-licensed server parts |
+| Self-hosting | Closed-source commercial server; free tier is one user seat plus three guests | Docker server; some features need a subscription |
+| License | AGPL-3.0 apps | MIT client, enterprise-licensed server parts |
 
-- **Want Notion's shape on every device, phone included?** AppFlowy.
+- **Want Notion's pages and databases, nothing more?** AppFlowy.
 - **Plan on a whiteboard and write in the same place?** AFFiNE.
 
 ## Not listed and why

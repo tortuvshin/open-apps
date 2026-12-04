@@ -116,7 +116,7 @@ Transcription and the summary model are separate settings. You can transcribe lo
 
 | | anarlog | [Meetily](/apps/meetily/) | [Humla](/apps/humla/) | [Loofah](/apps/loofah/) |
 |---|---|---|---|---|
-| Platforms | macOS, Windows, Linux | macOS, Windows | macOS (Apple Silicon) | macOS (Apple Silicon) |
+| Platforms | macOS, Windows, Linux | macOS (Apple Silicon), Windows, Linux | macOS (Apple Silicon) | macOS (Apple Silicon) |
 | Licence | MIT, enterprise parts commercial | MIT, paid PRO tier | MIT, paid cloud sync | MIT |
 | Storage | Local SQLite | Local | Local | Markdown files |
 | Hosted option | Opt-in | PRO | Opt-in providers | None |

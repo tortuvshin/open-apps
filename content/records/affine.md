@@ -16,6 +16,8 @@ platforms:
   - windows
   - linux
   - web
+  - ios
+  - android
 licenses:
   - mit
   - mpl-2.0
@@ -33,6 +35,16 @@ distribution:
       label: AFFiNE web app
       url: https://app.affine.pro
       verified: true
+    - type: app-store
+      platform: ios
+      label: App Store
+      url: https://apps.apple.com/us/app/affine-notes-whiteboard-ai/id6736937980
+      verified: true
+    - type: play-store
+      platform: android
+      label: Play Store
+      url: https://play.google.com/store/apps/details?id=app.affine.pro
+      verified: true
     - type: self-host
       label: Self-host with Docker
       url: https://docs.affine.pro/self-host-affine
@@ -49,11 +61,11 @@ bestFor:
 whyListed:
   - Docs and whiteboard are one canvas, not two tools stitched together.
   - Local-first, with real-time collaboration on web and desktop clients.
-  - Desktop apps for macOS, Windows and Linux, and a Docker server you can self-host.
+  - Desktop apps for macOS, Windows and Linux, iOS and Android apps, and a Docker server you can self-host.
 caveats:
-  - Open-core. The client is MIT, but `packages/backend` and `packages/common/native` fall under
-    AFFiNE's Enterprise Edition licence; code shipped in the Community Edition is MPL-2.0 under that
-    licence, and Enterprise-only features need a subscription.
+  - Open-core. The client is MIT, but the server and its native components fall under AFFiNE's
+    Enterprise Edition license; code shipped in the Community Edition is MPL-2.0 under that license,
+    and Enterprise-only features need a subscription.
   - Telemetry and error reporting are on in the app until you turn them off in settings.
   - Contributors must sign a Contributor License Agreement.
 relations:
@@ -110,7 +122,7 @@ AFFiNE is the open-source workspace to look at if you use both Notion and Miro: 
 **Look elsewhere**
 
 - You only need quick diagrams. [Excalidraw](/apps/excalidraw/) is smaller and fully MIT.
-- You want a Notion alternative with mobile apps and an AGPL server. [AppFlowy](/apps/appflowy/) is the closer match.
+- You want Notion's pages and databases without the whiteboard, in an AGPL-3.0 app. [AppFlowy](/apps/appflowy/) is the closer match.
 
 ## How it compares
 

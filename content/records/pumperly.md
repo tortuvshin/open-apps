@@ -2,6 +2,7 @@
 submittedBy: GeiserX
 name: Pumperly
 repoUrl: https://github.com/GeiserX/Pumperly
+logoUrl: https://raw.githubusercontent.com/GeiserX/Pumperly/main/src/app/icon.svg
 projectType: real-app
 category: travel
 stack: react

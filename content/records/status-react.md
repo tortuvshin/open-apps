@@ -1,13 +1,13 @@
 ---
-name: Status
+name: Status Legacy
 repoUrl: https://github.com/status-im/status-legacy
 projectType: real-app
 category: communication
 stack: react-native
-summary: A private messenger, Ethereum wallet and Web3 browser in one app for iOS and Android, built
-  on decentralized protocols instead of a central server. The mobile app is written in React
-  Native and licensed MPL-2.0.
-description: A private messenger, Ethereum wallet and Web3 browser in one app for iOS and Android.
+summary: The archived codebase of the original Status mobile app, a private messenger, Ethereum
+  wallet and Web3 browser for iOS and Android. It was written in ClojureScript on top of React
+  Native and is licensed MPL-2.0; the current Status app is built from status-im/status-app.
+description: The archived code of the original Status messenger, Ethereum wallet and Web3 browser for iOS and Android.
 sourceDescription: a free (libre) open source, mobile OS for Ethereum
 platforms:
   - android
@@ -26,7 +26,9 @@ tags:
   - privacy
 bestFor: []
 whyListed: []
-caveats: []
+caveats:
+  - "Archived: the README says this codebase is deprecated and that the new mobile codebase lives at
+    status-im/status-app (https://github.com/status-im/status-app)."
 seo:
   title: "Status Legacy: Archived Ethereum Messenger"
   description: Status Legacy is the archived MPL-2.0 code of the Status messenger, Ethereum wallet and
@@ -44,7 +46,6 @@ curation:
   reviewedAt: 2026-06-07T23:19:27+08:00
   labels:
     - mature
-    - hot
   lenses: []
 visibility: keep
 ---

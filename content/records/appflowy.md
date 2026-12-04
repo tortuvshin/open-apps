@@ -20,18 +20,23 @@ licenses:
   - agpl-3.0
 links:
   github: https://github.com/AppFlowy-IO/AppFlowy
+  website: https://appflowy.com
 distribution:
   channels:
+    - type: github-releases
+      label: Desktop apps for macOS, Windows and Linux
+      url: https://github.com/AppFlowy-IO/AppFlowy/releases/latest
+      verified: true
     - type: app-store
       platform: ios
       label: App Store
       url: https://apps.apple.com/us/app/appflowy/id6457261352
-      verified: false
+      verified: true
     - type: play-store
       platform: android
       label: Play Store
-      url: https://play.google.com/store/apps/details?id=io.appflowy.appflowy&pli=1
-      verified: false
+      url: https://play.google.com/store/apps/details?id=io.appflowy.appflowy
+      verified: true
 tags:
   - blog
   - confluence-alternative
@@ -48,8 +53,8 @@ whyListed:
   - Writes go to a local database first, so notes stay on your device and sync is optional.
   - One app runs on macOS, Windows, Linux, iOS and Android.
 caveats:
-  - The free self-hosted server covers one user seat plus a few guests; more seats need a paid
-    commercial license.
+  - The self-hosted server is now a closed-source commercial build; its free tier covers one user
+    seat plus up to three guest editors, and more seats need a paid commercial license.
   - Sync has a history of data-loss reports, so keep your own backups.
   - Notion import brings over pages but not Notion databases.
   - Hosted data uses server-side encryption, not end-to-end encryption.
@@ -126,10 +131,11 @@ slash menus, and database views.
 The "local-first" claim is real. Writes go to local SQLite first, then
 sync to the server. The Yrs CRDT (the Rust port of Yjs) handles conflict
 resolution. But the open-source product is not the same product as the
-hosted one. The community-edition `AppFlowy-Cloud` is AGPL-3.0 and freely
-self-hostable, **but** the documented self-host tier is **one user seat
-plus three guest editors**. Larger seats require a per-server commercial
-license (`SELF_HOST_LICENSE_AGREEMENT.md`) at $11.88/month/server with
+hosted one. The open-source `AppFlowy-Cloud` server (AGPL-3.0) is now
+archived, and its README sends self-hosters to AppFlowy's commercial
+self-hosted build, a closed-source fork with proprietary features. Its
+free tier is **one user seat plus up to three guest editors**. Larger
+seats require a per-server commercial license at $11.88/month/server with
 annual renewal. The desktop and mobile clients remain AGPL-3.0.
 
 This is a real open-core split. The framework maintainers are explicit
@@ -192,8 +198,9 @@ broken." The right mental model is "import pages, not workspaces."
 
 ## Deployment notes
 
-The reference install is the `AppFlowy-Cloud` Docker Compose stack:
-`appflowy_cloud` (the Rust server), `gotrue` (auth), `postgres`, `minio`
+Self-hosting now starts from the Docker Compose setup in the
+`AppFlowy-SelfHost-Commercial` repository; the archived `AppFlowy-Cloud`
+stack it replaced ran `appflowy_cloud` (the Rust server), `gotrue` (auth), `postgres`, `minio`
 (or any S3), `redis`, and a reverse proxy. The maintainers publish a
 self-hosting security guide with an automated backup script that covers
 PostgreSQL dump, MinIO storage, and `.env` (daily cron @ 02:00, 30-day

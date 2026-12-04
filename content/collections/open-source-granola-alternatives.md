@@ -6,7 +6,7 @@ Granola is a hosted AI notepad for meetings: you type rough notes during a call,
 
 | | [anarlog](/apps/anarlog/) | [Meetily](/apps/meetily/) | [Humla](/apps/humla/) | [Loofah](/apps/loofah/) | [Minutes](/apps/minutes/) | [OpenWhispr](/apps/openwhispr/) |
 |---|---|---|---|---|---|---|
-| Platforms | macOS, Windows, Linux | macOS, Windows | Apple Silicon Mac | Apple Silicon Mac (CLI on Linux) | Apple Silicon Mac, Windows (CLI on Linux) | macOS, Windows, Linux |
+| Platforms | macOS, Windows, Linux | Apple Silicon Mac, Windows, Linux | Apple Silicon Mac | Apple Silicon Mac (CLI on Linux) | Apple Silicon Mac, Windows (CLI on Linux) | macOS, Windows, Linux |
 | Local transcription | On supported Macs | Whisper or Parakeet | Whisper, per language | On-device | Whisper or Parakeet | Whisper, Parakeet and others |
 | Summary model | Local, your key, or hosted | Local, through Ollama | OpenAI or a local server | Your chosen LLM | Your chosen provider | Local model or your key |
 | Where notes live | Local SQLite | Local | Local | Markdown files | Markdown files | Local, optional cloud sync |

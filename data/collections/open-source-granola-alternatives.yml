@@ -15,7 +15,7 @@ entries:
     pinned: true
     note: Best for teams that are not all on Macs. macOS, Windows and Linux builds, no bot in the call, notes in local SQLite, and a separate choice of transcription and summary model. Its team now builds another product.
   - slug: meetily
-    note: Best when nothing may leave the machine. The community edition transcribes with local Whisper or Parakeet and summarises through Ollama, on macOS and Windows. Needs hardware that can run a useful local model, and a paid PRO tier sits beside it.
+    note: Best when nothing may leave the machine. The community edition transcribes with local Whisper or Parakeet and summarises through Ollama, on macOS, Windows and Linux. Needs hardware that can run a useful local model, and a paid PRO tier sits beside it.
   - slug: humla
     note: Best for meetings in more than one language on an Apple Silicon Mac. Pick a transcription engine per language, keep your voice and the other side on separate streams, identify speakers offline. A young, one-developer project.
   - slug: loofah
@@ -27,12 +27,12 @@ entries:
 ranking:
   preset: curated
 editorial:
-  introduction: Six MIT-licensed meeting notetakers that record on your own computer instead of sending a bot into the call. anarlog and OpenWhispr cover all three desktop systems; Meetily keeps the whole pipeline local; Minutes writes Markdown your AI agents can search; Humla and Loofah are the Mac-only picks.
+  introduction: Six MIT-licensed meeting notetakers that record on your own computer instead of sending a bot into the call. anarlog, OpenWhispr and Meetily cover all three desktop systems, Minutes writes Markdown your AI agents can search, and Humla and Loofah are the Mac-only picks.
   selectionNote: >-
-    Desktop apps that take AI meeting notes, with an OSI-approved licence, a
+    Desktop apps that take AI meeting notes, with an OSI-approved license, a
     release in the last 90 days and a downloadable build. Each record's
     relation to Granola is either the project's own words, a repository topic,
-    or marked as the editor's match. Stars, licences and releases were checked
+    or marked as the editor's match. Stars, licenses and releases were checked
     against GitHub on 22 September 2026; Minutes and OpenWhispr on
     29 September 2026.
   lastReviewedAt: "2026-09-29"
@@ -40,7 +40,7 @@ faq:
   - q: Is there an open-source Granola alternative that runs fully offline?
     a: Meetily's community edition is built for it — local Whisper or Parakeet for transcription and Ollama for summaries. anarlog and Humla can also run locally once you choose an on-device transcription model and a local LLM server, but both offer hosted providers too.
   - q: Which of these work on Windows or Linux?
-    a: anarlog and OpenWhispr ship builds for macOS, Windows and Linux. Meetily ships macOS and Windows installers, and Minutes has a Windows desktop build and a Linux CLI. Humla and the Loofah desktop app are Apple Silicon only.
+    a: anarlog, OpenWhispr and Meetily ship builds for macOS, Windows and Linux, and Minutes has a Windows desktop build and a Linux CLI. Humla and the Loofah desktop app are Apple Silicon only.
   - q: Do these apps join the call as a bot?
     a: anarlog, Humla, Loofah, Minutes and OpenWhispr record the audio on your own device, so nothing appears in the participant list.
   - q: Are they really open source?
@@ -48,4 +48,4 @@ faq:
 seo:
   index: true
   title: "Open Source Granola Alternatives: Self-Hosted & Local"
-  description: anarlog, Meetily, Humla and Loofah compared — MIT-licensed meeting notetakers that record on your own computer, with local transcription and no bot in the call.
+  description: "anarlog, Meetily, Humla and Loofah compared: open-source Granola alternatives that take meeting notes on your own computer, with no bot in the call."

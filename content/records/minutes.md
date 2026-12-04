@@ -110,7 +110,7 @@ Minutes treats meetings as memory for your AI tools. It records meetings, calls,
 
 | | Minutes | [anarlog](/apps/anarlog/) | [Meetily](/apps/meetily/) | [OpenWhispr](/apps/openwhispr/) |
 |---|---|---|---|---|
-| Platforms | macOS, Windows (CLI on Linux) | macOS, Windows, Linux | macOS, Windows | macOS, Windows, Linux |
+| Platforms | macOS, Windows (CLI on Linux) | macOS, Windows, Linux | macOS (Apple Silicon), Windows, Linux | macOS, Windows, Linux |
 | Where notes live | Markdown files | Local SQLite | Local | Local, optional cloud sync |
 | Summary model | Your chosen provider | Local, your key, or hosted | Local, through Ollama | Local or cloud |
 | Licence | MIT | MIT plus enterprise code | MIT, paid PRO tier | MIT, paid cloud plans |
