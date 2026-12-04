@@ -14,14 +14,15 @@ import { buttonClass } from '../lib/classnames.ts';
 
 const slug = indexSlug();
 const title = `Page Not Found | ${siteConfig.name}`;
-const description = `That page doesn't exist on ${siteConfig.name}.`;
+// Promise only what the page links to: search and the full list.
+const description = `That page isn't on ${siteConfig.name}. Search the directory or browse all open-source ${slug}.`;
 ---
 
 <BaseLayout
   title={title}
   description={description}
   site={siteConfig}
-  noindex
+  robots="noindex,follow"
 >
   {/* One recovery hierarchy: search is the primary tool, Browse the
       single button action, home a quiet text link — no three
@@ -36,8 +37,8 @@ const description = `That page doesn't exist on ${siteConfig.name}.`;
         Page not found
       </h1>
       <p class="mx-auto m-0 mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">
-        The page you're looking for doesn't exist on {siteConfig.name}.
-        It may have been moved, renamed, or never existed.
+        We couldn't find that page. If an app was renamed or removed,
+        search for it below or browse the directory.
       </p>
 
       <form
@@ -46,18 +47,30 @@ const description = `That page doesn't exist on ${siteConfig.name}.`;
         action={`/${slug}/`}
         method="get"
       >
-        <SearchField class="flex-1" label="Search" placeholder={`Search ${slug}...`} id="not-found-search" />
+        <SearchField class="flex-1" label={`Search ${slug}`} placeholder={`Search ${slug}…`} id="not-found-search" />
         <button type="submit" class={buttonClass("primary", "bare", "h-10 px-4 text-sm max-sm:min-h-11")}>
           Search
         </button>
       </form>
 
       <div class="mt-6 flex flex-wrap items-center justify-center gap-4">
-        <a href={`/${slug}/`} class={buttonClass("secondary", "sm")}>Browse {slug}</a>
+        <a href={`/${slug}/`} class={buttonClass("secondary", "sm")}>Browse all {slug}</a>
         <a href="/" class="text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
           Back to home
         </a>
       </div>
     </div>
   </section>
+  {/* Static page: the missed address is only known in the browser.
+      Fill the search with its last segment ("/apps/old-name/" → "old name"). */}
+  <script is:inline>
+    (() => {
+      const input = document.getElementById('not-found-search');
+      const last = location.pathname.split('/').filter(Boolean).pop() ?? '';
+      if (!input || input.value || !last || /^404(\.html)?$/.test(last)) return;
+      try {
+        input.value = decodeURIComponent(last).replace(/\.html?$/, '').replace(/[-_]+/g, ' ').trim();
+      } catch {}
+    })();
+  </script>
 </BaseLayout>

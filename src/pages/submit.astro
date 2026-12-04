@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse } from "yaml";
 import siteConfig from "@grove/generated/site-config.json";
-import { getSubmissionPageModel } from "@grove-dev/astro/server";
+import { getSubmissionPageModel, seoTitle } from "@grove-dev/astro/server";
 import BaseLayout from "../layouts/base-layout.astro";
 import Container from "../layouts/container.astro";
 import SubmissionClient from "../components/SubmissionClient.astro";
@@ -19,9 +19,7 @@ const channelOptions = parse(
 
 const {
   singular,
-  title,
   description,
-  seo,
   repoUrl,
   copy,
   fields,
@@ -33,6 +31,10 @@ const {
   licenseOptions,
   taxonomy,
 } = getSubmissionPageModel(siteConfig);
+// A form, kept out of search but not a dead end for crawlers.
+const pageTitle = seoTitle("Submit an Open Source App", siteConfig.name);
+const pageDescription = `Add an open source app to ${siteConfig.name}: paste its GitHub URL, check the preview and open one pull request. A maintainer reviews every submission.`;
+const siteRepo = siteConfig.repoUrl?.replace(/\/$/, "");
 const goodSubmissions = [
   ...(copy.good?.length
     ? copy.good
@@ -62,14 +64,14 @@ const hint = "text-2xs leading-relaxed text-muted-foreground";
 const steps = [
   { id: "repo", title: "Repository", text: "Paste the GitHub URL" },
   { id: "details", title: "Details", text: "Say what it is and why it matters" },
-  { id: "review", title: "Open the pull request", text: "Check the preview, open one PR" },
+  { id: "review", title: "Open the pull request", text: "Check the preview, then send it on GitHub" },
 ];
 ---
 
 <BaseLayout
-  title={title}
-  description={description}
-  noindex={seo.noindex}
+  title={pageTitle}
+  description={pageDescription}
+  robots="noindex,follow"
   site={siteConfig}
   submitHref="/submit/"
 >
@@ -85,8 +87,12 @@ const steps = [
         <p class="m-0 mt-3 max-w-[62ch] text-[1rem] leading-relaxed text-muted-foreground">
           {copy.description ?? description}
         </p>
+        <p class="m-0 mt-2 max-w-[62ch] text-sm leading-relaxed text-muted-foreground">
+          Listed: real {singular}s people can install or run, with a public repository and an OSI-approved license.
+          Not listed: libraries, tutorials and closed source. <a href="#good-fit" class="font-medium text-foreground underline decoration-border underline-offset-2 hover:decoration-foreground">Full checklist</a>
+        </p>
         <ul class="m-0 mt-5 flex list-none flex-wrap gap-2 p-0 text-2xs">
-          {["No account on this site", "Reviewed by a person", "Credited on the app page", "README badge for maintainers"].map((item) => (
+          {["Needs only a GitHub account", "Reviewed by a person", "Credited on the app page"].map((item) => (
             <li class="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-2.5 py-1 font-medium text-foreground">
               <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" fill="currentColor" class="text-success"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z" /></svg>
               {item}
@@ -141,9 +147,9 @@ const steps = [
         {/* ── 2. Details ──────────────────────────────── */}
         <section aria-labelledby="step-details" class="rounded-[var(--radius-lg)] border border-border bg-card p-5 sm:p-6">
           <h2 id="step-details" class="m-0 flex items-center gap-2 text-[1.0625rem] font-semibold text-foreground">
-            <span class="text-muted-foreground">2.</span> About the app
+            <span class="text-muted-foreground">2.</span> Details
           </h2>
-          <p class="m-0 mt-1 text-2xs text-muted-foreground">Filled from GitHub where possible — edit anything that reads like a README.</p>
+          <p class="m-0 mt-1 text-2xs text-muted-foreground">Filled from GitHub where possible. Rewrite anything that sounds like marketing copy in plain words.</p>
 
           <div class="mt-5 grid gap-5">
             <div class="grid grid-cols-1 items-start gap-4 sm:grid-cols-[minmax(0,1fr)_14rem]">
@@ -154,7 +160,7 @@ const steps = [
               <label class="grid gap-1.5">
                 <span class={labelText}>Page address</span>
                 <input id="item-slug" type="text" class={`${control} font-mono`} />
-                <span class={hint}>/apps/<em>this</em>/ — from the repo name.</span>
+                <span class={hint}>Becomes /apps/<em>this</em>/. Taken from the repository name.</span>
               </label>
             </div>
 
@@ -218,7 +224,7 @@ const steps = [
 
             <details class="group rounded-[var(--radius)] border border-border bg-background">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-medium text-foreground [&::-webkit-details-marker]:hidden">
-                <span>Add more detail <span class="font-normal text-muted-foreground">— optional: tags, licence, website, store links, a longer review</span></span>
+                <span>Add more detail <span class="font-normal text-muted-foreground">— optional: tags, license, website, store links, a longer review</span></span>
                 <span aria-hidden="true" class="text-muted-foreground transition-transform group-open:rotate-45">+</span>
               </summary>
               <div class="grid gap-5 border-t border-border px-4 pb-5 pt-4">
@@ -232,7 +238,7 @@ const steps = [
                 <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   {fields.license && licenseOptions.length > 0 && (
                     <label class="grid gap-1.5">
-                      <span class={labelText}>Licence</span>
+                      <span class={labelText}>License</span>
                       <select id="item-license" class={control}>
                         <option value="">Detected from the repository</option>
                         {licenseOptions.map((option) => <option value={option.id}>{option.label}</option>)}
@@ -268,7 +274,7 @@ const steps = [
                 <label class="grid gap-1.5">
                   <span class={labelText}>What should people watch out for?</span>
                   <textarea id="watch-out" rows="2" class={`${control} resize-y`} placeholder="No cloud sync between devices"></textarea>
-                  <span class={hint}>Limits, missing features or licence caveats — one per line.</span>
+                  <span class={hint}>Limits, missing features or license caveats — one per line.</span>
                 </label>
                 <label class="grid gap-1.5">
                   <span class={labelText}>Longer review for the app page</span>
@@ -285,7 +291,7 @@ const steps = [
       <aside class="flex flex-col gap-4 lg:sticky lg:top-20" aria-labelledby="step-review">
         <section class="rounded-[var(--radius-lg)] border border-border bg-card p-5">
           <h2 id="step-review" class="m-0 flex items-center gap-2 text-[1.0625rem] font-semibold text-foreground">
-            <span class="text-muted-foreground">3.</span> Preview and open the PR
+            <span class="text-muted-foreground">3.</span> Open the pull request
           </h2>
 
           <div id="preview-card" class="mt-4 rounded-[var(--radius)] border border-border bg-background p-4">
@@ -308,7 +314,7 @@ const steps = [
               ...(fields.category ? [["category", "Category chosen"]] : []),
               ...(fields.stack ? [["stack", "Primary stack chosen"]] : []),
               ...(fields.platforms ? [["platforms", "At least one platform"]] : []),
-              ["why", "Why it is worth listing"],
+              ["why", "Why it's worth listing"],
               ["credit", "Your GitHub username (optional)"],
             ].map(([key, label]) => (
               <li data-check={key} data-ok="false" class="group flex items-center gap-2 text-muted-foreground data-[ok=true]:text-foreground">
@@ -324,7 +330,7 @@ const steps = [
             <a id="open-pr-link" href="#" target="_blank" rel="noopener" class={buttonClass("primary", "md", "w-full justify-center pointer-events-none opacity-50")}>
               Open pull request on GitHub
             </a>
-            <button id="copy-yaml" type="button" disabled class={buttonClass("ghost", "sm", "w-full justify-center pointer-events-none opacity-50")}>Copy the file instead</button>
+            <button id="copy-yaml" type="button" disabled class={buttonClass("ghost", "sm", "w-full justify-center pointer-events-none opacity-50")}>Copy the app file instead</button>
           </div>
           <p id="submit-status" class="m-0 mt-3 min-h-5 text-2xs text-muted-foreground" aria-live="polite"></p>
 
@@ -341,8 +347,8 @@ const steps = [
           <h2 class="m-0 text-sm font-semibold text-foreground">What happens next</h2>
           <ol class="m-0 mt-3 flex list-none flex-col gap-3 p-0 text-2xs leading-relaxed text-muted-foreground">
             {[
-              ["GitHub opens with the file ready.", "Commit it to a fork and open the pull request — one file, content/records/<slug>.md."],
-              ["A bot checks it within a minute.", "It posts one review comment: duplicates, links, taxonomy, star count."],
+              ["GitHub opens with the app file ready.", "Confirm it and GitHub turns it into a pull request: one new file for this app."],
+              ["A bot checks it within a minute.", "It posts one comment: duplicates, links, category and star count."],
               ["A maintainer reviews and merges.", "Install links are verified by hand before they show."],
               ["The app goes live and credits you.", "The page shows “Submitted by @you”, and maintainers get a README badge."],
             ].map(([head, text], i) => (
@@ -352,9 +358,17 @@ const steps = [
               </li>
             ))}
           </ol>
+          {siteRepo && (
+            <p class="m-0 mt-4 border-t border-border pt-3 text-2xs leading-relaxed text-muted-foreground">
+              Rather not use pull requests?{" "}
+              <a href={`${siteRepo}/issues/new?template=record_submission.md`} target="_blank" rel="noopener" class="font-medium text-foreground underline decoration-border underline-offset-2 hover:decoration-foreground">Suggest the app in an issue<span class="sr-only"> (opens GitHub)</span></a>
+              {" "}or read the{" "}
+              <a href={`${siteRepo}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener" class="font-medium text-foreground underline decoration-border underline-offset-2 hover:decoration-foreground">contribution guidelines<span class="sr-only"> (opens GitHub)</span></a>.
+            </p>
+          )}
         </section>
 
-        <details class="group rounded-[var(--radius-lg)] border border-border bg-card">
+        <details id="good-fit" open class="group rounded-[var(--radius-lg)] border border-border bg-card">
           <summary class="flex cursor-pointer list-none items-center justify-between px-5 py-4 text-sm font-semibold text-foreground [&::-webkit-details-marker]:hidden">
             Is it a good fit?
             <span aria-hidden="true" class="text-muted-foreground transition-transform group-open:rotate-45">+</span>

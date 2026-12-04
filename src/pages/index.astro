@@ -2,12 +2,13 @@
 /**
  * Home page.
  *
- * Structure: Hero → Trending now → StackGrid → CategoryGrid →
- * CollectionTeaser → Recently added → ContributorsGrid →
+ * Structure: Hero → alternatives chips → Most active → StackGrid →
+ * CategoryGrid → CollectionTeaser → Recently added → ContributorsGrid →
  * OriginalCollection → FinalCta.
  *
- * The order follows how people search: what's moving, then by stack,
- * then by what the app does, then the curated lists. "Trending now"
+ * The order follows how people search: the product they want to
+ * replace, what's moving, then by stack, then by what the app does,
+ * then the curated lists. "Most active"
  * is the top of the `trending-open-source-apps` collection — same
  * query, same ranking — so the strip and its "view all" page can
  * never disagree. Neither lens comes from `getHomePageModel`, whose
@@ -36,9 +37,13 @@ import {
   recordsToCollectionEntries,
   seoTitle,
 } from "@grove-dev/astro/server";
-import { applySort, runCollection } from "@grove-dev/core";
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { applySort, recordIndexable, recordIndexInput, runCollection } from "@grove-dev/core";
+import type { RecordIndexPolicy } from "@grove-dev/core";
 import { HOME_TITLE } from "../lib/seo";
 import type { IndexRecord } from "@grove-dev/core";
+import Container from "../layouts/container.astro";
 import records from "@grove/generated/records.json";
 import indexPayload from "@grove/generated/records.index.json";
 import siteConfig from "@grove/generated/site-config.json";
@@ -73,10 +78,40 @@ const trendingList: IndexRecord[] = trending
   : applySort(projects, "recently-updated").slice(0, 6);
 // Dedupe so a single record never renders as two cards on one page.
 const trendingSlugs = new Set(trendingList.map((record) => record.slug));
+
+// "Recently added" only headlines pages offered to search engines: the
+// same `recordIndexable` decision the app page's robots meta uses
+// (a small unreviewed app with `seo.index: false` stays off the home page).
+type FullRecord = { slug: string; content?: string } & Parameters<typeof recordIndexInput>[0];
+const hasBody = (path?: string) => {
+  if (!path) return false;
+  const file = resolve(path);
+  if (!existsSync(file)) return false;
+  return readFileSync(file, "utf8").replace(/^---\n[\s\S]*?\n---/, "").trim().length > 0;
+};
+const indexPolicy = (siteConfig as { seo?: { recordIndexPolicy?: RecordIndexPolicy } }).seo?.recordIndexPolicy;
+const indexableSlugs = new Set(
+  ((records as { records: unknown[] }).records as FullRecord[])
+    .filter((record) => recordIndexable(recordIndexInput(record, hasBody(record.content)), indexPolicy))
+    .map((record) => record.slug),
+);
 const newList = applySort(
-  projects.filter((record) => !trendingSlugs.has(record.slug)),
+  projects.filter((record) => !trendingSlugs.has(record.slug) && indexableSlugs.has(record.slug)),
   "recently-added",
 ).slice(0, 6);
+
+// Alternatives hubs people search for by product name, shown right under
+// the hero. Only hubs that exist are linked.
+const ALTERNATIVE_HUBS = [
+  ["ChatGPT", "open-source-chatgpt-alternatives"],
+  ["Notion", "open-source-notion-alternatives"],
+  ["Figma", "open-source-figma-alternatives"],
+  ["Cursor", "open-source-cursor-alternatives"],
+  ["Jira", "open-source-jira-alternatives"],
+  ["Google Analytics", "open-source-google-analytics-alternatives"],
+] as const;
+const collectionSlugs = new Set(allCollections.map((collection) => collection.slug));
+const alternativeHubs = ALTERNATIVE_HUBS.filter(([, hubSlug]) => collectionSlugs.has(hubSlug));
 
 const { stacks, categories } = home;
 
@@ -92,9 +127,9 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
   site={siteConfig}
 >
   <Hero
-    name={`Discover real open-source ${itemPlural}`}
-    tagline="compared side by side."
-    description={`Browse ${itemPlural} you can run, study and contribute to — organized by stack, category, platform, activity and maturity.`}
+    name={`Open-source ${itemPlural} and alternatives,`}
+    tagline="reviewed."
+    description={`Browse open-source ${itemPlural} you can run, study and contribute to, by stack and category, with notes on license and install.`}
     eyebrow={`A directory of real curated ${itemPlural}`}
     stats={{
       totalApps: stats.apps,
@@ -107,7 +142,6 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     searchHref={`/${slug}/`}
     searchPlaceholder={`Search ${itemPlural}, stacks, or categories...`}
     quickFilters={[
-      { label: "Trending", href: `/collections/${TRENDING_SLUG}/` },
       { label: "Recently added", href: `/${slug}/?sort=recently-added` },
       { label: "Most starred", href: `/${slug}/?sort=most-starred` },
     ]}
@@ -119,16 +153,47 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     <HeroProof slot="proof" variant="row" contributors={contributors} />
   </Hero>
 
+  {alternativeHubs.length > 0 && (
+    <nav aria-labelledby="alternatives-heading" class="pb-8">
+      <Container>
+        <div class="flex flex-wrap items-center gap-2">
+          <h2 id="alternatives-heading" class="m-0 mr-1 text-sm font-medium text-muted-foreground">
+            Find an open-source alternative to:
+          </h2>
+          <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+            {alternativeHubs.map(([label, hubSlug]) => (
+              <li class="m-0">
+                <a
+                  href={`/collections/${hubSlug}/`}
+                  class="inline-flex min-h-10 items-center rounded-full border border-border bg-card px-3.5 text-sm font-medium text-foreground no-underline hover:border-ink-400 dark:hover:border-ink-600"
+                  data-event="home_alternative_click"
+                  data-event-item={hubSlug}
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
+            <li class="m-0">
+              <a href="/collections/" class="inline-flex min-h-10 items-center px-2 text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
+                All alternatives<span aria-hidden="true"> →</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </Container>
+    </nav>
+  )}
+
+  {/* The full trending list is noindex until its ranking is reliable, so
+      the strip links its apps but not that page. */}
   <RecordSection
     id="trending"
-    title="Trending now"
-    description={`${Plural} under the most active development right now — ranked by recent commits and releases, not by total stars.`}
-    eyebrow="Trending"
+    title="Most active right now"
+    description={`${Plural} under the most active development right now, ranked by recent commits and releases, not by total stars.`}
+    eyebrow="Active"
     items={trendingList}
     limit={6}
     hrefFor={(r) => `/${slug}/${r.slug}/`}
-    viewAllHref={`/collections/${TRENDING_SLUG}/`}
-    viewAllLabel="View all trending"
   />
 
   <StackGrid
@@ -156,7 +221,7 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
   <RecordSection
     id="new"
     title="Recently added"
-    description={`${Plural} added to the directory in the last few weeks.`}
+    description={`The newest ${itemPlural} in the directory.`}
     eyebrow="New"
     items={newList}
     limit={6}

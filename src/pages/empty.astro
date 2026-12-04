@@ -2,23 +2,30 @@
 import siteConfig from '@grove/generated/site-config.json';
 import EmptyState from '../components/ui/empty-state.astro';
 /**
- * Empty-state fixture (`audit.pages` type "empty") — renders the
- * shared `EmptyState` primitive so the audit sample represents what
- * visitors actually see when a directory has nothing to show.
+ * Empty-state sample (`audit.pages` type "empty") — renders the
+ * shared `EmptyState` primitive with the zero-results copy visitors
+ * see when a search or filter matches nothing. One name for the state
+ * everywhere: title, H1 and the block.
  */
 import BaseLayout from '../layouts/base-layout.astro';
 
 const slug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
+const heading = `No ${slug} match these filters`;
+const description = `No ${slug} match this search or filter. Clear the filters, try a shorter search, or browse every open-source app listed on ${siteConfig.name}.`;
 ---
-<BaseLayout title={`No results | ${siteConfig.name}`} description="Empty state fixture." site={siteConfig} noindex>
+<BaseLayout title={`${heading} | ${siteConfig.name}`} description={description} site={siteConfig} robots="noindex,follow">
   <section class="py-16 sm:py-24">
     <div class="mx-auto w-full max-w-narrow px-5 sm:px-7">
-      <h1 class="sr-only">No results</h1>
+      <h1 class="sr-only">{heading}</h1>
       <EmptyState
-        title="Nothing to show right now"
-        description="This view has no records yet — new entries land here as soon as their source files are added to the repository."
-        action={{ label: `Browse ${slug}`, href: `/${slug}/`, variant: "primary" }}
-      />
+        title={heading}
+        description="Try a shorter search or remove a filter."
+        action={{ label: `Browse all ${slug}`, href: `/${slug}/`, variant: "primary" }}
+      >
+        <a href="/submit/" class="text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
+          Missing an app? Suggest it
+        </a>
+      </EmptyState>
     </div>
   </section>
 </BaseLayout>

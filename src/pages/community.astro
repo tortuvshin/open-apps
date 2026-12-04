@@ -58,26 +58,26 @@ const formatDate = (date?: string) => {
 const helpItems = [
   {
     title: 'Submit an app',
-    body: 'Paste a public GitHub URL and the form drafts the record file and opens the pull request.',
+    body: 'Paste the app’s GitHub link and answer a few questions. The form writes the app’s page file and sends it to GitHub for review.',
     href: '/submit/',
     label: 'Open the submission form',
     external: false,
     secondary: repo
-      ? { href: `${repo}/issues/new?template=record_submission.md`, label: 'No PR? Suggest it in an issue' }
+      ? { href: `${repo}/issues/new?template=record_submission.md`, label: 'Rather not use GitHub pull requests? Suggest it in an issue' }
       : undefined,
   },
   {
-    title: "Improve an app's review notes",
-    body: 'Each app is one Markdown file, content/records/<slug>.md: the why-listed, best-for and caveat lines up top, the review below.',
+    title: 'Improve a review',
+    body: 'Each app page is one text file. Add what you know from using the app: who it suits, what to watch out for, how to install it.',
     href: repo ? `${repo}/blob/main/CONTRIBUTING.md#update-an-app` : undefined,
     label: 'How to update an app',
     external: true,
   },
   {
-    title: 'Fix metadata',
-    body: 'A wrong description, category, stack, platform or install link is a one-file edit and a pull request.',
+    title: 'Fix wrong details',
+    body: 'A wrong description, category, platform or install link is a small edit to that app’s file, sent as a pull request (a change request on GitHub).',
     href: repo ? `${repo}/tree/main/content/records` : undefined,
-    label: 'Browse the record files',
+    label: 'Find the app files',
     external: true,
   },
   {
@@ -89,13 +89,23 @@ const helpItems = [
   },
 ].filter((item) => item.href);
 
-const description = `How to help ${siteConfig.name}, recent pull requests from contributors, and the people with commits in its source repository.`;
-const jsonLd = (seo.jsonLd ?? []).map((node) =>
-  'description' in node ? { ...node, description } : node,
-);
+// One name for the page: the title (without the brand) in JSON-LD,
+// "Community" as in the nav and breadcrumb.
+const pageName = 'How to Contribute: Add Apps and Fix Listings';
+const description = `Submit an open-source app, fix a listing or report a broken link on ${siteConfig.name}. Every page is a file on GitHub, and contributors are credited by name.`;
+type LdNode = Record<string, unknown> & { '@type'?: string | string[]; itemListElement?: Array<Record<string, unknown>> };
+const isType = (node: LdNode, type: string) => [node['@type']].flat().includes(type);
+const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
+  const next: LdNode = 'description' in node ? { ...node, description } : { ...node };
+  if (isType(node, 'CollectionPage')) next.name = pageName;
+  if (isType(node, 'BreadcrumbList') && Array.isArray(node.itemListElement)) {
+    next.itemListElement = node.itemListElement.map((item) => (item.position === 2 ? { ...item, name: 'Community' } : item));
+  }
+  return next;
+});
 ---
 
-<BaseLayout title={seoTitle('How to Contribute', siteConfig.name)} description={description} image={seo.image} jsonLd={jsonLd} site={siteConfig}>
+<BaseLayout title={seoTitle(pageName, siteConfig.name)} description={description} image={seo.image} jsonLd={jsonLd} site={siteConfig}>
   <section class="pt-10 pb-8 sm:pt-14 sm:pb-10">
     <Container>
       <span class="text-2xs font-medium uppercase tracking-wider text-muted-foreground">Community</span>
@@ -103,8 +113,8 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
         Help build {siteConfig.name}
       </h1>
       <p class="m-0 mt-3 max-w-[64ch] text-[0.9375rem] leading-relaxed text-muted-foreground">
-        Every app page is a file in a public repository. Adding an app, correcting a record or reporting
-        a broken link all happen on GitHub.
+        Every app page is a text file in a public GitHub repository. Adding an app, fixing a listing or
+        reporting a broken link all happen there, and a maintainer reviews each change before it goes live.
         {repo && (
           <>
             {' '}Start with the{' '}
@@ -138,7 +148,7 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
                   {item.external && <span class="sr-only"> (opens GitHub)</span>}
                 </a>
                 {item.secondary && (
-                  <a href={item.secondary.href} target="_blank" rel="noopener" class="text-2xs text-muted-foreground underline underline-offset-2 hover:text-foreground">
+                  <a href={item.secondary.href} target="_blank" rel="noopener" class="py-1 text-sm text-muted-foreground underline underline-offset-2 hover:text-foreground">
                     {item.secondary.label}<span class="sr-only"> (opens GitHub)</span>
                   </a>
                 )}
@@ -154,9 +164,9 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
     <section aria-labelledby="recent-collaboration" class="pb-10 sm:pb-12">
       <Container>
         <header class="mb-4 flex flex-col gap-1">
-          <h2 id="recent-collaboration" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Recent collaboration</h2>
+          <h2 id="recent-collaboration" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Recently merged</h2>
           <p class="m-0 text-sm text-muted-foreground">
-            The latest pull requests from contributors merged into the source repository
+            The latest changes from contributors that went live on the site
             {formatDate(pullData?.generatedAt) && (
               <>, as of <time datetime={pullData?.generatedAt}>{formatDate(pullData?.generatedAt)}</time></>
             )}.
@@ -190,7 +200,7 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
         <header class="mb-4 flex flex-col gap-1">
           <h2 id="apps-added" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Apps added by the community</h2>
           <p class="m-0 text-sm text-muted-foreground">
-            {submittedByPeople.reduce((n, p) => n + p.items.length, 0)} apps came in through pull requests from {submittedByPeople.length} people. Each app page credits who submitted it.
+            {submittedByPeople.reduce((n, p) => n + p.items.length, 0)} apps were submitted by {submittedByPeople.length} people. Each app page credits who submitted it.
           </p>
         </header>
         <ul class="m-0 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
@@ -218,10 +228,10 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
     <Container>
       <header class="mb-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
         <div class="flex flex-col gap-1">
-          <h2 id="people" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">People</h2>
+          <h2 id="people" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Everyone who has contributed</h2>
           {total > 0 && (
             <p class="m-0 text-sm text-muted-foreground">
-              {total} people with commits in the source repository, from GitHub.
+              {total} people have changes in the site's GitHub repository.
             </p>
           )}
         </div>
@@ -235,7 +245,7 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
       {sorted.length === 0 ? (
         <EmptyState
           title="No contributors synced yet"
-          description={`Contributor profiles come from data/generated/contributors.json, written by the weekly sync-contributors workflow. Run "grove sync contributors" (or wait for the scheduled sync) and every contributor avatar lands here.`}
+          description="Contributor profiles are synced from GitHub once a week and appear here after the next sync."
           action={contributorsGraphHref
             ? { label: "View contributors on GitHub", href: contributorsGraphHref }
             : undefined}
@@ -258,7 +268,7 @@ const jsonLd = (seo.jsonLd ?? []).map((node) =>
                   data-event-source="contributors_page"
                 >
                   <img src={avatar} alt="" width="28" height="28" loading="lazy" decoding="async" class="h-7 w-7 shrink-0 rounded-full border border-border object-cover" />
-                  <span class="min-w-0 truncate text-sm text-foreground group-hover:underline">{c.name ?? c.username}</span>
+                  <span class="min-w-0 truncate text-sm text-foreground group-hover:underline" title={c.name ?? c.username}>{c.name ?? c.username}</span>
                   {showContributionCount && typeof c.contributions === "number" && (
                     <span class="ml-auto font-mono text-2xs text-muted-foreground">{c.contributions.toLocaleString()}</span>
                   )}

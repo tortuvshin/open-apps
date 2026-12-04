@@ -31,14 +31,23 @@ const seo = getAboutPageSeo(siteConfig);
 const slug = indexSlug();
 const item = itemLabel();
 const items = itemLabelPlural();
-const pageContentHtml = getPageContentHtml('about');
+// One name on the page: the H1 and the JSON-LD AboutPage name. The
+// Markdown's own `# About …` line is dropped so the heading renders once,
+// visibly, from here.
+const heading = `About ${siteConfig.name}`;
+const description = `Who runs ${siteConfig.name}, how apps are listed and given an editorial review, where the GitHub data comes from, and how to suggest an app or fix a listing.`;
+const pageContentHtml = getPageContentHtml('about')?.replace(/^\s*<h1[^>]*>[\s\S]*?<\/h1>\s*/, '');
+type LdNode = Record<string, unknown> & { '@type'?: string | string[] };
+const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) =>
+  [node['@type']].flat().includes('AboutPage') ? { ...node, name: heading, description } : node,
+);
 ---
 
 <BaseLayout
-  title={`About the Directory | ${siteConfig.name}`}
-  description={`${siteConfig.name} lists real open-source apps you can run, study and contribute to, with each app's stack, platforms, licence and activity in one place.`}
+  title={`About: Who Runs It and How Apps Are Reviewed | ${siteConfig.name}`}
+  description={description}
   image={seo.image}
-  jsonLd={seo.jsonLd}
+  jsonLd={jsonLd}
   site={siteConfig}
 >
   <Container size="narrow">
@@ -50,7 +59,21 @@ const pageContentHtml = getPageContentHtml('about');
       </nav>
 
       {pageContentHtml ? (
-        <section class="grove-prose mt-8" set:html={pageContentHtml} />
+        <>
+          <h1 class="mt-5 m-0 text-[1.75rem] sm:text-[2.25rem] font-semibold tracking-[-0.02em] leading-[1.1] text-foreground">
+            {heading}
+          </h1>
+          <section class="grove-prose mt-6" set:html={pageContentHtml} />
+          <section class="mt-10 flex flex-wrap items-center gap-3">
+            <a href={`/${slug}/`} class={buttonClass("primary", "sm")}>Browse all {items}</a>
+            <a href="/submit/" class={buttonClass("secondary", "sm")}>Submit {item === "app" ? "an" : "a"} {item}</a>
+            {githubUrl && (
+              <a href={githubUrl} target="_blank" rel="noopener" class={buttonClass("ghost", "sm")}>
+                View source on GitHub
+              </a>
+            )}
+          </section>
+        </>
       ) : (
       <>
       <header class="mt-5">
@@ -62,7 +85,7 @@ const pageContentHtml = getPageContentHtml('about');
         </h1>
         <p class="mt-4 m-0 text-[1rem] sm:text-[1.0625rem] leading-relaxed text-foreground max-w-[62ch]">
           {siteConfig.name} is a curated, health-aware directory of open-source
-          {items} — and every listing you see here is a plain YAML file in a
+          {items} — and every listing you see here is a plain text file in a
           public repository. This website is one of the outputs generated from
           those files.
         </p>
@@ -92,7 +115,7 @@ const pageContentHtml = getPageContentHtml('about');
           How it's built
         </h2>
         <p class="mt-3 m-0 text-[0.9375rem] leading-relaxed text-foreground">
-          The source of truth is a folder of files: one YAML record per
+          The source of truth is a folder of files: one Markdown file per
           {item}, taxonomy files for categories, stacks, platforms, and
           licenses, and Markdown for long-form notes. <a href="https://withgrove.dev" class="font-medium underline decoration-border underline-offset-2 hover:decoration-ring">Grove</a> validates
           those files, joins in synced GitHub metadata, and publishes them as
@@ -114,11 +137,11 @@ const pageContentHtml = getPageContentHtml('about');
           How to contribute
         </h2>
         <p class="mt-3 m-0 text-[0.9375rem] leading-relaxed text-foreground">
-          Because the content is files, contributing is a pull request: add a
-          YAML record for a new {item}, fix a typo, or improve the metadata
-          behind an existing listing. The <a href="/submit/" class="font-medium underline decoration-border underline-offset-2 hover:decoration-ring">submit page</a> drafts
-          the YAML for you from a repository URL, and every submission is
-          reviewed against the curation bar before it lands.
+          Because the content is files, contributing is a pull request (a
+          change request on GitHub): add a file for a new {item}, fix a typo,
+          or correct the details of an existing listing. On the <a href="/submit/" class="font-medium underline decoration-border underline-offset-2 hover:decoration-ring">submit page</a> you
+          paste a GitHub link and the form fills in the file for you, and a
+          maintainer reviews every submission before it goes live.
         </p>
       </section>
 

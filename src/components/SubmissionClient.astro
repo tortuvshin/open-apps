@@ -215,32 +215,32 @@ const {
   const validationIssues = () => {
     const issues = [];
     if (inputs.slug && slugSet.has(slugify(inputs.slug.value))) {
-      issues.push("A record with that slug already exists — update the existing one instead of opening a duplicate PR.");
+      issues.push("An app with that page address is already listed. Update its file instead of adding a second one.");
     }
     const description = String(inputs.description?.value ?? "");
     if (description.trim().length < 40) {
       issues.push("Description must be at least 40 characters.");
     }
     if (listOf(inputs.whyUseful).length === 0) {
-      issues.push("Say why the app is useful — at least one line.");
+      issues.push("Add at least one reason it's worth listing.");
     }
     if (fields.category && inputs.category) {
       const value = inputs.category.value;
       if (!value || (categoryIds.size > 0 && !categoryIds.has(value))) {
-        issues.push("Choose a category from the taxonomy.");
+        issues.push("Choose a category from the list.");
       }
     }
     if (fields.stack && inputs.stack) {
       const value = inputs.stack.value;
       if (!value || (stackIds.size > 0 && !stackIds.has(value))) {
-        issues.push("Choose a primary stack from the taxonomy.");
+        issues.push("Choose a primary stack from the list.");
       }
     }
     if (fields.platforms && selectedPlatforms().length === 0) {
       issues.push("Select at least one platform.");
     } else if (fields.platforms && platformIds.size > 0) {
       const bad = selectedPlatforms().find((platform) => !platformIds.has(platform));
-      if (bad) issues.push(`Platform "${bad}" is not in the taxonomy.`);
+      if (bad) issues.push(`Platform "${bad}" is not one this site lists.`);
     }
     if (submitter() && !GITHUB_LOGIN.test(submitter())) {
       issues.push("That GitHub username doesn't look right — letters, digits and dashes only.");
@@ -332,7 +332,7 @@ const {
       facts.replaceChildren(
         ...[
           `★ ${repoFacts.stars.toLocaleString("en")} stars`,
-          repoFacts.license ? `Licence: ${repoFacts.license}` : "No licence detected",
+          repoFacts.license ? `License: ${repoFacts.license}` : "No license detected",
           repoFacts.pushedAt ? `Last push ${new Date(repoFacts.pushedAt).toLocaleDateString("en", { year: "numeric", month: "short", day: "numeric" })}` : "",
           repoFacts.archived ? "Archived" : "",
         ]
@@ -365,8 +365,8 @@ const {
     enable(copyButton);
     setStatus(
       bodyNeedsPaste
-        ? `Draft is valid. The review is too long for GitHub's link: "Open pull request" copies it to your clipboard — paste it below the frontmatter in ${recordPath()}.`
-        : `Draft is valid. "Open pull request" creates ${recordPath()} in one step.`,
+        ? `Ready. The review is too long for GitHub's link: "Open pull request on GitHub" copies it to your clipboard. Paste it at the end of the file GitHub opens.`
+        : `Ready. "Open pull request on GitHub" adds the app's file in one step.`,
       "success",
     );
   };
@@ -390,9 +390,9 @@ const {
     const parsed = parseRepo(inputs.repo?.value ?? "");
     if (!parsed) return setStatus("Enter a valid GitHub repository URL.", "error");
     const fullName = `${parsed.owner}/${parsed.repo}`.toLowerCase();
-    if (repoSet.has(fullName)) setStatus("This repository is already listed. The draft can update its record.", "warn");
+    if (repoSet.has(fullName)) setStatus("This app is already listed. The draft can update its page.", "warn");
     if (fetchButton) fetchButton.disabled = true;
-    setStatus("Fetching GitHub metadata...");
+    setStatus("Reading the repository on GitHub…");
     try {
       // Static-build default — the visitor's browser calls
       // api.github.com directly (60 unauthenticated requests/hour/IP).
@@ -445,7 +445,7 @@ const {
       if (inputs.website) inputs.website.value = repository.homepage || "";
       const duplicate = inputs.slug ? slugSet.has(inputs.slug.value) : false;
       setStatus(
-        duplicate ? "That slug already exists. Choose another or update the existing record." : "Draft generated. Answer the questions and the file will refresh.",
+        duplicate ? "That page address is taken. Choose another or update the app that is already listed." : "Details filled in from GitHub. Answer the questions below and the preview updates as you type.",
         duplicate ? "warn" : "success",
       );
       refresh();
@@ -454,7 +454,7 @@ const {
       repoFacts = null;
       showRepoCard();
       refresh();
-      setStatus(error instanceof Error ? error.message : "Unable to fetch repository metadata.", "error");
+      setStatus(error instanceof Error ? error.message : "Couldn't read the repository on GitHub.", "error");
     } finally {
       if (fetchButton) fetchButton.disabled = false;
     }
@@ -471,7 +471,7 @@ const {
   copyButton?.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(generateRecord());
-      setStatus(`Copied ${recordPath()} to the clipboard.`, "success");
+      setStatus(`Copied the app file (${recordPath()}) to the clipboard.`, "success");
     } catch {
       setStatus("Couldn't copy automatically. Select the preview and copy it.", "error");
     }
@@ -480,7 +480,7 @@ const {
     if (!bodyNeedsPaste) return;
     try {
       await navigator.clipboard.writeText(generateBody());
-      setStatus(`Review copied — paste it below the frontmatter in ${recordPath()}.`, "success");
+      setStatus("Review copied. Paste it at the end of the file GitHub opens.", "success");
     } catch {
       setStatus("Couldn't copy the review automatically. Copy it from the form and paste it into the file.", "error");
     }

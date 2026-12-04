@@ -7,8 +7,10 @@ export default defineConfig({
   site: {
     name: "Open App Scout",
     tagline: "Real open-source apps to run, study and contribute to, reviewed and compared.",
+    // Home meta description. It names hubs the site has; the home page
+    // itself shows no side-by-side comparison, so it promises none.
     description:
-      "Real open-source apps built with Flutter, React Native, Swift, React, Tauri and more, with reviews, comparisons and alternatives to the software you use.",
+      "Find open-source alternatives to ChatGPT, Notion and Figma, and apps built with Flutter, React Native, Swift and Tauri, with notes on license and install.",
     url: "https://openappscout.com",
     repoUrl: "https://github.com/tortuvshin/open-apps",
     // Both files carry their own `prefers-color-scheme` swap: an SVG
@@ -39,7 +41,7 @@ export default defineConfig({
   // scaled-content pattern search engines discount. Excluded pages
   // still render (noindex,follow), stay in quick-find and leave the
   // sitemap. A record needs a Markdown body; a collection an
-  // `editorial.introduction`; a category, stack or licence a
+  // `editorial.introduction`; a category, stack or license a
   // `description` in data/taxonomy.
   seo: {
     recordIndexPolicy: "editorial",
@@ -87,7 +89,7 @@ export default defineConfig({
 
   footer: {
     // Grove caps the footer at three columns. The stack, category and
-    // licence pages had no inbound links from anywhere but a record's
+    // license pages had no inbound links from anywhere but a record's
     // sidebar; these columns put them one click from every page.
     columns: [
       {
@@ -128,23 +130,25 @@ export default defineConfig({
       },
     ],
     copyright: "Open App Scout contributors",
-    license: "Code is MIT licensed. The legacy seed collection remains CC0.",
+    license: "Code is MIT licensed; the original app list is CC0.",
   },
 
   submission: {
     eyebrow: "Open app submission",
     title: "Add an open-source app",
     description:
-      "Paste a public GitHub repository, answer a few questions and open one pull request. About three minutes — a person reviews it, and the app page credits you.",
+      "Paste the app's GitHub link and answer a few questions. The form fills in the rest and opens a pull request, a change request on GitHub, for you. A maintainer reviews every submission.",
     good: [
       "A usable application that people can install or run",
-      "A public repository with a clear license and enough documentation to evaluate",
-      "A category, primary stack, and platforms chosen from this directory's taxonomy",
+      "A public repository under an OSI-approved open-source license",
+      "Usually 50 or more GitHub stars; a smaller or younger app needs a short reason",
+      "Enough documentation for someone else to install or evaluate it",
     ],
     avoid: [
       "Closed-source products or marketing-only landing pages",
+      "Source-available licenses such as BUSL, SSPL or FSL",
       "Libraries, tutorials, snippets, or duplicate entries",
-      "Abandoned experiments without documentation or a verifiable license",
+      "Abandoned experiments without documentation",
     ],
   },
 
