@@ -15,21 +15,46 @@ links:
 tags:
   - blockchain
   - defi
+  - decentralized-exchange
+  - bnb-chain
+  - typescript
+bestFor:
+  - Reading a React swap interface alongside the TypeScript code that calculates quotes from pool reserves.
+  - Studying the relationship between a web exchange interface and its SDK.
+whyListed:
+  - The public BNB Chain frontend has a reachable web interface and a documented GPL-3.0 source workspace.
+  - The SDK includes reserve-based pair pricing code that readers can inspect alongside the browser workflow.
+caveats:
+  - Small community. Proposed below the 50-star guideline because the deployed frontend and its matching source can be inspected together.
+  - The public repository covers the frontend and SDK. Contract ownership, audit status and wallet permissions require independent checks.
 addedAt: 2026-12-04
 submittedBy: meleganza
 seo:
   title: "MelegaSwapV2: BNB Chain exchange frontend"
-  description: Browse the GPL-3.0 React and TypeScript workspace for a BNB Chain decentralized exchange, with frontend components, swap SDK code, and local setup instructions.
+  description: MelegaSwapV2 is a BNB Chain exchange frontend for the browser. Its GPL-3.0 workspace lets developers inspect how the SDK handles pool reserves.
+  index: false
 ---
 
 ## What it does
 
-MelegaSwapV2 is the public frontend and SDK workspace for Melega DEX. Its
-source shows how the browser application represents swap quotes and
-liquidity-pool data. The repository includes local setup instructions.
+MelegaSwapV2 is the public frontend and SDK workspace for Melega DEX on BNB
+Chain. Developers can trace how the browser form represents a swap quote and
+compare it with the pair code in the TypeScript SDK. The SDK uses pool reserves
+in its quote calculation. This makes it possible to review the inputs to a
+quote in source before exploring the interface.
 
-## What to inspect
+## Install
 
-Developers can compare the swap form with the SDK's reserve-based quote
-calculation. The open workspace covers the frontend and SDK. Contract
-deployment and wallet behavior require separate evidence.
+Open the linked web interface for the deployed version. For local source
+inspection, use the workspace setup instructions in the repository README.
+The repository connects the React frontend and SDK packages in one workspace,
+so a checkout puts both sides of the quote flow within reach. This review
+covers source and the public frontend. It does not evaluate wallet permissions
+or confirm trade execution.
+
+## Compared with
+
+A market-data dashboard presents prices or pool metrics for comparison.
+This workspace exposes the application code behind a particular exchange
+interface. A developer can read the quote path and use its source to identify
+where the interface gets the values it displays.
