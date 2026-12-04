@@ -3,18 +3,18 @@
   "slug": "aster-mail",
   "repoUrl": "https://github.com/Aster-Privacy/Aster-Mail",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:32:15.723Z",
+  "lastSuccessAt": "2026-12-04T13:32:43.516Z",
   "partialFailures": [],
   "sourceDescription": "Cross-platform encrypted email client for Aster",
   "github": {
     "repository": {
       "full_name": "Aster-Privacy/Aster-Mail",
-      "stargazers_count": 134,
+      "stargazers_count": 136,
       "forks_count": 10,
-      "open_issues_count": 24,
+      "open_issues_count": 18,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T17:20:14Z",
-      "updated_at": "2026-12-01T05:33:05Z",
+      "pushed_at": "2026-12-04T01:07:22Z",
+      "updated_at": "2026-12-04T04:34:58Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -28,12 +28,18 @@
         "encryption",
         "end-to-end-encryption",
         "privacy"
-      ]
+      ],
+      "created_at": "2026-01-25T21:47:51Z",
+      "owner": {
+        "login": "Aster-Privacy",
+        "type": "Organization",
+        "html_url": "https://github.com/Aster-Privacy"
+      }
     },
     "latestReleaseAt": "2026-11-27T20:06:12Z",
     "homepage": "https://astermail.org",
     "sync": {
-      "syncedAt": "2026-12-01T17:32:15.723Z",
+      "syncedAt": "2026-12-04T13:32:43.516Z",
       "source": "api"
     }
   },
@@ -61,12 +67,12 @@
         "facts": {
           "appId": "org.astermail.Mail",
           "match": "metainfo",
-          "evidence": "https://github.com/Aster-Privacy/Aster-Mail/blob/34cef6b3dfbb913c9d6138a774b2c84641137464/flatpak/org.astermail.Mail.metainfo.xml"
+          "evidence": "https://github.com/Aster-Privacy/Aster-Mail/blob/b73ef176fae1d465786b61af5e69d41c979fdf71/flatpak/org.astermail.Mail.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/org.astermail.Mail",
-          "fetchedAt": "2026-12-01T16:52:59.037Z"
+          "fetchedAt": "2026-12-04T13:32:41.533Z"
         }
       },
       {
