@@ -4,8 +4,8 @@ repoUrl: https://github.com/MasFana/FanaCumik-App
 projectType: real-app
 category: media
 stack: kmp
-summary: Manga and webtoon reader sharing one Compose Multiplatform UI across Android, Desktop (JVM) and the browser (Kotlin/Wasm), with a source catalog, HD long-strip webtoon tiling, paged RTL/LTR modes, offline chapter downloads and compacted reading history in SQLite.
-description: Open-source manga and webtoon reader for Android, desktop and the web, with offline chapter downloads and reading history.
+summary: Manga and webtoon reader sharing one Compose Multiplatform UI across Android, desktop and the browser. Reads paged and continuous long-strip chapters, keeps reading checkpoints in SQLite and saves chapters for offline reading on Android and desktop, while the browser build keeps its history in browser storage.
+description: Open-source manga and webtoon reader for Android, desktop and the web, with paged and continuous long-strip reading modes.
 sourceDescription: Kotlin Multiplatform manga and webtoon reader for Android, Desktop and Web.
 platforms:
   - android
@@ -33,40 +33,52 @@ tags:
   - kotlin-multiplatform
   - compose-multiplatform
   - wasm
-  - offline-first
 bestFor:
-  - Readers who follow long-strip webtoons and want one app on phone, desktop and browser with the same library and progress.
+  - Readers who follow long-strip webtoons and want the same library and progress on phone, desktop and browser.
   - Kotlin developers looking for a shipped Compose Multiplatform app that also compiles to Kotlin/Wasm for the browser.
 whyListed:
-  - Tall webtoon strips are sliced from the image cache into tiles of at most 2048 px, so 900x16000 px chapters stay sharp instead of being downscaled by the GPU texture limit.
-  - "Reader state is one shared ViewModel: webtoon scroll offsets and page indices are checkpointed to bundled SQLite, and the history list compacts many chapters into one row per series."
-  - The browser build is a real Kotlin/Wasm app on Cloudflare Pages with two same-origin proxy functions, so the desktop and Android builds talk to the API directly while the web build keeps working without CORS headers upstream.
+  - Tall webtoon strips are sliced from the image cache into tiles of at most 2048 px, so very long chapters stay sharp instead of being downscaled by the GPU texture limit.
+  - "Android and desktop keep reading checkpoints in bundled SQLite, and the history list compacts many chapters of one series into a single row."
+  - The browser build is a real Kotlin/Wasm app on Cloudflare Pages with two same-origin proxy functions, so the native builds fetch directly while the web build works without upstream CORS headers.
 caveats:
-  - The catalog is a client for the separate FanaCumik-API service, which scrapes third-party manga sites; what those sites host is outside the app's control.
-  - Third-party content means a source can break when an upstream site changes its markup.
-  - Not on F-Droid or the Play Store; the signed APK ships on GitHub Releases.
-addedAt: 2026-12-05
+  - "Young project (first release December 2026), listed as an exception to the 50-star guideline because it already ships signed Android, desktop and browser builds of a complete reader rather than a sample."
+  - "Offline chapter downloads and the SQLite checkpoints are Android and desktop features. The browser build keeps its history in browser storage and cannot write download files."
+  - The catalog reads third-party manga sites through the separate FanaCumik-API service, so what those sites host, and whether a source still works after a site redesign, are outside the app's control.
+  - Not on F-Droid or the Play Store; the signed APK is published on GitHub Releases.
+seo:
+  title: "Fana Cumik: Manga and Webtoon Reader"
+  description: Fana Cumik is an open-source manga and webtoon reader for Android, desktop and the web, with paged right-to-left, left-to-right and webtoon modes.
+  index: false
+addedAt: 2026-12-06
 submittedBy: MasFana
 ---
 Fana Cumik is a manga and webtoon reader written in Kotlin Multiplatform with
-Compose Multiplatform for the UI. The same `shared/` module drives an Android
+Compose Multiplatform for the UI. The same shared module drives an Android
 app, a desktop JVM app and a Kotlin/Wasm browser build, with platform folders
 only for the parts that cannot be shared (window setup, insets, the Android
-`BitmapRegionDecoder` and the Skia tile decoder).
+image decoder and the Skia tile decoder).
 ## What it does
 Readers start on a Sources screen, pick one of the live sources served by
 [FanaCumik-API](https://github.com/MasFana/FanaCumik-API), search or browse a
-catalog, then read. Reading happens in one of three modes per series: continuous
-webtoon scrolling, paged right-to-left, or paged left-to-right, with chapter
-transition dividers that either stop or glide through when auto-next is on.
-Chapters and whole series can be saved offline, and the reader resumes from a
-stored page index (or a fractional scroll offset for webtoons).
+catalog, then read. Reading happens in one of three modes per series:
+continuous webtoon scrolling, paged right-to-left, or paged left-to-right,
+with chapter transition dividers that either stop or glide through when
+auto-next is on. On Android and desktop a chapter or a whole series can be
+saved for offline reading, and the reader resumes from a stored page index, or
+from a fractional scroll offset for webtoons. In the browser the same reader
+works against the same API, but history lives in browser storage and there is
+no offline download, because the browser build cannot write files.
 ## What is worth reading in the code
-- `ReaderImages.kt` owns one image per visible slot with a two-job scheduler and
-  a single speculative preload, so scrolling does not queue duplicate requests.
-- `ReaderBehavior.kt` holds the chrome-hiding rules, timed auto-scroll and the
-  chapter dividers; auto-scroll stops on any pointer input.
-- `ReadingHistory.kt` uses `ROW_NUMBER()` in SQLite so a binge-read series shows
-  up once in history instead of once per chapter.
-- `shared/src@android`, `shared/src@jvm` and the Wasm target show the same UI
-  layer over three different image decoders.
+The platform folders are the interesting part: the same UI layer runs over
+three image paths. Android reads tall strips with BitmapRegionDecoder, desktop
+uses a Skia surface, and the browser decodes through the Wasm image path, all
+feeding the same two-job scheduler that promotes in-flight preloads when the
+reader scrolls.
+History is a second seam. Android and desktop write checkpoints to bundled
+SQLite, where a window function keeps one row per series instead of one row per
+chapter, and the browser keeps the same shape in browser storage so the history
+screen and the resume behaviour look identical on every platform.
+The browser deployment is also worth a look if you ship Kotlin/Wasm: the site
+is static, and two same-origin functions proxy the API and images because the
+upstream image hosts send no CORS headers, which keeps the native builds on
+direct requests.
