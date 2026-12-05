@@ -41,6 +41,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { applySort, recordIndexable, recordIndexInput, runCollection } from "@grove-dev/core";
 import type { RecordIndexPolicy } from "@grove-dev/core";
+import { withOwnLogos } from "../lib/logos";
 import { HOME_TITLE } from "../lib/seo";
 import type { IndexRecord } from "@grove-dev/core";
 import Container from "../layouts/container.astro";
@@ -54,9 +55,10 @@ const { seo } = home;
 
 // ── Collections (teaser + the trending strip) ───────────────────
 const allCollections = await loadCollections(process.cwd());
-const entries = recordsToCollectionEntries(
-  (records as { records: unknown[] }).records as never,
-  siteConfig,
+// Logos are the records' own, never the GitHub owner avatar.
+const entries = withOwnLogos(
+  recordsToCollectionEntries((records as { records: unknown[] }).records as never, siteConfig),
+  (records as { records: { slug: string; logoUrl?: string }[] }).records,
 );
 const collectionTeaser = getCollectionTeaserModel(allCollections, entries, 3);
 
@@ -142,6 +144,7 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     searchHref={`/${slug}/`}
     searchPlaceholder={`Search ${itemPlural}, stacks, or categories...`}
     quickFilters={[
+      { label: "Trending", href: `/${slug}/?label=hot` },
       { label: "Recently added", href: `/${slug}/?sort=recently-added` },
       { label: "Most starred", href: `/${slug}/?sort=most-starred` },
     ]}
@@ -208,6 +211,7 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     pathPrefix={`/${slug}`}
     itemLabelPlural={itemPlural}
     itemNoun={{ singular: itemSingular, plural: itemPlural }}
+    heading="Browse by what they do"
     hrefFor={(categorySlug: string) => `/categories/${categorySlug}/`}
   />
   <CollectionTeaser

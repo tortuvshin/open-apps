@@ -172,6 +172,10 @@ export default defineConfig({
   card: {
     signals: ["license", "platforms", "reviewed", "replaces"],
     updated: "stale",
+    // No GitHub owner avatar as a logo fallback: for many repositories
+    // it is a personal photo or GitHub's grey placeholder. A record
+    // without its own logo shows its initials.
+    ownerAvatar: false,
   },
 
   recordPage: {
@@ -186,6 +190,9 @@ export default defineConfig({
     },
     // SoftwareApplication JSON-LD (license, platforms, install links).
     softwareApplication: true,
+    // A hosted web app ranks with the stores, so "Try it" can lead when
+    // the curator listed it first.
+    install: { preferLocal: false },
   },
   routes: { directory: "apps", item: "app" },
   labels: { singular: "app", plural: "apps" },

@@ -11,6 +11,16 @@
  *   - The editorial-review date shows only on a reviewed record: an
  *     unreviewed one's `reviewedAt` is an import timestamp.
  *   - "Submitted by" links to /community/, where contributors live.
+ *   - A visible trail (Home / Apps / name), the same as the JSON-LD.
+ *   - The header carries the facts strip on every viewport and no
+ *     verdict: the notes are one block at the top of the reading
+ *     column, so "Why it's listed" never appears twice and the rail
+ *     starts beside the notes.
+ *   - The category pill uses the category's name; the logo is the
+ *     record's own or its initials, never the GitHub owner avatar.
+ *   - "Explore similar apps" (`ExploreSimilar`) replaces Grove's related
+ *     block: the comparison hub leads "Featured in", and an app Grove
+ *     finds no close match for still gets apps from its category.
  *   - The page enters the header quick-find (Pagefind body + SearchMeta)
  *     with aliases people type: its search title, "X alternative", the
  *     stack and tags. Related apps, the rail and the details panels are
@@ -27,7 +37,9 @@ import {
 } from '@grove-dev/astro/server';
 import RecordHeader from '../../components/grove/record-header.astro';
 import RecordLayout from '../../components/grove/record-layout.astro';
+import ExploreSimilar from '../../components/site/explore-similar.astro';
 import SearchMeta from '../../components/site/search-meta.astro';
+import Breadcrumb from '../../components/ui/breadcrumb.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
 
 export function getStaticPaths() {
@@ -63,12 +75,13 @@ const similarEligible = new Set(
     )
     .map((row) => row.slug),
 );
+const entries = recordsToCollectionEntries(
+  (records as { records: unknown[] }).records as never,
+  siteConfig,
+);
 const fullContext = getRecordContextModel(record, {
   collections: await loadCollections(process.cwd()),
-  entries: recordsToCollectionEntries(
-    (records as { records: unknown[] }).records as never,
-    siteConfig,
-  ),
+  entries,
   subjects: siteConfig.taxonomy?.subjects ?? [],
   taxonomy: siteConfig.taxonomy,
   plural: siteConfig.blueprintConfig?.labelPlural,
@@ -77,24 +90,83 @@ const fullContext = getRecordContextModel(record, {
 });
 const relations = fullContext.relations.filter((relation) => relation.evidence);
 const verifiedSubjects = new Set(relations.map((relation) => relation.subject.id));
+const relatedRecords = fullContext.relatedRecords.filter((group) =>
+  verifiedSubjects.has(group.subject.id),
+);
+// Grove's related block stays empty; `ExploreSimilar` renders it.
 const context = {
   ...fullContext,
   relations,
-  relatedRecords: fullContext.relatedRecords.filter((group) => verifiedSubjects.has(group.subject.id)),
+  relatedRecords: [],
+  similarRecords: undefined,
+  collectionMembership: [],
 };
 
-// The header renders "Submitted by" itself, linked to /contributors/;
-// this site's contributors page is /community/.
-const submittedBy = (record as { submittedBy?: string }).submittedBy;
-const headerDetail = submittedBy
-  ? { ...detail, record: { ...detail.record, submittedBy: undefined } }
-  : detail;
-
-// A record the health sweep has hidden stays out of quick-find too.
-const searchable = project?.health?.visibility !== 'hide';
 const taxonomy = siteConfig.taxonomy;
 const termName = (terms: { id: string; name: string }[] | undefined, id: string | undefined) =>
   terms?.find((term) => term.id === id)?.name;
+const categoryName = termName(taxonomy?.categories, record.category);
+
+// "Featured in": indexed collections only, the hub for what the app
+// replaces first, then other hubs, then lists — three at most.
+const verifiedHubs = new Set(relations.flatMap((relation) => (relation.hub ? [relation.hub.url] : [])));
+const featuredIn = fullContext.collectionMembership
+  .filter((membership) => membership.indexable)
+  .map((membership, index) => ({
+    membership,
+    index,
+    rank: verifiedHubs.has(membership.url) ? 0 : membership.kind === 'hub' ? 1 : 2,
+  }))
+  .sort((a, b) => a.rank - b.rank || a.index - b.index)
+  .slice(0, 3)
+  .map(({ membership }) => membership);
+
+// Grove adds similar apps only for a close match (shared tags, or the
+// same category and stack). Without one, the app's category leads on.
+const inGroups = new Set(relatedRecords.flatMap((group) => group.records.map((r) => r.slug)));
+const categorySimilar =
+  !fullContext.similarRecords && record.category && categoryName
+    ? {
+        label: `More ${categoryName} ${siteConfig.blueprintConfig?.labelPlural ?? 'apps'}`,
+        records: entries
+          .filter(
+            (entry) =>
+              entry.slug !== record.slug &&
+              entry.category === record.category &&
+              !inGroups.has(entry.slug) &&
+              similarEligible.has(entry.slug),
+          )
+          .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))
+          .slice(0, 6)
+          .map(({ slug, title, url, description }) => ({ slug, title, url, description })),
+      }
+    : undefined;
+const similar = fullContext.similarRecords ?? categorySimilar;
+const categoryLink =
+  record.category && categoryName
+    ? { url: `/categories/${record.category}/`, label: categoryName }
+    : undefined;
+
+// The header renders "Submitted by" itself, linked to /contributors/;
+// this site's contributors page is /community/. The category pill gets
+// the category's name, and the logo is the record's own: Grove falls
+// back to the GitHub owner avatar, often a photo or GitHub's grey
+// placeholder, where the initials say more.
+const submittedBy = (record as { submittedBy?: string }).submittedBy;
+const headerDetail = {
+  ...detail,
+  category: categoryName ?? detail.category,
+  avatarSrc: project?.logoUrl ?? null,
+  ...(submittedBy ? { record: { ...detail.record, submittedBy: undefined } } : {}),
+};
+const breadcrumbs = [
+  { href: '/', name: 'Home' },
+  { href: `/${dirSlug}/`, name: `${(siteConfig.blueprintConfig?.labelPlural ?? 'apps').replace(/^./, (c) => c.toUpperCase())}` },
+  { name: detail.name },
+];
+
+// A record the health sweep has hidden stays out of quick-find too.
+const searchable = project?.health?.visibility !== 'hide';
 const alternativeTo = (record.relations ?? [])
   .filter((relation) => relation.type === 'alternative-to')
   .map((relation) => termName(taxonomy?.subjects, relation.to) ?? relation.to);
@@ -128,8 +200,9 @@ const searchMeta = {
 >
   <div data-pagefind-body={searchable ? "" : undefined}>
     {searchable && <SearchMeta type="App" meta={searchMeta} />}
-    <RecordLayout detail={detail} context={context}>
-      <RecordHeader slot="header" detail={headerDetail} factsHiddenFrom="lg">
+    <RecordLayout detail={detail} context={context} verdictInHeader={false}>
+      <Breadcrumb slot="header" items={breadcrumbs} class="mb-5" />
+      <RecordHeader slot="header" detail={headerDetail} showVerdict={false}>
         {submittedBy && (
           <a
             slot="badges"
@@ -143,6 +216,13 @@ const searchMeta = {
           </a>
         )}
       </RecordHeader>
+      <ExploreSimilar
+        slot="afterBody"
+        collections={featuredIn}
+        relatedRecords={relatedRecords}
+        similar={similar}
+        category={categoryLink}
+      />
     </RecordLayout>
   </div>
 </BaseLayout>

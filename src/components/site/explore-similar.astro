@@ -1,0 +1,109 @@
+---
+/**
+ * ExploreSimilar — "Explore similar apps" at the foot of an app page.
+ *
+ * Where a record page leads once the reader has finished the article:
+ *   - up to three collections that contain the app, the comparison hub
+ *     for what it replaces first
+ *   - other apps that replace the same product ("Other alternatives to
+ *     Notion"), with the hub as the "compare them all" link
+ *   - apps like this one by category or stack
+ *   - the app's category, for readers who want the wider shelf
+ *
+ * The data is Grove's `getRecordContextModel`, filtered by the record
+ * page. Kept out of quick-find: other apps' names would make this page
+ * match their searches. Renders nothing when there is nothing to show.
+ */
+import type { RecordContextModel } from '@grove-dev/astro/server';
+
+type RecordLink = { slug: string; title: string; url: string; description: string };
+
+interface Props {
+  collections: ReadonlyArray<{ title: string; url: string }>;
+  relatedRecords: RecordContextModel['relatedRecords'];
+  similar?: { label: string; records: RecordLink[] };
+  category?: { url: string; label: string };
+}
+
+const { collections, relatedRecords, similar, category } = Astro.props;
+const hasAny =
+  collections.length > 0 || relatedRecords.length > 0 || (similar?.records.length ?? 0) > 0;
+---
+
+{hasAny && (
+  <section
+    class="mt-12 border-t border-border pt-8"
+    aria-labelledby="explore-similar-title"
+    data-pagefind-ignore
+  >
+    <h2 id="explore-similar-title" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">
+      Explore similar apps
+    </h2>
+
+    {collections.length > 0 && (
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <span class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Featured in</span>
+        {collections.map((c) => (
+          <a href={c.url} class="rounded-full border border-border bg-card px-3 py-1 text-[0.8125rem] font-medium text-foreground no-underline hover:border-ink-400">
+            {c.title}
+          </a>
+        ))}
+      </div>
+    )}
+
+    {relatedRecords.map((group) => (
+      <div class="mt-7">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            Other {group.label.toLowerCase().replace(/ to$/, 's to')} {group.subject.name}
+          </h3>
+          {group.hub && (
+            <a href={group.hub.url} class="text-sm font-medium text-foreground no-underline hover:underline">
+              Compare all {group.subject.name} alternatives →
+            </a>
+          )}
+        </div>
+        <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          {group.records.map((r) => (
+            <li class="m-0">
+              <a href={r.url} class="flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3 no-underline hover:border-ink-400">
+                <span class="text-sm font-medium text-foreground">{r.title}</span>
+                {r.description && (
+                  <span class="mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</span>
+                )}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+
+    {similar && similar.records.length > 0 && (
+      <div class="mt-7">
+        <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          {similar.label}
+        </h3>
+        <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          {similar.records.map((r) => (
+            <li class="m-0">
+              <a href={r.url} class="flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3 no-underline hover:border-ink-400">
+                <span class="text-sm font-medium text-foreground">{r.title}</span>
+                {r.description && (
+                  <span class="mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</span>
+                )}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {category && (
+      <p class="m-0 mt-6 text-sm">
+        <a href={category.url} class="text-ink-600 underline underline-offset-2 dark:text-ink-300">
+          More {category.label} apps →
+        </a>
+      </p>
+    )}
+  </section>
+)}

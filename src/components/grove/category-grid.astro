@@ -8,6 +8,11 @@ import Breadcrumb from '../ui/breadcrumb.astro';
  * The lighter sibling of StackGrid. Renders a card per category with
  * name, blurb, and count. Generic: takes a list of plain
  * `{ name, slug, blurb, count }` entries.
+ *
+ * Open App Scout fork: `heading` and `lede` props (dropped in Grove
+ * 1.8). As the /categories/ page (level 1) the heading names what the
+ * page lists, "Open source apps by category", instead of "Browse by
+ * category".
  */
 
 interface CategoryEntry {
@@ -37,11 +42,17 @@ interface Props {
    * (Home › Categories) — the same trail as the page's JSON-LD.
    */
   breadcrumbs?: ReadonlyArray<{ href?: string; name: string }>;
+  /** Section heading. Default: "Browse by category"; on the index page, "Open source {plural} by category". */
+  heading?: string;
+  /** Copy under the heading. */
+  lede?: string;
 }
 
 const {
   breadcrumbs,
   categories,
+  heading,
+  lede,
   pathPrefix = '/',
   class: className = '',
   bare = false,
@@ -78,10 +89,10 @@ function buildHref(slug: string): string {
           id="grove-categorygrid-heading"
           class="m-0 mt-1 text-[1.5rem] sm:text-[1.625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100"
         >
-          Browse by category
+          {heading ?? (level === 1 ? `Open source ${itemLabelPlural} by category` : 'Browse by category')}
         </Heading>
         <p class="m-0 max-w-[60ch] text-[0.9375rem] text-ink-500 dark:text-ink-400">
-          Find {itemLabelPlural} by what they do, not by which stack they use.
+          {lede ?? `Find ${level === 1 ? `open-source ${itemLabelPlural}` : itemLabelPlural} by what they do, not by which stack they use.`}
         </p>
       </header>
     )}

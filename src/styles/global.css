@@ -22,3 +22,41 @@
  * properties on <html>. Override a token here only when it must differ
  * from the config.
  */
+
+/* App page: the header's facts strip shows on every viewport, so the
+   rail's "At a glance" list would repeat it beside the article. */
+aside[aria-label="Record summary"] section[aria-labelledby="record-rail-facts"] {
+  display: none;
+}
+
+/* App page facts strip on phones: two even columns, so four facts read
+   as a 2 × 2 block instead of three plus one stray. */
+@media (max-width: 639px) {
+  [data-record-facts] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Collections index: the featured card's text is much shorter than its
+   picks column; center it instead of pinning the button to the bottom
+   with a gap above it. */
+@media (min-width: 1024px) {
+  section[aria-labelledby="featured-heading"] article > :first-child {
+    justify-content: center;
+  }
+  section[aria-labelledby="featured-heading"] article > :first-child > .mt-auto {
+    margin-top: 0;
+  }
+}
+
+/* Markdown tables outside the comparison renderer (license guides) have
+   no scroll wrapper; on a phone the table scrolls inside its own box
+   instead of widening the page. */
+@media (max-width: 639px) {
+  .grove-prose > table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}

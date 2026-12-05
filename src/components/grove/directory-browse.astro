@@ -82,36 +82,28 @@ const jsonLd = (seo.jsonLd as LdNode[]).map((node) =>
 >
   <DirectoryBrowseView routePage={routePage}>
     <Fragment slot="header">
-      {page > 1 ? (
-        /* Page 2..n: a compact heading. The reader arrived by paging
-           (or from search on this page), so the intro and the lens
-           tabs would only push the results down; the search and sort
-           row right below still reaches every view. */
-        <h1 class="m-0 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
-          {pageHeading}
-        </h1>
-      ) : (
-        <Fragment>
-          <PageHeader
-            eyebrow={slug}
-            title={pageHeading ?? `Browse ${slug}`}
-            description={`Search, filter, and explore ${formatCount(total, { singular: itemLabel(), plural: itemLabelPlural() })} in this directory.`}
-          />
+      {/* Open App Scout fork: every page keeps the label, intro and
+          tabs. A visitor landing on page 2 from search gets the same
+          orientation as on page 1. */}
+      <PageHeader
+        eyebrow={slug}
+        title={pageHeading ?? `Browse ${slug}`}
+        description={`Search, filter, and explore ${formatCount(total, { singular: itemLabel(), plural: itemLabelPlural() })} in this directory.`}
+      />
 
-          {/* Curated views. Real links (not a JS-driven control) — the
-              same server-and-client filter pipeline (@grove-dev/core's
-              filtersFromSearchParams/filterRecords) already understands
-              `?lens=`, so this works with JS disabled too. Tabs only
-              narrow the list; every ordering lives in the sort control. */}
-          <SmartLensTabs
-            currentParams={Astro.url.searchParams}
-            pathPrefix={`/${slug}`}
-            lensIds={["all", "hot", "mature"]}
-            allLabel={`All ${itemLabelPlural()}`}
-            class="mt-6"
-          />
-        </Fragment>
-      )}
+      {/* Curated views. Real links (not a JS-driven control) — the
+          same server-and-client filter pipeline (@grove-dev/core's
+          filtersFromSearchParams/filterRecords) already understands
+          `?lens=`, so this works with JS disabled too. "Recently
+          added" is a tab here as well as a sort: it is the view people
+          ask for. */}
+      <SmartLensTabs
+        currentParams={Astro.url.searchParams}
+        pathPrefix={`/${slug}`}
+        lensIds={["all", "hot", "new", "mature"]}
+        allLabel={`All ${itemLabelPlural()}`}
+        class="mt-6"
+      />
     </Fragment>
   </DirectoryBrowseView>
 

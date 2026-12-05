@@ -13,7 +13,9 @@ import EmptyState from '../ui/empty-state.astro';
  * (`introduction`, `picks`, `hubs` in data/taxonomy/*.yml) above the
  * list, and enter the header quick-find (Pagefind body + SearchMeta)
  * by name only — the cards are ignored, so a term page never matches
- * a single app's search. Everything else is the registry component.
+ * a single app's search. A term without a `description` gets a lede
+ * that says what the list shows, and the H1 wraps with tight leading.
+ * Everything else is the registry component.
  */
 /**
  * TaxonomyList.astro
@@ -115,6 +117,17 @@ const h1 =
   (facet
     ? taxonomyHeading({ id: termId ?? '', name: displayName }, itemNoun.plural)
     : `${displayName} ${itemNoun.plural}`);
+// A category or stack without editorial copy (`description`) gets a
+// line that says what the list shows, not the route's generic "Browse
+// apps in this directory in the X category."
+const plainName = displayName.replace(/\s*\(.*\)\s*$/, '');
+const each = 'with the source code, license, platforms and recent activity of each one';
+const intro =
+  facet && !(term as { description?: string } | undefined)?.description?.trim()
+    ? facet === 'stacks'
+      ? `Open-source ${itemNoun.plural} built with ${plainName}, ${each}.`
+      : `Open-source ${h1.replace(/^Open Source /i, '').toLowerCase()}, ${each}.`
+    : lede;
 ---
 
 <div data-pagefind-body={searchable ? "" : undefined}>
@@ -123,7 +136,7 @@ const h1 =
     type={facet === 'categories' ? 'Category' : 'Stack'}
     title={displayName}
     meta={{
-      summary: lede,
+      summary: intro,
       aliases: [h1, (term as { seoTitle?: string } | undefined)?.seoTitle, termId].filter(Boolean).join(', '),
     }}
   />
@@ -135,10 +148,10 @@ const h1 =
     ) : (
       <p class="m-0 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">{eyebrow}</p>
     )}
-    <h1 class="m-0 mt-3 text-[1.875rem] font-semibold tracking-tight text-ink-900 sm:text-[2.125rem] dark:text-ink-100">
+    <h1 class="m-0 mt-3 text-balance text-[1.875rem] font-semibold leading-tight tracking-tight text-ink-900 sm:text-[2.125rem] dark:text-ink-100">
       {h1}
     </h1>
-    <p class="m-0 mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-ink-500 dark:text-ink-400">{lede}</p>
+    <p class="m-0 mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-ink-500 dark:text-ink-400">{intro}</p>
   </div>
 </section>
 

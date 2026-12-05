@@ -8,9 +8,11 @@
  *   - A comparison table in the Markdown body, with the context before
  *     it, reads above the picks (the `intro` slot); the rest of the body
  *     follows them.
- *   - A live view says when its data was refreshed, how it is ranked
- *     when it ranks on activity, and links to the same slice of the
- *     directory.
+ *   - A live view says in its header when its data was refreshed, how
+ *     it is ranked when it ranks on activity, and links to the same
+ *     slice of the directory.
+ *   - The editor's verdict shows in full: on a hub it names each pick.
+ *   - Logos are the records' own (`withOwnLogos`).
  *   - The page enters the header quick-find, with "X alternatives" as
  *     an alias for a hub.
  */
@@ -24,7 +26,6 @@ import {
   recordsToCollectionEntries,
   seoTitle,
 } from '@grove-dev/astro/server';
-import { formatDate } from '@grove-dev/core';
 import CollectionPage from '../../components/grove/collection-page.astro';
 import SearchMeta from '../../components/site/search-meta.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
@@ -35,6 +36,7 @@ import {
   refreshedAt,
   splitBody,
 } from '../../lib/collection-guide';
+import { withOwnLogos } from '../../lib/logos';
 
 export async function getStaticPaths() {
   const collections = await loadCollections(process.cwd());
@@ -47,7 +49,10 @@ const collection = collections.find((c) => c.slug === slug);
 if (!collection) return Astro.redirect('/404');
 
 const allRecords = (records as { records: unknown[] }).records;
-const entries = recordsToCollectionEntries(allRecords as never, siteConfig);
+const entries = withOwnLogos(
+  recordsToCollectionEntries(allRecords as never, siteConfig),
+  allRecords as { slug: string; logoUrl?: string }[],
+);
 const model = getCollectionPageModel(collection, entries, collections, siteConfig);
 const body = splitBody(getCollectionBodyHtml(collection.content));
 const relatedTiles = getCollectionTiles(
@@ -102,13 +107,13 @@ const searchable =
         singular: siteConfig.blueprintConfig?.labelSingular ?? "item",
         plural: siteConfig.blueprintConfig?.labelPlural ?? "items",
       }}
+      refreshedAt={refreshed}
+      hasComparison={Boolean(body.lead)}
+      leadMax={Number.POSITIVE_INFINITY}
     >
       <Fragment slot="intro">
-        {(refreshed || activityRanked || browse) && (
+        {(activityRanked || browse) && (
           <div class="mb-8 flex max-w-[76ch] flex-col gap-1.5 text-sm text-muted-foreground">
-            {refreshed && (
-              <p class="m-0">List refreshed from GitHub data <time datetime={refreshed}>{formatDate(refreshed, siteConfig.locale || 'en-US')}</time>.</p>
-            )}
             {activityRanked && (
               <p class="m-0">Ranked by repository activity (recent releases, pushes and commits), not by star growth.</p>
             )}
