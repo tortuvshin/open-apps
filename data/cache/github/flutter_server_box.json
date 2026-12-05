@@ -3,7 +3,7 @@
   "slug": "flutter_server_box",
   "repoUrl": "https://github.com/lollipopkit/flutter_server_box",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:34:14.445Z",
+  "lastSuccessAt": "2026-12-05T01:12:34.748Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:10:07.919Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:34:14.445Z",
+      "syncedAt": "2026-12-05T01:12:34.748Z",
       "source": "api"
     },
     "repository": {
       "full_name": "lollipopkit/flutter_server_box",
-      "stargazers_count": 9118,
-      "forks_count": 596,
-      "open_issues_count": 10,
+      "stargazers_count": 9139,
+      "forks_count": 600,
+      "open_issues_count": 16,
       "language": "Dart",
-      "pushed_at": "2026-12-01T17:34:09Z",
-      "updated_at": "2026-12-01T16:04:43Z",
+      "pushed_at": "2026-12-04T17:57:16Z",
+      "updated_at": "2026-12-04T22:46:39Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -73,9 +73,15 @@
         "status",
         "virtualization",
         "vps"
-      ]
+      ],
+      "created_at": "2021-09-13T06:23:19Z",
+      "owner": {
+        "login": "lollipopkit",
+        "type": "User",
+        "html_url": "https://github.com/lollipopkit"
+      }
     },
-    "latestReleaseAt": "2026-12-01T04:44:34Z",
+    "latestReleaseAt": "2026-12-04T09:16:20Z",
     "homepage": "https://serverbox.lollipopkit.com"
   },
   "health": {
@@ -103,13 +109,13 @@
         "facts": {
           "appId": "tech.lolli.toolbox",
           "suggestedVersionCode": 184403,
-          "evidence": "https://github.com/lollipopkit/flutter_server_box/blob/3020eb74364152db1a250168826dae66565497bb/android/app/build.gradle",
+          "evidence": "https://github.com/lollipopkit/flutter_server_box/blob/99059b3efe70400936ddd76f992bc10fe5302915/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/tech.lolli.toolbox",
-          "fetchedAt": "2026-12-01T17:34:11.735Z"
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -118,17 +124,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/lollipopkit/flutter_server_box/releases/latest",
         "facts": {
-          "tag": "v1.0.1989",
+          "tag": "v1.0.2028",
           "assets": [
-            "ServerBox_v1.0.1989_amd64.apk",
-            "ServerBox_v1.0.1989_arm.apk",
-            "ServerBox_v1.0.1989_arm64.apk"
+            "ServerBox_v1.0.2028_amd64.apk",
+            "ServerBox_v1.0.2028_arm.apk",
+            "ServerBox_v1.0.2028_arm64.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.1989",
-          "fetchedAt": "2026-12-01T14:45:49.582Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.2028",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -137,15 +143,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/lollipopkit/flutter_server_box/releases/latest",
         "facts": {
-          "tag": "v1.0.1989",
+          "tag": "v1.0.2028",
           "assets": [
-            "ServerBox_v1.0.1989_NoSign.ipa"
+            "ServerBox_v1.0.2028_NoSign.ipa"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.1989",
-          "fetchedAt": "2026-12-01T14:45:49.582Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.2028",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -154,18 +160,18 @@
         "label": "GitHub Releases",
         "url": "https://github.com/lollipopkit/flutter_server_box/releases/latest",
         "facts": {
-          "tag": "v1.0.1989",
+          "tag": "v1.0.2028",
           "assets": [
-            "ServerBox_v1.0.1989_amd64.AppImage",
-            "ServerBox_v1.0.1989_amd64.deb",
-            "ServerBox_v1.0.1989_legacy_amd64.AppImage",
-            "ServerBox_v1.0.1989_x86_64.rpm"
+            "ServerBox_v1.0.2028_amd64.AppImage",
+            "ServerBox_v1.0.2028_amd64.deb",
+            "ServerBox_v1.0.2028_legacy_amd64.AppImage",
+            "ServerBox_v1.0.2028_x86_64.rpm"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.1989",
-          "fetchedAt": "2026-12-01T14:45:49.582Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.2028",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -174,16 +180,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/lollipopkit/flutter_server_box/releases/latest",
         "facts": {
-          "tag": "v1.0.1989",
+          "tag": "v1.0.2028",
           "assets": [
-            "ServerBox-1.0.1989-amd64.dmg",
-            "ServerBox-1.0.1989-arm64.dmg"
+            "ServerBox-1.0.2028-amd64.dmg",
+            "ServerBox-1.0.2028-arm64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.1989",
-          "fetchedAt": "2026-12-01T14:45:49.582Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.2028",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -192,15 +198,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/lollipopkit/flutter_server_box/releases/latest",
         "facts": {
-          "tag": "v1.0.1989",
+          "tag": "v1.0.2028",
           "assets": [
-            "ServerBox_v1.0.1989_windows_amd64.exe"
+            "ServerBox_v1.0.2028_windows_amd64.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.1989",
-          "fetchedAt": "2026-12-01T14:45:49.582Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.2028",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       }
     ],
@@ -285,8 +291,8 @@
         "format": "jpeg",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/lollipopkit/flutter_server_box/blob/3020eb74364152db1a250168826dae66565497bb/linux/packaging/tech.lolli.toolbox.metainfo.xml",
-          "fetchedAt": "2026-12-01T17:34:11.735Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/blob/99059b3efe70400936ddd76f992bc10fe5302915/linux/packaging/tech.lolli.toolbox.metainfo.xml",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -294,8 +300,8 @@
         "format": "jpeg",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/lollipopkit/flutter_server_box/blob/3020eb74364152db1a250168826dae66565497bb/linux/packaging/tech.lolli.toolbox.metainfo.xml",
-          "fetchedAt": "2026-12-01T17:34:11.735Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/blob/99059b3efe70400936ddd76f992bc10fe5302915/linux/packaging/tech.lolli.toolbox.metainfo.xml",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -303,8 +309,8 @@
         "format": "jpeg",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/lollipopkit/flutter_server_box/blob/3020eb74364152db1a250168826dae66565497bb/linux/packaging/tech.lolli.toolbox.metainfo.xml",
-          "fetchedAt": "2026-12-01T17:34:11.735Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/blob/99059b3efe70400936ddd76f992bc10fe5302915/linux/packaging/tech.lolli.toolbox.metainfo.xml",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       },
       {
@@ -312,8 +318,8 @@
         "format": "jpeg",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/lollipopkit/flutter_server_box/blob/3020eb74364152db1a250168826dae66565497bb/linux/packaging/tech.lolli.toolbox.metainfo.xml",
-          "fetchedAt": "2026-12-01T17:34:11.735Z"
+          "url": "https://github.com/lollipopkit/flutter_server_box/blob/99059b3efe70400936ddd76f992bc10fe5302915/linux/packaging/tech.lolli.toolbox.metainfo.xml",
+          "fetchedAt": "2026-12-05T01:12:30.682Z"
         }
       }
     ]
