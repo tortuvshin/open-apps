@@ -8,6 +8,10 @@ import { compact } from '@grove-dev/core';
  * line, descriptive paragraph, search form with a Filters
  * shortcut, quick-filter chips, and up to 3 CTAs.
  *
+ * Slots: `eyebrow` (replaces the eyebrow line), `after-search`
+ * (under the search box; replaces the quick filters) and `proof`
+ * (under the CTA).
+ *
  * Generic: every value comes through props (or `siteConfig` for
  * the trust stats). The label next to the count is blueprint-
  * driven via `itemsLabel` — so a project-directory renders
@@ -184,7 +188,14 @@ const primaryCta: CTA | undefined = ctas.find((c) => c.variant === 'primary') ??
         </button>
       </form>
 
-      {quickFilters.length > 0 && (
+      {/* `after-search` slot: content directly under the search box (for
+          example "find an alternative to" chips). When filled, it
+          replaces the quick-filter line so the two never stack. */}
+      {Astro.slots.has('after-search') ? (
+        <div class="mt-5 w-full max-w-[840px]">
+          <slot name="after-search" />
+        </div>
+      ) : quickFilters.length > 0 && (
         <p class="m-0 mt-4 text-[13px] text-ink-500 dark:text-ink-400">
           Try{" "}
           {quickFilters.map((f, i) => (

@@ -43,7 +43,6 @@ import { applySort, recordIndexable, recordIndexInput, runCollection } from "@gr
 import type { RecordIndexPolicy } from "@grove-dev/core";
 import { HOME_TITLE } from "../lib/seo";
 import type { IndexRecord } from "@grove-dev/core";
-import Container from "../layouts/container.astro";
 import records from "@grove/generated/records.json";
 import indexPayload from "@grove/generated/records.index.json";
 import siteConfig from "@grove/generated/site-config.json";
@@ -151,39 +150,38 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     ]}
   >
     {siteConfig.press.length > 0 && <HeroProof slot="eyebrow" variant="pill" />}
-    <HeroProof slot="proof" variant="row" contributors={contributors} />
-  </Hero>
-
-  {alternativeHubs.length > 0 && (
-    <nav aria-labelledby="alternatives-heading" class="pb-8">
-      <Container>
-        <div class="flex flex-wrap items-center gap-2">
-          <h2 id="alternatives-heading" class="m-0 mr-1 text-sm font-medium text-muted-foreground">
-            Find an open-source alternative to:
-          </h2>
-          <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
-            {alternativeHubs.map(([label, hubSlug]) => (
-              <li class="m-0">
-                <a
-                  href={`/collections/${hubSlug}/`}
-                  class="inline-flex min-h-10 items-center rounded-full border border-border bg-card px-3.5 text-sm font-medium text-foreground no-underline hover:border-ink-400 dark:hover:border-ink-600"
-                  data-event="home_alternative_click"
-                  data-event-item={hubSlug}
-                >
-                  {label}
-                </a>
-              </li>
-            ))}
+    {alternativeHubs.length > 0 && (
+      <nav slot="after-search" aria-labelledby="alternatives-heading" class="flex flex-col items-center gap-3">
+        <h2 id="alternatives-heading" class="m-0 text-sm font-medium text-muted-foreground">
+          Find an open-source alternative to
+        </h2>
+        <ul class="m-0 flex list-none flex-wrap justify-center gap-2 p-0">
+          {alternativeHubs.map(([label, hubSlug]) => (
             <li class="m-0">
-              <a href="/collections/" class="inline-flex min-h-10 items-center px-2 text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
-                All alternatives<span aria-hidden="true"> →</span>
+              <a
+                href={`/collections/${hubSlug}/`}
+                class="inline-flex min-h-10 items-center rounded-full border border-border bg-card px-4 text-sm font-medium text-foreground no-underline transition-colors hover:border-foreground"
+                data-event="home_alternative_click"
+                data-event-item={hubSlug}
+              >
+                {label}
               </a>
             </li>
-          </ul>
-        </div>
-      </Container>
-    </nav>
-  )}
+          ))}
+          <li class="m-0">
+            <a
+              href="/collections/"
+              class="inline-flex min-h-10 items-center gap-1 px-2 text-sm font-medium text-muted-foreground no-underline hover:text-foreground"
+            >
+              <span class="underline decoration-border underline-offset-4">All alternatives</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    )}
+    <HeroProof slot="proof" variant="row" contributors={contributors} />
+  </Hero>
 
   {/* The full trending list is noindex until its ranking is reliable, so
       the strip links its apps but not that page. */}
