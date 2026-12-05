@@ -163,7 +163,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
   >
     <a
       href="/"
-      class="inline-flex min-w-0 shrink items-center gap-2 text-[0.95rem] font-semibold tracking-tight text-ink-900 pointer-coarse:min-h-11 dark:text-ink-100"
+      class="inline-flex min-w-0 shrink items-center gap-2 rounded-[var(--radius)] text-[0.95rem] font-semibold tracking-tight text-ink-900 outline-offset-4 pointer-coarse:min-h-11 sm:shrink-0 dark:text-ink-100"
     >
       {site.logo ? (
         <img
@@ -179,13 +179,15 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
            Set `site.logo` in grove.config.ts to replace it. */
         <span
           aria-hidden="true"
-          class="inline-block h-[18px] w-[18px] rounded bg-ink-900 dark:bg-ink-100"
+          class="inline-block h-[18px] w-[18px] shrink-0 rounded bg-ink-900 dark:bg-ink-100"
         ></span>
       )}
       <span class="truncate">{site.name}</span>
     </a>
 
-    <nav class="hidden flex-1 md:block" aria-label="Primary">
+    {/* Inline nav from lg: at tablet width the brand, four menus and the
+        actions do not fit on one row, so tablets get the Menu button. */}
+    <nav class="hidden min-w-0 flex-1 lg:block" aria-label="Primary">
       <ul class="m-0 flex list-none items-center gap-1 p-0">
         {menus.map((menu) => {
           const current = isCurrent(menu);
@@ -250,10 +252,12 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
       <slot name="search">
         {HeaderSearch && <HeaderSearch directoryPath={directoryPath} />}
       </slot>
-      <details class="group relative md:hidden" data-nav-menu>
+      <details class="group relative lg:hidden" data-nav-menu>
         <summary class="inline-flex h-11 cursor-pointer list-none items-center justify-center gap-1.5 rounded-[var(--radius)] border border-border bg-secondary px-3 text-sm font-medium text-foreground hover:bg-accent [&::-webkit-details-marker]:hidden">
-          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"></path></svg>
-          Menu
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" class="group-open:hidden"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"></path></svg>
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" class="hidden group-open:block"><path d="m4 4 8 8M12 4l-8 8"></path></svg>
+          <span class="group-open:hidden">Menu</span>
+          <span class="hidden group-open:inline">Close</span>
         </summary>
         <nav aria-label="Mobile primary" class="fixed inset-x-3 top-[4.25rem] z-50 max-h-[calc(100dvh-5.5rem)] overflow-y-auto rounded-[var(--radius-lg)] border border-border bg-popover p-3 shadow-lg">
           <ul class="m-0 flex list-none flex-col gap-2 p-0">
@@ -274,7 +278,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
                 <a href={submitHref} class={buttonClass("primary", "md", "w-full justify-center")}>{submitLabel ?? "Submit"}</a>
               </li>
             )}
-            {/* Below md the source link and theme toggle live here, so
+            {/* Below lg the source link and theme toggle live here, so
                 the header row keeps room for the full site name. */}
             <li class="flex items-center gap-2 border-t border-border pt-3">
               {site.repoUrl && (
@@ -300,7 +304,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
       {submitHref && (
         <a
           href={submitHref}
-          class={buttonClass("primary", "sm", "max-sm:!hidden pointer-coarse:min-h-11")}
+          class={buttonClass("primary", "sm", "whitespace-nowrap max-sm:!hidden pointer-coarse:min-h-11")}
         >
           <svg
             viewBox="0 0 16 16"
@@ -320,26 +324,29 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
           href={site.repoUrl}
           target="_blank"
           rel="noopener"
-          aria-label={`${repoLabel} on GitHub${starsLabel ? ` — ${starsLabel} stars` : ""}`}
           title={`${repoLabel} on GitHub`}
-          class={buttonClass("secondary", "bare", "h-8 overflow-hidden p-0 text-sm max-md:!hidden pointer-coarse:min-h-11")}
+          class={buttonClass("secondary", "bare", "h-8 overflow-hidden p-0 text-sm max-lg:!hidden pointer-coarse:min-h-11")}
         >
           <span class="flex items-center gap-1.5 px-2.5 py-1.5 text-ink-900 dark:text-ink-100">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor">
               <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"></path>
             </svg>
-            <span class="hidden lg:inline">{repoLabel}</span>
+            {/* The link is named by its own text (no aria-label), so the
+                visible words are always part of the accessible name. */}
+            <span class="sr-only lg:not-sr-only">{repoLabel}</span>
+            <span class="sr-only"> on GitHub{starsLabel ? "," : ""}</span>
           </span>
-          {starsLabel && <span class="hidden items-center gap-1 border-s border-border bg-secondary px-2 py-1.5 text-secondary-foreground sm:flex">
+          {starsLabel && <span class="hidden items-center gap-1 border-s border-input bg-secondary px-2 py-1.5 text-secondary-foreground sm:flex">
             <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" fill="currentColor" class="text-warning">
               <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path>
             </svg>
             <span class="font-mono">{starsLabel}</span>
+            <span class="sr-only"> stars</span>
           </span>}
         </a>
       )}
 
-      <ThemeToggle class="max-md:!hidden" />
+      <ThemeToggle class="max-lg:!hidden" />
     </div>
   </div>
 </header>

@@ -90,7 +90,10 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
 
 <Root
   {...rootAttrs}
-  class={`group relative flex h-full min-w-0 flex-col gap-3 rounded-xl border border-ink-200 bg-card p-5 transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-400 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-600 dark:hover:bg-ink-900${className}`}
+  class:list={[
+    'group relative flex h-full min-w-0 flex-col gap-3 rounded-xl border border-ink-200 bg-card p-5 transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-400 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-600 dark:hover:bg-ink-900',
+    className,
+  ]}
   data-record-slug={slug}
   data-event={event}
   data-event-source={eventSource}
@@ -115,7 +118,7 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
         fetchpriority={eager ? "high" : undefined}
         decoding="async"
         onerror="this.hidden=true;this.nextElementSibling.hidden=false"
-        class="h-12 w-12 shrink-0 rounded-lg border border-border bg-background object-contain p-1"
+        class="h-12 w-12 shrink-0 rounded-lg border border-border bg-white object-contain p-1"
       />
     )}
     <span
@@ -132,7 +135,7 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
         {isArticle ? (
           <a
             href={href}
-            class="text-inherit no-underline before:absolute before:inset-0 before:z-0 before:content-['']"
+            class="text-inherit no-underline outline-none before:absolute before:inset-0 before:z-0 before:rounded-xl before:content-[''] focus-visible:before:outline-2 focus-visible:before:outline-offset-2 focus-visible:before:outline-foreground focus-visible:before:outline-solid"
           >
             {name}
           </a>

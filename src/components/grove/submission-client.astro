@@ -278,6 +278,8 @@ const {
       if (issues.length > 0) {
         setStatus(issues.map((issue) => `• ${issue}`).join("\n"), "error");
         openPrLink.classList.add("pointer-events-none", "opacity-50");
+        openPrLink.setAttribute("aria-disabled", "true");
+        openPrLink.tabIndex = -1;
         copyButton.disabled = true;
         copyButton.classList.add("pointer-events-none", "opacity-50");
         return;
@@ -285,6 +287,8 @@ const {
       const params = new URLSearchParams({ filename: `data/records/${slugify(inputs.slug?.value ?? "")}.yml`, value: yaml });
       openPrLink.href = `${repoUrl}/new/main?${params}`;
       openPrLink.classList.remove("pointer-events-none", "opacity-50");
+      openPrLink.removeAttribute("aria-disabled");
+      openPrLink.removeAttribute("tabindex");
       copyButton.disabled = false;
       copyButton.classList.remove("pointer-events-none", "opacity-50");
       setStatus(`Draft is valid. "Open pull request" creates ${path} in one step.`, "success");

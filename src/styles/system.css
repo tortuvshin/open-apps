@@ -300,8 +300,13 @@
     --grove-secondary: var(--grove-gray-7);
     --grove-secondary-foreground: var(--grove-foreground);
     --grove-muted: var(--grove-gray-7);
-    --grove-muted-foreground: var(--grove-gray-4);
-    --grove-accent: var(--grove-gray-7);
+    /* Between ink-500 and ink-600: ink-500 (#737373) on the muted
+     * surface (ink-100) is 4.34:1, under WCAG AA. This is ~5:1 there
+     * and ~5.6:1 on white. */
+    --grove-muted-foreground: oklch(52% 0 0);
+    /* One step darker than secondary/muted (ink-100): `hover:bg-accent`
+     * on a secondary control must visibly change, as it does in dark. */
+    --grove-accent: var(--color-ink-200);
     --grove-accent-foreground: var(--grove-foreground);
     --grove-border: var(--grove-gray-6);
     --grove-input: var(--grove-gray-6);
@@ -534,6 +539,21 @@
     textarea
   ):not(.grove-input-unstyled):focus-visible {
     border-color: var(--grove-foreground) !important;
+  }
+
+  /* Invalid after the user has touched the field (`:user-invalid`), or
+   * flagged by a script (`aria-invalid`): a danger border, never on
+   * first paint of an empty required field. */
+  :where(
+    input[type="text"],
+    input[type="search"],
+    input[type="url"],
+    input[type="email"],
+    input:not([type]),
+    select,
+    textarea
+  ):not(.grove-input-unstyled):is(:user-invalid, [aria-invalid="true"]) {
+    border-color: var(--color-danger) !important;
   }
 }
 

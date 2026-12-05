@@ -41,7 +41,10 @@ const {
   data-event="collection_card_click"
   data-event-source={eventSource}
   data-event-item={c.slug}
-  class={`group relative flex h-full min-w-0 flex-col gap-2 rounded-xl border border-ink-200 bg-card p-5 no-underline transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-300 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-700 dark:hover:bg-ink-900${className}`}
+  class:list={[
+    'group relative flex h-full min-w-0 flex-col gap-2 rounded-xl border border-ink-200 bg-card p-5 no-underline transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-400 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-600 dark:hover:bg-ink-900',
+    className,
+  ]}
 >
   <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
     {c.intent === "alternatives"

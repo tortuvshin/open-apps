@@ -28,6 +28,8 @@ interface FooterColumn {
 
 interface Site {
   name: string;
+  /** Logo path under `public/`; the header uses the same mark. */
+  logo?: string;
   tagline?: string;
   description?: string;
   repoUrl?: string;
@@ -147,10 +149,12 @@ const resolvedLicenseLine = licenseLine ?? site.footer?.license;
       <div
         class="mb-2 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-ink-900 dark:text-ink-100"
       >
-        <span
-          aria-hidden="true"
-          class="inline-block h-3.5 w-3.5 rounded bg-ink-900 dark:bg-ink-100"
-        ></span>
+        {/* Same mark as the header, so the brand reads the same top and bottom. */}
+        {site.logo ? (
+          <img src={site.logo} alt="" aria-hidden="true" width="18" height="18" class="inline-block h-[18px] w-[18px] shrink-0 object-contain" />
+        ) : (
+          <span aria-hidden="true" class="inline-block h-[18px] w-[18px] shrink-0 rounded bg-ink-900 dark:bg-ink-100"></span>
+        )}
         <span>{site.name}</span>
       </div>
       {site.tagline && (

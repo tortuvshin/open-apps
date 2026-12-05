@@ -132,6 +132,11 @@ const ariaLabel = title ?? name;
 const a11y: Record<string, string> = title
   ? { 'aria-label': ariaLabel, role: 'img' }
   : { 'aria-hidden': 'true', focusable: 'false' };
+// An <img> names itself through alt; role/aria-label on an alt="" image
+// conflict (alt="" marks it decorative).
+const imgA11y: Record<string, string> = title
+  ? { alt: ariaLabel }
+  : { alt: '', 'aria-hidden': 'true' };
 
 const fallbackClass = [
   'inline-flex shrink-0 select-none items-center justify-center rounded-sm bg-ink-100 align-middle font-semibold uppercase leading-none text-ink-700 dark:bg-ink-800 dark:text-ink-200',
@@ -165,12 +170,11 @@ const fallbackStyle = `width:${size}px;height:${size}px;font-size:${Math.max(10,
         width={size}
         height={size}
         style={`width:${size}px;height:${size}px`}
-        alt=""
         class:list={["inline-block shrink-0 align-middle", className]}
         loading="lazy"
         decoding="async"
         onerror="this.hidden=true;this.nextElementSibling.hidden=false"
-        {...a11y}
+        {...imgA11y}
       />
       <span hidden data-grove-icon-fallback-initials class:list={fallbackClass} style={fallbackStyle} {...a11y}>
         {init || "·"}

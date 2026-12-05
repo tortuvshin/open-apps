@@ -12,7 +12,10 @@ pagefind-modal {
   --pf-text: var(--grove-foreground);
   --pf-text-secondary: var(--grove-muted-foreground);
   --pf-text-muted: var(--grove-muted-foreground);
-  --pf-background: var(--grove-background);
+  /* A raised surface with a 1px ring, like every other Grove popover:
+   * on the page background the dialog had no edge in dark mode. */
+  --pf-background: var(--grove-popover);
+  --pf-shadow-lg: 0 0 0 1px var(--grove-border), 0 16px 48px rgb(0 0 0 / 0.28);
   --pf-border: var(--grove-border);
   --pf-border-focus: var(--grove-ring);
   --pf-hover: var(--grove-accent);

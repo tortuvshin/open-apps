@@ -22,7 +22,6 @@ const { directoryPath } = Astro.props;
   aria-haspopup="dialog"
   aria-expanded="false"
   aria-keyshortcuts="Meta+K Control+K /"
-  aria-label="Search apps, collections and categories"
   title="Search (⌘K or /)"
   class="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius)] border border-border bg-secondary p-0 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground pointer-coarse:h-11 pointer-coarse:w-11 aria-busy:cursor-progress lg:w-52 lg:justify-start lg:px-2.5"
 >
@@ -30,7 +29,10 @@ const { directoryPath } = Astro.props;
     <circle cx="7" cy="7" r="4.75"></circle>
     <path d="m10.5 10.5 3.5 3.5"></path>
   </svg>
-  <span class="hidden lg:inline">Search</span>
+  {/* Named by its text, not aria-label, so the visible word is part of
+      the accessible name. */}
+  <span class="sr-only lg:not-sr-only">Search</span>
+  <span class="sr-only"> apps, collections and categories</span>
   <kbd
     data-search-shortcut
     aria-hidden="true"

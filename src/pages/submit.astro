@@ -331,7 +331,7 @@ const steps = [
           </ul>
 
           <div class="mt-5 grid gap-2">
-            <a id="open-pr-link" href="#" target="_blank" rel="noopener" class={buttonClass("primary", "md", "w-full justify-center pointer-events-none opacity-50")}>
+            <a id="open-pr-link" href="#" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1" class={buttonClass("primary", "md", "w-full justify-center pointer-events-none opacity-50")}>
               Open pull request on GitHub
             </a>
             <button id="copy-yaml" type="button" disabled class={buttonClass("ghost", "sm", "w-full justify-center pointer-events-none opacity-50")}>Copy the app file instead</button>

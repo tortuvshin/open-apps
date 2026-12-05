@@ -18,7 +18,7 @@ const initials =
     .toUpperCase() || title.slice(0, 2).toUpperCase();
 ---
 {src ? (
-  <img src={src} alt="" width={size === 'lg' ? 48 : 40} height={size === 'lg' ? 48 : 40} loading="lazy" decoding="async" class={`${box} shrink-0 border border-border bg-background object-cover`} />
+  <img src={src} alt="" width={size === 'lg' ? 48 : 40} height={size === 'lg' ? 48 : 40} loading="lazy" decoding="async" class={`${box} shrink-0 border border-border bg-white object-cover`} />
 ) : (
   <span aria-hidden="true" class={`${box} inline-flex shrink-0 items-center justify-center border border-border bg-secondary text-sm font-semibold text-secondary-foreground`}>{initials}</span>
 )}

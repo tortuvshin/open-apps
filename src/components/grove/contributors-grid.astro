@@ -95,31 +95,32 @@ const visible = contributors.filter((c) => c.username).slice(0, 100);
           const href = c.profileUrl ?? `https://github.com/${c.username}`;
           const avatar =
             c.avatarUrl ??
-            `https://avatars.githubusercontent.com/${c.username}?v=4&s=80`;
+            `https://github.com/${encodeURIComponent(c.username)}.png?size=80`;
           return (
-            <li class="m-0 p-0">
+            <li class="m-0 min-w-0 p-0">
               <a
                 href={href}
                 target="_blank"
                 rel="noopener"
-                class="group flex flex-col items-center gap-1.5 p-2 text-center no-underline"
+                title={c.name ?? c.username}
+                class="group flex flex-col items-center gap-1.5 rounded-[var(--radius)] p-2 text-center no-underline"
                 data-event="contributor_click"
                 data-event-source="contributors_grid"
               >
                 <img
                   src={avatar}
-                  alt={c.name ?? c.username}
+                  alt=""
                   width="48"
                   height="48"
                   loading="lazy"
                   decoding="async"
                   class="h-12 w-12 rounded-full border border-ink-200 object-cover dark:border-ink-800"
                 />
-                <span class="line-clamp-1 text-xs font-medium text-ink-700 group-hover:text-ink-900 dark:text-ink-300 dark:group-hover:text-ink-100">
+                <span class="block w-full truncate text-xs font-medium text-ink-700 group-hover:text-ink-900 dark:text-ink-300 dark:group-hover:text-ink-100">
                   {c.name ?? c.username}
                 </span>
                 {showContributionCount && typeof c.contributions === "number" && (
-                  <span class="font-mono text-xs text-ink-400">
+                  <span class="font-mono text-xs text-muted-foreground">
                     {compact(c.contributions)}
                   </span>
                 )}

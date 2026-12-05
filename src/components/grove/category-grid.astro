@@ -93,12 +93,17 @@ function buildHref(slug: string): string {
     )}
 
     <div class="overflow-hidden rounded-lg border border-ink-200 dark:border-ink-800">
-      <ul class="m-0 grid list-none grid-cols-1 divide-y divide-ink-200 p-0 sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-3 dark:divide-ink-800">
+      {/* Every cell draws its own right and bottom rule; the list is
+          pulled 1px past the wrapper on those sides so the outer cells'
+          rules hide under the wrapper's border. Works for any column
+          count and a short last row (divide-x on a wrapping grid draws
+          rules on the first cell of each new row). */}
+      <ul class="m-0 -mb-px -mr-px grid list-none grid-cols-1 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {categories.map((c) => (
-          <li class="divide-x divide-ink-200 dark:divide-ink-800">
+          <li class="min-w-0 border-b border-r border-ink-200 dark:border-ink-800">
             <a
               href={buildHref(c.slug)}
-              class="group flex h-full items-start gap-3 p-4 no-underline transition-colors hover:bg-ink-50/60 dark:hover:bg-ink-900/40"
+              class="group flex h-full items-center gap-3 p-4 no-underline transition-colors hover:bg-ink-50 focus-visible:-outline-offset-2 dark:hover:bg-ink-900"
             >
               <div class="flex min-w-0 flex-1 flex-col gap-0.5">
                 <div class="flex items-center gap-2">
@@ -119,7 +124,7 @@ function buildHref(slug: string): string {
                   </p>
                 )}
               </div>
-              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" class="mt-1 shrink-0 text-ink-300 transition-colors group-hover:text-ink-500 dark:text-ink-700 dark:group-hover:text-ink-400" fill="currentColor">
+              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" class="shrink-0 text-ink-300 transition-colors group-hover:text-ink-500 dark:text-ink-700 dark:group-hover:text-ink-400" fill="currentColor">
                 <path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z" />
               </svg>
             </a>

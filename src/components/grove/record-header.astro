@@ -92,7 +92,11 @@ const categoryText = detail.categoryLabel ?? category;
 const [primaryInstall, ...moreInstall] = install;
 const hasVerdict =
   verdict.bestFor.length > 0 || verdict.whyListed.length > 0 || verdict.caveats.length > 0;
-const pill = 'rounded-full px-2 py-0.5 text-xs font-medium';
+// One pill shape for the whole row. Only status (tone color) and the
+// unreviewed state (dashed) look different; everything else is the same
+// neutral outline.
+const pill = 'inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium';
+const neutralPill = 'border-border text-ink-700 dark:text-ink-300';
 // Narrowed explicitly: sites without strictNullChecks do not narrow the
 // `reviewed` union.
 const unreviewed = review.reviewed ? undefined : (review as { href?: string; label: string });
@@ -173,7 +177,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
     ))}
     {!unreviewed ? (
       // Curated = reviewed provenance, not a success status.
-      <span class:list={[pill, "inline-flex items-center gap-1 border border-border bg-secondary text-secondary-foreground"]}>
+      <span class:list={[pill, neutralPill]}>
         <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true" fill="currentColor">
           <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0Zm3.41 5.09a.75.75 0 0 0-1.06 0L6.75 8.69 5.65 7.59a.75.75 0 1 0-1.06 1.06l1.65 1.65a.75.75 0 0 0 1.06 0l4.11-4.11a.75.75 0 0 0 0-1.06Z" />
         </svg>
@@ -183,22 +187,22 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
       <a
         href={unreviewed.href}
         data-record-review="unreviewed"
-        class:list={[pill, "border border-dashed border-border text-muted-foreground no-underline hover:border-ink-400 hover:text-foreground"]}
+        class:list={[pill, "border-dashed border-input text-muted-foreground no-underline hover:border-foreground hover:text-foreground"]}
       >
         {unreviewed.label}
       </a>
     ) : (
-      <span data-record-review="unreviewed" class:list={[pill, "border border-dashed border-border text-muted-foreground"]}>
+      <span data-record-review="unreviewed" class:list={[pill, "border-dashed border-input text-muted-foreground"]}>
         {unreviewed.label}
       </span>
     )}
     {categoryText && (
-      <span class:list={[pill, "border border-ink-200 text-ink-700 dark:border-ink-800 dark:text-ink-300"]}>
+      <span class:list={[pill, neutralPill]}>
         {categoryText}
       </span>
     )}
     {curationLabels.map((l) => (
-      <span class:list={[pill, "bg-secondary text-secondary-foreground"]}>{l}</span>
+      <span class:list={[pill, neutralPill]}>{l}</span>
     ))}
     {submittedBy && (
       <a

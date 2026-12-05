@@ -63,7 +63,8 @@ const hasAny = bestFor.length > 0 || caveats.length > 0 || whyListed.length > 0;
         </ul>
       </div>
     )}
-    <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+    {/* Two columns only when both lists exist; one list takes the width. */}
+    <div class:list={["grid grid-cols-1 gap-5 break-words", bestFor.length > 0 && caveats.length > 0 && "sm:grid-cols-2"]}>
       {bestFor.length > 0 && (
         <div>
           <h3 class="m-0 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-success">
