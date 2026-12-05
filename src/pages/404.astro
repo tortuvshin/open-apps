@@ -3,42 +3,49 @@
  * 404 — generic fallback page.
  *
  * Renders the normal shell (header / footer / theme toggle) with a
- * short message and a search form pointing at the list page. Stays
- * on-brand regardless of blueprint.
+ * short message and next steps: a search box prefilled from the
+ * missing URL's last segment ("/apps/foo-bar/" → "foo bar"), the full
+ * list, the collections (when the site has any) and home. Kept out of
+ * the index with `noindex,follow`; a shared link still gets the PNG
+ * share card.
  */
 import siteConfig from '@grove/generated/site-config.json';
-import { indexSlug } from '@grove-dev/astro/server';
+import { indexSlug, loadCollections, ogPath } from '@grove-dev/astro/server';
+import { NOINDEX_FOLLOW } from '@grove-dev/core';
 import SearchField from '../components/ui/search-field.astro';
 import BaseLayout from '../layouts/base-layout.astro';
 import { buttonClass } from '../lib/classnames.ts';
 
 const slug = indexSlug();
-const title = `Page Not Found | ${siteConfig.name}`;
-// Promise only what the page links to: search and the full list.
-const description = `That page isn't on ${siteConfig.name}. Search the directory or browse all open-source ${slug}.`;
+const plural = siteConfig.blueprintConfig?.labelPlural ?? slug;
+const hasCollections = (await loadCollections(process.cwd())).length > 0;
+const title = `Page not found | ${siteConfig.name}`;
+const description = `That page doesn't exist on ${siteConfig.name}. Search for it, browse the full list or go back home.`;
 ---
 
 <BaseLayout
   title={title}
   description={description}
+  image={ogPath('default')}
   site={siteConfig}
-  robots="noindex,follow"
+  noindex
+  robots={NOINDEX_FOLLOW}
 >
   {/* One recovery hierarchy: search is the primary tool, Browse the
-      single button action, home a quiet text link — no three
-      competing primary CTAs. Centered so the wide viewport doesn't
-      pin everything into the top-left corner. */}
+      single button action, collections and home quiet text links — no
+      competing primary CTAs. Centered so the wide viewport doesn't pin
+      everything into the top-left corner. */}
   <section class="py-12 sm:py-16">
-    <div class="mx-auto w-full max-w-narrow px-5 py-16 text-center sm:px-7 sm:py-24">
-      <span class="text-2xs font-medium uppercase tracking-wider text-muted-foreground">
+    <div class="mx-auto w-full max-w-narrow px-5 py-12 text-center sm:px-7 sm:py-20">
+      <span class="text-xs font-medium uppercase tracking-wider text-muted-foreground">
         404
       </span>
       <h1 class="m-0 mt-2 text-[2.25rem] font-semibold leading-[1.05] tracking-tight text-foreground sm:text-[3rem]">
         Page not found
       </h1>
       <p class="mx-auto m-0 mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">
-        We couldn't find that page. If an app was renamed or removed,
-        search for it below or browse the directory.
+        The page you're looking for doesn't exist on {siteConfig.name}.
+        It may have moved or been renamed. Try a search instead.
       </p>
 
       <form
@@ -46,31 +53,48 @@ const description = `That page isn't on ${siteConfig.name}. Search the directory
         role="search"
         action={`/${slug}/`}
         method="get"
+        data-not-found-search
       >
-        <SearchField class="flex-1" label={`Search ${slug}`} placeholder={`Search ${slug}…`} id="not-found-search" />
+        <SearchField class="flex-1" label="Search" placeholder={`Search ${plural}...`} id="not-found-search" />
         <button type="submit" class={buttonClass("primary", "bare", "h-10 px-4 text-sm max-sm:min-h-11")}>
           Search
         </button>
       </form>
 
-      <div class="mt-6 flex flex-wrap items-center justify-center gap-4">
-        <a href={`/${slug}/`} class={buttonClass("secondary", "sm")}>Browse all {slug}</a>
-        <a href="/" class="text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
-          Back to home
-        </a>
-      </div>
+      <nav aria-label="Next steps" class="mt-6">
+        <ul class="m-0 flex list-none flex-wrap items-center justify-center gap-4 p-0">
+          <li class="m-0"><a href={`/${slug}/`} class={buttonClass("secondary", "sm", "max-sm:min-h-11")}>Browse all {plural}</a></li>
+          {hasCollections && (
+            <li class="m-0">
+              <a href="/collections/" class="inline-flex min-h-11 items-center text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
+                See the collections
+              </a>
+            </li>
+          )}
+          <li class="m-0">
+            <a href="/" class="inline-flex min-h-11 items-center text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
+              Back to home
+            </a>
+          </li>
+        </ul>
+      </nav>
     </div>
   </section>
-  {/* Static page: the missed address is only known in the browser.
-      Fill the search with its last segment ("/apps/old-name/" → "old name"). */}
+
   <script is:inline>
+    // Prefill the search with the missing page's last path segment:
+    // "/apps/obsidian-alternative/" searches "obsidian alternative".
     (() => {
-      const input = document.getElementById('not-found-search');
-      const last = location.pathname.split('/').filter(Boolean).pop() ?? '';
-      if (!input || input.value || !last || /^404(\.html)?$/.test(last)) return;
+      const input = document.querySelector('[data-not-found-search] input[type="search"]');
+      if (!input || input.value) return;
+      let path = location.pathname;
       try {
-        input.value = decodeURIComponent(last).replace(/\.html?$/, '').replace(/[-_]+/g, ' ').trim();
+        path = decodeURIComponent(path);
       } catch {}
+      const segment = path.split('/').filter(Boolean).pop();
+      if (!segment || segment === '404' || segment === '404.html') return;
+      const query = segment.replace(/\.html?$/i, '').replace(/[-_+]+/g, ' ').trim();
+      if (query) input.value = query;
     })();
   </script>
 </BaseLayout>

@@ -35,12 +35,12 @@ const outputs = [
 
 <section
   id="pipeline"
-  class:list={["scroll-mt-20 border-b border-border py-12 sm:py-16", className]}
+  class:list={["border-b border-border py-12 sm:py-16", className]}
   aria-labelledby="pipeline-heading"
 >
   <div class="mx-auto w-full max-w-container px-5 sm:px-7">
     <header class="flex flex-col gap-2">
-      <span class="text-2xs font-medium uppercase tracking-wider text-muted-foreground">
+      <span class="text-xs font-medium uppercase tracking-wider text-muted-foreground">
         How this site works
       </span>
       <h2
@@ -59,7 +59,7 @@ const outputs = [
     <div class="mt-7 grid grid-cols-1 gap-3 md:grid-cols-3">
       {/* Beat 1 — the source file */}
       <div class="flex flex-col rounded-[calc(var(--radius)+0.25rem)] border border-border bg-surface-raised p-4">
-        <p class="m-0 text-2xs font-medium uppercase tracking-wider text-muted-foreground">
+        <p class="m-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">
           1 · Source file
         </p>
         <pre
@@ -75,7 +75,7 @@ licenses: [mit]</code></pre>
             href={sampleHref}
             target="_blank"
             rel="noopener"
-            class="mt-3 text-2xs font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground"
+            class="mt-3 text-xs font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground"
           >
             Read this file on GitHub →
           </a>
@@ -84,7 +84,7 @@ licenses: [mit]</code></pre>
 
       {/* Beat 2 — the build */}
       <div class="flex flex-col rounded-[calc(var(--radius)+0.25rem)] border border-border bg-surface-raised p-4">
-        <p class="m-0 text-2xs font-medium uppercase tracking-wider text-muted-foreground">
+        <p class="m-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">
           2 · Grove build
         </p>
         <ul class="m-0 mt-3 flex flex-1 list-none flex-col gap-2 p-0 text-[0.8125rem] leading-relaxed text-muted-foreground">
@@ -92,19 +92,19 @@ licenses: [mit]</code></pre>
           <li>Joins taxonomy labels, health, and GitHub metadata</li>
           <li>Generates one index consumed by every output</li>
         </ul>
-        <p class="m-0 mt-3 font-mono text-2xs text-muted-foreground">grove check && astro build</p>
+        <p class="m-0 mt-3 font-mono text-xs text-muted-foreground">grove check && astro build</p>
       </div>
 
       {/* Beat 3 — the outputs */}
       <div class="flex flex-col rounded-[calc(var(--radius)+0.25rem)] border border-border bg-surface-raised p-4">
-        <p class="m-0 text-2xs font-medium uppercase tracking-wider text-muted-foreground">
+        <p class="m-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">
           3 · Published outputs
         </p>
         <ul class="m-0 mt-3 flex flex-1 list-none flex-col gap-2 p-0">
           {outputs.map((output) => (
             <li class="flex items-baseline justify-between gap-3 text-[0.8125rem]">
               <span class="font-medium text-foreground">{output.label}</span>
-              <span class="text-right text-2xs text-muted-foreground">{output.detail}</span>
+              <span class="text-right text-xs text-muted-foreground">{output.detail}</span>
             </li>
           ))}
         </ul>
@@ -112,7 +112,7 @@ licenses: [mit]</code></pre>
     </div>
 
     <p class="m-0 mt-4 text-[0.8125rem] leading-relaxed text-muted-foreground">
-      The loop: edits arrive as pull requests to the files, daily automation refreshes
+      The loop: edits arrive as pull requests to the files, weekly automation refreshes
       GitHub metadata, and every output above is regenerated from the same source —
       nothing is entered twice, nothing goes stale.
     </p>

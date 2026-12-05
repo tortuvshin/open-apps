@@ -1,31 +1,37 @@
 ---
 import siteConfig from '@grove/generated/site-config.json';
+import { indexSlug, ogPath } from '@grove-dev/astro/server';
+import { NOINDEX_FOLLOW } from '@grove-dev/core';
 import EmptyState from '../components/ui/empty-state.astro';
 /**
- * Empty-state sample (`audit.pages` type "empty") — renders the
- * shared `EmptyState` primitive with the zero-results copy visitors
- * see when a search or filter matches nothing. One name for the state
- * everywhere: title, H1 and the block.
+ * The empty state a visitor sees when a view has nothing to show,
+ * rendered on its own page so the audit (`audit.pages` type "empty")
+ * can check it. Kept out of the index (`noindex,follow`); the copy is
+ * the same reader-facing copy the empty state uses everywhere, with a
+ * way back to the full list.
  */
 import BaseLayout from '../layouts/base-layout.astro';
 
-const slug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
-const heading = `No ${slug} match these filters`;
-const description = `No ${slug} match this search or filter. Clear the filters, try a shorter search, or browse every open-source app listed on ${siteConfig.name}.`;
+const slug = indexSlug();
+const plural = siteConfig.blueprintConfig?.labelPlural ?? slug;
+const name = 'Nothing to show here yet';
 ---
-<BaseLayout title={`${heading} | ${siteConfig.name}`} description={description} site={siteConfig} robots="noindex,follow">
+<BaseLayout
+  title={`${name} | ${siteConfig.name}`}
+  description={`This view on ${siteConfig.name} has no ${plural} yet. Browse the full list instead.`}
+  image={ogPath('default')}
+  site={siteConfig}
+  noindex
+  robots={NOINDEX_FOLLOW}
+>
   <section class="py-16 sm:py-24">
     <div class="mx-auto w-full max-w-narrow px-5 sm:px-7">
-      <h1 class="sr-only">{heading}</h1>
+      <h1 class="sr-only">{name}</h1>
       <EmptyState
-        title={heading}
-        description="Try a shorter search or remove a filter."
-        action={{ label: `Browse all ${slug}`, href: `/${slug}/`, variant: "primary" }}
-      >
-        <a href="/submit/" class="text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">
-          Missing an app? Suggest it
-        </a>
-      </EmptyState>
+        title={name}
+        description={`New ${plural} show up here as soon as they are added.`}
+        action={{ label: `Browse all ${plural}`, href: `/${slug}/`, variant: "primary" }}
+      />
     </div>
   </section>
 </BaseLayout>

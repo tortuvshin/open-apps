@@ -20,7 +20,14 @@ interface Props {
 }
 
 const { variant, contributors = [] } = Astro.props;
-type Press = { outlet: string; title: string; url: string; date: string; label?: string; logo?: string };
+type Press = {
+  outlet: string;
+  title: string;
+  url: string;
+  date: string;
+  label?: string;
+  logo?: string;
+};
 const site = siteConfig as {
   press?: Press[];
   repoUrl?: string;
@@ -30,8 +37,16 @@ const featured = site.press?.[0];
 const stars = site.stats?.repositoryStars ?? 0;
 const people = site.stats?.repositoryContributors || contributors.length;
 const faces = contributors.filter((c) => c.avatarUrl).slice(0, 5);
+// Open App Scout fork: link the configured contributors route
+// (`contributors.path`, here /community/), not a fixed /contributors/.
+const contributorsPath = (siteConfig as { contributors?: { path?: string } }).contributors?.path;
+const contributorsHref = `/${(contributorsPath ?? 'contributors/').replace(/^\/+|\/+$/g, '')}/`;
 const monthYear = (date: string) =>
-  new Date(`${date}-01T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  new Date(`${date}-01T00:00:00Z`).toLocaleDateString('en-US', {
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
 ---
 
 {variant === 'pill' ? (
@@ -58,7 +73,7 @@ const monthYear = (date: string) =>
   (faces.length > 0 || stars > 0 || featured) && (
     <div class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-[13px] text-ink-500 dark:text-ink-400">
       {faces.length > 0 && (
-        <a href="/community/" class="inline-flex items-center gap-2.5 text-inherit no-underline hover:text-foreground">
+        <a href={contributorsHref} class="inline-flex items-center gap-2.5 text-inherit no-underline hover:text-foreground">
           <span class="flex -space-x-2" aria-hidden="true">
             {faces.map((c) => (
               <img src={`${c.avatarUrl}${c.avatarUrl!.includes('?') ? '&' : '?'}s=48`} alt="" width="24" height="24" loading="lazy" decoding="async" class="h-6 w-6 rounded-full border-2 border-background" />

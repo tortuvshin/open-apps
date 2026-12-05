@@ -17,15 +17,19 @@
  *     (`relative z-10`).
  *   - App icon top-left (48px), app name + clickable owner/repo,
  *     two-line description with reserved vertical space.
+ *   - Optional signal row (`card.signals` in `grove.config.ts`):
+ *     license ("MIT + AGPL-3.0"), platform icons, a reviewed tick and
+ *     "Replaces X", as one compact line under the description.
  *   - Footer row: stack logos on the left, stars and last-updated on
- *     the right, navigation arrow anchored bottom-right.
+ *     the right, navigation arrow anchored bottom-right. With
+ *     `card.updated: 'stale'` the date only appears once it is old,
+ *     as a warning.
  *
- * **The layout is fixed.** Earlier versions let list pages opt into a
- * curated badge, a license tag, a `category · status` line and
+ * **One layout everywhere.** Earlier versions let list pages opt into
+ * a curated badge, a license tag, a `category · status` line and
  * labelled chip rows, so the same record rendered differently
- * depending on where a visitor found it. Platform support is
- * likewise off the card: it is reference detail and belongs on the
- * record page (`RecordSidebar`).
+ * depending on where a visitor found it. The signal row is
+ * site-wide config instead: every surface shows the same signals.
  *
  * Presentation only: this component takes a pre-built
  * `ProjectCardModel` (see `@grove-dev/astro/server`'s
@@ -73,6 +77,8 @@ const {
   pushedAt,
   updatedLabel,
   hasUpdated,
+  isStale = false,
+  signals = [],
   visibleStacks,
   stackOverflow,
   hasStacks,
@@ -84,7 +90,7 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
 
 <Root
   {...rootAttrs}
-  class={`group relative flex h-full min-w-0 flex-col gap-3 rounded-xl border border-ink-200 bg-card p-5 outline-none transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-400 hover:bg-ink-50 focus-visible:border-ink-500 focus-visible:ring-2 focus-visible:ring-ink-900/15 dark:border-ink-800 dark:hover:border-ink-600 dark:hover:bg-ink-900 dark:focus-visible:border-ink-500 dark:focus-visible:ring-ink-100/15 ${className}`}
+  class={`group relative flex h-full min-w-0 flex-col gap-3 rounded-xl border border-ink-200 bg-card p-5 transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-400 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-600 dark:hover:bg-ink-900${className}`}
   data-record-slug={slug}
   data-event={event}
   data-event-source={eventSource}
@@ -109,14 +115,14 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
         fetchpriority={eager ? "high" : undefined}
         decoding="async"
         onerror="this.hidden=true;this.nextElementSibling.hidden=false"
-        class="h-12 w-12 shrink-0 rounded-lg bg-white object-contain p-1"
+        class="h-12 w-12 shrink-0 rounded-lg border border-border bg-background object-contain p-1"
       />
     )}
     <span
       aria-hidden="true"
       hidden={Boolean(avatarUrl)}
       data-grove-card-fallback-initials
-      class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-ink-100 text-base font-semibold uppercase text-ink-700 dark:bg-ink-800 dark:text-ink-200"
+      class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-border bg-secondary text-base font-semibold uppercase text-secondary-foreground"
     >
       {initials}
     </span>
@@ -164,6 +170,44 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
     {description}
   </p>
 
+  {/* Signal row — one line of decision facts (`card.signals`). Each
+      signal is text a screen reader reads in order; icons are
+      decoration. Nothing renders when the site turns signals off. */}
+  {signals.length > 0 && (
+    <ul class="m-0 flex min-w-0 list-none flex-wrap items-center gap-x-3 gap-y-1 p-0 text-xs text-ink-600 dark:text-ink-300" aria-label="Key facts">
+      {signals.map((signal) => (
+        <li class="m-0 inline-flex min-w-0 items-center gap-1" data-card-signal={signal.id}>
+          {signal.id === "license" && (
+            <Fragment>
+              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-ink-400"><path d="M8 1.75v12.5M3.25 4.25h9.5M4.75 4.25 2.5 9a2.25 2.25 0 0 0 4.5 0L4.75 4.25ZM11.25 4.25 9 9a2.25 2.25 0 0 0 4.5 0l-2.25-4.75ZM5.5 14.25h5"></path></svg>
+              <span class="truncate" title={`License: ${signal.label}`}><span class="sr-only">License: </span>{signal.label}</span>
+            </Fragment>
+          )}
+          {signal.id === "platforms" && (
+            <Fragment>
+              <span class="sr-only">{`Platforms: ${signal.label}`}</span>
+              <span class="inline-flex items-center gap-1.5" aria-hidden="true" title={signal.label}>
+                {signal.items.map((item) => (
+                  <Icon name={item.id} category="platform" size={14} title={item.label} />
+                ))}
+                {signal.overflow > 0 && <span class="tabular-nums">+{signal.overflow}</span>}
+              </span>
+            </Fragment>
+          )}
+          {signal.id === "reviewed" && (
+            <Fragment>
+              <span class="inline-flex text-success"><CardIcon name="curated" size={12} /></span>
+              <span>{signal.label}</span>
+            </Fragment>
+          )}
+          {signal.id === "replaces" && (
+            <span class="truncate" title={signal.items.map((item) => item.label).join(", ")}>{signal.label}</span>
+          )}
+        </li>
+      ))}
+    </ul>
+  )}
+
   {/* Footer: stack logos · stars/updated · arrow */}
   <footer class="mt-auto flex items-center justify-between gap-3 text-[12px] sm:text-[13px]">
     {hasStacks ? (
@@ -189,7 +233,12 @@ const rootAttrs = isArticle ? {} : { href, 'aria-label': `Open ${name}` };
         </span>
       )}
       {hasUpdated && (
-        <span class="whitespace-nowrap" title={`Last updated ${pushedAt}`}>
+        <span
+          class:list={["inline-flex items-center gap-1 whitespace-nowrap", isStale && "text-warning"]}
+          title={`Last updated ${pushedAt}`}
+          data-card-stale={isStale ? "" : undefined}
+        >
+          {isStale && <CardIcon name="clock" />}
           Updated {updatedLabel}
         </span>
       )}

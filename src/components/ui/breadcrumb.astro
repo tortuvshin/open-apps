@@ -1,0 +1,39 @@
+---
+/**
+ * Breadcrumb — the visible trail. Pass the same items the page's
+ * BreadcrumbList JSON-LD lists (page models return them as
+ * `breadcrumbs`), so what a reader sees and what search engines read
+ * never disagree. The last item is the current page: plain text with
+ * `aria-current="page"`, never a link.
+ */
+interface Props {
+  items: ReadonlyArray<{ href?: string; name: string }>;
+  class?: string;
+}
+
+const { items, class: className = '' } = Astro.props;
+const last = items.length - 1;
+---
+
+{items.length > 1 && (
+  <nav aria-label="Breadcrumb" class:list={["text-xs text-muted-foreground", className]}>
+    <ol class="m-0 flex list-none flex-wrap items-center gap-x-2 gap-y-1 p-0">
+      {items.map((item, index) => (
+        <Fragment>
+          {index > 0 && <li class="m-0" aria-hidden="true">/</li>}
+          {index === last || !item.href ? (
+            <li class="m-0 max-w-[40ch] truncate text-foreground" aria-current={index === last ? "page" : undefined}>
+              {item.name}
+            </li>
+          ) : (
+            <li class="m-0">
+              <a href={item.href} class="inline-flex min-h-6 items-center text-muted-foreground no-underline hover:text-foreground hover:underline">
+                {item.name}
+              </a>
+            </li>
+          )}
+        </Fragment>
+      ))}
+    </ol>
+  </nav>
+)}

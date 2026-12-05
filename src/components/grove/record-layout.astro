@@ -1,0 +1,171 @@
+---
+/**
+ * RecordLayout.astro
+ *
+ * The record detail page's body: header, relations, the article with
+ * its right rail, related records and the metadata panels. The route
+ * file only loads the models and renders this, so a site changes the
+ * page by filling slots instead of forking the components.
+ *
+ * Slots:
+ *   - `header`      replaces the default `<RecordHeader>`; pass your own
+ *                   `<RecordHeader slot="header" …>` to fill its slots
+ *                   (`badges`, `actions`, `verdict`, `media`, `facts`)
+ *   - `afterHeader` after the header and relations, before the article
+ *   - `rail`        in the right rail, after Install and the facts,
+ *                   before the table of contents
+ *   - `afterBody`   after the article, before related records
+ *   - default       after the metadata panels at the end of the page
+ *
+ * Layout: on lg the rail sits to the right of the article, sticky —
+ * Install and the facts first, then the table of contents. Below lg the
+ * rail comes first and holds only the table of contents (a closed
+ * dropdown), so it sits before the article; install and facts are in
+ * the header there.
+ */
+import type { RecordContextModel, RecordDetailModel } from '@grove-dev/astro/server';
+import EditorialSummary from './editorial-summary.astro';
+import MarkdownBody from './markdown-body.astro';
+import RecordHeader from './record-header.astro';
+import RecordRelations from './record-relations.astro';
+import RecordSidebar from './record-sidebar.astro';
+import RelatedRecords from './related-records.astro';
+import TableOfContents from './table-of-contents.astro';
+
+interface Props {
+  detail: RecordDetailModel;
+  context: RecordContextModel;
+  /** Text for a record whose Markdown body is missing. */
+  emptyBodyText?: string;
+  /**
+   * The header shows the verdict, so the notes block lists only the
+   * rest. Set false when your `header` slot leaves the verdict out, and
+   * the notes block lists everything. Default true.
+   */
+  verdictInHeader?: boolean;
+}
+
+const {
+  detail,
+  context,
+  emptyBodyText = "This record doesn't have notes yet.",
+  verdictInHeader = true,
+} = Astro.props;
+const { record, install, facts } = detail;
+const notes = verdictInHeader
+  ? detail.notes
+  : {
+      title: detail.notes.title,
+      bestFor: detail.bestFor,
+      whyListed: detail.whyListed,
+      caveats: detail.caveats,
+    };
+const railFacts = facts.length > 0;
+const railInstall = install.length > 0;
+---
+
+<article class="py-8 sm:py-10">
+  <div class="mx-auto w-full max-w-container px-5 sm:px-7">
+    {Astro.slots.has("header") ? (
+      <slot name="header" />
+    ) : (
+      <RecordHeader detail={detail} factsHiddenFrom="lg" />
+    )}
+    <RecordRelations relations={context.relations} />
+    <slot name="afterHeader" />
+
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-12">
+      {/* Rail first in source order: below lg it is just the table of
+          contents, which belongs before the article. */}
+      <aside
+        class="min-w-0 lg:order-2 lg:sticky lg:top-20 lg:max-h-[calc(100vh-5rem)] lg:self-start lg:overflow-y-auto"
+        aria-label="Record summary"
+      >
+        {railInstall && (
+          <section class="mb-6 hidden lg:block" aria-labelledby="record-rail-install">
+            <h2 id="record-rail-install" class="m-0 mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Install
+            </h2>
+            <ul class="m-0 flex list-none flex-col gap-1.5 p-0">
+              {install.map((channel, i) => (
+                <li class="m-0">
+                  <a
+                    href={channel.url}
+                    target="_blank"
+                    rel="noopener"
+                    class:list={[
+                      "flex flex-col rounded-[var(--radius-lg)] border px-3 py-2 text-sm no-underline",
+                      i === 0
+                        ? "border-transparent bg-primary text-primary-foreground hover:opacity-90"
+                        : "border-border bg-card text-foreground hover:border-ink-400",
+                    ]}
+                    data-event="install_click"
+                    data-event-source="record_rail"
+                    data-event-item={record.slug}
+                    data-install-type={channel.type}
+                  >
+                    <span class="font-medium">{channel.action}</span>
+                    {channel.host && (
+                      <span class:list={["text-xs", i === 0 ? "opacity-80" : "text-muted-foreground"]}>{channel.host}</span>
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {railFacts && (
+          <section class="mb-6 hidden lg:block" aria-labelledby="record-rail-facts">
+            <h2 id="record-rail-facts" class="m-0 mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              At a glance
+            </h2>
+            <dl class="m-0 flex flex-col gap-2 text-sm">
+              {facts.map((fact) => (
+                <div class="flex items-baseline justify-between gap-3">
+                  <dt class="text-muted-foreground">{fact.label}</dt>
+                  <dd class="m-0 text-right text-ink-900 dark:text-ink-100" title={fact.title || undefined}>
+                    {fact.href ? (
+                      <a href={fact.href} target="_blank" rel="noopener" class="no-underline hover:underline">{fact.value}</a>
+                    ) : fact.datetime ? (
+                      <time datetime={fact.datetime}>{fact.value}</time>
+                    ) : (
+                      fact.value
+                    )}
+                    {fact.qualifier && <span class="block text-xs text-muted-foreground">{fact.qualifier}</span>}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+        <slot name="rail" />
+        <TableOfContents items={detail.toc} />
+      </aside>
+
+      {/* Reading column: the notes the header verdict did not show, then
+          the article. */}
+      <div class="min-w-0 lg:order-1">
+        <EditorialSummary
+          bestFor={notes.bestFor}
+          caveats={notes.caveats}
+          whyListed={notes.whyListed}
+          title={notes.title}
+        />
+        <MarkdownBody
+          recordSlug={record.slug}
+          fallback={record.content ? emptyBodyText : undefined}
+        />
+      </div>
+    </div>
+
+    <slot name="afterBody" />
+
+    <RelatedRecords context={context} />
+
+    {/* Metadata panels — full width below the article. */}
+    <section class="mt-12 border-t border-border pt-8" aria-label="Project details">
+      <RecordSidebar detail={detail} sticky={false} layout="grid" />
+    </section>
+    <slot />
+  </div>
+</article>

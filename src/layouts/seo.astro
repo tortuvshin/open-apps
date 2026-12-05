@@ -11,25 +11,25 @@
  *   - <title>, meta description, canonical link, robots
  *   - Open Graph (og:*) for Facebook, LinkedIn, Discord, Slack, etc.
  *   - Twitter Card (twitter:*) for X / Twitter
- *   - JSON-LD WebSite+Organization identity graph on every page
+ *   - JSON-LD WebSite and Organization identity nodes on every page
  *     (built by @grove-dev/core's `siteSchema`)
- *   - Per-page JSON-LD nodes when `jsonLd` is provided (SoftwareSourceCode
- *     on record pages, CollectionPage/ItemList/BreadcrumbList on
+ *   - Per-page JSON-LD nodes when `jsonLd` is provided (ItemPage and
+ *     SoftwareSourceCode on record pages, CollectionPage/ItemList/BreadcrumbList on
  *     collection and taxonomy pages, ...)
  *
- * Noindex is opt-in via the `noindex` prop. By default everything is
- * indexable; noindex targets today are /submit, /404, and /empty.
+ * Noindex is opt-in via the `noindex` prop and renders
+ * `noindex,follow`, so links on the page are still followed. By
+ * default everything is indexable; noindex targets today are /submit,
+ * /404, and /empty. `robots` sets the exact value instead. The 404 page
+ * emits no canonical link (`canonical` overrides that).
  *
- * Any URL with a query string (`/apps/?q=`, `?sort=`, facet filters,
- * the same on category and stack pages) is a filtered view of a static
- * page: the server sends the base page's HTML, canonical included. The
- * inline script at the end switches the robots meta to `noindex,follow`
- * on those URLs, so the variant is not indexed and the canonical keeps
- * pointing at the base page. Google renders JavaScript and honours a
- * robots meta that the page adds at runtime. Crawlers that don't run
- * JavaScript still get the canonical. An `X-Robots-Tag` header on
- * requests with a query string would be the static equivalent (a
- * Cloudflare Transform Rule); that is an infra change, not made here.
+ * Any URL with a query string (`?q=`, `?sort=`, facet filters) is a
+ * filtered view of a static page: the server sends the base page's
+ * HTML, canonical included. A small inline script switches the robots
+ * meta to `noindex,follow` on those URLs so the variant itself is not
+ * indexed; Google renders JavaScript and honours a robots meta the page
+ * sets at runtime. A server-side `X-Robots-Tag` is stronger where the
+ * host allows it (see the SEO docs).
  */
 import { type JsonLdNode, ogLocale, siteSchema, validateJsonLd } from '@grove-dev/core';
 
@@ -40,27 +40,36 @@ interface Props {
     name: string;
     description?: string;
     repoUrl?: string;
-    /** Header logo path under `public/` — used as Organization logo when set. */
+    /** Header logo path under `public/` — the Organization logo when
+     *  `organization.logo` is unset and it is not an SVG. */
     logo?: string;
+    /** `site.organization` from grove.config.ts — the Organization node. */
+    organization?: {
+      /** Raster logo (PNG/JPEG, ≥112×112 px) under `public/` or an absolute URL. */
+      logo?: string;
+      sameAs?: string[];
+      alternateName?: string;
+    };
     /** BCP-47 language tag (e.g. "en"). Drives og:locale + JSON-LD inLanguage. */
     locale?: string;
     /** Twitter/X handle (e.g. "@grove") — emitted as twitter:site. */
     twitter?: string;
-    /** Organization identity: a raster logo (≥112 px), profiles, other names. */
-    organization?: { logo?: string; sameAs?: string[]; alternateName?: string };
   };
-  searchPath?: string;
   /** Open Graph / Twitter image. Default: /og-image.svg. Should be absolute or root-relative. */
   image?: string;
   /** Alt text for the OG/Twitter image. Default: "<site name> social preview". */
   imageAlt?: string;
   /** og:type. Default: "website". Use "article" for blog posts / changelog. */
   type?: 'website' | 'article' | 'profile';
-  /** Set true to add noindex,nofollow. */
+  /** Set true to add `noindex,follow` — kept out of the index, links still followed. */
   noindex?: boolean;
-  /** Exact robots value (e.g. a page model's `seo.robots`, "noindex,follow"
-   *  for pages the index policy excludes); wins over `noindex`. */
+  /** Exact robots meta value (e.g. "noindex,nofollow"); wins over `noindex`. */
   robots?: string;
+  /**
+   * Emit `<link rel="canonical">`. Default: on, except on the 404 page —
+   * a canonical there would claim every missing URL is a real page.
+   */
+  canonical?: boolean;
   /** Extra JSON-LD payload (object) — typically SoftwareSourceCode on item pages. */
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
@@ -69,16 +78,24 @@ const {
   title,
   description,
   site: siteConfig,
-  searchPath = '/items',
   image = '/og-image.svg',
   imageAlt,
   type = 'website',
   noindex = false,
   robots,
   jsonLd,
+  canonical: canonicalProp,
 } = Astro.props;
+// A noindex page still passes its links on: `nofollow` would also stop
+// crawlers at the records and lists it links to.
 const robotsContent =
-  robots ?? (noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large');
+  robots ?? (noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large');
+const isNotFoundPage = /^\/404(?:\.html|\/)?$/.test(Astro.url.pathname);
+// Open App Scout fork: a page that asks not to be indexed names no
+// canonical either — "index this URL instead" and "do not index this"
+// are mixed signals on the same page. Filtered `?…` views still keep
+// the base page's canonical: their noindex is set at runtime below.
+const emitCanonical = canonicalProp ?? (!isNotFoundPage && !/noindex/i.test(robotsContent));
 
 // `Astro.site` is required for canonical / OG / Twitter / JSON-LD URLs to
 // resolve to the consumer's domain. Failing the build (rather than silently
@@ -100,17 +117,17 @@ const locale = siteConfig.locale ?? 'en';
 // Truncate description for OG/Twitter where longer is worse (160–200 chars).
 function truncate(s: string, max: number): string {
   if (s.length <= max) return s;
-  return s.slice(0, max - 1).trimEnd() + '…';
+  return `${s.slice(0, max - 1).trimEnd()}…`;
 }
 const shortDescription = truncate(description, 200);
 
-// WebSite and Organization nodes — site-wide identity on every page.
-// Built by core's `siteSchema` so the @id graph is shared with the rest
-// of the JSON-LD. The header logo is an SVG, which search engines do not
-// accept as an Organization logo, so only `site.organization.logo` (a
-// raster image) is used for it.
+// Site identity graph — a WebSite node (`/#website`) and the Organization
+// that publishes it (`/#org`), on every page. Page nodes point at both by
+// @id. Built by core's `siteSchema`, which drops an SVG logo: Google reads
+// only raster organization logos.
 const bareSiteUrl = siteUrl.toString().replace(/\/$/, '');
 const organization = siteConfig.organization;
+const orgLogo = organization?.logo ?? siteConfig.logo;
 const siteLd = siteSchema({
   url: bareSiteUrl,
   name: siteConfig.name,
@@ -118,7 +135,7 @@ const siteLd = siteSchema({
   inLanguage: locale,
   orgName: siteConfig.name,
   orgUrl: bareSiteUrl,
-  ...(organization?.logo ? { orgLogo: new URL(organization.logo, siteUrl).toString() } : {}),
+  ...(orgLogo ? { orgLogo: new URL(orgLogo, siteUrl).toString() } : {}),
   ...(organization?.alternateName ? { orgAlternateName: organization.alternateName } : {}),
   sameAs: [...(siteConfig.repoUrl ? [siteConfig.repoUrl] : []), ...(organization?.sameAs ?? [])],
 });
@@ -148,8 +165,14 @@ const perPageLdJson = perPageNodes ? JSON.stringify(perPageNodes) : null;
 <!-- Primary meta -->
 <title>{title}</title>
 <meta name="description" content={description} />
-<link rel="canonical" href={canonical} />
+{emitCanonical && <link rel="canonical" href={canonical} />}
 <meta name="robots" content={robotsContent} />
+<!-- Filtered / parameter URLs: noindex the variant, canonical stays the base page. -->
+<script is:inline data-grove-param-robots>
+  if (location.search) {
+    document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex,follow');
+  }
+</script>
 
 <!-- Open Graph -->
 <meta property="og:type" content={type} />
@@ -174,7 +197,7 @@ const perPageLdJson = perPageNodes ? JSON.stringify(perPageNodes) : null;
 <!-- JSON-LD: site-wide identity graph -->
 <script is:inline type="application/ld+json" set:html={siteLdJson} />
 
-<!-- JSON-LD: per-page (SoftwareSourceCode, CollectionPage, BreadcrumbList, ...) -->
+<!-- JSON-LD: per-page (ItemPage, SoftwareSourceCode, CollectionPage, BreadcrumbList, ...) -->
 {perPageLdJson && (
   <script
     is:inline
@@ -182,10 +205,3 @@ const perPageLdJson = perPageNodes ? JSON.stringify(perPageNodes) : null;
     set:html={perPageLdJson}
   />
 )}
-
-<!-- Filtered / parameter URLs: noindex the variant; canonical stays the base page. -->
-<script is:inline data-grove-param-robots>
-  if (location.search) {
-    document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex,follow');
-  }
-</script>

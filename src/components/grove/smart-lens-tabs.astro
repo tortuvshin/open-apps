@@ -2,11 +2,12 @@
 /**
  * SmartLensTabs — curated single-select lens tabs.
  *
- * Renders configured curated lenses as a horizontal tab bar. Sort choices,
- * including Recently added, belong in the separate sort control.
- * Clicking a tab navigates to the same list page with the `lens=`
- * query param updated. Other filter params (q, stack, platform,
- * category, sort) are preserved.
+ * Renders configured curated lenses as a horizontal tab bar. Tabs are
+ * for lenses that narrow the list; orderings (Recently updated,
+ * Recently added) belong in the sort control. Clicking a tab navigates
+ * to the same list page with the lens params updated. Other filter
+ * params (q, stack, platform, category) are preserved, and with
+ * `lensIds` set so is the sort.
  *
  * The current selection is computed from `currentParams`, so the
  * component is server-render-only — no client JS required.
@@ -52,6 +53,9 @@ const lenses =
         .map((id) => LENSES.find((l) => l.id === id))
         .filter((l): l is NonNullable<typeof l> => Boolean(l))
     : LENSES;
+// The tabs on screen. With them, a sort chosen in the sort control is
+// not a tab: it keeps "All" current and survives a tab switch.
+const tabOptions = lensIds && lensIds.length > 0 ? { tabs: lenses.map((l) => l.id) } : undefined;
 ---
 
 <nav
@@ -61,12 +65,13 @@ const lenses =
     className,
   ]}
   aria-label="Curated views"
+  data-lens-tabs={tabOptions ? tabOptions.tabs.join(",") : undefined}
 >
   {lenses.map((lens) => {
-    const active = isLensActive(lens.id, currentParams);
+    const active = isLensActive(lens.id, currentParams, tabOptions);
     return (
       <a
-        href={hrefForLens(lens.id, currentParams, pathPrefix)}
+        href={hrefForLens(lens.id, currentParams, pathPrefix, tabOptions)}
         class={lensTabClass(active)}
         aria-current={active ? "page" : undefined}
         data-lens-id={lens.id}

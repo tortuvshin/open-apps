@@ -1,9 +1,7 @@
 ---
 import siteConfig from '@grove/generated/site-config.json';
 import type { RecordDetailModel } from '@grove-dev/astro/server';
-import { hrefForFilters, withRef } from '@grove-dev/core';
 import { taxonomyLabel } from '@grove-dev/astro/server';
-import { getInstallChannels } from '../../lib/channels.ts';
 /**
  * RecordSidebar.astro
  *
@@ -24,11 +22,11 @@ import { getInstallChannels } from '../../lib/channels.ts';
  * scrolls the body. Cards are individually rendered so the
  * sticky container's height is bounded by the actual content.
  */
-import { licenseDisplay } from '@grove-dev/core';
+import { hrefForFilters, licenseDisplay, withRef } from '@grove-dev/core';
+import FeaturedBadge from '../site/featured-badge.astro';
 import Badge from '../ui/badge.astro';
 import Icon from './icon.astro';
 import LanguageBreakdown from './language-breakdown.astro';
-import FeaturedBadge from '../site/featured-badge.astro';
 
 interface Props {
   detail: RecordDetailModel;
@@ -66,6 +64,7 @@ const {
   contributionSignals,
   languages,
   totalLanguageBytes,
+  readingMetrics,
   record,
   firstCommitYear,
   lastFetchedLabel,
@@ -74,7 +73,7 @@ const {
   updatedAt,
   updatedAtLabel,
 } = detail;
-const installChannels = getInstallChannels(detail.distribution, repoUrl);
+const alsoIn: Array<{ url: string; title: string }> = detail.collectionMembership ?? [];
 
 // Visibility helpers for individual rows inside the Activity card.
 // `hasRepo` is the discriminator between "GitHub data synced" and
@@ -92,6 +91,7 @@ const recentReleases = (
   (repo?.releases as Array<{ html_url?: string; tag_name?: string; name?: string }> | undefined) ??
   []
 ).slice(0, 1);
+const latestRelease = detail.latestRelease;
 const isArchived = !!repo?.archived;
 
 // Render a kv row only when both the label and value have content.
@@ -99,6 +99,10 @@ function row(label: string, value: unknown) {
   if (value === null || value === undefined || value === '') return null;
   return { label, value };
 }
+const outbound =
+  (siteConfig as { outbound?: { ref?: string | false; skipHosts?: string[] } }).outbound ?? {};
+const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'https://example.com')
+  .origin;
 ---
 
 <aside
@@ -116,41 +120,6 @@ function row(label: string, value: unknown) {
   aria-label="Record metadata"
 >
 
-  {/* ── Install card: every verified channel ──────────────── */}
-  {installChannels.length > 0 && (
-    <section
-      id="install"
-      class="grove-card scroll-mt-24 rounded-[var(--radius-lg)] border border-ink-200 bg-card p-4 dark:border-ink-800"
-      aria-labelledby="sidebar-install-title"
-    >
-      <h2
-        id="sidebar-install-title"
-        class="grove-card-title m-0 mb-3 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
-      >
-        Install or try
-      </h2>
-      <ul class="m-0 flex list-none flex-col gap-2 p-0 text-sm">
-        {installChannels.map((channel) => (
-          <li class="flex items-baseline justify-between gap-3">
-            <a
-              href={channel.url}
-              target="_blank"
-              rel="noopener"
-              class="font-medium text-ink-900 underline-offset-2 hover:underline dark:text-ink-100"
-              data-install-channel={channel.type}
-            >
-              {channel.label}
-              <span aria-hidden="true"> ↗</span>
-            </a>
-            <span class="shrink-0 text-2xs text-ink-500 dark:text-ink-400">
-              {channel.platform ? taxonomyLabel("platforms", channel.platform) : channel.host}
-            </span>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )}
-
   {/* ── Activity card ──────────────────────────────────────── */}
   {sidebar.showActivity && (
     <section
@@ -159,7 +128,7 @@ function row(label: string, value: unknown) {
     >
       <h2
         id="sidebar-activity-title"
-        class="grove-card-title m-0 mb-3 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
       >
         Activity
       </h2>
@@ -200,10 +169,15 @@ function row(label: string, value: unknown) {
             <dd class="text-ink-900 dark:text-ink-100">{language}</dd>
           </div>
         )}
-        {row("License", licenseSpdx) && (
+        {(detail.license || row("License", licenseSpdx)) && (
           <div class="flex items-baseline justify-between gap-3">
             <dt class="text-ink-500 dark:text-ink-400">License</dt>
-            <dd class="font-mono text-ink-900 dark:text-ink-100">{licenseDisplay(licenseSpdx)}</dd>
+            <dd class="text-right text-ink-900 dark:text-ink-100" title={detail.license && detail.license.all.length > 1 ? detail.license.all.join(", ") : undefined}>
+              <span class="font-mono">{detail.license?.label ?? licenseDisplay(licenseSpdx)}</span>
+              {detail.license?.qualifier && (
+                <span class="text-ink-500 dark:text-ink-400"> · {detail.license.qualifier}</span>
+              )}
+            </dd>
           </div>
         )}
         {row("Default branch", repo?.default_branch) && (
@@ -232,6 +206,11 @@ function row(label: string, value: unknown) {
               >
                 {recentReleases[0].tag_name ?? recentReleases[0].name ?? "—"}
               </a>
+              {latestRelease?.publishedLabel && (
+                <span class="text-ink-500 dark:text-ink-400">
+                  {" "}· <time datetime={latestRelease.publishedAt}>{latestRelease.publishedLabel}</time>
+                </span>
+              )}
             </dd>
           </div>
         )}
@@ -249,7 +228,7 @@ function row(label: string, value: unknown) {
     >
       <h2
         id="sidebar-freshness-title"
-        class="grove-card-title m-0 mb-3 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
       >
         Freshness
       </h2>
@@ -262,7 +241,7 @@ function row(label: string, value: unknown) {
         )}
         {/* Two clocks, named apart: when a person last reviewed the page,
             and when the repository numbers were last synced. */}
-        {record.curation?.reviewed && reviewedAtLabel && (
+        {reviewedAtLabel && (
           <div class="flex items-baseline justify-between gap-3">
             <dt class="text-ink-500 dark:text-ink-400">Editorial review</dt>
             <dd class="text-ink-900 dark:text-ink-100">
@@ -291,9 +270,13 @@ function row(label: string, value: unknown) {
           <div class="flex items-baseline justify-between gap-3">
             <dt class="text-ink-500 dark:text-ink-400">Maintenance</dt>
             <dd>
-              <span data-activity-tone={activityBadge.tone} class="grove-pill grove-pill--activity inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-medium">
-                {activityBadge.label}
-              </span>
+              {activityBadge.tone === "dead" ? (
+                <Badge variant="warning">{activityBadge.label}</Badge>
+              ) : (
+                <span data-activity-tone={activityBadge.tone} class="grove-pill grove-pill--activity inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-xs font-medium">
+                  {activityBadge.label}
+                </span>
+              )}
             </dd>
           </div>
         )}
@@ -303,7 +286,7 @@ function row(label: string, value: unknown) {
             <dd class="text-ink-900 dark:text-ink-100">{healthLabel}</dd>
           </div>
         )}
-        {isArchived && (
+        {isArchived && activityBadge?.tone !== "dead" && (
           <div class="flex items-baseline justify-between gap-3">
             <dt class="text-ink-500 dark:text-ink-400">Status</dt>
             <dd><Badge variant="warning">Archived</Badge></dd>
@@ -313,7 +296,7 @@ function row(label: string, value: unknown) {
           <div class="flex items-baseline justify-between gap-3">
             <dt class="text-ink-500 dark:text-ink-400">Docs</dt>
             <dd class="truncate text-ink-900 dark:text-ink-100">
-              <a href={withRef(String(repo.homepage), siteConfig.outbound)} target="_blank" rel="noopener" class="no-underline hover:underline">
+              <a href={withRef(String(repo.homepage), outbound)} target="_blank" rel="noopener" class="no-underline hover:underline">
                 {new URL(String(repo.homepage)).hostname}
               </a>
             </dd>
@@ -341,18 +324,18 @@ function row(label: string, value: unknown) {
     >
       <h2
         id="sidebar-ecosystem-title"
-        class="grove-card-title m-0 mb-3 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
       >
         Ecosystem
       </h2>
 
       {stacks.length > 0 && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Stack</h3>
+          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Stack</h3>
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {stacks.map((s) => (
               <li>
-                <a href={`/stacks/${s}/`} class="inline-flex items-center gap-1.5 rounded-full bg-secondary py-0.5 pl-1.5 pr-2 text-2xs font-medium text-secondary-foreground no-underline">
+                <a href={`/stacks/${s}/`} class="inline-flex items-center gap-1.5 rounded-full bg-secondary py-0.5 pl-1.5 pr-2 text-xs font-medium text-secondary-foreground no-underline">
                   <Icon name={s} category="stack" size={12} />
                   {taxonomyLabel("stacks", s)}
                 </a>
@@ -364,10 +347,10 @@ function row(label: string, value: unknown) {
 
       {platforms.length > 0 && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Platforms</h3>
+          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Platforms</h3>
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {platforms.map((p) => (
-              <li class="inline-flex items-center gap-1.5 rounded-full border border-ink-200 py-0.5 pl-1.5 pr-2 text-2xs font-medium text-ink-700 dark:border-ink-800 dark:text-ink-300">
+              <li class="inline-flex items-center gap-1.5 rounded-full border border-ink-200 py-0.5 pl-1.5 pr-2 text-xs font-medium text-ink-700 dark:border-ink-800 dark:text-ink-300">
                 <Icon name={p} category="platform" size={12} />
                 {taxonomyLabel("platforms", p)}
               </li>
@@ -378,8 +361,8 @@ function row(label: string, value: unknown) {
 
       {category && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Category</h3>
-          <a href={`/categories/${category}/`} class="rounded-full bg-secondary px-2 py-0.5 text-2xs font-medium text-secondary-foreground no-underline">
+          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Category</h3>
+          <a href={`/categories/${category}/`} class="rounded-full bg-secondary px-2 py-0.5 text-xs font-medium text-secondary-foreground no-underline">
             {taxonomyLabel("categories", category)}
           </a>
         </div>
@@ -387,11 +370,11 @@ function row(label: string, value: unknown) {
 
       {tags.length > 0 && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Tags</h3>
+          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Tags</h3>
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {tags.map((t) => (
               <li>
-                <a href={hrefForFilters({ tags: [t] }, `/${detail.slug}`)} rel="nofollow" class="rounded-full border border-ink-200 px-2 py-0.5 text-2xs font-medium text-ink-700 no-underline dark:border-ink-800 dark:text-ink-300">
+                <a href={hrefForFilters({ tags: [t] }, `/${detail.slug}`)} rel="nofollow" class="rounded-full border border-ink-200 px-2 py-0.5 text-xs font-medium text-ink-700 no-underline dark:border-ink-800 dark:text-ink-300">
                   {taxonomyLabel("topics", t)}
                 </a>
               </li>
@@ -402,12 +385,12 @@ function row(label: string, value: unknown) {
 
       {contributionSignals.length > 0 && (
         <div>
-          <h3 class="m-0 mb-1.5 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Repository hygiene</h3>
+          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Repository hygiene</h3>
           <ul class="m-0 flex list-none flex-col gap-1 p-0 text-sm">
             {contributionSignals.map((s) => (
               <li class="inline-flex items-center gap-1.5 text-ink-700 dark:text-ink-200">
                 {s.ok ? (
-                  <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" fill="currentColor" class="text-emerald-600 dark:text-emerald-400">
+                  <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" fill="currentColor" class="text-success-fg">
                     <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z" />
                   </svg>
                 ) : (
@@ -426,23 +409,23 @@ function row(label: string, value: unknown) {
 
   <div class:list={[layout === "grid" && "border-t border-border pt-6 sm:col-start-1 xl:col-span-2 [&>.grove-card]:rounded-none [&>.grove-card]:border-0 [&>.grove-card]:bg-transparent [&>.grove-card]:p-0"]}>
     <FeaturedBadge
-      pageUrl={new URL(`/${detail.slug}/${record.slug}/`, siteConfig.siteUrl).href}
-      origin={new URL(siteConfig.siteUrl).origin}
-      siteName={siteConfig.name}
+      pageUrl={`${siteOrigin}/${detail.slug}/${record.slug}/`}
+      origin={siteOrigin}
+      siteName={String((siteConfig as { name?: string }).name ?? '')}
       name={String((record as { name?: string }).name ?? record.slug)}
-      outboundRef={siteConfig.outbound.ref}
+      outboundRef={outbound.ref}
     />
   </div>
 
   {/* ── Source card (small) ────────────────────────────────── */}
   {sidebar.showSource && (
     <section
-      class:list={[layout === "grid" && "!border-t !border-solid !border-border !pt-6 xl:col-span-2", "grove-card grove-card--muted rounded-[var(--radius-lg)] border border-dashed border-ink-200 bg-card/50 p-4 text-2xs text-ink-500 dark:border-ink-800 dark:text-ink-400"]}
+      class:list={[layout === "grid" && "!border-t !border-solid !border-border !pt-6 xl:col-span-2", "grove-card grove-card--muted rounded-[var(--radius-lg)] border border-dashed border-ink-200 bg-card/50 p-4 text-xs text-ink-500 dark:border-ink-800 dark:text-ink-400"]}
       aria-labelledby="sidebar-source-title"
     >
       <h2
         id="sidebar-source-title"
-        class="grove-card-title m-0 mb-1.5 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-1.5 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
       >
         Source
       </h2>
@@ -451,14 +434,35 @@ function row(label: string, value: unknown) {
           Added on <time datetime={String(record.addedAt)}>{addedAtLabel}</time>.
         </p>
       )}
-      {/* Only when a curator actually reviewed the record: an import
-          can stamp `reviewedAt` on a record nobody has read. */}
-      {record.curation?.reviewed && reviewedAtLabel && (
+      {/* Only when a curator actually reviewed the record. This line
+          used to render unconditionally with an em dash where the date
+          belongs, and gated the whole card besides. */}
+      {reviewedAtLabel && (
         <p class:list={["m-0 leading-relaxed", addedAtLabel && "mt-1.5"]}>
           Reviewed by {record.curation?.reviewedBy ?? "grove"}{" "}
           on <time datetime={String(record.curation?.reviewedAt)}>
             {reviewedAtLabel}
           </time>.
+        </p>
+      )}
+      {updatedAt && updatedAtLabel && (
+        <p class:list={["m-0 leading-relaxed", (addedAtLabel || reviewedAtLabel) && "mt-1.5"]}>
+          Updated <time datetime={updatedAt}>{updatedAtLabel}</time>.
+        </p>
+      )}
+      {alsoIn.length > 0 && (
+        <p class="m-0 mt-1.5 leading-relaxed">
+          <span class="font-semibold">Also in: </span>
+          {alsoIn.map((c, i) => (
+            <>
+              <a href={c.url} class="text-inherit no-underline hover:underline">{c.title}</a>{i < alsoIn.length - 1 ? ", " : ""}
+            </>
+          ))}
+        </p>
+      )}
+      {readingMetrics.wordCount > 0 && (
+        <p class="m-0 mt-1 leading-relaxed">
+          Notes: {readingMetrics.wordCount.toLocaleString()} words · {readingMetrics.minutes} min read.
         </p>
       )}
     </section>

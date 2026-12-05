@@ -1,8 +1,9 @@
 ---
 /**
  * Stacks index — every stack with live counts. Linked from the
- * default header nav; each tile opens the browse page pre-filtered to
- * the stack (detail pages live at `/stacks/<id>/`).
+ * default header nav; each tile opens the stack's page
+ * (`/stacks/<id>/`). The trail and the next-step row keep the page
+ * from being a dead end.
  */
 import siteConfig from '@grove/generated/site-config.json';
 import {
@@ -10,8 +11,8 @@ import {
   getTaxonomyIndexSeo,
   itemLabel,
   itemLabelPlural,
-  seoTitle,
 } from '@grove-dev/astro/server';
+import NextSteps from '../../components/grove/next-steps.astro';
 import StackGrid from '../../components/grove/stack-grid.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
 
@@ -21,14 +22,16 @@ const slug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
 const { stacks } = getTaxonomyIndexModel();
 const itemNoun = { singular: itemLabel(), plural: itemLabelPlural() };
 const seo = getTaxonomyIndexSeo('stacks', siteConfig);
-const title = seoTitle('Open Source Apps by Stack', siteConfig.name);
-const description =
-  'Browse open-source apps by the stack they are built with — Flutter, React Native, native iOS, Tauri, React and more. Codebases you can run and study.';
+// Same trail as the page's BreadcrumbList JSON-LD.
+const breadcrumbs = [
+  { href: '/', name: 'Home' },
+  { href: '/stacks/', name: 'Stacks' },
+];
 ---
 
 <BaseLayout
-  title={title}
-  description={description}
+  title={seo.title}
+  description={seo.description}
   image={seo.image}
   jsonLd={seo.jsonLd}
   site={siteConfig}
@@ -39,8 +42,8 @@ const description =
     itemLabelPlural={itemLabelPlural()}
     itemNoun={itemNoun}
     level={1}
-    heading="Open source apps by stack"
-    lede="Pick a stack to see real, production apps built with it — with source code you can run and study."
+    breadcrumbs={breadcrumbs}
     hrefFor={(stackSlug: string) => `/stacks/${stackSlug}/`}
   />
+  <NextSteps divider={false} class="pt-8" />
 </BaseLayout>

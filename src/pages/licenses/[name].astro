@@ -1,56 +1,61 @@
 ---
 import siteConfig from '@grove/generated/site-config.json';
-import { getTaxonomyPageModel, itemLabelPlural } from '@grove-dev/astro/server';
+import { getPageContentHtml, getTaxonomyPageModel, itemLabelPlural } from '@grove-dev/astro/server';
 import TaxonomyList from '../../components/grove/taxonomy-list.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
-import { taxonomyDescription, taxonomyHeading, taxonomyTitle, type TaxonomyTerm } from '../../lib/seo';
 
 export function getStaticPaths() {
   const licenses = siteConfig.taxonomy?.licenses ?? [];
-  // `seoTitle` / `heading` / `description` in data/taxonomy/licenses.yml are
-  // editorial overrides, as for categories and stacks.
-  // A term with no apps gets no page: its URL is a plain 404.
-  return licenses.filter((term) => (term.count ?? 0) > 0).map((term) => ({
-    params: { name: term.id },
-    props: { displayName: term.name, term: term as TaxonomyTerm },
-  }));
+  // A license no record currently uses gets no page at all — the
+  // static host 404s the request instead of publishing a thin,
+  // indexable "0 apps" page for it.
+  return licenses
+    .filter(({ count }) => (count ?? 0) > 0)
+    .map(({ id, name }) => ({
+      params: { name: id },
+      props: { displayName: name },
+    }));
 }
 
-// A plain-language guide under the list for the licences people search for
-// ("can I use MIT code commercially?"): content/licenses/<id>.md.
-const guides = import.meta.glob<{ Content: any }>('../../../content/licenses/*.md', { eager: true });
-
-const { displayName, term } = Astro.props;
+const { displayName } = Astro.props;
 const name = Astro.params.name;
-const model = getTaxonomyPageModel('licenses', name, displayName, siteConfig);
-const plural = itemLabelPlural();
-const Guide = guides[`../../../content/licenses/${name}.md`]?.Content;
+// `indexCrumb`: this scaffold ships `/licenses/`, so the trail (and its
+// JSON-LD) runs Home › Licenses › this license.
+const model = getTaxonomyPageModel(
+  'licenses',
+  name,
+  displayName,
+  siteConfig,
+  {},
+  { indexCrumb: true },
+);
+// Optional plain-language guide above the list: content/pages/licenses/<id>.md.
+const guideHtml = getPageContentHtml(`licenses/${name}`);
 ---
 
 <BaseLayout
-  title={taxonomyTitle(term, plural, siteConfig.name)}
-  description={taxonomyDescription('licenses', term, plural)}
+  title={model.seo.title}
+  description={model.seo.description}
   image={model.seo.image}
   imageAlt={model.seo.imageAlt}
   jsonLd={model.seo.jsonLd}
-  site={siteConfig}
-  noindex={model.records.length === 0 || model.seo.noindex}
+  noindex={model.seo.noindex}
   robots={model.seo.robots}
+  site={siteConfig}
 >
   <TaxonomyList
     eyebrow="License"
     displayName={displayName}
-    heading={term.heading ? taxonomyHeading(term, plural) : `${displayName} ${plural}`}
-    lede={taxonomyDescription('licenses', term, plural)}
+    heading={model.heading}
+    lede={model.lede ?? `Browse ${itemLabelPlural()} in this directory licensed under ${displayName}.`}
+    breadcrumbs={model.breadcrumbs}
     scope={{ licenses: [name] }}
     count={model.records.length}
     pathPrefix={`/licenses/${name}`}
   >
-    {Guide && (
-      <section class="mx-auto w-full max-w-container px-5 pt-4 pb-4 sm:px-7" aria-label={`About the ${displayName}`}>
-        <div class="grove-prose max-w-[72ch] border-t border-border pt-8">
-          <Guide />
-        </div>
+    {guideHtml && (
+      <section slot="intro" class="mx-auto w-full max-w-container px-5 pb-8 sm:px-7" aria-label={`About the ${displayName}`}>
+        <div class="grove-prose max-w-[72ch]" set:html={guideHtml} />
       </section>
     )}
   </TaxonomyList>

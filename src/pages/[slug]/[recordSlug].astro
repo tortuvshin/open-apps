@@ -1,59 +1,60 @@
 ---
 /**
- * Detail page. Above the fold: identity, a one-sentence descriptor,
- * platforms and stack, install/source CTAs and the curator's one
- * verdict and one caveat (RecordHeader). Then the article, with its
- * table of contents beside it when there is one; "Explore similar apps"
- * after the article; project facts last.
+ * Detail page — the registry route, with this site's rules around it.
+ * Rendering (status pills, review state, verdict, install order, facts,
+ * rail) is Grove's `RecordLayout`; this file only decides what goes in:
  *
- * Which verdict, caveat, badge and collections to show is decided in
- * `lib/record-editorial.ts`; the components only render.
+ *   - "Alternative to X" only where the relation carries evidence, and
+ *     sibling lists only for those subjects.
+ *   - Similar apps link only to pages offered to search engines, and
+ *     never to apps for adult sites.
+ *   - The editorial-review date shows only on a reviewed record: an
+ *     unreviewed one's `reviewedAt` is an import timestamp.
+ *   - "Submitted by" links to /community/, where contributors live.
+ *   - The page enters the header quick-find (Pagefind body + SearchMeta)
+ *     with aliases people type: its search title, "X alternative", the
+ *     stack and tags. Related apps, the rail and the details panels are
+ *     kept out of the index by `pagefind.yml`.
  */
 import records from '@grove/generated/records.json';
 import siteConfig from '@grove/generated/site-config.json';
 import {
-  getContentHtml,
   getRecordContextModel,
   getRecordDetailModel,
   loadCollections,
   recordDetailPaths,
   recordsToCollectionEntries,
 } from '@grove-dev/astro/server';
-import EditorialSummary from '../../components/grove/editorial-summary.astro';
-import MarkdownBody from '../../components/grove/markdown-body.astro';
-import RelatedRecords from '../../components/grove/related-records.astro';
 import RecordHeader from '../../components/grove/record-header.astro';
-import RecordSidebar from '../../components/grove/record-sidebar.astro';
-import TableOfContents from '../../components/grove/table-of-contents.astro';
+import RecordLayout from '../../components/grove/record-layout.astro';
 import SearchMeta from '../../components/site/search-meta.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
-import { editorialReview, pickVerdict, similarCollections, splitLead } from '../../lib/record-editorial';
-import { recordTitle } from '../../lib/seo';
 
 export function getStaticPaths() {
   return recordDetailPaths(siteConfig);
 }
 
 const dirSlug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
-const detail = getRecordDetailModel(
+const model = getRecordDetailModel(
   Astro.params.recordSlug ?? '',
   siteConfig,
   Astro.params.slug ?? dirSlug,
 );
-if (!detail) return Astro.redirect(`/${dirSlug}`);
-const { record, name, itemSingular, seo } = detail;
-// Stack and health only exist on project records.
+if (!model) return Astro.redirect(`/${dirSlug}/`);
+const { record, itemSingular, seo } = model;
 const project = record.kind === 'project' ? record : undefined;
 
-// Where this page links out to: subject hubs, sibling records, and the
-// collections the record appears in.
-const collections = await loadCollections(process.cwd());
+// The review date belongs to a review.
+const detail = record.curation?.reviewed ? model : { ...model, reviewedAtLabel: null };
+
+type RecordRow = {
+  slug: string;
+  tags?: string[];
+  seo?: { index?: boolean };
+  health?: { visibility?: string };
+};
 const similarEligible = new Set(
-  (
-    records as {
-      records: Array<{ slug: string; tags?: string[]; seo?: { index?: boolean }; health?: { visibility?: string } }>;
-    }
-  ).records
+  (records as { records: RecordRow[] }).records
     .filter(
       (row) =>
         !(row.tags ?? []).includes('adult') &&
@@ -62,8 +63,8 @@ const similarEligible = new Set(
     )
     .map((row) => row.slug),
 );
-const context = getRecordContextModel(record, {
-  collections,
+const fullContext = getRecordContextModel(record, {
+  collections: await loadCollections(process.cwd()),
   entries: recordsToCollectionEntries(
     (records as { records: unknown[] }).records as never,
     siteConfig,
@@ -72,83 +73,28 @@ const context = getRecordContextModel(record, {
   taxonomy: siteConfig.taxonomy,
   plural: siteConfig.blueprintConfig?.labelPlural,
   collectionIndexPolicy: siteConfig.seo?.collectionIndexPolicy,
-  // Similar apps link only to pages offered to search engines, and never
-  // to apps for adult sites.
   isRelatedEligible: (slug) => similarEligible.has(slug),
 });
-
-// "Alternative to X" only where the relation carries evidence.
-const verifiedRelations = context.relations.filter((relation) => relation.evidence);
-const verifiedSubjects = verifiedRelations.map((relation) => relation.subject.id);
-const relatedRecords = context.relatedRecords.filter((group) =>
-  verifiedSubjects.includes(group.subject.id),
-);
-// "Featured in" chips only for collections that are themselves indexed.
-const exploreCollections = similarCollections(
-  record.slug,
-  context.collectionMembership.filter((membership) => membership.indexable),
-  collections,
-  verifiedSubjects,
-);
-
-// Header: the summary's first sentence; the rest opens the article.
-const { lead, rest: summaryRest } = splitLead(detail.summary);
-const projectWords =
-  detail.sourceDescription && detail.sourceDescription !== detail.summary
-    ? detail.sourceDescription
-    : '';
-// One verdict and one caveat in the header. A written article already
-// covers the rest; without one, the remaining notes become sections.
-const verdict = pickVerdict(detail.whyListed, detail.caveats);
-const review = editorialReview(record.curation);
-const hasBody = Boolean(getContentHtml(record.slug));
-const remainingNotes = {
-  whyListed: verdict.verdict ? detail.whyListed.slice(1) : detail.whyListed,
-  bestFor: detail.bestFor,
-  caveats: verdict.caveat ? detail.caveats.slice(1) : detail.caveats,
+const relations = fullContext.relations.filter((relation) => relation.evidence);
+const verifiedSubjects = new Set(relations.map((relation) => relation.subject.id));
+const context = {
+  ...fullContext,
+  relations,
+  relatedRecords: fullContext.relatedRecords.filter((group) => verifiedSubjects.has(group.subject.id)),
 };
-// After a written article, the notes it does not already cover: a list
-// the article has its own section for ("Who it is for", "Caveats") is
-// left out so the page does not say the same thing twice.
-const bodyHeadings = hasBody ? detail.toc.map((entry) => entry.text.toLowerCase()) : [];
-const bodyCovers = (pattern: RegExp) => bodyHeadings.some((text) => pattern.test(text));
-const notesAfterBody = {
-  whyListed: bodyCovers(/why it'?s listed|why it matters|why it is (useful|worth)/)
-    ? []
-    : remainingNotes.whyListed,
-  bestFor: bodyCovers(/who it is for|best for/) ? [] : remainingNotes.bestFor,
-  caveats: bodyCovers(/caveat|consider before/) ? [] : remainingNotes.caveats,
-};
-const hasToc = detail.toc.length > 1;
 
-// A record the health sweep has hidden is off every list and out of
-// the sitemap; its page stays up for old links but is not indexed. Its
-// links are still followed, so the pages it points to keep the signal.
-const hidden = project?.health?.visibility === 'hide';
+// The header renders "Submitted by" itself, linked to /contributors/;
+// this site's contributors page is /community/.
+const submittedBy = (record as { submittedBy?: string }).submittedBy;
+const headerDetail = submittedBy
+  ? { ...detail, record: { ...detail.record, submittedBy: undefined } }
+  : detail;
 
-// Search-intent title: the record's own `seo.title`, else a use-case
-// phrase — never the package's "Open-source {Category} app".
+// A record the health sweep has hidden stays out of quick-find too.
+const searchable = project?.health?.visibility !== 'hide';
+const taxonomy = siteConfig.taxonomy;
 const termName = (terms: { id: string; name: string }[] | undefined, id: string | undefined) =>
   terms?.find((term) => term.id === id)?.name;
-const title = recordTitle(
-  {
-    name,
-    summary: record.summary,
-    seoTitle: record.seo?.title,
-    categoryLabel: termName(siteConfig.taxonomy?.categories, record.category),
-    stackLabel: termName(siteConfig.taxonomy?.stacks, project?.stack)?.replace(/\s*\(.*\)$/, ''),
-    singular: itemSingular,
-  },
-  siteConfig.name,
-);
-
-// Quick-find row and hidden aliases: the search-intent title ("Oinkoin –
-// Open Source Offline Expense Tracker"), what it is an alternative to,
-// its stack and tags — words people type that the body may not contain.
-// A record the index policy excludes (no body or no review yet) is kept
-// out of search engines, not away from readers: it stays in quick-find.
-const searchable = !hidden;
-const taxonomy = siteConfig.taxonomy;
 const alternativeTo = (record.relations ?? [])
   .filter((relation) => relation.type === 'alternative-to')
   .map((relation) => termName(taxonomy?.subjects, relation.to) ?? relation.to);
@@ -157,7 +103,7 @@ const searchMeta = {
   category: termName(taxonomy?.categories, record.category),
   platforms: detail.platforms.map((id) => termName(taxonomy?.platforms, id) ?? id).join(', '),
   aliases: [
-    title.replace(` | ${siteConfig.name}`, ''),
+    seo.title.replace(` | ${siteConfig.name}`, ''),
     ...alternativeTo.map((subject) => `${subject} alternative`),
     termName(taxonomy?.stacks, project?.stack),
     ...detail.tags,
@@ -168,87 +114,35 @@ const searchMeta = {
 ---
 
 <BaseLayout
-  title={title}
+  title={seo.title}
   description={seo.description}
   image={seo.image}
   imageAlt={seo.imageAlt}
   site={siteConfig}
-  noindex={seo.noindex || hidden}
-  robots={hidden ? "noindex,follow" : seo.robots}
   type="article"
   jsonLd={seo.jsonLd}
+  noindex={seo.noindex}
+  robots={seo.robots}
   submitHref="/submit/"
   submitLabel={`Submit ${itemSingular}`}
 >
-  <article class="py-8 sm:py-10" data-pagefind-body={searchable ? "" : undefined}>
+  <div data-pagefind-body={searchable ? "" : undefined}>
     {searchable && <SearchMeta type="App" meta={searchMeta} />}
-    <div class="mx-auto w-full max-w-container px-5 sm:px-7">
-      <RecordHeader
-        detail={detail}
-        lead={lead}
-        relations={verifiedRelations}
-        verdict={verdict}
-        review={review}
-      />
-
-      {/* The TOC rail only exists when there is an article to navigate;
-          otherwise the reading column stands alone at a readable width. */}
-      <div
-        class:list={[
-          hasToc
-            ? "grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-12"
-            : "max-w-[72ch]",
-        ]}
-      >
-        <div class="min-w-0">
-          {(summaryRest || projectWords) && (
-            <div class="mb-8 flex flex-col gap-2">
-              {summaryRest && (
-                <p class="m-0 text-base leading-relaxed text-ink-700 dark:text-ink-200">{summaryRest}</p>
-              )}
-              {projectWords && (
-                <p class="m-0 text-sm leading-relaxed text-ink-500 dark:text-ink-400">
-                  <span class="text-2xs font-semibold uppercase tracking-wider">From the project's README: </span>
-                  {projectWords}
-                </p>
-              )}
-            </div>
-          )}
-          {hasBody ? (
-            <>
-              <MarkdownBody recordSlug={record.slug} />
-              <EditorialSummary {...notesAfterBody} />
-            </>
-          ) : (
-            <EditorialSummary {...remainingNotes} />
-          )}
-        </div>
-        {hasToc && (
-          <div data-pagefind-ignore class="min-w-0 lg:sticky lg:top-20 lg:max-h-[calc(100vh-5rem)] lg:self-start lg:overflow-y-auto">
-            <TableOfContents items={detail.toc} />
-          </div>
+    <RecordLayout detail={detail} context={context}>
+      <RecordHeader slot="header" detail={headerDetail} factsHiddenFrom="lg">
+        {submittedBy && (
+          <a
+            slot="badges"
+            href={`/community/#${submittedBy.toLowerCase()}`}
+            class="inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-0.5 pr-2 text-xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:text-ink-300"
+            title={`Submitted by @${submittedBy}`}
+            data-submitted-by={submittedBy}
+          >
+            <img src={`https://github.com/${submittedBy}.png?size=32`} alt="" width="16" height="16" loading="lazy" decoding="async" class="h-4 w-4 rounded-full" />
+            Submitted by @{submittedBy}
+          </a>
         )}
-      </div>
-
-      {/* Other records' names would make this page match their searches. */}
-      <div data-pagefind-ignore>
-        <RelatedRecords
-          collections={exploreCollections}
-          relatedRecords={relatedRecords}
-          similarRecords={context.similarRecords}
-          category={record.category
-            ? {
-                url: `/categories/${record.category}/`,
-                label: termName(taxonomy?.categories, record.category) ?? record.category,
-              }
-            : undefined}
-        />
-      </div>
-
-      {/* Metadata panels — full width below the article. */}
-      <section data-pagefind-ignore class="mt-12 border-t border-border pt-8" aria-label="Project details">
-        <RecordSidebar detail={detail} sticky={false} layout="grid" />
-      </section>
-    </div>
-  </article>
+      </RecordHeader>
+    </RecordLayout>
+  </div>
 </BaseLayout>

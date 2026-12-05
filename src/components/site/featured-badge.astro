@@ -34,22 +34,22 @@ const html = `<a href="${href}"><picture><source media="(prefers-color-scheme: d
   class="grove-card rounded-[var(--radius-lg)] border border-ink-200 bg-card p-4 dark:border-ink-800"
   aria-labelledby="sidebar-badge-title"
 >
-  <h2 id="sidebar-badge-title" class="m-0 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400">
+  <h2 id="sidebar-badge-title" class="m-0 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400">
     Maintainer? Add the badge
   </h2>
   <p class="m-0 mt-1.5 text-sm leading-relaxed text-ink-700 dark:text-ink-300">
     Show readers where to find this page.
-    {outboundRef && <> Visits from here reach your site with <code class="text-2xs">ref={outboundRef}</code>.</>}
+    {outboundRef && <> Visits from here reach your site with <code class="text-xs">ref={outboundRef}</code>.</>}
   </p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="/badges/featured-dark.svg" />
     <img src="/badges/featured.svg" alt="" height="40" loading="lazy" decoding="async" class="mt-3 block h-10 w-auto" />
   </picture>
   <div class="mt-3 flex flex-wrap gap-2" data-badge-copy>
-    <button type="button" data-copy={markdown} class="cursor-pointer rounded-[var(--radius)] border border-border bg-secondary px-2.5 py-1 text-2xs font-medium text-secondary-foreground hover:bg-accent">
+    <button type="button" data-copy={markdown} class="cursor-pointer rounded-[var(--radius)] border border-border bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground hover:bg-accent">
       Copy Markdown
     </button>
-    <button type="button" data-copy={html} class="cursor-pointer rounded-[var(--radius)] border border-border bg-secondary px-2.5 py-1 text-2xs font-medium text-secondary-foreground hover:bg-accent">
+    <button type="button" data-copy={html} class="cursor-pointer rounded-[var(--radius)] border border-border bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground hover:bg-accent">
       Copy HTML
     </button>
   </div>

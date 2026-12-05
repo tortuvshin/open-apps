@@ -1,27 +1,48 @@
 ---
-import { indexSlug, itemLabel, itemLabelPlural } from '@grove-dev/astro/server';
+import siteConfig from '@grove/generated/site-config.json';
+import { itemLabel, itemLabelPlural } from '@grove-dev/astro/server';
 import { formatCount } from '@grove-dev/core';
 import type { DirectoryScope } from '../../lib/live-filters.ts';
+import { taxonomyHeading } from '../../lib/seo.ts';
+import { taxonomyGuide } from '../../lib/taxonomy-guide.ts';
+import SearchMeta from '../site/search-meta.astro';
+import Breadcrumb from '../ui/breadcrumb.astro';
 import EmptyState from '../ui/empty-state.astro';
+/**
+ * Open App Scout fork: category and stack pages add the editor's guide
+ * (`introduction`, `picks`, `hubs` in data/taxonomy/*.yml) above the
+ * list, and enter the header quick-find (Pagefind body + SearchMeta)
+ * by name only — the cards are ignored, so a term page never matches
+ * a single app's search. Everything else is the registry component.
+ */
 /**
  * TaxonomyList.astro
  *
  * Shared body for the three taxonomy pages — `stacks/[name].astro`,
  * `categories/[name].astro`, `licenses/[name].astro`. The pages
  * differ only in the heading copy and the scope; everything else — the
- * hero, the list, the empty state, the back link — lives here.
+ * trail, the hero, the list, the empty state, the next steps — lives
+ * here.
+ *
+ * Top to bottom: the visible breadcrumb (the page model's
+ * `breadcrumbs`, the same trail as its BreadcrumbList JSON-LD), the
+ * heading and lede, the `intro` slot (an editorial guide reads before
+ * the list it explains), the list, the default slot (kept for pages
+ * written before `intro` existed) and a next-step row, so a term page
+ * never dead-ends.
  *
  * The list is the browse engine (`DirectoryBrowseView`) with an
  * immutable `scope`, so a stack or category page has the same search,
- * facets, sort and chips as the directory. Those live in this page's
- * own query string (`/stacks/flutter/?platform=ios`); the scoped group
- * is never a facet, a chip or a parameter. The canonical URL stays the
+ * facets and sort as the directory. Those live in this page's own
+ * query string (`/stacks/flutter/?platform=ios`); the scoped group is
+ * never a facet, a chip or a parameter. The canonical URL stays the
  * bare page path, because `Seo` builds it from the pathname.
  */
 import DirectoryBrowseView from './directory-browse-view.astro';
+import NextSteps from './next-steps.astro';
 
 interface Props {
-  /** Eyebrow label above the heading ("Stack", "Category", "License"). */
+  /** Eyebrow label above the heading ("Stack", "Category", "License"). Shown when there is no breadcrumb. */
   eyebrow: string;
   /** Display name shown in the heading and intro copy. */
   displayName: string;
@@ -29,6 +50,11 @@ interface Props {
   heading?: string;
   /** Lede copy under the heading. */
   lede: string;
+  /**
+   * Visible trail, e.g. `model.breadcrumbs` from `getTaxonomyPageModel`
+   * (Home › Categories › Productivity). Omit to show the eyebrow instead.
+   */
+  breadcrumbs?: ReadonlyArray<{ href?: string; name: string }>;
   /**
    * Noun pair for the heading and count label. Defaults to the
    * blueprint's singular/plural labels so irregular plurals render
@@ -48,22 +74,14 @@ interface Props {
    */
   pathPrefix: string;
   /**
-   * Index route for the back link. Defaults to the configured directory
-   * route (`routes.directory` in `grove.config.ts`), so a site that
-   * browses at `/apps` links to `/apps`, not `/projects`.
+   * First next step's link. Defaults to the configured directory route
+   * (`routes.directory` in `grove.config.ts`).
    */
   backHref?: string;
-  /** Back-link label. */
+  /** First next step's label. Default "Browse all {plural}". */
   backLabel?: string;
-  /**
-   * Editor's guide to the term, from `introduction` in the taxonomy
-   * YAML: a paragraph that names the apps worth starting with.
-   */
-  introduction?: string;
-  /** Apps to start with, each with a one-line note (`picks` in the YAML). */
-  picks?: Array<{ href: string; name: string; note: string }>;
-  /** Comparison pages that cover part of this term (`hubs` in the YAML). */
-  hubs?: Array<{ href: string; title: string }>;
+  /** Render the next-step row. Default `true`. */
+  nextSteps?: boolean;
 }
 
 const {
@@ -71,33 +89,73 @@ const {
   displayName,
   heading,
   lede,
+  breadcrumbs,
   itemNoun = { singular: itemLabel(), plural: itemLabelPlural() },
   scope,
   count,
   pathPrefix,
-  backHref = `/${indexSlug()}/`,
-  backLabel = `← Back to all ${itemLabelPlural()}`,
-  introduction,
-  picks = [],
-  hubs = [],
+  backHref,
+  backLabel,
+  nextSteps = true,
 } = Astro.props;
+const showTrail = Boolean(breadcrumbs && breadcrumbs.length > 1);
+
+// Category and stack pages carry the editor's guide and enter quick-find.
+const facet = scope.categories?.length ? 'categories' : scope.stacks?.length ? 'stacks' : undefined;
+const termId = facet ? scope[facet]?.[0] : undefined;
+const term = facet && termId ? siteConfig.taxonomy?.[facet]?.find((t) => t.id === termId) : undefined;
+const guide = facet && termId && term ? await taxonomyGuide(facet, termId, term) : undefined;
+// An empty term is noindex and out of search; one the index policy
+// excludes (no intro copy yet) stays in quick-find.
+const searchable = Boolean(facet) && count > 0;
+// Without an editorial `heading`, category and stack pages read
+// "Open Source {name} Apps" (lib/seo.ts).
+const h1 =
+  heading ??
+  (facet
+    ? taxonomyHeading({ id: termId ?? '', name: displayName }, itemNoun.plural)
+    : `${displayName} ${itemNoun.plural}`);
 ---
 
+<div data-pagefind-body={searchable ? "" : undefined}>
+{searchable && (
+  <SearchMeta
+    type={facet === 'categories' ? 'Category' : 'Stack'}
+    title={displayName}
+    meta={{
+      summary: lede,
+      aliases: [h1, (term as { seoTitle?: string } | undefined)?.seoTitle, termId].filter(Boolean).join(', '),
+    }}
+  />
+)}
 <section class="bg-background">
-  <div class="mx-auto w-full max-w-container px-5 pt-12 pb-8 sm:px-7 sm:pt-16">
-    <p class="m-0 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">{eyebrow}</p>
-    <h1 class="m-0 mt-2 text-[1.875rem] font-semibold tracking-tight text-ink-900 sm:text-[2.125rem] dark:text-ink-100">
-      {heading ?? `${displayName} ${itemNoun.plural}`}
+  <div class="mx-auto w-full max-w-container px-5 pt-10 pb-8 sm:px-7 sm:pt-14">
+    {showTrail ? (
+      <Breadcrumb items={breadcrumbs ?? []} />
+    ) : (
+      <p class="m-0 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">{eyebrow}</p>
+    )}
+    <h1 class="m-0 mt-3 text-[1.875rem] font-semibold tracking-tight text-ink-900 sm:text-[2.125rem] dark:text-ink-100">
+      {h1}
     </h1>
     <p class="m-0 mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-ink-500 dark:text-ink-400">{lede}</p>
-    {introduction && (
-      <p class="m-0 mt-5 max-w-[72ch] text-base leading-relaxed text-ink-700 dark:text-ink-200">{introduction}</p>
+  </div>
+</section>
+
+{/* Editorial guide for the term (e.g. a license page's plain-language
+    summary): above the list it introduces. */}
+<slot name="intro" />
+
+{guide && (guide.introduction || guide.picks.length > 0 || guide.hubs.length > 0) && (
+  <section class="mx-auto w-full max-w-container px-5 pb-8 sm:px-7" aria-label={`About ${displayName}`}>
+    {guide.introduction && (
+      <p class="m-0 max-w-[72ch] text-base leading-relaxed text-ink-700 dark:text-ink-200">{guide.introduction}</p>
     )}
-    {picks.length > 0 && (
+    {guide.picks.length > 0 && (
       <div class="mt-6 max-w-[72ch]">
         <h2 class="m-0 text-sm font-semibold text-ink-900 dark:text-ink-100">Start with</h2>
         <ul class="m-0 mt-2 flex list-none flex-col gap-1.5 p-0">
-          {picks.map((pick) => (
+          {guide.picks.map((pick) => (
             <li class="text-[0.9375rem] leading-relaxed text-ink-700 dark:text-ink-200">
               <a href={pick.href} class="font-medium text-ink-900 underline-offset-2 hover:underline dark:text-ink-100">{pick.name}</a>
               <span class="text-ink-500 dark:text-ink-400"> · {pick.note}</span>
@@ -106,40 +164,37 @@ const {
         </ul>
       </div>
     )}
-    {hubs.length > 0 && (
+    {guide.hubs.length > 0 && (
       <p class="m-0 mt-5 flex flex-wrap gap-2 text-sm">
-        {hubs.map((hub) => (
-          <a href={hub.href} class="rounded-full border border-border px-3 py-1 text-ink-700 no-underline hover:border-ink-400 hover:text-ink-900 dark:text-ink-200">
+        {guide.hubs.map((hub) => (
+          <a href={hub.href} class="inline-flex min-h-11 items-center rounded-full border border-border px-3 py-1 text-ink-700 no-underline hover:border-ink-400 hover:text-ink-900 sm:min-h-0 dark:text-ink-200">
             {hub.title} →
           </a>
         ))}
       </p>
     )}
-  </div>
-</section>
+  </section>
+)}
 
 {/* The cards repeat every listed record; indexing them would make this
     page match each record's own search. The term is found by name. */}
 <div data-pagefind-ignore>
-  {count === 0 ? (
-    <section class="mx-auto w-full max-w-container px-5 sm:px-7">
-      <p class="m-0 text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
-        {formatCount(count, itemNoun)}
-      </p>
-      <EmptyState class="mt-4" title={`No ${itemNoun.plural} yet in ${displayName}.`} />
-    </section>
-  ) : (
-    <DirectoryBrowseView scope={scope} pathPrefix={pathPrefix} />
-  )}
-</div>
+{count === 0 ? (
+  <section class="mx-auto w-full max-w-container px-5 sm:px-7">
+    <p class="m-0 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+      {formatCount(count, itemNoun)}
+    </p>
+    <EmptyState class="mt-4" title={`No ${itemNoun.plural} yet in ${displayName}.`} />
+  </section>
+) : (
+  <DirectoryBrowseView scope={scope} pathPrefix={pathPrefix} />
+)}
 
-{/* Editorial guide for the term, when a page has one (licence pages). */}
+{/* Legacy position for a guide passed without `slot="intro"`. */}
 <slot />
 
-<section class="mx-auto w-full max-w-container px-5 pb-12 sm:px-7 sm:pb-16">
-  <p class="m-0 text-2xs text-ink-500 dark:text-ink-400">
-    <a href={backHref} class="text-inherit no-underline hover:underline">
-      {backLabel}
-    </a>
-  </p>
-</section>
+{nextSteps && (
+  <NextSteps browseHref={backHref} browseLabel={backLabel} class="pt-4" />
+)}
+</div>
+</div>

@@ -110,7 +110,7 @@ const {
   const setStatus = (text, tone = "muted") => {
     if (!status) return;
     status.textContent = text;
-    status.className = `mt-3 min-h-5 text-2xs whitespace-pre-line ${tone === "error" ? "text-danger" : tone === "warn" ? "text-warning" : tone === "success" ? "text-success" : "text-muted-foreground"}`;
+    status.className = `mt-3 min-h-5 text-xs whitespace-pre-line ${tone === "error" ? "text-danger" : tone === "warn" ? "text-warning" : tone === "success" ? "text-success" : "text-muted-foreground"}`;
   };
   const inferStack = (repo) => {
     const language = String(repo.language || "").toLowerCase();

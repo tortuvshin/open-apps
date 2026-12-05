@@ -5,7 +5,10 @@
  * Collapsible on-page nav for a record's Markdown body.
  *
  * Behavior:
+ *   - Wrapped in `<nav aria-label="On this page">`; the scroll-spy
+ *     marks the current entry with `aria-current="location"`.
  *   - Mobile (below lg): rendered as a closed `<details>` dropdown.
+ *     The record page places it before the article.
  *   - Desktop (lg+): forced open by the `.grove-toc` media rule in
  *     `styles.css` (CSS reveals the list without the `open`
  *     attribute) so the nav stays visible while the user scrolls.
@@ -32,8 +35,9 @@ const hasItems = items.length > 1;
 ---
 
 {hasItems && (
+  <nav aria-label={label} class="grove-toc-nav">
   <details class="grove-toc lg:border-0">
-    <summary class="cursor-pointer list-none pb-3 text-2xs font-semibold uppercase tracking-wider text-ink-500 hover:text-ink-900 dark:text-ink-400 dark:hover:text-ink-100 lg:cursor-default lg:pointer-events-none lg:pb-2">
+    <summary class="cursor-pointer list-none pb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 hover:text-ink-900 dark:text-ink-400 dark:hover:text-ink-100 lg:cursor-default lg:pointer-events-none lg:pb-2">
       <span class="inline-flex items-center gap-1.5">
         <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" fill="currentColor" class="grove-toc-chevron transition-transform lg:hidden">
           <path d="M6 4l4 4-4 4V4z" />
@@ -68,6 +72,7 @@ const hasItems = items.length > 1;
       ))}
     </ol>
   </details>
+  </nav>
 )}
 
 {hasItems && (
@@ -124,8 +129,13 @@ const hasItems = items.length > 1;
         if (current === active) return;
         active = current;
         links.forEach(function (a, id) {
-          if (id === current) a.setAttribute("data-toc-active", "");
-          else a.removeAttribute("data-toc-active");
+          if (id === current) {
+            a.setAttribute("data-toc-active", "");
+            a.setAttribute("aria-current", "location");
+          } else {
+            a.removeAttribute("data-toc-active");
+            a.removeAttribute("aria-current");
+          }
         });
       }
       function onScroll() {

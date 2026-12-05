@@ -115,11 +115,11 @@ const visible = contributors.filter((c) => c.username).slice(0, 100);
                   decoding="async"
                   class="h-12 w-12 rounded-full border border-ink-200 object-cover dark:border-ink-800"
                 />
-                <span class="line-clamp-1 text-2xs font-medium text-ink-700 group-hover:text-ink-900 dark:text-ink-300 dark:group-hover:text-ink-100">
+                <span class="line-clamp-1 text-xs font-medium text-ink-700 group-hover:text-ink-900 dark:text-ink-300 dark:group-hover:text-ink-100">
                   {c.name ?? c.username}
                 </span>
                 {showContributionCount && typeof c.contributions === "number" && (
-                  <span class="font-mono text-2xs text-ink-400">
+                  <span class="font-mono text-xs text-ink-400">
                     {compact(c.contributions)}
                   </span>
                 )}

@@ -1,12 +1,15 @@
-# Optional per-category search copy, read by `src/pages/categories/[name].astro`:
-#   seoTitle     <title> override        (default: the heading)
-#   heading      H1 override             (default: "Open Source {name} Apps")
+# Optional per-category search copy, read by Grove's category page model
+# and `src/components/grove/taxonomy-list.astro`:
+#   seoTitle     <title> override        (default: the heading, else "{name} apps on Open App Scout")
+#   heading      H1 override             (default: "Open Source {name} Apps"; set it on an
+#                                         indexable term so the <title> carries it too)
 #   description  lede + meta description (default: a generic category sentence)
 #   introduction a paragraph under the lede naming the apps to start with
 #   picks        [{ slug, note }]: apps to start with, each in this category
 #   hubs         [collection slug]: comparison pages that cover part of it
 - id: productivity
   name: Productivity
+  heading: Open Source Productivity Apps
   description: Open-source productivity apps for notes and to-dos, project boards, Notion-style workspaces, whiteboards, voice dictation and meeting notes.
   introduction: "Most apps here do one of these jobs: a Notion-style workspace, notes and to-dos, project tracking, a whiteboard, local AI chat, voice dictation or meeting notes. Start with the picks below, or open the comparison page for the tool you want to replace."
   picks:
@@ -70,6 +73,7 @@
 
 - id: health-and-fitness
   name: Health and Fitness
+  heading: Open Source Health and Fitness Apps
   description: Open-source health apps — workout and nutrition tracking with wger, guided meditation with Medito, and food-label scanning with Open Food Facts.
 
 - id: business
@@ -102,6 +106,7 @@
 
 - id: media
   name: Media
+  heading: Open Source Media Apps
   description: Open-source media apps, from local AI image generators, offline transcription and voice cloning to photo backup and the Kodi media center.
   introduction: Media apps here are mostly tools that run AI models on your own computer, for images, transcription and voices, plus a few classics such as Immich for photo backup and the Kodi media center. Start with the picks below.
   picks:

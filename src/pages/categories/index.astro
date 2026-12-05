@@ -1,8 +1,9 @@
 ---
 /**
  * Categories index — every category with live counts. Linked from the
- * default header nav; each tile opens the browse page pre-filtered to
- * the category (detail pages live at `/categories/<id>/`).
+ * default header nav; each tile opens the category's page
+ * (`/categories/<id>/`). The trail and the next-step row keep the page
+ * from being a dead end.
  */
 import siteConfig from '@grove/generated/site-config.json';
 import {
@@ -10,24 +11,26 @@ import {
   getTaxonomyIndexSeo,
   itemLabel,
   itemLabelPlural,
-  seoTitle,
 } from '@grove-dev/astro/server';
 
 import CategoryGrid from '../../components/grove/category-grid.astro';
+import NextSteps from '../../components/grove/next-steps.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
 
 const slug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
 const { categories } = getTaxonomyIndexModel();
 const itemNoun = { singular: itemLabel(), plural: itemLabelPlural() };
 const seo = getTaxonomyIndexSeo('categories', siteConfig);
-const title = seoTitle('Open Source Apps by Category', siteConfig.name);
-const description =
-  'Browse open-source apps by what they do — productivity, finance, developer tools, business, media and more. Every app links to source code you can inspect.';
+// Same trail as the page's BreadcrumbList JSON-LD.
+const breadcrumbs = [
+  { href: '/', name: 'Home' },
+  { href: '/categories/', name: 'Categories' },
+];
 ---
 
 <BaseLayout
-  title={title}
-  description={description}
+  title={seo.title}
+  description={seo.description}
   image={seo.image}
   jsonLd={seo.jsonLd}
   site={siteConfig}
@@ -38,8 +41,8 @@ const description =
     itemLabelPlural={itemLabelPlural()}
     itemNoun={itemNoun}
     level={1}
-    heading="Open source apps by category"
-    lede="Find open-source apps by what they do, not by which stack they use."
+    breadcrumbs={breadcrumbs}
     hrefFor={(categorySlug: string) => `/categories/${categorySlug}/`}
   />
+  <NextSteps divider={false} class="pt-8" />
 </BaseLayout>

@@ -1,0 +1,93 @@
+---
+/**
+ * Licenses index — every license a visible record uses, grouped by
+ * family from its SPDX id: permissive, copyleft, network copyleft,
+ * then anything the table does not classify. Each tile opens the
+ * license's page (`/licenses/<id>/`).
+ *
+ * An optional intro above the groups comes from
+ * `content/pages/licenses/index.md`.
+ */
+import siteConfig from '@grove/generated/site-config.json';
+import {
+  getLicenseIndexModel,
+  getPageContentHtml,
+  itemLabel,
+  itemLabelPlural,
+} from '@grove-dev/astro/server';
+import { formatCount } from '@grove-dev/core';
+import NextSteps from '../../components/grove/next-steps.astro';
+import Breadcrumb from '../../components/ui/breadcrumb.astro';
+import EmptyState from '../../components/ui/empty-state.astro';
+import BaseLayout from '../../layouts/base-layout.astro';
+
+const model = getLicenseIndexModel(siteConfig);
+const itemNoun = { singular: itemLabel(), plural: itemLabelPlural() };
+const introHtml = getPageContentHtml('licenses/index');
+---
+
+<BaseLayout
+  title={model.seo.title}
+  description={model.seo.description}
+  image={model.seo.image}
+  jsonLd={model.seo.jsonLd}
+  noindex={model.seo.noindex}
+  robots={model.seo.robots}
+  site={siteConfig}
+>
+  <section class="py-12 sm:py-16">
+    <div class="mx-auto w-full max-w-container px-5 sm:px-7">
+      <header class="mb-8">
+        <Breadcrumb items={model.breadcrumbs} class="mb-3" />
+        <h1 class="m-0 text-[1.875rem] font-semibold tracking-tight text-foreground sm:text-[2.125rem]">
+          {model.heading}
+        </h1>
+        <p class="m-0 mt-3 max-w-[64ch] text-[0.9375rem] leading-relaxed text-muted-foreground">
+          {`Every license used by ${itemLabelPlural()} in this directory, grouped by what it asks of you when you change or share the software.`}
+        </p>
+        {introHtml && <div class="grove-prose mt-6 max-w-[72ch]" set:html={introHtml} />}
+      </header>
+
+      {model.total === 0 ? (
+        <EmptyState title={`No licenses recorded yet.`} />
+      ) : (
+        <div class="flex flex-col gap-10">
+          {model.groups.map((group) => (
+            <section aria-labelledby={`license-family-${group.family}`}>
+              <h2
+                id={`license-family-${group.family}`}
+                class="m-0 text-lg font-semibold tracking-tight text-foreground"
+              >
+                {group.label}
+              </h2>
+              <p class="m-0 mb-4 mt-1 max-w-[64ch] text-sm text-muted-foreground">{group.description}</p>
+              <ul class="m-0 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
+                {group.terms.map((term) => (
+                  <li class="m-0">
+                    <a
+                      href={term.href}
+                      class="group flex h-full min-h-11 flex-col gap-1 rounded-[calc(var(--radius)+0.25rem)] border border-border bg-card p-3.5 no-underline transition-colors hover:border-ink-300 dark:hover:border-ink-700"
+                    >
+                      <span class="flex items-center justify-between gap-2">
+                        <span class="text-[0.9375rem] font-semibold tracking-tight text-foreground group-hover:underline">
+                          {term.name}
+                        </span>
+                        <span class="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-border bg-secondary px-1.5 py-0.5 text-xs font-medium tabular-nums text-secondary-foreground">
+                          {formatCount(term.count, itemNoun)}
+                        </span>
+                      </span>
+                      {term.description && (
+                        <span class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{term.description}</span>
+                      )}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+  <NextSteps divider={false} />
+</BaseLayout>

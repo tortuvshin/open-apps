@@ -11,20 +11,27 @@
 // (THEME_INIT). That script runs before paint so the user never sees
 // a flash of the wrong theme.
 
+//
+// Several instances can share a page (the header renders one in the
+// bar and one in the mobile menu): there is no `id`, and every
+// instance's label follows the shared state.
+
 interface Props {
+  /** `md` (default): 36px, 44px on touch screens. `lg`: always 44px. */
+  size?: 'md' | 'lg';
   class?: string;
 }
 
-const { class: className = '' } = Astro.props;
+const { size = 'md', class: className = '' } = Astro.props;
+const sizeClass = size === 'lg' ? 'h-11 w-11' : 'h-9 w-9 pointer-coarse:h-11 pointer-coarse:w-11';
 ---
 
 <button
   type="button"
-  id="theme-toggle"
   data-theme-toggle
   aria-label="Theme: system — switch to light"
   title="Toggle theme"
-  class={`inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius)] border border-border bg-secondary p-0 text-foreground outline-none transition-colors hover:bg-accent focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35 ${className}`}
+  class={`inline-flex ${sizeClass} shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius)] border border-border bg-secondary p-0 text-foreground transition-colors hover:bg-accent ${className}`}
 >
   {/* Sun — shown in dark mode (click to go light) */}
   <svg
@@ -100,17 +107,22 @@ const { class: className = '' } = Astro.props;
     btn.title = label;
   }
 
-  function announce(mode: Mode) {
-    const status = document.querySelector("[data-theme-toggle-status]");
+  // Announce through the status region next to the button that was
+  // pressed, so one change is read once.
+  function announce(btn: HTMLButtonElement, mode: Mode) {
+    const status = btn.nextElementSibling?.matches("[data-theme-toggle-status]")
+      ? btn.nextElementSibling
+      : document.querySelector("[data-theme-toggle-status]");
     if (status) status.textContent = `Theme set to ${mode}`;
   }
 
-  document.querySelectorAll<HTMLButtonElement>("[data-theme-toggle]").forEach((btn) => {
+  const buttons = document.querySelectorAll<HTMLButtonElement>("[data-theme-toggle]");
+  buttons.forEach((btn) => {
     updateLabel(btn);
     btn.addEventListener("click", () => {
       const mode = rotate();
-      updateLabel(btn);
-      announce(mode);
+      buttons.forEach(updateLabel);
+      announce(btn, mode);
     });
     btn.addEventListener("mouseenter", () => updateLabel(btn));
     btn.addEventListener("focus", () => updateLabel(btn));

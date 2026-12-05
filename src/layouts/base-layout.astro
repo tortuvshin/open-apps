@@ -64,13 +64,18 @@ interface Site {
   url?: string;
   /** Header logo path under `public/` (e.g. `/logo.svg`). */
   logo?: string;
+  /** `site.organization` — the Organization node's logo, sameAs and alternateName. */
+  organization?: {
+    logo?: string;
+    sameAs?: string[];
+    alternateName?: string;
+  };
   /** Favicon path under `public/` (e.g. `/favicon.svg`). */
   favicon?: string;
   /** BCP-47 language tag (e.g. "en"). Drives `<html lang>` and og:locale. */
   locale?: string;
   /** Twitter/X handle (e.g. "@grove") — emitted as twitter:site. */
   twitter?: string;
-  organization?: { logo?: string; sameAs?: string[]; alternateName?: string };
   analytics?: {
     googleAnalyticsId?: string;
   };
@@ -89,6 +94,12 @@ interface Site {
     /** "compact" | "comfortable" | "spacious" */
     density?: string;
     containerWidth?: string;
+    /** CSS font-family lists; each replaces one default stack. */
+    fonts?: {
+      sans?: string;
+      display?: string;
+      mono?: string;
+    };
   };
   blueprintConfig?: {
     routeSlug?: string;
@@ -103,8 +114,10 @@ interface Props {
   site: Site;
   type?: 'website' | 'article' | 'profile';
   noindex?: boolean;
-  /** Exact robots value (a page model's `seo.robots`); wins over `noindex`. */
+  /** Exact robots meta value (e.g. a page model's `seo.robots`); wins over `noindex`. */
   robots?: string;
+  /** Emit a canonical link. Default: on, except on the 404 page. */
+  canonical?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   /** Open Graph / Twitter image path (e.g. "/og/records/foo.png").
    * Defaults to the site-wide /og-image.svg inside <Seo />. */
@@ -113,7 +126,7 @@ interface Props {
   imageAlt?: string;
   /** Optional Google Analytics 4 Measurement ID (e.g. "G-XXXXXX"). */
   gaId?: string;
-  /** Path used for JSON-LD `SearchAction` target. Defaults to "/items". */
+  /** Directory browse path for "Browse all" links. Defaults to the blueprint route. */
   searchPath?: string;
   /** Submit button label rendered in the header. Omit to hide. */
   submitLabel?: string;
@@ -128,6 +141,7 @@ const {
   type,
   noindex,
   robots,
+  canonical,
   jsonLd,
   image,
   imageAlt,
@@ -136,7 +150,7 @@ const {
   submitLabel,
   submitHref,
 } = Astro.props;
-const directoryPath = searchPath ?? `/${site.blueprintConfig?.routeSlug ?? 'items'}`;
+const directoryPath = searchPath ?? `/${site.blueprintConfig?.routeSlug ?? 'items'}/`;
 const effectiveGaId = gaId ?? site.analytics?.googleAnalyticsId;
 
 // ── Theme wiring ─────────────────────────────────────────────────
@@ -144,11 +158,19 @@ const effectiveGaId = gaId ?? site.analytics?.googleAnalyticsId;
 // on the <html> style attribute. An attribute (not an inline
 // <style>) so the override wins over the bundled stylesheet
 // regardless of how Vite orders the CSS output.
-const RADIUS_PRESETS: Record<string, [string, string, string]> = {
-  none: ['0rem', '0rem', '0rem'],
-  soft: ['0.625rem', '0.5rem', '0.75rem'],
-  round: ['0.875rem', '0.75rem', '1rem'],
+// [sm, md, default, lg, xl] — monotonic in every preset. `soft`
+// matches the stylesheet defaults, so it emits nothing.
+const RADIUS_PRESETS: Record<string, [string, string, string, string, string]> = {
+  none: ['0rem', '0rem', '0rem', '0rem', '0rem'],
+  soft: ['0.25rem', '0.375rem', '0.625rem', '0.75rem', '1rem'],
+  round: ['0.375rem', '0.5rem', '0.875rem', '1rem', '1.25rem'],
 };
+// `theme.fonts` keys → the variables the stylesheet's font stacks read.
+const FONT_VARS = {
+  sans: '--grove-font-sans',
+  display: '--grove-font-display',
+  mono: '--grove-font-mono',
+} as const;
 const DENSITY_SPACING: Record<string, string> = {
   compact: '0.225rem',
   comfortable: '0.25rem',
@@ -164,10 +186,18 @@ if (themeConfig) {
   const radius = RADIUS_PRESETS[themeConfig.radius ?? 'soft'];
   if (radius && themeConfig.radius && themeConfig.radius !== 'soft') {
     themeStyleParts.push(
-      `--grove-radius: ${radius[0]}`,
-      `--grove-radius-lg: ${radius[1]}`,
-      `--grove-radius-xl: ${radius[2]}`,
+      `--grove-radius-sm: ${radius[0]}`,
+      `--grove-radius-md: ${radius[1]}`,
+      `--grove-radius: ${radius[2]}`,
+      `--grove-radius-lg: ${radius[3]}`,
+      `--grove-radius-xl: ${radius[4]}`,
     );
+  }
+  for (const [key, cssVar] of Object.entries(FONT_VARS)) {
+    const stack = themeConfig.fonts?.[key as keyof typeof FONT_VARS]?.trim();
+    // The config schema already rejects these characters; the guard
+    // keeps a hand-built `site` prop from breaking out of the attribute.
+    if (stack && !/[;{}<>\\]/.test(stack)) themeStyleParts.push(`${cssVar}: ${stack}`);
   }
   const spacing = DENSITY_SPACING[themeConfig.density ?? 'comfortable'];
   if (spacing && themeConfig.density && themeConfig.density !== 'comfortable') {
@@ -207,8 +237,11 @@ const favicon =
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    {/* Defaults match `--grove-background` in each theme; THEME_INIT
+        below rewrites both from the live token, so the browser chrome
+        follows the toggle and any background override. */}
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" data-grove-theme-color />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-grove-theme-color />
     <link rel="icon" href={favicon} />
     <link rel="sitemap" href="/sitemap.xml" />
     {/* Preconnect to GitHub's avatar CDN — most pages render at least
@@ -253,11 +286,11 @@ const favicon =
       type={type}
       noindex={noindex}
       robots={robots}
+      canonical={canonical}
       jsonLd={jsonLd}
       {...(image ? { image } : {})}
       imageAlt={imageAlt}
       site={site}
-      searchPath={directoryPath}
     />
 
     <slot name="head" />
@@ -291,8 +324,44 @@ const favicon =
           else root.classList.remove("dark");
           root.dataset.theme = mode;
           root.dataset.resolvedTheme = resolved;
+          syncThemeColor();
+        }
+        // The theme-color metas carry `media` queries for the OS
+        // scheme, which is wrong once the visitor picks a theme by
+        // hand. Point both at the resolved `--grove-background`
+        // (converted to hex through a 1px canvas, since not every
+        // browser reads oklch in theme-color). Before the stylesheet
+        // has loaded the token is empty and the defaults stay.
+        function syncThemeColor() {
+          var value = getComputedStyle(document.documentElement)
+            .getPropertyValue("--grove-background")
+            .trim();
+          if (!value) return;
+          var color = value;
+          try {
+            var ctx = document.createElement("canvas").getContext("2d");
+            if (ctx) {
+              ctx.fillStyle = value;
+              ctx.fillRect(0, 0, 1, 1);
+              var d = ctx.getImageData(0, 0, 1, 1).data;
+              color =
+                "#" +
+                [d[0], d[1], d[2]]
+                  .map(function (n) {
+                    return n.toString(16).padStart(2, "0");
+                  })
+                  .join("");
+            }
+          } catch (e) {
+            // Keep the raw token value.
+          }
+          document.querySelectorAll("meta[data-grove-theme-color]").forEach(function (meta) {
+            meta.setAttribute("content", color);
+          });
         }
         apply(getMode());
+        document.addEventListener("DOMContentLoaded", syncThemeColor);
+        window.addEventListener("load", syncThemeColor);
         window.addEventListener("theme:set", function (e) {
           apply(e.detail);
         });
@@ -306,7 +375,7 @@ const favicon =
   <body class="min-h-screen bg-background text-foreground">
     <a
       href="#main"
-      class="sr-only z-50 rounded-md bg-background px-3 py-2 text-sm font-medium text-foreground outline-none ring-2 ring-ring focus:not-sr-only focus:fixed focus:left-3 focus:top-3"
+      class="sr-only z-[60] rounded-md border border-border bg-background px-3 py-2 text-sm font-medium text-foreground shadow-lg focus:not-sr-only focus:fixed focus:left-3 focus:top-3"
     >
       Skip to content
     </a>
@@ -318,7 +387,9 @@ const favicon =
       />
     </slot>
 
-    <main id="main">
+    {/* `tabindex="-1"` lets the skip link move focus here, so the next
+        Tab continues inside the content instead of the header. */}
+    <main id="main" tabindex="-1">
       <slot />
     </main>
 
@@ -336,9 +407,9 @@ const favicon =
           heading: "Discover",
           items: [
             ...(site.stats?.totalApps
-              ? [{ label: "Browse all", href: `${directoryPath.replace(/\/$/, "")}/` }]
+              ? [{ label: "Browse all", href: directoryPath }]
               : []),
-            { label: "Community", href: "/community/" },
+            { label: "Community", href: "/contributors/" },
             ...(site.stats?.originalRepo
               ? [{ label: "View on GitHub", href: site.stats.originalRepo, external: true }]
               : []),
@@ -395,6 +466,37 @@ const favicon =
 
     <slot name="body-end" />
 
+    <script>
+      // In-page anchors (the skip link, tables of contents, "#section"
+      // CTAs) must move keyboard focus, not only the viewport (WCAG
+      // 2.4.1). Scrolling is left to the browser so `scroll-padding-top`
+      // and the reduced-motion rule in system.css both apply. A target
+      // that is not focusable gets `tabindex="-1"` first. Modifier
+      // clicks keep the browser's own behaviour (open in a new tab).
+      document.addEventListener("click", (e) => {
+        if (e.defaultPrevented || e.button !== 0) return;
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const link =
+          e.target instanceof Element ? e.target.closest<HTMLAnchorElement>('a[href^="#"]') : null;
+        const hash = link?.getAttribute("href") ?? "";
+        if (hash.length <= 1) return;
+        let target: HTMLElement | null = null;
+        try {
+          target = document.getElementById(decodeURIComponent(hash.slice(1)));
+        } catch {
+          return;
+        }
+        if (!target) return;
+        e.preventDefault();
+        if (location.hash !== hash) history.pushState(null, "", hash);
+        target.scrollIntoView({ block: "start" });
+        if (!target.matches("a[href], button, input, select, textarea, [tabindex]")) {
+          target.setAttribute("tabindex", "-1");
+        }
+        target.focus({ preventScroll: true });
+      });
+    </script>
+
     {effectiveGaId && (
       <script is:inline define:vars={{ gaId: effectiveGaId }}>
         (function () {
@@ -419,15 +521,14 @@ const favicon =
 
           // Links and cards carry `data-event` (+ optional
           // `data-event-source` / `data-event-item`); send each click as a
-          // GA event so installs and outbound clicks per app are counted.
+          // GA event so installs and outbound clicks per record are counted.
           document.addEventListener("click", function (e) {
             var el = e.target instanceof Element ? e.target.closest("[data-event]") : null;
             if (!el || typeof window.gtag !== "function") return;
-            var href = el.getAttribute("href") || undefined;
             window.gtag("event", el.getAttribute("data-event"), {
               event_source: el.getAttribute("data-event-source") || undefined,
               event_item: el.getAttribute("data-event-item") || undefined,
-              link_url: href,
+              link_url: el.getAttribute("href") || undefined,
               transport_type: "beacon",
             });
           });

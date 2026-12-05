@@ -21,8 +21,14 @@ export type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'ghost' | 'sel
 /** `bare` emits no size classes — pass custom geometry via `extra`. */
 export type ButtonSize = 'sm' | 'md' | 'lg' | 'bare';
 
+/**
+ * No focus classes here on purpose: the global `:focus-visible`
+ * outline in system.css (2px foreground, offset 2) is the one focus
+ * indicator. An `outline-none` utility would win over it and hide
+ * keyboard focus.
+ */
 const BASE =
-  'inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-[var(--radius)] border border-transparent font-medium leading-none no-underline outline-none transition-colors focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35';
+  'inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-[var(--radius)] border border-transparent font-medium leading-none no-underline transition-colors';
 
 /**
  * `md`/`lg` guarantee a ≥44px hit target on small viewports
@@ -55,7 +61,7 @@ export function buttonClass(
  * Layout extras for pagination controls — shared by `Pagination.astro`
  * and the client-side pagination rebuild in `DirectoryIndexClient`.
  */
-export const PAGINATION_EXTRA = 'min-w-9 px-2 py-1.5 text-2xs';
+export const PAGINATION_EXTRA = 'min-w-11 min-h-11 px-2 py-1.5 text-xs sm:min-h-9 sm:min-w-9';
 
 /**
  * The dead end of a pagination row — "Previous" on page 1.

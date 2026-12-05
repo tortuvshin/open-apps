@@ -1,44 +1,38 @@
 ---
 /**
- * RelatedRecords.astro — "Explore similar apps".
+ * RelatedRecords.astro
  *
- * Where a record page leads once the reader has finished the article:
- *   - up to three collections that actually contain the record, the
- *     comparison hub and hand-picked lists first (see
- *     `similarCollections`)
- *   - sibling records that share a subject ("Other alternatives to
- *     Notion"), with the hub as the "compare them all" link
- *   - the record's category, for readers who want the wider shelf
+ * Where a record page leads next: sibling records that share a subject
+ * ("Other alternatives to Notion"), similar records by category and
+ * stack ("More Notes apps") when the record has few siblings, and the
+ * collections the record appears in. All come from
+ * `getRecordContextModel`.
  *
- * Renders nothing when there are neither collections nor siblings.
+ * "Featured in" lists only collections whose page is indexable. Similar
+ * records link by name only; the description sits beside the link.
+ *
+ * Renders nothing when there is nothing to show.
  */
 import type { RecordContextModel } from '@grove-dev/astro/server';
-import type { SimilarCollection } from '../../lib/record-editorial.ts';
 
 interface Props {
-  collections: SimilarCollection[];
-  relatedRecords: RecordContextModel['relatedRecords'];
-  /** Apps in the same category or stack, when subject siblings are few. */
-  similarRecords?: RecordContextModel['similarRecords'];
-  category?: { url: string; label: string };
+  context: RecordContextModel;
 }
 
-const { collections, relatedRecords, similarRecords, category } = Astro.props;
+const { context } = Astro.props;
+const featured = context.collectionMembership.filter((c) => c.indexable);
+const similar = context.similarRecords;
 const hasAny =
-  collections.length > 0 || relatedRecords.length > 0 || (similarRecords?.records.length ?? 0) > 0;
+  context.relatedRecords.length > 0 || featured.length > 0 || (similar?.records.length ?? 0) > 0;
 ---
 
 {hasAny && (
-  <section class="mt-12 border-t border-border pt-8" aria-labelledby="explore-similar-title">
-    <h2 id="explore-similar-title" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">
-      Explore similar apps
-    </h2>
-
+  <section class="mt-12 border-t border-border pt-8" aria-label="Related">
     {/* Collections are destinations, not reading: titles only, as chips. */}
-    {collections.length > 0 && (
-      <div class="mt-4 flex flex-wrap items-center gap-2">
-        <span class="text-2xs font-semibold uppercase tracking-wider text-muted-foreground">Featured in</span>
-        {collections.map((c) => (
+    {featured.length > 0 && (
+      <div class="flex flex-wrap items-center gap-2">
+        <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Featured in</h2>
+        {featured.map((c) => (
           <a href={c.url} class="rounded-full border border-border bg-card px-3 py-1 text-[0.8125rem] font-medium text-foreground no-underline hover:border-ink-400">
             {c.title}
           </a>
@@ -46,18 +40,19 @@ const hasAny =
       </div>
     )}
 
-    {relatedRecords.map((group) => (
-      <div class="mt-7">
+    {context.relatedRecords.map((group) => (
+      <div class:list={[featured.length > 0 ? "mt-7" : ""]}>
         <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-          <h3 class="m-0 text-2xs font-semibold uppercase tracking-wider text-muted-foreground">
+          <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             Other {group.label.toLowerCase().replace(/ to$/, 's to')} {group.subject.name}
-          </h3>
+          </h2>
           {group.hub && (
-            <a href={group.hub.url} class="text-sm font-medium text-foreground no-underline hover:underline">
-              Compare all {group.subject.name} alternatives →
+            <a href={group.hub.url} aria-label={`Compare them all: ${group.hub.title}`} class="text-sm font-medium text-foreground no-underline hover:underline">
+              Compare them all →
             </a>
           )}
         </div>
+        {/* Equal-height cards: a ragged wall of boxes reads as clutter. */}
         <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {group.records.map((r) => (
             <li class="m-0">
@@ -73,14 +68,14 @@ const hasAny =
       </div>
     ))}
 
-    {similarRecords && similarRecords.records.length > 0 && (
-      <div class="mt-7">
-        <h3 class="m-0 text-2xs font-semibold uppercase tracking-wider text-muted-foreground">
-          {similarRecords.label}
-        </h3>
+    {similar && similar.records.length > 0 && (
+      <div class:list={[featured.length > 0 || context.relatedRecords.length > 0 ? "mt-7" : ""]}>
+        <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          {similar.label}
+        </h2>
         <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
-          {similarRecords.records.map((r) => (
-            <li class="m-0 rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3">
+          {similar.records.map((r) => (
+            <li class="m-0 flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3">
               <a href={r.url} class="text-sm font-medium text-foreground no-underline hover:underline">{r.title}</a>
               {r.description && (
                 <p class="m-0 mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</p>
@@ -89,14 +84,6 @@ const hasAny =
           ))}
         </ul>
       </div>
-    )}
-
-    {category && (
-      <p class="m-0 mt-6 text-sm">
-        <a href={category.url} class="text-ink-600 underline underline-offset-2 dark:text-ink-300">
-          More {category.label} apps →
-        </a>
-      </p>
     )}
   </section>
 )}

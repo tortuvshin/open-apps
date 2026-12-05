@@ -44,56 +44,74 @@ interface Props {
 
 const { routePage = 1 } = Astro.props;
 const slug = siteConfig.blueprintConfig?.routeSlug ?? 'projects';
+// Open App Scout fork: no count in the title or in any page's
+// description — both change with every app added. Page 1 names what
+// visitors filter by; pages 2+ (the crawl path to records past page 1)
+// say what each card shows. The model still builds the ", page N"
+// title and the JSON-LD, which follow these strings.
+const plural = titleCaseFirst(itemLabelPlural());
+const firstPageDescription = `Real open-source ${itemLabelPlural()} you can run, study or contribute to, in one list. Filter by category, stack, platform and license, then open any ${itemLabel()} for details.`;
 const { total, page, pageHeading, seo } = getDirectoryIndexModel(
   Astro.url.searchParams,
   siteConfig,
-  { page: routePage },
+  {
+    page: routePage,
+    title: seoTitle(`Open Source ${plural} by Category & Stack`, siteConfig.name),
+    description: firstPageDescription,
+  },
 );
-
-// Page 2+ gets a distinct title; every page's ItemList lists only its
-// own cards, so the markup is not duplicated across pages. The
-// per-page description is built inside `getDirectoryIndexModel` so it
-// fits inside the 160-char cap; this view just forwards `seo.title`.
-// Page 1 names the facets people filter by; the package default
-// ("Browse Apps") says nothing a search result can use. No count in the
-// title: it changes with every app added. Pages 2+ stay indexable: they
-// are the crawl path to records past page 1.
-const plural = titleCaseFirst(itemLabelPlural());
-const title =
+const description =
   page > 1
-    ? seoTitle(`Open Source ${plural}, Page ${page}`, siteConfig.name)
-    : seoTitle(`All Open Source ${plural} by Stack & Category`, siteConfig.name);
-const description = seo.description;
+    ? `More open-source ${itemLabelPlural()} on ${siteConfig.name}, page ${page}: what each one does, its license, platforms and stack, with a link to its source code.`
+    : seo.description;
+const title = seo.title;
+type LdNode = Record<string, unknown>;
+const jsonLd = (seo.jsonLd as LdNode[]).map((node) =>
+  node.description === seo.description ? { ...node, description } : node,
+);
 ---
 
 <BaseLayout
   title={title}
   description={description}
   image={seo.image}
-  jsonLd={seo.jsonLd}
+  jsonLd={jsonLd}
   site={siteConfig}
   submitHref="/submit/"
   submitLabel={`Submit ${itemLabel()}`}
 >
   <DirectoryBrowseView routePage={routePage}>
     <Fragment slot="header">
-      <PageHeader
-        eyebrow={slug}
-        title={pageHeading ?? `Browse ${slug}`}
-        description={`Search, filter, and explore ${formatCount(total, { singular: itemLabel(), plural: itemLabelPlural() })} in this directory.`}
-      />
+      {page > 1 ? (
+        /* Page 2..n: a compact heading. The reader arrived by paging
+           (or from search on this page), so the intro and the lens
+           tabs would only push the results down; the search and sort
+           row right below still reaches every view. */
+        <h1 class="m-0 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
+          {pageHeading}
+        </h1>
+      ) : (
+        <Fragment>
+          <PageHeader
+            eyebrow={slug}
+            title={pageHeading ?? `Browse ${slug}`}
+            description={`Search, filter, and explore ${formatCount(total, { singular: itemLabel(), plural: itemLabelPlural() })} in this directory.`}
+          />
 
-      {/* Curated views. Real links (not a JS-driven control) — the
-          same server-and-client filter pipeline (@grove-dev/core's
-          filtersFromSearchParams/filterRecords) already understands
-          `?lens=`, so this works with JS disabled too. */}
-      <SmartLensTabs
-        currentParams={Astro.url.searchParams}
-        pathPrefix={`/${slug}`}
-        lensIds={["all", "hot", "new", "mature"]}
-        allLabel={`All ${itemLabelPlural()}`}
-        class="mt-6"
-      />
+          {/* Curated views. Real links (not a JS-driven control) — the
+              same server-and-client filter pipeline (@grove-dev/core's
+              filtersFromSearchParams/filterRecords) already understands
+              `?lens=`, so this works with JS disabled too. Tabs only
+              narrow the list; every ordering lives in the sort control. */}
+          <SmartLensTabs
+            currentParams={Astro.url.searchParams}
+            pathPrefix={`/${slug}`}
+            lensIds={["all", "hot", "mature"]}
+            allLabel={`All ${itemLabelPlural()}`}
+            class="mt-6"
+          />
+        </Fragment>
+      )}
     </Fragment>
   </DirectoryBrowseView>
 
@@ -104,7 +122,7 @@ const description = seo.description;
           {`Know a real ${itemLabel()} that belongs here?`}
         </h2>
         <p class="m-0 max-w-2xl text-sm text-ink-500 dark:text-ink-400">
-          {`Open a pull request with a YAML file. We review every submission against the bar — no marketing, no tutorials.`}
+          {`Send it in for review. We check every submission against the bar — no marketing, no tutorials.`}
         </p>
         <Button href="/submit/" variant="primary" size="sm" class="mt-2">
           {`Submit ${itemLabel()}`}

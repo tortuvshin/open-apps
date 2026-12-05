@@ -29,7 +29,7 @@ const currentClass = buttonClass('selected', 'sm', PAGINATION_EXTRA);
 
     {pages.map((page) =>
       page === "ellipsis" ? (
-        <span class="px-1 text-2xs text-ink-400" aria-hidden="true">...</span>
+        <span class="px-1 text-xs text-ink-400" aria-hidden="true">...</span>
       ) : (
         <a
           href={hrefFor(page)}

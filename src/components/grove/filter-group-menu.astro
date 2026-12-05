@@ -54,7 +54,7 @@ const group = Astro.props;
       <button
         type="button"
         class:list={[
-          "grove-filter-clear text-2xs font-medium text-ink-500 hover:text-ink-900 dark:text-ink-400 dark:hover:text-ink-100",
+          "grove-filter-clear min-h-11 text-xs font-medium text-ink-500 hover:text-ink-900 sm:min-h-8 dark:text-ink-400 dark:hover:text-ink-100",
           !group.active && "hidden",
         ]}
       >Clear {group.label.toLowerCase()}</button>

@@ -1,5 +1,6 @@
 ---
 import { formatCount, hrefForFilters } from '@grove-dev/core';
+import Breadcrumb from '../ui/breadcrumb.astro';
 
 /**
  * CategoryGrid — browse-by-category grid for the home page.
@@ -31,13 +32,15 @@ interface Props {
   level?: 1 | 2;
   /** Card link builder (defaults to browse filtered by category). */
   hrefFor?: (slug: string) => string;
-  /** Section heading. Default: "Browse by category". */
-  heading?: string;
-  /** Copy under the heading. */
-  lede?: string;
+  /**
+   * Visible trail above the heading when this grid IS the page
+   * (Home › Categories) — the same trail as the page's JSON-LD.
+   */
+  breadcrumbs?: ReadonlyArray<{ href?: string; name: string }>;
 }
 
 const {
+  breadcrumbs,
   categories,
   pathPrefix = '/',
   class: className = '',
@@ -46,8 +49,6 @@ const {
   itemNoun = { singular: 'item', plural: 'items' },
   level = 2,
   hrefFor,
-  heading = 'Browse by category',
-  lede,
 } = Astro.props;
 
 const Heading: 'h1' | 'h2' = level === 1 ? 'h1' : 'h2';
@@ -60,23 +61,27 @@ function buildHref(slug: string): string {
 
 <section
   id="categories"
-  class:list={["py-12 sm:py-16 scroll-mt-20 border-b border-ink-200 dark:border-ink-800", className]}
+  class:list={["py-12 sm:py-16 border-b border-ink-200 dark:border-ink-800", className]}
   aria-labelledby={bare ? undefined : "grove-categorygrid-heading"}
 >
   <div class="mx-auto w-full max-w-container px-5 sm:px-7">
     {!bare && (
       <header class="mb-6">
-        <span class="text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
-          Categories
-        </span>
+        {breadcrumbs && breadcrumbs.length > 1 ? (
+          <Breadcrumb items={breadcrumbs} class="mb-3" />
+        ) : (
+          <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+            Categories
+          </span>
+        )}
         <Heading
           id="grove-categorygrid-heading"
           class="m-0 mt-1 text-[1.5rem] sm:text-[1.625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100"
         >
-          {heading}
+          Browse by category
         </Heading>
         <p class="m-0 max-w-[60ch] text-[0.9375rem] text-ink-500 dark:text-ink-400">
-          {lede ?? `Find ${itemLabelPlural} by what they do, not by which stack they use.`}
+          Find {itemLabelPlural} by what they do, not by which stack they use.
         </p>
       </header>
     )}
@@ -97,13 +102,13 @@ function buildHref(slug: string): string {
                     {c.name}
                   </span>
                   {typeof c.count === "number" && (
-                    <span class="inline-flex items-center rounded-md border border-ink-200 bg-ink-50 px-1.5 py-0.5 font-mono text-[10px] font-medium text-ink-600 dark:border-ink-800 dark:bg-ink-900/60 dark:text-ink-400">
+                    <span class="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-ink-200 bg-ink-50 px-1.5 py-0.5 text-xs font-medium tabular-nums text-ink-600 dark:border-ink-800 dark:bg-ink-900/60 dark:text-ink-400">
                       {formatCount(c.count, itemNoun)}
                     </span>
                   )}
                 </div>
                 {c.blurb && (
-                  <p class="m-0 text-2xs leading-relaxed text-ink-500 dark:text-ink-400">
+                  <p class="m-0 text-xs leading-relaxed text-ink-500 dark:text-ink-400">
                     {c.blurb}
                   </p>
                 )}

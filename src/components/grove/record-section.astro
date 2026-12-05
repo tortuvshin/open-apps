@@ -74,7 +74,7 @@ const visible = items.slice(0, limit);
 
 <section
   id={id}
-  class={`py-12 sm:py-16 scroll-mt-20 ${className}`}
+  class={`py-12 sm:py-16 ${className}`}
 >
   <Container>
     <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
@@ -86,7 +86,7 @@ const visible = items.slice(0, limit);
       {viewAllHref && (
         <a
           href={viewAllHref}
-          class="hidden shrink-0 pb-2 text-2xs font-medium text-ink-500 transition-colors hover:text-ink-900 sm:inline dark:text-ink-400 dark:hover:text-ink-100"
+          class="hidden shrink-0 pb-2 text-xs font-medium text-ink-500 transition-colors hover:text-ink-900 sm:inline dark:text-ink-400 dark:hover:text-ink-100"
         >
           {viewAllLabel} →
         </a>
@@ -121,7 +121,7 @@ const visible = items.slice(0, limit);
       <div class="mt-4 sm:hidden">
         <a
           href={viewAllHref}
-          class="text-2xs font-medium text-ink-500 transition-colors hover:text-ink-900 dark:text-ink-400 dark:hover:text-ink-100"
+          class="text-xs font-medium text-ink-500 transition-colors hover:text-ink-900 dark:text-ink-400 dark:hover:text-ink-100"
           >{viewAllLabel} →</a>
         </div>
     )}

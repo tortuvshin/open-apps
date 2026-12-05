@@ -77,7 +77,7 @@ const query = scoped
     )
   : Astro.url.searchParams;
 const model = getDirectoryIndexModel(query, siteConfig, { page: scoped ? 1 : routePage });
-const { filters, searchPlaceholder, sort, sorted } = model;
+const { defaultSort, filters, searchPlaceholder, sort, sorted } = model;
 
 // The scoped group is the page itself, not a choice: no facet for it,
 // and no chip. Nothing else the visitor picked exists at build time.
@@ -118,7 +118,8 @@ const { hrefForResultPage } = model;
         <select
           id="sort-select"
           name="sort"
-          class="h-10 w-full cursor-pointer appearance-none rounded-md border border-input bg-background py-1.5 pl-3 pr-8 text-sm font-medium text-foreground transition-colors hover:border-ring focus:border-ring focus:outline-none focus:ring-2 focus:ring-ring/20 sm:w-auto"
+          data-default-sort={defaultSort}
+          class="h-11 w-full cursor-pointer appearance-none rounded-md border border-input bg-background py-1.5 pl-3 pr-8 text-sm font-medium text-foreground transition-colors hover:border-ring focus:border-ring sm:h-10 sm:w-auto"
         >
           {SORT_OPTIONS.map((o) => (
             <option value={o.value} selected={o.value === sort}>{o.label}</option>
@@ -167,6 +168,7 @@ const { hrefForResultPage } = model;
           groups={facetGroups}
           initial={filters}
           pathPrefix={pathPrefix}
+          defaultSort={defaultSort}
           hide={["sort"]}
         />
       </FilterDrawer>
@@ -189,7 +191,7 @@ const { hrefForResultPage } = model;
       {chips.length > 0 && (
         <a
           href={clearFiltersHref}
-          class="text-2xs font-medium text-ink-500 underline decoration-border underline-offset-2 hover:text-ink-900 dark:hover:text-ink-100"
+          class="text-xs font-medium text-ink-500 underline decoration-border underline-offset-2 hover:text-ink-900 dark:hover:text-ink-100"
           aria-label="Clear all active filters"
         >
           Clear all
@@ -211,9 +213,9 @@ const { hrefForResultPage } = model;
     <h2
       id="results-heading"
       tabindex="-1"
-      class="m-0 mb-5 scroll-mt-4 text-2xs font-normal text-ink-500 dark:text-ink-400"
+      class="m-0 mb-5 scroll-mt-4 text-sm font-normal text-ink-600 sm:text-[0.9375rem] dark:text-ink-300"
     >
-      <span id="results-count" class="font-mono font-semibold text-ink-900 dark:text-ink-100">
+      <span id="results-count" class="font-semibold tabular-nums text-ink-900 dark:text-ink-100">
         {sorted.length} {sorted.length === 1 ? itemLabel() : itemLabelPlural()}
       </span>
       <span id="results-sort">{` · sorted by ${sortDisplay(sort)}`}</span>
@@ -264,4 +266,5 @@ const { hrefForResultPage } = model;
   routePage={page}
   scope={scoped ? scope : undefined}
   pathPrefix={pathPrefix}
+  defaultSort={defaultSort}
 />

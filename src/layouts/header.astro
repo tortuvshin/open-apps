@@ -11,12 +11,20 @@
  *
  * Optional `repoUrl` adds a "View source" GitHub button. Set
  * `repoLabel` to change the visible text.
+ *
+ * A nav item with `children` opens a menu panel; `menu: "collections"`
+ * fills the panel from the collection files. The item whose `href` (or
+ * a child's) prefixes the current path is marked `aria-current`.
+ *
+ * Open App Scout fork: the quick-find trigger (button, ⌘K / Ctrl+K and
+ * `/`), which opens the Pagefind dialog in `src/lib/quick-find.ts`.
+ * Everything else is the registry header.
  */
 
+import { loadCollections } from '@grove-dev/astro/server';
 import { compact } from '@grove-dev/core';
 import ThemeToggle from '../components/site/theme-toggle.astro';
 import { buttonClass } from '../lib/classnames.ts';
-import { loadCollections } from '@grove-dev/astro/server';
 
 interface NavLink {
   label: string;
@@ -24,18 +32,16 @@ interface NavLink {
   description?: string;
 }
 
-interface NavGroup {
-  label: string;
-  items: NavLink[];
-  /** Columns on the desktop dropdown. */
-  columns: number;
-}
-
 interface NavItem extends NavLink {
   children?: NavLink[];
   menu?: 'collections';
-  /** Collection slugs the collections menu shows (grove.config.ts). */
+  /** Collection slugs the collections menu shows, in order. */
   featured?: string[];
+}
+
+interface NavGroup {
+  label: string;
+  items: NavLink[];
 }
 
 interface Site {
@@ -54,6 +60,7 @@ interface Site {
   blueprintConfig?: {
     routeSlug?: string;
   };
+  /** Subjects name alternatives hubs in the collections menu ("Notion"). */
   taxonomy?: {
     subjects?: { id: string; name: string }[];
   };
@@ -82,45 +89,56 @@ const defaultNavItems = site.blueprintConfig
       { label: 'About', href: '/about/' },
     ]
   : [];
-const navItems = site.nav?.length ? site.nav : defaultNavItems;
-// Menus from grove.config.ts: `children`, or the collection files for
-// `menu: "collections"` (same resolution as Grove's registry header).
-const collections = navItems.some((item: NavItem) => item.menu === 'collections')
+const navItems: NavItem[] = site.nav?.length ? site.nav : defaultNavItems;
+
+// Resolve menus: explicit children, or the collection files for
+// `menu: "collections"` (loaded only when a nav item asks for them).
+const collections = navItems.some((item) => item.menu === 'collections')
   ? await loadCollections(process.cwd())
   : [];
-// The Collections menu is a shortcut, not the index: the `featured`
-// slugs from grove.config.ts, alternatives hubs named by the product alone
-// ("Notion") and grouped apart from the curated lists. Everything else
-// lives on /collections/, which the footer link points to — the header,
-// rendered on every page, stays the same size however many hubs exist.
+// The collections menu is a shortcut, not the index: `featured` slugs (or
+// the first ten by title), titles only, and a footer link to all of them.
+// An alternatives hub (a collection with a `subject`) is named by the
+// product alone ("Notion") and grouped apart from the other lists.
+const MENU_COLLECTIONS = 10;
 const subjectNames = new Map((site.taxonomy?.subjects ?? []).map((s) => [s.id, s.name]));
-const collectionGroups = (featured: string[] = []): NavGroup[] => {
+const collectionGroups = (featured?: string[]): NavGroup[] => {
   const all = collections as { slug: string; title: string; subject?: string }[];
+  const picked = featured?.length
+    ? featured.flatMap((slug) => all.filter((c) => c.slug === slug))
+    : [...all].sort((a, b) => a.title.localeCompare(b.title)).slice(0, MENU_COLLECTIONS);
   const hubs: NavLink[] = [];
   const lists: NavLink[] = [];
-  for (const slug of featured) {
-    const c = all.find((x) => x.slug === slug);
-    if (!c) continue;
+  for (const c of picked) {
+    const href = `/collections/${c.slug}/`;
     const name = c.subject ? subjectNames.get(c.subject) : undefined;
-    if (name) hubs.push({ label: name, href: `/collections/${c.slug}/` });
-    else lists.push({ label: c.title, href: `/collections/${c.slug}/` });
+    if (name) hubs.push({ label: name, href });
+    else lists.push({ label: c.title, href });
   }
   return [
-    { label: 'Popular alternatives', items: hubs, columns: 2 },
-    { label: 'Curated lists', items: lists, columns: 1 },
-  ].filter((g) => g.items.length);
+    { label: 'Alternatives to', items: hubs },
+    { label: 'Curated lists', items: lists },
+  ].filter((g) => g.items.length > 0);
 };
-const menus = (navItems as NavItem[]).map((item) => {
-  const groups: NavGroup[] | undefined = item.menu === 'collections' ? collectionGroups(item.featured) : undefined;
-  const items: NavLink[] = groups ? groups.flatMap((g) => g.items) : (item.children ?? []);
-  return { ...item, items, groups, footer: item.menu === 'collections' ? { label: `All ${collections.length} collections`, href: item.href } : undefined };
+const menus = navItems.map((item) => {
+  const groups = item.menu === 'collections' ? collectionGroups(item.featured) : undefined;
+  const children: NavLink[] = groups ? groups.flatMap((g) => g.items) : (item.children ?? []);
+  return {
+    ...item,
+    children,
+    groups,
+    footer:
+      item.menu === 'collections'
+        ? { label: `All ${collections.length} collections`, href: item.href }
+        : undefined,
+  };
 });
 const withSlash = (path: string) => (path.endsWith('/') ? path : `${path}/`);
-const isCurrent = (menu: (typeof menus)[number], path: string) =>
-  [menu.href, ...menu.items.map((c) => c.href)]
+const pathname = withSlash(Astro.url.pathname);
+const isCurrent = (item: (typeof menus)[number]) =>
+  [item.href, ...item.children.map((c) => c.href)]
     .map((href) => withSlash(href.split('?')[0] ?? ''))
-    .some((href) => href !== '/' && withSlash(path).startsWith(href));
-const pathname = Astro.url.pathname;
+    .some((href) => href !== '/' && pathname.startsWith(href));
 const stars = site.stats?.repositoryStars;
 const starsLabel = typeof stars === 'number' ? compact(stars) : null;
 ---
@@ -136,7 +154,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
   >
     <a
       href="/"
-      class="inline-flex min-w-0 shrink items-center gap-2 text-[0.95rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100"
+      class="inline-flex min-w-0 shrink items-center gap-2 text-[0.95rem] font-semibold tracking-tight text-ink-900 pointer-coarse:min-h-11 dark:text-ink-100"
     >
       {site.logo ? (
         <img
@@ -161,14 +179,14 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
     <nav class="hidden flex-1 md:block" aria-label="Primary">
       <ul class="m-0 flex list-none items-center gap-1 p-0">
         {menus.map((menu) => {
-          const current = isCurrent(menu, pathname);
+          const current = isCurrent(menu);
           const itemClass = [
-            "relative inline-flex h-8 cursor-pointer list-none items-center gap-1 rounded-[var(--radius)] px-2.5 text-[0.875rem] font-medium no-underline outline-none transition-colors hover:bg-accent hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/35 [&::-webkit-details-marker]:hidden",
+            "relative inline-flex h-8 cursor-pointer list-none items-center gap-1 rounded-[var(--radius)] px-2.5 text-[0.875rem] font-medium no-underline transition-colors hover:bg-accent hover:text-foreground pointer-coarse:min-h-11 [&::-webkit-details-marker]:hidden",
             current ? "text-foreground after:absolute after:inset-x-2.5 after:-bottom-[0.8125rem] after:h-0.5 after:rounded-full after:bg-foreground after:content-['']" : "text-muted-foreground",
           ].join(" ");
           return (
             <li class="relative">
-              {menu.items?.length ? (
+              {menu.children.length > 0 ? (
                 <details class="group" data-nav-menu>
                   <summary class={itemClass} aria-current={current ? "page" : undefined}>
                     {menu.label}
@@ -176,35 +194,35 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
                   </summary>
                   <div class:list={[
                     "absolute left-0 top-[calc(100%+0.625rem)] z-50 rounded-[var(--radius-lg)] border border-border bg-popover p-2 shadow-lg",
-                    menu.groups ? "w-[30rem]" : menu.items.length > 5 ? "w-[34rem]" : "w-80",
+                    menu.groups ? "w-[30rem]" : menu.children.length > 5 ? "w-[34rem]" : "w-80",
                   ]}>
                     {menu.groups ? (
                       menu.groups.map((group) => (
                         <div class="px-1 pb-1 pt-1.5">
-                          <p class="m-0 px-2 pb-1 text-2xs font-medium uppercase tracking-wide text-muted-foreground">{group.label}</p>
-                          <ul class:list={["m-0 grid list-none gap-0 p-0", group.columns === 2 ? "grid-cols-2" : "grid-cols-1"]}>
+                          <p class="m-0 px-2 pb-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">{group.label}</p>
+                          <ul class:list={["m-0 grid list-none gap-0 p-0", group.items.length > 3 ? "grid-cols-2" : "grid-cols-1"]}>
                             {group.items.map((item) => (
                               <li>
-                                <a href={item.href} aria-current={withSlash(pathname) === item.href ? "page" : undefined} class="block truncate rounded-[var(--radius)] px-2 py-1.5 text-sm text-foreground no-underline outline-none hover:bg-accent focus-visible:bg-accent aria-[current=page]:bg-accent">{item.label}</a>
+                                <a href={item.href} aria-current={pathname === item.href ? "page" : undefined} class="block truncate rounded-[var(--radius)] px-2 py-1.5 text-sm text-foreground no-underline hover:bg-accent focus-visible:bg-accent aria-[current=page]:bg-accent pointer-coarse:py-3">{item.label}</a>
                               </li>
                             ))}
                           </ul>
                         </div>
                       ))
                     ) : (
-                    <ul class:list={["m-0 grid list-none gap-0.5 p-0", menu.items.length > 5 && "grid-cols-2"]}>
-                      {menu.items.map((item) => (
-                        <li>
-                          <a href={item.href} class="block rounded-[var(--radius)] px-3 py-2 no-underline outline-none hover:bg-accent focus-visible:bg-accent">
-                            <span class="block text-sm font-medium text-foreground">{item.label}</span>
-                            {item.description && <span class="mt-0.5 line-clamp-2 block text-2xs leading-snug text-muted-foreground">{item.description}</span>}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
+                      <ul class:list={["m-0 grid list-none gap-0.5 p-0", menu.children.length > 5 && "grid-cols-2"]}>
+                        {menu.children.map((item) => (
+                          <li>
+                            <a href={item.href} class="block rounded-[var(--radius)] px-3 py-2 no-underline hover:bg-accent focus-visible:bg-accent pointer-coarse:min-h-11">
+                              <span class="block text-sm font-medium text-foreground">{item.label}</span>
+                              {item.description && <span class="mt-0.5 line-clamp-2 block text-xs leading-snug text-muted-foreground">{item.description}</span>}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
                     )}
                     {menu.footer && (
-                      <a href={menu.footer.href} class="mt-1 flex items-center justify-between rounded-[var(--radius)] border-t border-border px-3 pb-1 pt-2.5 text-sm font-medium text-foreground no-underline hover:underline">
+                      <a href={menu.footer.href} class="mt-1 flex items-center justify-between rounded-[var(--radius)] border-t border-border px-3 pb-1 pt-2.5 text-sm font-medium text-foreground no-underline hover:underline pointer-coarse:min-h-11">
                         {menu.footer.label}<span aria-hidden="true">→</span>
                       </a>
                     )}
@@ -226,13 +244,13 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
       <button
         type="button"
         data-search-trigger
-        data-directory={`${directoryPath}/`}
+        data-directory={directoryPath}
         aria-haspopup="dialog"
         aria-expanded="false"
         aria-keyshortcuts="Meta+K Control+K /"
         aria-label="Search apps, collections and categories"
         title="Search (⌘K or /)"
-        class="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius)] border border-border bg-secondary p-0 text-sm text-muted-foreground outline-none transition-colors hover:bg-accent hover:text-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35 aria-busy:cursor-progress lg:w-52 lg:justify-start lg:px-2.5"
+        class="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius)] border border-border bg-secondary p-0 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground pointer-coarse:h-11 pointer-coarse:w-11 aria-busy:cursor-progress lg:w-52 lg:justify-start lg:px-2.5"
       >
         <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" class="shrink-0">
           <circle cx="7" cy="7" r="4.75"></circle>
@@ -242,38 +260,27 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
         <kbd
           data-search-shortcut
           aria-hidden="true"
-          class="ml-auto hidden h-5 min-w-5 items-center justify-center gap-0.5 rounded-[calc(var(--radius)-4px)] border border-border bg-background px-1.5 font-sans text-[11px] font-medium leading-none text-muted-foreground lg:inline-flex"
+          class="ml-auto hidden h-5 min-w-5 items-center justify-center gap-0.5 rounded-[calc(var(--radius)-4px)] border border-border bg-background px-1.5 font-sans text-xs font-medium leading-none text-muted-foreground lg:inline-flex"
         >⌘K</kbd>
       </button>
 
       <details class="group relative md:hidden" data-nav-menu>
-        <summary class="inline-flex h-9 cursor-pointer list-none items-center justify-center gap-1.5 rounded-[var(--radius)] border border-border bg-secondary px-2.5 text-sm font-medium text-foreground hover:bg-accent focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/35 [&::-webkit-details-marker]:hidden">
+        <summary class="inline-flex h-11 cursor-pointer list-none items-center justify-center gap-1.5 rounded-[var(--radius)] border border-border bg-secondary px-3 text-sm font-medium text-foreground hover:bg-accent [&::-webkit-details-marker]:hidden">
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"></path></svg>
           Menu
         </summary>
-        <nav aria-label="Mobile primary" class="fixed inset-x-3 top-[3.75rem] z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto rounded-[var(--radius-lg)] border border-border bg-popover p-3 shadow-lg">
-          <ul class="m-0 flex list-none flex-col gap-3 p-0">
+        <nav aria-label="Mobile primary" class="fixed inset-x-3 top-[4.25rem] z-50 max-h-[calc(100dvh-5.5rem)] overflow-y-auto rounded-[var(--radius-lg)] border border-border bg-popover p-3 shadow-lg">
+          <ul class="m-0 flex list-none flex-col gap-2 p-0">
             {menus.map((menu) => (
               <li>
-                <a href={menu.href} aria-current={isCurrent(menu, pathname) ? "page" : undefined} class="block rounded-md px-2 py-1.5 text-sm font-semibold text-foreground no-underline hover:bg-accent aria-[current=page]:bg-accent">{menu.label}</a>
-                {menu.groups ? (
-                  menu.groups.map((group) => (
-                    <div class="mt-1">
-                      <p class="m-0 px-2 pb-0.5 pt-1 text-2xs font-medium uppercase tracking-wide text-muted-foreground">{group.label}</p>
-                      <ul class="m-0 grid list-none grid-cols-2 gap-0.5 p-0">
-                        {group.items.map((item) => (
-                          <li><a href={item.href} class="block truncate rounded-md px-2 py-1.5 text-sm text-muted-foreground no-underline hover:bg-accent hover:text-foreground">{item.label}</a></li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))
-                ) : menu.items?.length ? (
-                  <ul class="m-0 mt-1 grid list-none grid-cols-2 gap-0.5 p-0">
-                    {menu.items.map((item) => (
-                      <li><a href={item.href} class="block truncate rounded-md px-2 py-1.5 text-sm text-muted-foreground no-underline hover:bg-accent hover:text-foreground">{item.label}</a></li>
+                <a href={menu.href} aria-current={isCurrent(menu) ? "page" : undefined} class="block rounded-md px-2 py-3 text-sm font-semibold leading-5 text-foreground no-underline hover:bg-accent aria-[current=page]:bg-accent">{menu.label}</a>
+                {menu.children.length > 0 && (
+                  <ul class="m-0 grid list-none grid-cols-2 gap-0.5 p-0">
+                    {menu.children.map((item) => (
+                      <li><a href={item.href} class="block truncate rounded-md px-2 py-3 text-sm leading-5 text-muted-foreground no-underline hover:bg-accent hover:text-foreground">{item.label}</a></li>
                     ))}
                   </ul>
-                ) : null}
+                )}
               </li>
             ))}
             {submitHref && (
@@ -281,6 +288,25 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
                 <a href={submitHref} class={buttonClass("primary", "md", "w-full justify-center")}>{submitLabel ?? "Submit"}</a>
               </li>
             )}
+            {/* Below md the source link and theme toggle live here, so
+                the header row keeps room for the full site name. */}
+            <li class="flex items-center gap-2 border-t border-border pt-3">
+              {site.repoUrl && (
+                <a
+                  href={site.repoUrl}
+                  target="_blank"
+                  rel="noopener"
+                  class={buttonClass("secondary", "bare", "h-11 flex-1 px-3 text-sm")}
+                >
+                  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"></path>
+                  </svg>
+                  <span>{repoLabel} on GitHub</span>
+                  {starsLabel && <span class="font-mono text-muted-foreground">{starsLabel}</span>}
+                </a>
+              )}
+              <ThemeToggle size="lg" />
+            </li>
           </ul>
         </nav>
       </details>
@@ -288,7 +314,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
       {submitHref && (
         <a
           href={submitHref}
-          class={buttonClass("primary", "sm", "max-sm:!hidden")}
+          class={buttonClass("primary", "sm", "max-sm:!hidden pointer-coarse:min-h-11")}
         >
           <svg
             viewBox="0 0 16 16"
@@ -310,7 +336,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
           rel="noopener"
           aria-label={`${repoLabel} on GitHub${starsLabel ? ` — ${starsLabel} stars` : ""}`}
           title={`${repoLabel} on GitHub`}
-          class={buttonClass("secondary", "bare", "h-8 overflow-hidden p-0 text-sm")}
+          class={buttonClass("secondary", "bare", "h-8 overflow-hidden p-0 text-sm max-md:!hidden pointer-coarse:min-h-11")}
         >
           <span class="flex items-center gap-1.5 px-2.5 py-1.5 text-ink-900 dark:text-ink-100">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor">
@@ -327,7 +353,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
         </a>
       )}
 
-      <ThemeToggle />
+      <ThemeToggle class="max-md:!hidden" />
     </div>
   </div>
 </header>
@@ -354,6 +380,8 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
     open.open = false;
     open.querySelector("summary")?.focus();
   });
+  // In-page anchor scrolling and focus live in base-layout.astro, so
+  // they work on pages that replace this header through its slot.
 
   // Quick-find: the button, ⌘K / Ctrl+K from anywhere, and `/` when the
   // user is not typing. Everything else lives in a chunk that is only
@@ -388,27 +416,4 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
       openSearch();
     });
   }
-
-  // Smooth-scroll for in-page anchor links (Header nav + Hero CTA).
-  // Works on any <a href="#…"> that points to an existing element on
-  // the current page. External links (e.g. /about, /projects?…) are
-  // skipped because they don't start with "#". Modifier-clicks
-  // (Cmd/Ctrl/Shift/middle) let the browser handle the anchor
-  // normally so users can open the same section in a new tab.
-  document.addEventListener("click", (e) => {
-    if (e.defaultPrevented) return;
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    if (e.button !== 0) return;
-    const link = (e.target as HTMLElement).closest<HTMLAnchorElement>(
-      'a[href^="#"]',
-    );
-    if (!link) return;
-    const id = link.getAttribute("href")!;
-    if (id.length <= 1) return;
-    const target = document.querySelector(id);
-    if (!target) return;
-    e.preventDefault();
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
-    history.replaceState(null, "", id);
-  });
 </script>

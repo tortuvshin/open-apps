@@ -1,0 +1,71 @@
+---
+/**
+ * NextSteps — the row at the foot of an index or term page, so a
+ * reader who reached the end of a list always has somewhere to go:
+ * the whole directory, the collections (when the site has any) and
+ * the submit form.
+ *
+ * Pass `items` to replace the defaults; `exclude` drops one default
+ * (e.g. `browse` on the directory itself).
+ */
+import { indexSlug, itemLabel, itemLabelPlural, loadCollections } from '@grove-dev/astro/server';
+import { buttonClass } from '../../lib/classnames.ts';
+
+type StepId = 'browse' | 'collections' | 'submit';
+
+interface Props {
+  items?: ReadonlyArray<{ href: string; label: string }>;
+  exclude?: readonly StepId[];
+  /** Browse step link. Default: the directory route. */
+  browseHref?: string | undefined;
+  /** Browse step label. Default "Browse all {plural}". */
+  browseLabel?: string | undefined;
+  /** Visible heading. Default "Keep exploring". */
+  heading?: string;
+  /** Top rule. Turn off when the section above already ends in one. Default `true`. */
+  divider?: boolean;
+  class?: string;
+}
+
+const {
+  items,
+  exclude = [],
+  browseHref = `/${indexSlug()}/`,
+  browseLabel = `Browse all ${itemLabelPlural()}`,
+  heading = 'Keep exploring',
+  divider = true,
+  class: className = '',
+} = Astro.props;
+
+let steps: Array<{ id?: StepId; href: string; label: string }>;
+if (items) {
+  steps = [...items];
+} else {
+  // Only link the collections index when there is something on it.
+  const hasCollections = await loadCollections(process.cwd())
+    .then((collections) => collections.length > 0)
+    .catch(() => false);
+  steps = [
+    { id: 'browse' as const, href: browseHref, label: browseLabel },
+    ...(hasCollections
+      ? [{ id: 'collections' as const, href: '/collections/', label: 'See collections' }]
+      : []),
+    { id: 'submit' as const, href: '/submit/', label: `Submit ${itemLabel()}` },
+  ].filter((step) => !exclude.includes(step.id));
+}
+---
+
+{steps.length > 0 && (
+  <nav aria-label={heading} class:list={["mx-auto w-full max-w-container px-5 pb-12 sm:px-7 sm:pb-16", className]}>
+    <div class:list={["flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between", divider && "border-t border-border pt-8"]}>
+      <h2 class="m-0 text-base font-semibold tracking-tight text-foreground">{heading}</h2>
+      <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+        {steps.map((step) => (
+          <li class="m-0">
+            <a href={step.href} class={buttonClass("secondary", "md")}>{step.label}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </nav>
+)}

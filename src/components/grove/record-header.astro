@@ -2,47 +2,63 @@
 /**
  * RecordHeader.astro
  *
- * Everything a reader needs before deciding to scroll, in this order:
- *   - logo + name + owner/repo
- *   - pills: category, licences, curation labels, "Editorially verified" (only for
- *     `curation.reviewed: true`, with the review date), activity badge
- *   - a one-sentence descriptor (the summary's first sentence)
- *   - platforms and stack
- *   - evidenced "Alternative to X" relations
- *   - CTAs: a verified install/try channel first when the record has
- *     one, then source code and homepage
- *   - one verdict and one caveat from the curator, when written
+ * Project-identity header at the top of every record detail page:
+ *   - logo / initials, name, owner/repo line
+ *   - one pill row: category, curation labels ("Trending",
+ *     "Established" — copy from `recordPage.curationLabels`), review
+ *     state, activity
+ *   - summary and the project's own description
+ *   - actions: the main verified install, other install options,
+ *     source code and homepage
+ *   - an at-a-glance fact strip (stars, last commit, latest release,
+ *     license, first commit)
+ *   - the verdict: best for / why it's listed / watch out for, with an
+ *     "and N more" link to the rest of the caveats below
+ *   - screenshots
  *
- * Screenshots: with curated media the text sits in a column beside one
- * primary screenshot, with up to two thumbnails under it. On mobile the
- * text and CTAs come first and the image follows at its natural ratio.
- * Without media the header is a single text column — no placeholder
- * hero, no empty second column.
+ * Named slots let a site add to or replace a part without forking the
+ * file. `badges` and `actions` are appended to their row; `verdict`,
+ * `media` and `facts` replace the default block when filled.
  *
- * Tone classes for the activity badge are static `[data-activity-tone]`
- * selectors in `styles.css`.
+ *   <RecordHeader detail={detail}>
+ *     <span slot="badges">Beta</span>
+ *     <a slot="actions" href="/compare/">Compare</a>
+ *   </RecordHeader>
+ *
+ * The activity pill pulses only while the repository is active; an
+ * archived repository gets a static warning pill. Tone colors come
+ * from static `[data-activity-tone]` rules in `system.css`.
  */
-import type { RecordContextModel, RecordDetailModel } from '@grove-dev/astro/server';
-import { taxonomyLabel } from '@grove-dev/astro/server';
-import { buttonClass } from '../../lib/classnames.ts';
-import { getInstallChannels } from '../../lib/channels.ts';
 import siteConfig from '@grove/generated/site-config.json';
+import type { RecordDetailModel } from '@grove-dev/astro/server';
 import { withRef } from '@grove-dev/core';
-import type { Verdict } from '../../lib/record-editorial.ts';
-import Icon from './icon.astro';
+import { buttonClass } from '../../lib/classnames.ts';
+import Badge from '../ui/badge.astro';
 
 interface Props {
   detail: RecordDetailModel;
-  /** One-sentence descriptor; the rest of the summary opens the article. */
-  lead: string;
-  /** Relations with evidence only — the page filters out the rest. */
-  relations: RecordContextModel['relations'];
-  verdict: Verdict;
-  review: { verified: boolean; reviewedAt?: string; reviewedLabel?: string };
+  /** Show the fact strip. Default true. */
+  showFacts?: boolean;
+  /** Show the verdict (best for / why listed / watch out for). Default true. */
+  showVerdict?: boolean;
+  /**
+   * Hide the fact strip from this breakpoint up, when another part of
+   * the page (the record rail) shows the same facts. Default: never.
+   */
+  factsHiddenFrom?: 'lg' | undefined;
+  /** Id of the full caveats list the "and N more" link points at. */
+  caveatsAnchor?: string;
 }
 
-const { detail, lead, relations, verdict, review } = Astro.props;
 const {
+  detail,
+  showFacts = true,
+  showVerdict = true,
+  factsHiddenFrom,
+  caveatsAnchor = 'record-caveats',
+} = Astro.props;
+const {
+  record,
   repoUrl,
   homepageUrl,
   ownerRepo,
@@ -50,334 +66,335 @@ const {
   initials,
   curationLabels,
   activityBadge,
+  summary,
+  sourceDescription,
+  sourceDescriptionLabel,
   screenshots,
   category,
-  platforms,
-  stacks,
   name,
+  review,
+  verdict,
+  notes,
+  facts,
+  install,
 } = detail;
-
-const installChannels = getInstallChannels(detail.distribution, repoUrl);
-const primaryChannel = installChannels[0];
-const moreChannels = installChannels.length - 1;
-const showHomepage = homepageUrl && withRef(homepageUrl, siteConfig.outbound) !== primaryChannel?.url;
-
-// One primary screenshot and at most two thumbnails.
-const shots = (screenshots ?? []).filter((shot) => shot?.src && shot.alt).slice(0, 3);
-const [primaryShot, ...thumbnails] = shots;
-const hasVerdict = Boolean(verdict.verdict || verdict.caveat);
-const submittedBy = (detail.record as { submittedBy?: string }).submittedBy;
-// Licence chips link to the licence page; only terms that have one.
-const licensePages = new Set(
-  (siteConfig.taxonomy?.licenses ?? []).filter((t) => (t.count ?? 0) > 0).map((t) => t.id),
-);
-const licenses = ((detail.record as { licenses?: string[] }).licenses ?? []).filter((id) =>
-  licensePages.has(id),
-);
+// Links to the record's own site carry `ref=<site host>`; see `outbound`
+// in grove.config.ts.
+const outbound =
+  (siteConfig as { outbound?: { ref?: string | false; skipHosts?: string[] } }).outbound ?? {};
+const homepageHref = withRef(homepageUrl, outbound);
+const submittedBy = (record as { submittedBy?: string }).submittedBy;
+const [primaryInstall, ...moreInstall] = install;
+const hasVerdict =
+  verdict.bestFor.length > 0 || verdict.whyListed.length > 0 || verdict.caveats.length > 0;
+const pill = 'rounded-full px-2 py-0.5 text-xs font-medium';
+// Narrowed explicitly: sites without strictNullChecks do not narrow the
+// `reviewed` union.
+const unreviewed = review.reviewed
+  ? undefined
+  : (review as { href?: string; label: string });
 ---
 
-<header
-  class:list={[
-    "mb-10",
-    primaryShot && "lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start lg:gap-10",
-  ]}
->
-  <div class="min-w-0 max-w-[72ch]">
-    {/* Identity row. Initials stay in the DOM behind the logo and are
-        revealed by the image's own `onerror`. */}
-    <div class="flex items-center gap-4">
-      {avatarSrc && (
-        <img
-          src={avatarSrc}
-          alt=""
-          width="56"
-          height="56"
-          loading="lazy"
-          decoding="async"
-          onerror="this.hidden=true;this.nextElementSibling.hidden=false"
-          class="h-12 w-12 shrink-0 rounded-lg border border-ink-200 object-contain bg-white p-1 dark:border-ink-800 sm:h-14 sm:w-14"
-        />
-      )}
-      <span
-        aria-hidden="true"
-        hidden={Boolean(avatarSrc)}
-        data-grove-card-fallback-initials
-        class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-ink-200 bg-ink-50 text-xl font-semibold text-ink-700 dark:border-ink-800 dark:bg-ink-900 dark:text-ink-200 sm:h-14 sm:w-14"
-      >
-        {initials || "·"}
-      </span>
+<header class="mb-8">
+  {/* Identity row: logo sized to the name + repo block beside it. */}
+  <div class="flex items-center gap-4">
+    {/* Initials stay in the DOM behind the logo and are revealed by the
+        image's own `onerror` — a dead logo URL or a renamed GitHub org
+        would otherwise render the broken-image glyph. */}
+    {avatarSrc && (
+      <img
+        src={avatarSrc}
+        alt=""
+        width="56"
+        height="56"
+        loading="lazy"
+        decoding="async"
+        onerror="this.hidden=true;this.nextElementSibling.hidden=false"
+        class="h-12 w-12 shrink-0 rounded-lg border border-ink-200 object-contain bg-white p-1 dark:border-ink-800 sm:h-14 sm:w-14"
+      />
+    )}
+    <span
+      aria-hidden="true"
+      hidden={Boolean(avatarSrc)}
+      data-grove-card-fallback-initials
+      class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-ink-200 bg-ink-50 text-xl font-semibold text-ink-700 dark:border-ink-800 dark:bg-ink-900 dark:text-ink-200 sm:h-14 sm:w-14"
+    >
+      {initials || "·"}
+    </span>
 
-      <div class="min-w-0 flex-1">
-        <h1 class="m-0 text-[1.75rem] font-semibold leading-tight tracking-tight text-ink-900 dark:text-ink-100 sm:text-[2rem]">
-          {name}
-        </h1>
-        {ownerRepo && (
-          <p class="m-0 mt-0.5 text-sm text-ink-500 dark:text-ink-400">
-            <a
-              href={`https://github.com/${ownerRepo.owner}`}
-              target="_blank"
-              rel="noopener"
-              class="text-inherit no-underline hover:text-ink-900 dark:hover:text-ink-100"
-            >
-              @{ownerRepo.owner}
-            </a>
-            <span class="mx-1 text-ink-300 dark:text-ink-700">/</span>
-            <a
-              href={repoUrl}
-              target="_blank"
-              rel="noopener"
-              class="text-inherit no-underline hover:text-ink-900 dark:hover:text-ink-100"
-            >
-              {ownerRepo.repo}
-            </a>
-          </p>
-        )}
-      </div>
-    </div>
-
-    {/* Pills. "Editorially verified" is a person's review, never an
-        automated health signal — the activity badge stays separate. */}
-    <div class="mt-3 flex flex-wrap items-center gap-1.5">
-      {review.verified && (
-        <span
-          class="inline-flex items-center gap-1 rounded-full border border-border bg-secondary px-2 py-0.5 text-2xs font-medium text-secondary-foreground"
-          title="A curator reviewed this page by hand"
-          data-editorially-verified
-        >
-          <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true" fill="currentColor">
-            <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0Zm3.41 5.09a.75.75 0 0 0-1.06 0L6.75 8.69 5.65 7.59a.75.75 0 1 0-1.06 1.06l1.65 1.65a.75.75 0 0 0 1.06 0l4.11-4.11a.75.75 0 0 0 0-1.06Z" />
-          </svg>
-          Editorially verified
-        </span>
-      )}
-      {submittedBy && (
-        <a
-          href={`/community/#${submittedBy.toLowerCase()}`}
-          class="inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-0.5 pr-2 text-2xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:text-ink-300"
-          title={`Added to Open App Scout by @${submittedBy}`}
-          data-submitted-by={submittedBy}
-        >
-          <img
-            src={`https://github.com/${submittedBy}.png?size=32`}
-            alt=""
-            width="16"
-            height="16"
-            loading="lazy"
-            decoding="async"
-            class="h-4 w-4 rounded-full"
-          />
-          Submitted by @{submittedBy}
-        </a>
-      )}
-      {review.reviewedLabel && (
-        <span class="text-2xs text-ink-500 dark:text-ink-400">
-          Editorial review <time datetime={review.reviewedAt}>{review.reviewedLabel}</time>
-        </span>
-      )}
-      {category && (
-        <a
-          href={`/categories/${category}/`}
-          class="rounded-full border border-ink-200 px-2 py-0.5 text-2xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:border-ink-800 dark:text-ink-300"
-        >
-          {taxonomyLabel("categories", category)}
-        </a>
-      )}
-      {licenses.map((id) => (
-        <a
-          href={`/licenses/${id}/`}
-          class="rounded-full border border-ink-200 px-2 py-0.5 font-mono text-2xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:border-ink-800 dark:text-ink-300"
-          title="Licence"
-          data-license={id}
-        >
-          {taxonomyLabel("licenses", id)}
-        </a>
-      ))}
-      {curationLabels.map((l) => (
-        <span class="rounded-full bg-secondary px-2 py-0.5 text-2xs font-medium text-secondary-foreground">
-          {l}
-        </span>
-      ))}
-      {activityBadge && (
-        <span
-          data-activity-tone={activityBadge.tone}
-          class="grove-pill grove-pill--activity inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-2xs font-medium"
-        >
-          <span class="relative flex h-1.5 w-1.5">
-            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-current opacity-60"></span>
-            <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-current"></span>
-          </span>
-          {activityBadge.label}
-        </span>
+    <div class="min-w-0 flex-1">
+      <h1 class="m-0 text-[1.75rem] font-semibold leading-tight tracking-tight text-ink-900 dark:text-ink-100 sm:text-[2rem]">
+        {name}
+      </h1>
+      {ownerRepo && (
+        <p class="m-0 mt-0.5 text-sm text-ink-500 dark:text-ink-400">
+          <a
+            href={`https://github.com/${ownerRepo.owner}`}
+            target="_blank"
+            rel="noopener"
+            class="text-inherit no-underline hover:text-ink-900 dark:hover:text-ink-100"
+          >
+            @{ownerRepo.owner}
+          </a>
+          <span class="mx-1 text-ink-300 dark:text-ink-700">/</span>
+          <a
+            href={repoUrl}
+            target="_blank"
+            rel="noopener"
+            class="text-inherit no-underline hover:text-ink-900 dark:hover:text-ink-100"
+          >
+            {ownerRepo.repo}
+          </a>
+        </p>
       )}
     </div>
-
-    {/* One-sentence descriptor. */}
-    {lead && (
-      <p class="m-0 mt-4 text-base leading-relaxed text-ink-700 dark:text-ink-200 sm:text-[1.0625rem]">
-        {lead}
-      </p>
-    )}
-
-    {/* Where it runs and what it is built with. */}
-    {(platforms.length > 0 || stacks.length > 0) && (
-      <ul class="m-0 mt-3 flex list-none flex-wrap items-center gap-x-3 gap-y-1.5 p-0 text-sm text-ink-600 dark:text-ink-300" aria-label="Platforms and stack">
-        {platforms.map((p) => (
-          <li class="m-0 inline-flex items-center gap-1.5">
-            <Icon name={p} category="platform" size={14} />
-            {taxonomyLabel("platforms", p)}
-          </li>
-        ))}
-        {stacks.map((s) => (
-          <li class="m-0 inline-flex items-center gap-1.5">
-            <a href={`/stacks/${s}/`} class="inline-flex items-center gap-1.5 text-inherit no-underline hover:underline">
-              <Icon name={s} category="stack" size={14} />
-              Built with {taxonomyLabel("stacks", s).replace(/\s*\(.*\)$/, "")}
-            </a>
-          </li>
-        ))}
-      </ul>
-    )}
-
-    {/* "Alternative to X" — only relations with evidence reach here. The
-        subject links to its comparison hub when one exists; a vendor
-        link would send the reader away from the directory. */}
-    {relations.length > 0 && (
-      <ul class="m-0 mt-2 flex list-none flex-wrap gap-x-4 gap-y-1 p-0 text-sm text-ink-600 dark:text-ink-300" aria-label="Related products">
-        {relations.map((relation) => (
-          <li class="m-0" title={relation.evidence?.quote}>
-            {relation.label}{" "}
-            {relation.hub ? (
-              <a href={relation.hub.url} class="font-medium text-foreground underline underline-offset-2">
-                {relation.subject.name}
-              </a>
-            ) : (
-              <span class="font-medium text-foreground">{relation.subject.name}</span>
-            )}
-            {relation.evidence?.type === "editorial" && (
-              <span class="text-2xs text-ink-500 dark:text-ink-400" title="The curator's comparison, not the project's own claim"> · editor's match</span>
-            )}
-          </li>
-        ))}
-      </ul>
-    )}
-
-    {/* CTA row. Install/try comes first only for a verified channel; the
-        repository is always "Source code", never an install option. */}
-    <div class="mt-5 flex flex-wrap items-center gap-2">
-      {primaryChannel && (
-        <a
-          href={primaryChannel.url}
-          target="_blank"
-          rel="noopener"
-          class={buttonClass("primary", "md")}
-          data-install-channel={primaryChannel.type}
-          data-event="install_click"
-          data-event-source="record_header"
-        >
-          {primaryChannel.action}
-          <span aria-hidden="true">↗</span>
-          <span class="sr-only">(opens {primaryChannel.host || "external site"})</span>
-        </a>
-      )}
-      {repoUrl && (
-        <a
-          href={repoUrl}
-          target="_blank"
-          rel="noopener"
-          class={buttonClass(primaryChannel ? "secondary" : "primary", "md")}
-        >
-          {primaryChannel ? "Source code" : "View on GitHub →"}
-        </a>
-      )}
-      {showHomepage && (
-        <a
-          href={withRef(homepageUrl, siteConfig.outbound)}
-          data-event="homepage_click"
-          data-event-source="record_header"
-          target="_blank"
-          rel="noopener"
-          class={buttonClass(primaryChannel ? "ghost" : "secondary", "md")}
-        >
-          Homepage
-        </a>
-      )}
-      {moreChannels > 0 && (
-        <a href="#install" class="text-sm text-ink-600 underline-offset-2 hover:underline dark:text-ink-300">
-          {moreChannels} more install {moreChannels === 1 ? "option" : "options"}
-        </a>
-      )}
-    </div>
-
-    {/* The curator's one verdict and one caveat. The full reasoning
-        lives under the article's own headings. */}
-    {hasVerdict && (
-      <dl class="m-0 mt-6 flex flex-col gap-3 border-l-2 border-ink-200 pl-4 text-sm dark:border-ink-800" aria-label="Editorial verdict">
-        {verdict.verdict && (
-          <div>
-            <dt class="text-2xs font-semibold uppercase tracking-wider text-muted-foreground">Why it's listed</dt>
-            <dd class="m-0 mt-1 leading-relaxed text-ink-800 dark:text-ink-100">{verdict.verdict}</dd>
-          </div>
-        )}
-        {verdict.caveat && (
-          <div>
-            <dt class="flex items-center gap-1.5 text-2xs font-semibold uppercase tracking-wider text-warning">
-              <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" fill="currentColor">
-                <path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm9 3a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-.25-6.25a.75.75 0 0 0-1.5 0v3.5a.75.75 0 0 0 .4 1.04l1.6.8a.75.75 0 1 0 .67-1.34l-1.17-.59V4.75z" />
-              </svg>
-              Consider before using
-            </dt>
-            <dd class="m-0 mt-1 leading-relaxed text-ink-800 dark:text-ink-100">{verdict.caveat}</dd>
-          </div>
-        )}
-      </dl>
-    )}
   </div>
 
-  {/* Screenshots: one primary at its natural ratio, then thumbnails. */}
-  {primaryShot && (
-    <div class="mt-8 min-w-0 lg:mt-0" aria-label="Screenshots" role="group">
-      <figure class="m-0">
-        <a href={primaryShot.src} target="_blank" rel="noopener" class="block overflow-hidden rounded-[var(--radius-lg)] border border-ink-200 bg-muted dark:border-ink-800">
-          <img
-            src={primaryShot.src}
-            alt={primaryShot.alt}
-            width={primaryShot.width}
-            height={primaryShot.height}
-            decoding="async"
-            fetchpriority="high"
-            class="mx-auto block h-auto max-h-[80vh] w-auto max-w-full"
-          />
-        </a>
-        {primaryShot.source && (
-          <figcaption class="mt-1.5 text-2xs text-ink-500 dark:text-ink-400">
-            Source: <a href={primaryShot.source} target="_blank" rel="noopener" class="text-inherit no-underline hover:underline">{primaryShot.source.replace(/^https?:\/\//, "")}</a>
-          </figcaption>
-        )}
-      </figure>
-      {thumbnails.length > 0 && (
-        <ul class="m-0 mt-3 grid list-none grid-cols-2 gap-3 p-0">
-          {thumbnails.map((shot) => (
+  {/* One pill row for every viewport: status first, then labels. */}
+  <div class="mt-3 flex flex-wrap items-center gap-1.5" data-record-badges>
+    {activityBadge && (activityBadge.tone === "dead" ? (
+      <Badge variant="warning" data-activity="archived">{activityBadge.label}</Badge>
+    ) : (
+      <span
+        data-activity-tone={activityBadge.tone}
+        class="grove-pill grove-pill--activity inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium"
+      >
+        <span class="relative flex h-1.5 w-1.5" aria-hidden="true">
+          {activityBadge.pulse && (
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-current opacity-60 motion-reduce:animate-none"></span>
+          )}
+          <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-current"></span>
+        </span>
+        {activityBadge.label}
+      </span>
+    ))}
+    {!unreviewed ? (
+      // Curated = reviewed provenance, not a success status.
+      <span class:list={[pill, "inline-flex items-center gap-1 border border-border bg-secondary text-secondary-foreground"]}>
+        <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true" fill="currentColor">
+          <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0Zm3.41 5.09a.75.75 0 0 0-1.06 0L6.75 8.69 5.65 7.59a.75.75 0 1 0-1.06 1.06l1.65 1.65a.75.75 0 0 0 1.06 0l4.11-4.11a.75.75 0 0 0 0-1.06Z" />
+        </svg>
+        Curated
+      </span>
+    ) : unreviewed.href ? (
+      <a
+        href={unreviewed.href}
+        data-record-review="unreviewed"
+        class:list={[pill, "border border-dashed border-border text-muted-foreground no-underline hover:border-ink-400 hover:text-foreground"]}
+      >
+        {unreviewed.label}
+      </a>
+    ) : (
+      <span data-record-review="unreviewed" class:list={[pill, "border border-dashed border-border text-muted-foreground"]}>
+        {unreviewed.label}
+      </span>
+    )}
+    {category && (
+      <span class:list={[pill, "border border-ink-200 text-ink-700 dark:border-ink-800 dark:text-ink-300"]}>
+        {category}
+      </span>
+    )}
+    {curationLabels.map((l) => (
+      <span class:list={[pill, "bg-secondary text-secondary-foreground"]}>{l}</span>
+    ))}
+    {submittedBy && (
+      <a
+        href={`/contributors/#${submittedBy.toLowerCase()}`}
+        class="inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-0.5 pr-2 text-xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:text-ink-300"
+        title={`Submitted by @${submittedBy}`}
+        data-submitted-by={submittedBy}
+      >
+        <img src={`https://github.com/${submittedBy}.png?size=32`} alt="" width="16" height="16" loading="lazy" decoding="async" class="h-4 w-4 rounded-full" />
+        Submitted by @{submittedBy}
+      </a>
+    )}
+    <slot name="badges" />
+  </div>
+
+  {/* Description — full width below the identity row. */}
+  {summary && (
+    <p class="m-0 mt-4 max-w-[72ch] text-base leading-relaxed text-ink-700 dark:text-ink-200">
+      {summary}
+    </p>
+  )}
+  {sourceDescription && sourceDescription !== summary && (
+    <p class="m-0 mt-2 max-w-[72ch] text-sm leading-relaxed text-ink-500 dark:text-ink-400">
+      <span class="text-xs font-semibold uppercase tracking-wider">{sourceDescriptionLabel}: </span>
+      {sourceDescription}
+    </p>
+  )}
+
+  {/* Actions: a verified install first. The repository is never
+      presented as an install — it is the source-code link. */}
+  <div class="mt-4 flex flex-wrap items-center gap-2" data-record-actions>
+    {primaryInstall && (
+      <a
+        href={primaryInstall.url}
+        target="_blank"
+        rel="noopener"
+        class={buttonClass("primary", "sm")}
+        data-event="install_click"
+        data-event-source="record_header"
+        data-event-item={record.slug}
+        data-install-type={primaryInstall.type}
+      >
+        {primaryInstall.action}
+      </a>
+    )}
+    {moreInstall.length > 0 && (
+      <details class="relative">
+        <summary class:list={[buttonClass("secondary", "sm"), "cursor-pointer list-none"]}>
+          All install options ({install.length})
+        </summary>
+        <ul class="absolute left-0 z-20 m-0 mt-1 min-w-56 list-none rounded-[var(--radius-lg)] border border-border bg-card p-1 shadow-lg">
+          {install.map((channel) => (
             <li class="m-0">
-              <a href={shot.src} target="_blank" rel="noopener" class="block overflow-hidden rounded-[var(--radius)] border border-ink-200 bg-muted dark:border-ink-800">
-                <img
-                  src={shot.src}
-                  alt={shot.alt}
-                  width={shot.width}
-                  height={shot.height}
-                  loading="lazy"
-                  decoding="async"
-                  class="mx-auto block h-auto max-h-64 w-auto max-w-full"
-                />
+              <a
+                href={channel.url}
+                target="_blank"
+                rel="noopener"
+                class="flex flex-col rounded px-3 py-2 text-sm text-foreground no-underline hover:bg-secondary"
+                data-event="install_click"
+                data-event-source="record_header_menu"
+                data-event-item={record.slug}
+                data-install-type={channel.type}
+              >
+                <span class="font-medium">{channel.action}</span>
+                {channel.host && <span class="text-xs text-muted-foreground">{channel.host}</span>}
               </a>
-              {shot.source && (
-                <p class="m-0 mt-1 truncate text-2xs text-ink-500 dark:text-ink-400">
-                  Source: <a href={shot.source} target="_blank" rel="noopener" class="text-inherit no-underline hover:underline">{shot.source.replace(/^https?:\/\//, "")}</a>
-                </p>
-              )}
             </li>
           ))}
         </ul>
-      )}
+      </details>
+    )}
+    {repoUrl && (
+      <a
+        href={repoUrl}
+        target="_blank"
+        rel="noopener"
+        class={buttonClass(primaryInstall ? "secondary" : "primary", "sm")}
+        data-event="external_repo_click"
+        data-event-source="record_header"
+        data-event-item={record.slug}
+      >
+        {primaryInstall ? "Source code" : "View on GitHub →"}
+      </a>
+    )}
+    {homepageUrl && (
+      <a
+        href={homepageHref}
+        target="_blank"
+        rel="noopener"
+        class={buttonClass("secondary", "sm")}
+        data-event="homepage_click"
+        data-event-source="record_header"
+        data-event-item={record.slug}
+      >
+        Homepage
+      </a>
+    )}
+    <slot name="actions" />
+  </div>
+
+  {/* At-a-glance facts. */}
+  {Astro.slots.has("facts") ? (
+    <slot name="facts" />
+  ) : showFacts && facts.length > 0 && (
+    <dl
+      class:list={[
+        "m-0 mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm",
+        factsHiddenFrom === "lg" && "lg:hidden",
+      ]}
+      aria-label="At a glance"
+      data-record-facts
+    >
+      {facts.map((fact) => (
+        <div class="flex flex-col">
+          <dt class="text-xs font-medium uppercase tracking-wider text-muted-foreground">{fact.label}</dt>
+          <dd class="m-0 text-ink-900 dark:text-ink-100" title={fact.title || undefined}>
+            {fact.href ? (
+              <a href={fact.href} target="_blank" rel="noopener" class="font-medium no-underline hover:underline">{fact.value}</a>
+            ) : fact.datetime ? (
+              <time datetime={fact.datetime} class="font-medium">{fact.value}</time>
+            ) : (
+              <span class="font-medium">{fact.value}</span>
+            )}
+            {fact.qualifier && <span class="ml-1 text-muted-foreground">· {fact.qualifier}</span>}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  )}
+
+  {/* Verdict: the lead of each note list. The rest — including every
+      remaining caveat — is in the notes block below, never repeated. */}
+  {Astro.slots.has("verdict") ? (
+    <slot name="verdict" />
+  ) : showVerdict && hasVerdict && (
+    <section
+      class="mt-6 rounded-[var(--radius-lg)] border border-border bg-card p-4"
+      aria-labelledby="record-verdict-title"
+      data-record-verdict={review.reviewed ? "reviewed" : "unreviewed"}
+    >
+      <h2 id="record-verdict-title" class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        {notes.title}
+      </h2>
+      <div class="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        {verdict.bestFor.length > 0 && (
+          <div>
+            <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-success">Best for</h3>
+            <ul class="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 text-sm text-ink-700 dark:text-ink-200">
+              {verdict.bestFor.map((item) => <li class="leading-snug">{item}</li>)}
+            </ul>
+          </div>
+        )}
+        {verdict.whyListed.length > 0 && (
+          <div>
+            <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Why it's listed</h3>
+            <ul class="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 text-sm text-ink-700 dark:text-ink-200">
+              {verdict.whyListed.map((item) => <li class="leading-snug">{item}</li>)}
+            </ul>
+          </div>
+        )}
+        {verdict.caveats.length > 0 && (
+          <div>
+            <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-warning">Watch out for</h3>
+            <ul class="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 text-sm text-ink-700 dark:text-ink-200">
+              {verdict.caveats.map((item) => <li class="leading-snug">{item}</li>)}
+            </ul>
+            {verdict.moreCaveats > 0 && (
+              <a href={`#${caveatsAnchor}`} class="mt-1.5 inline-block text-sm font-medium text-foreground underline-offset-2 hover:underline">
+                and {verdict.moreCaveats} more
+              </a>
+            )}
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {Astro.slots.has("media") ? (
+    <slot name="media" />
+  ) : screenshots && screenshots.length > 0 && (
+    <div class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3" aria-label="Screenshots">
+      {screenshots.map((shot) => (
+        <figure class="m-0 overflow-hidden rounded-[var(--radius-lg)] border border-ink-200 bg-muted dark:border-ink-800">
+          <img
+            src={shot.src}
+            alt={shot.alt}
+            loading="lazy"
+            decoding="async"
+            width={shot.width}
+            height={shot.height}
+            class="block h-auto w-full object-cover"
+          />
+          {shot.source && (
+            <figcaption class="px-3 py-1.5 text-xs text-ink-500 dark:text-ink-400">
+              Source: <a href={shot.source} target="_blank" rel="noopener" class="text-inherit no-underline hover:underline">{shot.source.replace(/^https?:\/\//, "")}</a>
+            </figcaption>
+          )}
+        </figure>
+      ))}
     </div>
   )}
 </header>

@@ -1,0 +1,10 @@
+# Header quick-find index (`pagefind --site dist`, run by `pnpm build`).
+# Only pages with `data-pagefind-body` are indexed. On an app page the
+# related apps, the rail (install, facts, table of contents) and the
+# details panels name other apps or repeat metadata, so they would make
+# the page match other searches; the record layout is Grove's, so they
+# are excluded here rather than marked in its markup.
+exclude_selectors:
+  - 'aside[aria-label="Record summary"]'
+  - 'section[aria-label="Related"]'
+  - 'section[aria-label="Project details"]'

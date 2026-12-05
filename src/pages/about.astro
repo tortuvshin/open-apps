@@ -27,7 +27,10 @@ import { buttonClass } from '../lib/classnames.ts';
 const press = siteConfig.press;
 
 const githubUrl = siteConfig.repoUrl;
-const seo = getAboutPageSeo(siteConfig);
+const seo = getAboutPageSeo(siteConfig, {
+  title: `About: Who Runs It and How Apps Are Reviewed | ${siteConfig.name}`,
+  description: `Who runs ${siteConfig.name}, how apps are listed and given an editorial review, where the GitHub data comes from, and how to suggest an app or fix a listing.`,
+});
 const slug = indexSlug();
 const item = itemLabel();
 const items = itemLabelPlural();
@@ -35,24 +38,23 @@ const items = itemLabelPlural();
 // Markdown's own `# About …` line is dropped so the heading renders once,
 // visibly, from here.
 const heading = `About ${siteConfig.name}`;
-const description = `Who runs ${siteConfig.name}, how apps are listed and given an editorial review, where the GitHub data comes from, and how to suggest an app or fix a listing.`;
 const pageContentHtml = getPageContentHtml('about')?.replace(/^\s*<h1[^>]*>[\s\S]*?<\/h1>\s*/, '');
 type LdNode = Record<string, unknown> & { '@type'?: string | string[] };
 const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) =>
-  [node['@type']].flat().includes('AboutPage') ? { ...node, name: heading, description } : node,
+  [node['@type']].flat().includes('AboutPage') ? { ...node, name: heading } : node,
 );
 ---
 
 <BaseLayout
-  title={`About: Who Runs It and How Apps Are Reviewed | ${siteConfig.name}`}
-  description={description}
+  title={seo.title}
+  description={seo.description}
   image={seo.image}
   jsonLd={jsonLd}
   site={siteConfig}
 >
   <Container size="narrow">
     <article class="py-12 sm:py-16">
-      <nav class="text-2xs text-muted-foreground" aria-label="Breadcrumb">
+      <nav class="text-xs text-muted-foreground" aria-label="Breadcrumb">
         <a href="/" class="hover:text-foreground">Home</a>
         <span class="mx-1.5 text-ink-300 dark:text-ink-700">/</span>
         <span class="text-foreground">About</span>
@@ -77,7 +79,7 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) =>
       ) : (
       <>
       <header class="mt-5">
-        <span class="text-2xs font-medium uppercase tracking-wider text-muted-foreground">
+        <span class="text-xs font-medium uppercase tracking-wider text-muted-foreground">
           About
         </span>
         <h1 class="mt-1 m-0 text-[1.75rem] sm:text-[2.25rem] font-semibold tracking-[-0.02em] leading-[1.1] text-foreground">
@@ -173,7 +175,7 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) =>
                   )}
                   <span class="min-w-0">
                     <span class="block text-sm font-semibold text-foreground">{item.title}</span>
-                    <span class="block text-2xs text-muted-foreground">{item.outlet} · {new Date(`${item.date}-01T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>
+                    <span class="block text-xs text-muted-foreground">{item.outlet} · {new Date(`${item.date}-01T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>
                   </span>
                 </a>
               </li>

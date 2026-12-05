@@ -93,55 +93,96 @@
   /* ── Accent (interactive states) ─────────────────────────────── */
   --color-accent-muted: color-mix(in oklab, var(--grove-foreground) 8%, transparent);
 
-  /* ── Status palettes (badges only) ───────────────────────────── */
-  --color-emerald-50: oklch(98.2% 0.018 155.826);
-  --color-emerald-300: oklch(87.1% 0.15 154.449);
-  --color-emerald-400: oklch(79.2% 0.209 151.711);
-  --color-emerald-500: oklch(72.3% 0.219 149.579);
-  --color-emerald-600: oklch(52.7% 0.154 150.069);
-  --color-emerald-700: oklch(52.7% 0.154 150.069);
-  --color-emerald-800: oklch(26.6% 0.065 152.934);
-  --color-emerald-950: oklch(26.6% 0.065 152.934);
+  /* ── Status ramps (one per role) ──────────────────────────────────
+   * Each status role has four steps, so badges, pills and callouts
+   * never reach for a raw palette:
+   *   subtle — tinted background     border — tinted outline
+   *   fg     — text on subtle/page   solid  — `bg-success` above, with
+   *                                           its `-foreground` partner
+   * `text-<role>-fg` on `bg-<role>-subtle` clears WCAG AA in both
+   * themes. Values live on `:root` / `:root.dark` below. */
+  --color-success-subtle: var(--grove-success-subtle);
+  --color-success-border: var(--grove-success-border);
+  --color-success-fg: var(--grove-success-fg);
+  --color-warning-subtle: var(--grove-warning-subtle);
+  --color-warning-border: var(--grove-warning-border);
+  --color-warning-fg: var(--grove-warning-fg);
+  --color-danger-subtle: var(--grove-danger-subtle);
+  --color-danger-border: var(--grove-danger-border);
+  --color-danger-fg: var(--grove-danger-fg);
+  --color-info-subtle: var(--grove-info-subtle);
+  --color-info-border: var(--grove-info-border);
+  --color-info-fg: var(--grove-info-fg);
 
-  --color-orange-50: oklch(98% 0.016 73.684);
-  --color-orange-300: oklch(90.1% 0.076 70.697);
-  --color-orange-400: oklch(83.7% 0.128 66.29);
-  --color-orange-500: oklch(70.5% 0.213 47.604);
-  --color-orange-700: oklch(70.5% 0.213 47.604);
-  --color-orange-800: oklch(55.3% 0.195 38.402);
-  --color-orange-950: oklch(40.8% 0.123 38.172);
+  /* ── Font stacks ─────────────────────────────────────────────────
+   * `theme.fonts` (grove.config.ts) swaps a stack: BaseLayout emits
+   * `--grove-font-sans|display|mono` on <html>. `display` sets
+   * headings and falls back to the body stack. */
+  --font-sans: var(
+    --grove-font-sans,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    "Noto Sans",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol",
+    "Noto Color Emoji"
+  );
+  --font-display: var(--grove-font-display, var(--font-sans));
+  --font-mono: var(
+    --grove-font-mono,
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    "Liberation Mono",
+    "Courier New",
+    monospace
+  );
 
-  --color-blue-50: oklch(97% 0.014 254.604);
-  --color-blue-300: oklch(82.8% 0.111 230.318);
-  --color-blue-400: oklch(70.7% 0.165 254.624);
-  --color-blue-700: oklch(48.8% 0.243 264.376);
-  --color-blue-800: oklch(29.3% 0.066 243.157);
-  --color-blue-950: oklch(29.3% 0.066 243.157);
-
-  --color-amber-50: oklch(98% 0.016 73.684);
-  --color-amber-300: oklch(90.1% 0.076 70.697);
-  --color-amber-400: oklch(83.7% 0.128 66.29);
-  --color-amber-500: oklch(83.7% 0.128 66.29);
-  --color-amber-600: oklch(70.5% 0.213 47.604);
-  --color-amber-700: oklch(70.5% 0.213 47.604);
-  --color-amber-800: oklch(55.3% 0.195 38.402);
-  --color-amber-900: oklch(40.8% 0.123 38.172);
-  --color-amber-950: oklch(40.8% 0.123 38.172);
-
-  /* ── Font stacks ─────────────────────────────────────────────── */
-  --font-sans:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial,
-    sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
-    monospace;
-
-  /* ── Starlight typography weight/rhythm ──────────────────────── */
-  --font-weight-semibold: 500;
-  --font-weight-bold: 600;
+  /* ── Weight ladder: medium 500 / semibold 600 / bold 700 ─────── */
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
   --leading-relaxed: 1.75;
 
-  /* ── Font size extensions (2xs) ──────────────────────────────── */
+  /* ── Semantic type scale ──────────────────────────────────────────
+   * Name the role, not the pixel size. Each step carries its own
+   * line height, tracking and weight:
+   *   text-display  home hero          text-h1  page titles
+   *   text-h2       section headings   text-h3  card / sub-section titles
+   *   text-lead     intro paragraphs   text-small  meta lines (13px)
+   * Running text never goes below 12px (`text-xs`). */
+  --text-display: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem);
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 700;
+  --text-h1: clamp(1.75rem, 1.5rem + 1.1vw, 2.25rem);
+  --text-h1--line-height: 1.15;
+  --text-h1--letter-spacing: -0.02em;
+  --text-h1--font-weight: 600;
+  --text-h2: 1.5rem;
+  --text-h2--line-height: 1.25;
+  --text-h2--letter-spacing: -0.015em;
+  --text-h2--font-weight: 600;
+  --text-h3: 1.125rem;
+  --text-h3--line-height: 1.4;
+  --text-h3--font-weight: 600;
+  --text-lead: 1.0625rem;
+  --text-lead--line-height: 1.65;
+  --text-small: 0.8125rem;
+  --text-small--line-height: 1.5;
+
+  /* ── Font size extensions (2xs) ──────────────────────────────────
+   * 11px — kept for backward compatibility. Use it only for
+   * uppercase micro-labels; running text uses `text-xs` (12px) or
+   * larger. */
   --text-2xs: 0.6875rem;
   --text-2xs--line-height: 1rem;
 
@@ -162,10 +203,13 @@
 
   /* ── Border radius scale ──────────────────────────────────────────
    * Driven by `theme.radius` ("none" | "soft" | "round") the same
-   * way — BaseLayout emits the `--grove-radius*` overrides. */
+   * way — BaseLayout emits the `--grove-radius*` overrides. The scale
+   * is monotonic in every preset: sm < md < default < lg < xl. */
+  --radius-sm: var(--grove-radius-sm, 0.25rem);
+  --radius-md: var(--grove-radius-md, 0.375rem);
   --radius: var(--grove-radius, 0.625rem);
-  --radius-lg: var(--grove-radius-lg, 0.5rem);
-  --radius-xl: var(--grove-radius-xl, 0.75rem);
+  --radius-lg: var(--grove-radius-lg, 0.75rem);
+  --radius-xl: var(--grove-radius-xl, 1rem);
 
   /* ── Animations ──────────────────────────────────────────────── */
   --animate-fade-in-up: fade-in-up 0.6s ease-out both;
@@ -284,6 +328,20 @@
     --grove-danger-foreground: #ffffff;
     --grove-info: #1d4ed8;
     --grove-info-foreground: #ffffff;
+    /* Status ramps: subtle fill, border, and AA text (≥ 4.5:1 on the
+     * subtle fill and on the page). */
+    --grove-success-subtle: oklch(97.5% 0.025 156);
+    --grove-success-border: oklch(85% 0.12 154);
+    --grove-success-fg: oklch(42% 0.12 152);
+    --grove-warning-subtle: oklch(97.5% 0.025 80);
+    --grove-warning-border: oklch(86% 0.1 75);
+    --grove-warning-fg: oklch(43% 0.11 55);
+    --grove-danger-subtle: oklch(97% 0.015 20);
+    --grove-danger-border: oklch(86% 0.07 22);
+    --grove-danger-fg: oklch(45% 0.17 27);
+    --grove-info-subtle: oklch(97% 0.014 255);
+    --grove-info-border: oklch(84% 0.08 250);
+    --grove-info-fg: oklch(43% 0.16 260);
   }
 
   :root.dark {
@@ -332,12 +390,58 @@
     --grove-danger-foreground: var(--color-ink-950);
     --grove-info: #60a5fa;
     --grove-info-foreground: var(--color-ink-950);
+    /* Status ramps, mirrored: dark tinted fills with light text. */
+    --grove-success-subtle: oklch(22% 0.045 156);
+    --grove-success-border: oklch(38% 0.09 154);
+    --grove-success-fg: oklch(85% 0.14 154);
+    --grove-warning-subtle: oklch(22% 0.04 70);
+    --grove-warning-border: oklch(40% 0.08 65);
+    --grove-warning-fg: oklch(86% 0.12 75);
+    --grove-danger-subtle: oklch(22% 0.045 25);
+    --grove-danger-border: oklch(40% 0.1 25);
+    --grove-danger-fg: oklch(82% 0.1 22);
+    --grove-info-subtle: oklch(22% 0.045 255);
+    --grove-info-border: oklch(38% 0.09 250);
+    --grove-info-fg: oklch(83% 0.1 245);
   }
 
   html {
     -webkit-text-size-adjust: 100%;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    /* In-page anchors and the skip link land below the sticky
+     * header instead of under it. */
+    scroll-padding-top: 4.5rem;
+  }
+
+  /* Smooth anchor scrolling only for visitors who have not asked the
+   * OS to reduce motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  /* One focus indicator for every control: a 2px foreground outline
+   * offset from the element, so it sits on the page background and
+   * keeps ≥ 3:1 contrast in both themes. Components do not add their
+   * own `outline-none` + faint ring. */
+  :focus-visible {
+    outline: 2px solid var(--grove-foreground);
+    outline-offset: 2px;
+  }
+
+  /* Skip-link and in-page anchor targets take `tabindex="-1"` so focus
+   * can move to them; they are regions, not controls, so no ring.
+   * Controls and ARIA widgets (roving tabindex) keep their outline. */
+  [tabindex="-1"]:not(a, button, input, select, textarea, summary, [role]):focus {
+    outline: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
   }
 
   body {
@@ -429,9 +533,7 @@
     select,
     textarea
   ):not(.grove-input-unstyled):focus-visible {
-    border-color: var(--grove-ring) !important;
-    outline: none;
-    box-shadow: 0 0 0 3px color-mix(in oklab, var(--grove-ring) 35%, transparent);
+    border-color: var(--grove-foreground) !important;
   }
 }
 
@@ -533,19 +635,25 @@
   line-height: 1.25;
   letter-spacing: -0.015em;
   color: var(--color-ink-900, #1a1a1a);
-  scroll-margin-top: 5rem;
+  /* The sticky-header offset comes from `html { scroll-padding-top }`. */
 }
 .dark .grove-prose :where(h1, h2, h3, h4, h5, h6) {
   color: var(--color-ink-100, #f0f0f0);
 }
-/* Page bodies open with a `# <Page name>` heading that duplicates
-   the page title. Hide the first heading so the body flows from a
-   top-level paragraph into sections. */
-.grove-prose > h1:first-child {
+/* Bodies often open with a `# <Page name>` heading. Hide it ONLY when
+   the page already renders its own H1 outside the prose (record and
+   collection headers), so the title is not shown twice. A page whose
+   only H1 is the body's (a content page such as About) keeps it
+   visible. Browsers without `:has()` show it — never a page without
+   a visible H1. */
+body:has(h1:not(.grove-prose h1)) .grove-prose > h1:first-child {
   display: none;
 }
-.grove-prose h1:not(:first-child) {
-  font-size: 2.5rem; /* 40px */
+.grove-prose h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  line-height: var(--text-h1--line-height);
+  letter-spacing: var(--text-h1--letter-spacing);
   margin-top: 2.5rem;
   margin-bottom: 1rem;
 }
@@ -951,6 +1059,94 @@
   background-color: var(--color-ink-900, #1a1a1a);
 }
 
+/* Comparison tables (two or more columns): the renderer makes the first
+   cell of each row a `<th scope="row">` and adds `.grove-prose-table-stack`.
+   From `sm` up the first column stays in view while the table scrolls
+   sideways; below `sm` each row stacks into label / value lines, using
+   the column label the renderer puts in `data-label`. */
+.grove-prose-table-wrap:focus-visible {
+  outline: 2px solid var(--grove-ring, currentColor);
+  outline-offset: 2px;
+}
+.grove-prose tbody th[scope="row"] {
+  padding: 0.65rem 1rem;
+  border-bottom-color: var(--color-ink-100, #f0f0f0);
+  vertical-align: top;
+}
+.dark .grove-prose tbody th[scope="row"] {
+  border-bottom-color: var(--color-ink-800, #2a2a2a);
+}
+.grove-prose tbody tr:last-child th {
+  border-bottom: 0;
+}
+@media (min-width: 40rem) {
+  .grove-prose-table-stack tr > :first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background-color: var(--grove-background, #ffffff);
+    box-shadow: inset -1px 0 0 var(--color-ink-200, #e5e5e5);
+  }
+  .grove-prose-table-stack thead tr > :first-child {
+    background-color: var(--color-ink-50, #fafafa);
+  }
+  .dark .grove-prose-table-stack tr > :first-child {
+    box-shadow: inset -1px 0 0 var(--color-ink-800, #2a2a2a);
+  }
+  .dark .grove-prose-table-stack thead tr > :first-child {
+    background-color: var(--color-ink-900, #1a1a1a);
+  }
+}
+@media (max-width: 39.999rem) {
+  .grove-prose-table-stack {
+    overflow-x: visible;
+  }
+  .grove-prose-table-stack table,
+  .grove-prose-table-stack tbody,
+  .grove-prose-table-stack tr,
+  .grove-prose-table-stack th,
+  .grove-prose-table-stack td {
+    display: block;
+    width: 100%;
+  }
+  .grove-prose-table-stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .grove-prose-table-stack tbody tr {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--color-ink-200, #e5e5e5);
+  }
+  .dark .grove-prose-table-stack tbody tr {
+    border-bottom-color: var(--color-ink-800, #2a2a2a);
+  }
+  .grove-prose-table-stack tbody tr:last-child {
+    border-bottom: 0;
+  }
+  .grove-prose-table-stack tbody th[scope="row"] {
+    padding: 0.35rem 1rem;
+    border-bottom: 0;
+  }
+  .grove-prose-table-stack td {
+    padding: 0.35rem 1rem;
+    border-bottom: 0;
+  }
+  .grove-prose-table-stack td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-ink-500, #6a6a6a);
+  }
+  .dark .grove-prose-table-stack td[data-label]::before {
+    color: var(--color-ink-400, #8a8a8a);
+  }
+}
+
 /* GFM task-list checkboxes — read-only at runtime. */
 .grove-prose input[type="checkbox"] {
   appearance: none;
@@ -1140,45 +1336,27 @@
   background-color: var(--color-ink-100, #f0f0f0);
   color: var(--color-ink-700, #3a3a3a);
 }
+/* Each tone reads from one status ramp, so the light/dark values live
+ * in a single place (`--grove-<role>-*` on :root / :root.dark). */
 [data-activity-tone="fresh"] {
-  border-color: oklch(87% 0.15 154);
-  background-color: oklch(98% 0.018 156);
-  color: oklch(40% 0.12 152);
+  border-color: var(--grove-success-border);
+  background-color: var(--grove-success-subtle);
+  color: var(--grove-success-fg);
 }
 [data-activity-tone="ok"] {
-  border-color: oklch(83% 0.11 230);
-  background-color: oklch(97% 0.014 255);
-  color: oklch(40% 0.16 255);
+  border-color: var(--grove-info-border);
+  background-color: var(--grove-info-subtle);
+  color: var(--grove-info-fg);
 }
 [data-activity-tone="low"] {
-  border-color: oklch(90% 0.08 70);
-  background-color: oklch(98% 0.016 74);
-  color: oklch(40% 0.13 60);
+  border-color: var(--grove-warning-border);
+  background-color: var(--grove-warning-subtle);
+  color: var(--grove-warning-fg);
 }
 [data-activity-tone="dead"] {
-  border-color: oklch(90% 0.08 40);
-  background-color: oklch(98% 0.016 38);
-  color: oklch(40% 0.13 40);
-}
-.dark [data-activity-tone="fresh"] {
-  border-color: oklch(35% 0.1 154);
-  background-color: oklch(20% 0.05 156);
-  color: oklch(85% 0.15 154);
-}
-.dark [data-activity-tone="ok"] {
-  border-color: oklch(30% 0.1 230);
-  background-color: oklch(20% 0.05 255);
-  color: oklch(80% 0.13 230);
-}
-.dark [data-activity-tone="low"] {
-  border-color: oklch(35% 0.1 60);
-  background-color: oklch(20% 0.05 74);
-  color: oklch(85% 0.13 70);
-}
-.dark [data-activity-tone="dead"] {
-  border-color: oklch(35% 0.1 40);
-  background-color: oklch(20% 0.05 40);
-  color: oklch(85% 0.13 40);
+  border-color: var(--grove-danger-border);
+  background-color: var(--grove-danger-subtle);
+  color: var(--grove-danger-fg);
 }
 
 /* ──────────────────────────────────────────────────────────────────

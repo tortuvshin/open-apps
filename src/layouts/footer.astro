@@ -94,7 +94,8 @@ const {
 
 const showPoweredBy = poweredBy ?? site.footer?.poweredBy ?? true;
 
-const year = new Date().getFullYear();
+// UTC, so the build machine's time zone cannot shift the year.
+const year = new Date().getUTCFullYear();
 const holder = copyrightHolder ?? site.footer?.copyright ?? site.name;
 const gh = site.repoUrl;
 const showOwners = (stats?.totalOwners ?? 0) > 0;
@@ -158,7 +159,7 @@ const resolvedLicenseLine = licenseLine ?? site.footer?.license;
         </p>
       )}
       {stats && (
-        <p class="mt-3 m-0 text-2xs text-ink-500 dark:text-ink-400">
+        <p class="mt-3 m-0 text-xs text-ink-500 dark:text-ink-400">
           {stats.totalApps !== undefined && (
             <>
               <span class="font-mono">{stats.totalApps}</span> {itemsLabel}
@@ -191,7 +192,7 @@ const resolvedLicenseLine = licenseLine ?? site.footer?.license;
 
     {columns.map((column) => (
       <div>
-        <h2 class="mb-3 text-2xs font-semibold uppercase tracking-wider text-ink-900 dark:text-ink-100">
+        <h2 class="mb-3 text-xs font-semibold uppercase tracking-wider text-ink-900 dark:text-ink-100">
           {column.heading}
         </h2>
         <ul class="m-0 flex list-none flex-col gap-2 p-0">
@@ -215,7 +216,7 @@ const resolvedLicenseLine = licenseLine ?? site.footer?.license;
 
   <div class="border-t border-ink-200 dark:border-ink-800">
     <div
-      class="mx-auto flex w-full max-w-container flex-wrap items-center gap-3 px-5 py-4 text-2xs text-ink-500 sm:px-7 dark:text-ink-400"
+      class="mx-auto flex w-full max-w-container flex-wrap items-center gap-3 px-5 py-4 text-xs text-ink-500 sm:px-7 dark:text-ink-400"
     >
       <span>© {year} {holder}{resolvedLicenseLine ? `. ${resolvedLicenseLine}` : "."}</span>
       {gh && (

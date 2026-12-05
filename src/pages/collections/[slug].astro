@@ -1,13 +1,30 @@
 ---
+/**
+ * Collection page — the registry route with this site's additions:
+ *
+ *   - Title: a comparison hub (a collection with a `subject`) spends its
+ *     room on the qualifier, so its `seo.title` is used as written; a
+ *     list carries the site name.
+ *   - A comparison table in the Markdown body, with the context before
+ *     it, reads above the picks (the `intro` slot); the rest of the body
+ *     follows them.
+ *   - A live view says when its data was refreshed, how it is ranked
+ *     when it ranks on activity, and links to the same slice of the
+ *     directory.
+ *   - The page enters the header quick-find, with "X alternatives" as
+ *     an alias for a hub.
+ */
 import records from '@grove/generated/records.json';
 import siteConfig from '@grove/generated/site-config.json';
 import {
   getCollectionBodyHtml,
   getCollectionPageModel,
+  getCollectionTiles,
   loadCollections,
   recordsToCollectionEntries,
   seoTitle,
 } from '@grove-dev/astro/server';
+import { formatDate } from '@grove-dev/core';
 import CollectionPage from '../../components/grove/collection-page.astro';
 import SearchMeta from '../../components/site/search-meta.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
@@ -17,7 +34,6 @@ import {
   isEditorial,
   refreshedAt,
   splitBody,
-  tileFor,
 } from '../../lib/collection-guide';
 
 export async function getStaticPaths() {
@@ -34,36 +50,32 @@ const allRecords = (records as { records: unknown[] }).records;
 const entries = recordsToCollectionEntries(allRecords as never, siteConfig);
 const model = getCollectionPageModel(collection, entries, collections, siteConfig);
 const body = splitBody(getCollectionBodyHtml(collection.content));
+const relatedTiles = getCollectionTiles(
+  model.related.flatMap((r) => collections.filter((c) => c.slug === r.slug)),
+  entries,
+  siteConfig,
+);
 const recordsBySlug = new Map(
   (allRecords as GuideRecord[]).map((record) => [record.slug, record] as const),
 );
 const editorial = isEditorial(model.entries);
 const routeSlug = siteConfig.blueprintConfig?.routeSlug ?? 'apps';
+const browse = editorial || model.isEmpty ? undefined : browseLinkFor(collection, routeSlug);
+const refreshed = editorial ? undefined : refreshedAt(model.entries, recordsBySlug);
 // Ranking presets that sort on activity get a one-line reminder of what
-// that means; the full formula stays in the selection note.
+// that means; the full formula stays in "How we picked".
 const activityRanked =
-  collection.ranking?.preset === 'active' || collection.ranking?.preset === 'recency';
+  !editorial && (collection.ranking?.preset === 'active' || collection.ranking?.preset === 'recency');
+const subject = siteConfig.taxonomy?.subjects?.find((term) => term.id === collection.subject)?.name;
+const title = collection.subject ? model.seo.title : seoTitle(model.seo.title, siteConfig.name);
 // A page the index policy excludes (no introduction) stays out of search
 // engines but in quick-find; one the YAML opts out with `seo.index:
 // false` stays out of both.
 const searchable =
   !model.seo.noindex || (Boolean(model.seo.robots) && collection.seo?.index !== false);
-const countNoun = {
-  singular: siteConfig.blueprintConfig?.labelSingular ?? 'item',
-  plural: siteConfig.blueprintConfig?.labelPlural ?? 'items',
-};
-const relatedTiles = model.related
-  .map((r) => collections.find((c) => `/collections/${c.slug}/` === r.url || c.slug === r.slug))
-  .filter((c): c is NonNullable<typeof c> => Boolean(c))
-  .map((c) => tileFor(c, entries, {
-    records: recordsBySlug,
-    subjects: (siteConfig.taxonomy?.subjects ?? []) as Array<{ id: string; name: string }>,
-    countNoun,
-  }).tile);
-const subject = siteConfig.taxonomy?.subjects?.find((term) => term.id === collection.subject)?.name;
 ---
 <BaseLayout
-  title={seoTitle(model.seo.title, siteConfig.name)}
+  title={title}
   description={model.seo.description}
   image={model.seo.image}
   imageAlt={model.seo.imageAlt}
@@ -84,19 +96,33 @@ const subject = siteConfig.taxonomy?.subjects?.find((term) => term.id === collec
     )}
     <CollectionPage
       model={model}
-      leadHtml={body.lead}
-      comparisonAnchor={body.tableAnchor}
       bodyHtml={body.rest}
-      editorial={editorial}
-      eyebrow={editorial ? "Editor's picks" : "Live view"}
-      records={recordsBySlug}
-      browse={editorial ? undefined : browseLinkFor(collection, routeSlug)}
-      refreshedAt={editorial ? undefined : refreshedAt(model.entries, recordsBySlug)}
-      activityNote={activityRanked
-        ? "Ranked by repository activity — recent releases, pushes and commits — not by star growth."
-        : undefined}
-      countNoun={countNoun}
       relatedTiles={relatedTiles}
-    />
+      countNoun={{
+        singular: siteConfig.blueprintConfig?.labelSingular ?? "item",
+        plural: siteConfig.blueprintConfig?.labelPlural ?? "items",
+      }}
+    >
+      <Fragment slot="intro">
+        {(refreshed || activityRanked || browse) && (
+          <div class="mb-8 flex max-w-[76ch] flex-col gap-1.5 text-sm text-muted-foreground">
+            {refreshed && (
+              <p class="m-0">List refreshed from GitHub data <time datetime={refreshed}>{formatDate(refreshed, siteConfig.locale || 'en-US')}</time>.</p>
+            )}
+            {activityRanked && (
+              <p class="m-0">Ranked by repository activity (recent releases, pushes and commits), not by star growth.</p>
+            )}
+            {browse && (
+              <p class="m-0">
+                <a href={browse.href} class="font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground">{browse.label} →</a>
+              </p>
+            )}
+          </div>
+        )}
+        {body.lead && (
+          <section id="comparison" aria-label="Comparison" class="grove-prose mb-12 max-w-[76ch] scroll-mt-20" set:html={body.lead} />
+        )}
+      </Fragment>
+    </CollectionPage>
   </div>
 </BaseLayout>

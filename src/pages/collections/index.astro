@@ -1,87 +1,60 @@
 ---
+/**
+ * Collections index — the registry page with this site's copy: most
+ * collections are "open-source alternatives to X" comparisons, so the
+ * title says so, and like the comparison hubs it spends its room on that
+ * instead of the site name.
+ */
 import records from '@grove/generated/records.json';
 import siteConfig from '@grove/generated/site-config.json';
 import {
-  getCollectionBodyHtml,
   getCollectionIndexModel,
+  getCollectionTiles,
+  indexSlug,
   loadCollections,
   recordsToCollectionEntries,
-  seoTitle,
+  seoName,
 } from '@grove-dev/astro/server';
 import { runCollection } from '@grove-dev/core';
-import CollectionGuide, { type GuideTile } from '../../components/site/collection-guide.astro';
+import CollectionDirectory from '../../components/grove/collection-directory.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
-import {
-  type GuideRecord,
-  INTENT_GROUPS,
-  intentOf,
-  tileFor,
-} from '../../lib/collection-guide';
 
 const collections = await loadCollections(process.cwd());
-const allRecords = (records as { records: unknown[] }).records;
-const entries = recordsToCollectionEntries(allRecords as never, siteConfig);
-const model = getCollectionIndexModel(collections, entries, siteConfig);
-const countNoun = {
-  singular: siteConfig.blueprintConfig?.labelSingular ?? 'item',
-  plural: siteConfig.blueprintConfig?.labelPlural ?? 'items',
-};
-const recordsBySlug = new Map(
-  (allRecords as GuideRecord[]).map((record) => [record.slug, record] as const),
+const entries = recordsToCollectionEntries(
+  (records as { records: unknown[] }).records as never,
+  siteConfig,
 );
-const subjects = (siteConfig.taxonomy?.subjects ?? []) as Array<{ id: string; name: string }>;
-
-const now = Date.now();
-const tiles = collections.map((collection) => {
-  const { result, freshness, tile } = tileFor(collection, entries, {
-    records: recordsBySlug,
-    subjects,
-    countNoun,
-    now,
-  });
-  return {
-    tile: {
-      ...tile,
-      hasComparison: Boolean(getCollectionBodyHtml(collection.content)?.includes('<table')),
-    } satisfies GuideTile,
-    intent: intentOf(collection),
-    empty: result.isEmpty,
-    stale: freshness.stale,
-    reviewedAt: Date.parse(collection.editorial?.lastReviewedAt ?? '') || 0,
-  };
+const model = getCollectionIndexModel(collections, entries, siteConfig, {
+  title: 'Open Source Alternatives to Popular Apps, Compared',
+  description:
+    'Open-source alternatives to Notion, Jira, Figma, ChatGPT, Cursor, Zendesk and more, compared side by side, plus editor-picked iPhone and Flutter apps.',
 });
-
-// Feature the most recently reviewed editor's-picks collection; never an
-// empty or stale one. With none eligible, nothing is featured.
-const featuredCandidate = tiles
-  .filter((t) => t.tile.editorial && !t.empty && !t.stale)
-  .sort((a, b) => b.reviewedAt - a.reviewedAt)[0];
-const featured = featuredCandidate?.tile;
-
-const groups = INTENT_GROUPS.map((group) => ({
-  ...group,
-  tiles: tiles
-    .filter((t) => t.intent === group.id && t.tile.slug !== featured?.slug)
-    .map((t) => t.tile),
-})).filter((group) => group.tiles.length > 0);
-
-const appsCovered = new Set(
-  collections.flatMap((collection) => runCollection(collection, entries).entries.map((e) => e.slug)),
+const tiles = getCollectionTiles(collections, entries, siteConfig);
+const covered = new Set(
+  collections.flatMap((c) => runCollection(c, entries).entries.map((e) => e.slug)),
 ).size;
-
 const seo = model.seo;
-// Most collections are "open source alternatives to X" comparisons; the
-// package's "Collections" title and count-only description hide that.
-const title = seoTitle('Open Source Alternatives to Popular Apps, Compared', siteConfig.name);
-const description =
-  'Open-source alternatives to Notion, Jira, Figma, ChatGPT, Cursor, Zendesk and more, compared side by side, plus editor-picked iPhone and Flutter apps.';
 ---
 <BaseLayout
-  title={title}
-  description={description}
+  title={seo?.title ?? "Collections"}
+  description={seo?.description ?? "Side-by-side alternatives, hand-picked shortlists and live rankings."}
   image={seo?.image}
   jsonLd={seo?.jsonLd}
   site={siteConfig}
 >
-  <CollectionGuide featured={featured} groups={groups} totals={{ collections: collections.length, apps: appsCovered }} />
+  <CollectionDirectory
+    tiles={tiles}
+    covered={covered}
+    itemsLabel={siteConfig.blueprintConfig?.labelPlural ?? "items"}
+    title={seo ? seoName(seo.title, siteConfig.name) : undefined}
+    description="Each comparison takes one product you may be paying for, such as Notion, Jira, Figma or ChatGPT, and lays out the open-source apps that replace it, with the trade-offs. Shortlists and live rankings follow."
+    groups={{
+      alternatives: {
+        title: "Replace a product",
+        description: "Open-source apps set side by side against the product they stand in for.",
+      },
+    }}
+    browseHref={`/${indexSlug()}/`}
+    submitHref="/submit/"
+  />
 </BaseLayout>

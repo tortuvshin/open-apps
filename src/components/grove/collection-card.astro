@@ -15,6 +15,8 @@ interface Props {
     slug: string;
     url: string;
     kind: string;
+    /** Reader intent from `getCollectionIndexModel`; labels the card. */
+    intent?: 'alternatives' | 'curated' | 'live';
     title: string;
     description?: string;
     count: number;
@@ -39,10 +41,14 @@ const {
   data-event="collection_card_click"
   data-event-source={eventSource}
   data-event-item={c.slug}
-  class={`group relative flex h-full min-w-0 flex-col gap-2 rounded-xl border border-ink-200 bg-card p-5 no-underline outline-none transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-300 hover:bg-ink-50 focus-visible:border-ink-500 focus-visible:ring-2 focus-visible:ring-ink-900/15 dark:border-ink-800 dark:hover:border-ink-700 dark:hover:bg-ink-900 dark:focus-visible:border-ink-500 dark:focus-visible:ring-ink-100/15 ${className}`}
+  class={`group relative flex h-full min-w-0 flex-col gap-2 rounded-xl border border-ink-200 bg-card p-5 no-underline transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-300 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-700 dark:hover:bg-ink-900${className}`}
 >
-  <span class="text-2xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
-    {c.kind === "curated" ? "Curated" : "Generated"}
+  <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+    {c.intent === "alternatives"
+      ? "Alternatives"
+      : c.intent === "live" || (!c.intent && c.kind !== "curated")
+        ? "Live view"
+        : "Curated list"}
   </span>
   <span class="text-[1.0625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100">
     {c.title}
@@ -50,7 +56,7 @@ const {
   <span class="line-clamp-2 text-[0.875rem] text-ink-500 dark:text-ink-400">
     {c.description}
   </span>
-  <span class="mt-auto pt-2 text-2xs font-medium text-ink-500 transition-colors group-hover:text-ink-900 dark:text-ink-400 dark:group-hover:text-ink-100">
+  <span class="mt-auto pt-2 text-xs font-medium text-ink-500 transition-colors group-hover:text-ink-900 dark:text-ink-400 dark:group-hover:text-ink-100">
     {formatCount(c.count, countNoun)} →
   </span>
 </a>

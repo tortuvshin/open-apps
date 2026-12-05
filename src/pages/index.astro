@@ -127,7 +127,7 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
   site={siteConfig}
 >
   <Hero
-    name={`Open-source ${itemPlural} and alternatives,`}
+    name={`Open-source ${itemPlural} and alternatives, `}
     tagline="reviewed."
     description={`Browse open-source ${itemPlural} you can run, study and contribute to, by stack and category, with notes on license and install.`}
     eyebrow={`A directory of real curated ${itemPlural}`}
@@ -208,7 +208,6 @@ const Plural = itemPlural.charAt(0).toUpperCase() + itemPlural.slice(1);
     pathPrefix={`/${slug}`}
     itemLabelPlural={itemPlural}
     itemNoun={{ singular: itemSingular, plural: itemPlural }}
-    heading="Browse by what they do"
     hrefFor={(categorySlug: string) => `/categories/${categorySlug}/`}
   />
   <CollectionTeaser

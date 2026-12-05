@@ -52,6 +52,12 @@ interface Props {
   layout?: boolean;
   /** Hide the sort select (e.g. when the page renders its own). */
   hide?: Array<'sort'>;
+  /**
+   * The directory's default order (`browse.defaultSort`, from the page
+   * model). Picking it drops `sort` from the URL. Default
+   * `recently-updated`.
+   */
+  defaultSort?: string;
 }
 
 const {
@@ -61,6 +67,7 @@ const {
   class: className = '',
   layout = true,
   hide = [],
+  defaultSort = 'recently-updated',
 } = Astro.props;
 
 function triggerLabel(group: FacetGroupModel): string {
@@ -81,20 +88,24 @@ const groups = groupModels.map((group) => ({
 }));
 ---
 
+{/* A labelled group, not `role="toolbar"`: a toolbar promises
+    arrow-key navigation between its controls, and these are ordinary
+    Tab stops. */}
 <div
   class:list={[layout && "flex flex-wrap items-center gap-2", className]}
-  role="toolbar"
+  role="group"
   aria-label="Filter items"
   data-refine-panel
   data-path-prefix={pathPrefix}
+  data-default-sort={defaultSort}
 >
     {groups.map((group) => <FilterGroupMenu {...group} />)}
 
     {!hide.includes("sort") && (
       <label class="relative">
         <span class="sr-only">Sort items</span>
-        <select name="sort" class="h-9 cursor-pointer appearance-none border py-1.5 pl-3 pr-8 text-[0.8125rem] font-medium">
-          {SORT_OPTIONS.map((option) => <option value={option.value} selected={(initial.sort ?? "recently-updated") === option.value}>{option.label}</option>)}
+        <select name="sort" class="h-11 cursor-pointer appearance-none border py-1.5 pl-3 pr-8 text-[0.8125rem] font-medium sm:h-9">
+          {SORT_OPTIONS.map((option) => <option value={option.value} selected={(initial.sort ?? defaultSort) === option.value}>{option.label}</option>)}
         </select>
         <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" class="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-ink-400" fill="currentColor">
           <path d="M4.22 6.22a.75.75 0 0 1 1.06 0L8 8.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 7.28a.75.75 0 0 1 0-1.06Z"/>
@@ -189,10 +200,16 @@ const groups = groupModels.map((group) => ({
       // Put focus back on the trigger so keyboard users keep their place.
       parts(openGroup).trigger?.focus();
     });
+    const defaultSort = panel.dataset.defaultSort || "recently-updated";
     document.querySelector<HTMLSelectElement>('select[name="sort"]')?.addEventListener("change", (event) => {
       const params = new URLSearchParams(location.search);
-      params.set("sort", (event.target as HTMLSelectElement).value);
+      const value = (event.target as HTMLSelectElement).value;
+      // The default order is the bare URL, so the prerendered pages
+      // (and their canonical URLs) serve it.
+      if (value === defaultSort) params.delete("sort");
+      else params.set("sort", value);
       params.delete("page");
+      // `/apps/`, not `/apps`: the slashless path is only a redirect.
       const base = pathPrefix.endsWith("/") ? pathPrefix : `${pathPrefix}/`;
       go(params.toString() ? `${base}?${params}` : base);
     });

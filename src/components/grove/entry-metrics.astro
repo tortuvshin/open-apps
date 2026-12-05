@@ -1,20 +1,36 @@
 ---
 /** Stars · last push · licence, with icons. Renders nothing when all are missing. */
-import { formatRelative, formatStars } from '@grove-dev/core';
+import { formatRelative, formatStars, isDetectedLicense, licenseDisplay } from '@grove-dev/core';
 
 interface Props {
   stars?: number;
   pushedAt?: string;
+  /** SPDX id or a display label; placeholders are dropped. */
   license?: string;
+  /**
+   * Every license of the entry, shown together ("AGPL-3.0 · MIT"). Wins
+   * over `license`: a dual- or open-core-licensed entry is not its first
+   * license alone.
+   */
+  licenses?: string[];
   /** Top border, for the foot of a card. */
   bordered?: boolean;
 }
-const { stars, pushedAt, license, bordered = false } = Astro.props;
+const { stars, pushedAt, bordered = false } = Astro.props;
+// GitHub's placeholders (NOASSERTION, OTHER…) say nothing useful here.
+const licenseLabels = [
+  ...new Set(
+    (Astro.props.licenses?.length ? Astro.props.licenses : [Astro.props.license])
+      .filter((id): id is string => isDetectedLicense(id))
+      .map((id) => licenseDisplay(id)),
+  ),
+];
+const license = licenseLabels.length > 0 ? licenseLabels.join(' · ') : undefined;
 const starsText = typeof stars === 'number' && stars > 0 ? formatStars(stars) : undefined;
 const pushedText = pushedAt ? formatRelative(pushedAt) : undefined;
 ---
 {(starsText || pushedText || license) && (
-  <p class:list={["m-0 mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-2xs text-muted-foreground", bordered && "border-t border-border pt-3"]}>
+  <p class:list={["m-0 mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground", bordered && "border-t border-border pt-3"]}>
     {starsText && (
       <span class="inline-flex items-center gap-1 tabular-nums" title={`${stars?.toLocaleString('en')} GitHub stars`}>
         <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" fill="currentColor" class="text-warning"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path></svg>
@@ -30,7 +46,7 @@ const pushedText = pushedAt ? formatRelative(pushedAt) : undefined;
     {license && (
       <span class="inline-flex items-center gap-1">
         <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.75v12.5M3.25 4.25h9.5M4.75 4.25 2.5 9a2.25 2.25 0 0 0 4.5 0L4.75 4.25ZM11.25 4.25 9 9a2.25 2.25 0 0 0 4.5 0l-2.25-4.75ZM5.5 14.25h5"></path></svg>
-        {license}
+        <span><span class="sr-only">{licenseLabels.length > 1 ? 'Licenses: ' : 'License: '}</span>{license}</span>
       </span>
     )}
   </p>

@@ -1,0 +1,103 @@
+---
+/**
+ * RecordRelations.astro
+ *
+ * The record's relations to subjects, one line per relation type —
+ * "Alternative to Notion, Miro" — under the header. Each subject links
+ * to its hub collection when one exists, so a reader who came for one
+ * alternative can reach the page that compares all of them. Without a
+ * hub the subject renders as plain text: a link to the vendor would
+ * send the reader away from the directory at the top of the page.
+ *
+ * Where each claim comes from is visible, not hidden in a `title`: a
+ * "Sources" disclosure lists, per subject, the evidence type (the
+ * project's own words, a repository topic, or the curator's
+ * comparison), the quote, the link and the date it was checked.
+ *
+ * Renders nothing when the record has no relations.
+ */
+import siteConfig from '@grove/generated/site-config.json';
+import type { RecordContextModel } from '@grove-dev/astro/server';
+import { formatDate } from '@grove-dev/core';
+
+interface Props {
+  relations: RecordContextModel['relations'];
+}
+
+const { relations } = Astro.props;
+const locale = (siteConfig as { locale?: string }).locale || 'en-US';
+
+const EVIDENCE_LABELS: Record<string, string> = {
+  'self-described': "The project's own words",
+  'repo-topic': 'Repository topic',
+  editorial: "The curator's comparison",
+};
+
+// One line per relation type, subjects in record order.
+const groups: Array<{ label: string; items: RecordContextModel['relations'] }> = [];
+for (const relation of relations) {
+  const group = groups.find((g) => g.label === relation.label);
+  if (group) group.items.push(relation);
+  else groups.push({ label: relation.label, items: [relation] });
+}
+const withEvidence = relations.filter((r) => r.evidence);
+---
+
+{relations.length > 0 && (
+  <div class="mb-8" data-record-relations>
+    <ul class="m-0 flex list-none flex-col gap-1 p-0 text-sm text-muted-foreground" aria-label="Related products">
+      {groups.map((group) => (
+        <li class="m-0">
+          <span>{group.label} </span>
+          {group.items.map((relation, i) => (
+            <>
+              {relation.hub ? (
+                <a href={relation.hub.url} class="font-medium text-foreground underline-offset-2 hover:underline">
+                  {relation.subject.name}
+                </a>
+              ) : (
+                <span class="font-medium text-foreground">{relation.subject.name}</span>
+              )}
+              {i < group.items.length - 1 ? ", " : ""}
+            </>
+          ))}
+        </li>
+      ))}
+    </ul>
+    {withEvidence.length > 0 && (
+      <details class="mt-1.5 text-sm">
+        <summary class="cursor-pointer text-xs font-medium uppercase tracking-wider text-muted-foreground hover:text-foreground">
+          Sources
+        </summary>
+        <ul class="m-0 mt-2 flex list-none flex-col gap-2 p-0">
+          {withEvidence.map((relation) => (
+            <li class="m-0 rounded-[var(--radius-lg)] border border-border bg-card px-3 py-2">
+              <p class="m-0 text-foreground">
+                <span class="font-medium">{relation.label} {relation.subject.name}</span>
+                <span class="text-muted-foreground"> · {EVIDENCE_LABELS[relation.evidence!.type] ?? relation.evidence!.type}</span>
+              </p>
+              {relation.evidence!.quote && (
+                <blockquote class="m-0 mt-1 border-l-2 border-border pl-2 text-muted-foreground">
+                  “{relation.evidence!.quote}”
+                </blockquote>
+              )}
+              {(relation.evidence!.url || relation.evidence!.checkedAt) && (
+                <p class="m-0 mt-1 text-xs text-muted-foreground">
+                  {relation.evidence!.url && (
+                    <a href={relation.evidence!.url} target="_blank" rel="noopener" class="text-inherit underline-offset-2 hover:underline">
+                      {relation.evidence!.url.replace(/^https?:\/\//, "")}
+                    </a>
+                  )}
+                  {relation.evidence!.url && relation.evidence!.checkedAt && " · "}
+                  {relation.evidence!.checkedAt && (
+                    <>Checked <time datetime={relation.evidence!.checkedAt}>{formatDate(relation.evidence!.checkedAt, locale)}</time></>
+                  )}
+                </p>
+              )}
+            </li>
+          ))}
+        </ul>
+      </details>
+    )}
+  </div>
+)}

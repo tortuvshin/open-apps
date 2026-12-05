@@ -89,12 +89,8 @@ const statParts: string[] = [
   ...(stats.totalOwners !== undefined && stats.totalOwners > 0
     ? [`${compact(stats.totalOwners)} owners`]
     : []),
-  // `compact` stops at "k" ("3375k"); the directory-wide star total
-  // runs into the millions.
   ...(stats.totalStars !== undefined && stats.totalStars > 0
-    ? [
-        `${stats.totalStars >= 1_000_000 ? `${(stats.totalStars / 1_000_000).toFixed(1)}M` : compact(stats.totalStars)} stars`,
-      ]
+    ? [`${compact(stats.totalStars)} stars`]
     : []),
 ];
 
@@ -128,7 +124,7 @@ const primaryCta: CTA | undefined = ctas.find((c) => c.variant === 'primary') ??
           {eyebrow}
           {eyebrowBadge && (
             <span
-              class="inline-flex items-center rounded-full border border-warning/30 bg-warning/10 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-warning"
+              class="inline-flex items-center rounded-full border border-warning/30 bg-warning/10 px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-warning"
               aria-label={eyebrowBadge}
             >
               {eyebrowBadge}
@@ -142,7 +138,7 @@ const primaryCta: CTA | undefined = ctas.find((c) => c.variant === 'primary') ??
         class="m-0 mt-5 max-w-[820px] animate-fade-in-up text-balance text-[clamp(44px,5vw,64px)] font-[650] leading-[1.08] tracking-[-0.035em] text-ink-900 dark:text-ink-100"
         style="animation-delay: 0.05s;"
       >
-        <span class="block">{name}</span>{' '}
+        <span class="block">{name}</span>
         <span class="block">{tagline}</span>
       </h1>
 
@@ -182,7 +178,7 @@ const primaryCta: CTA | undefined = ctas.find((c) => c.variant === 'primary') ??
         </label>
         <button
           type="submit"
-          class="inline-flex h-[46px] shrink-0 cursor-pointer items-center justify-center rounded-lg border border-transparent bg-primary px-5 text-[15px] font-medium leading-none text-primary-foreground outline-none transition-colors hover:bg-primary/90 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35"
+          class="inline-flex h-[46px] shrink-0 cursor-pointer items-center justify-center rounded-lg border border-transparent bg-primary px-5 text-[15px] font-medium leading-none text-primary-foreground transition-colors hover:bg-primary/90"
         >
           Search
         </button>
@@ -217,7 +213,7 @@ const primaryCta: CTA | undefined = ctas.find((c) => c.variant === 'primary') ??
         <div class="mt-8">
           <a
             href={primaryCta.href}
-            class="inline-flex h-11 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius)] border border-transparent bg-primary px-5 text-[15px] font-medium leading-none text-primary-foreground outline-none transition-colors hover:bg-primary/90 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35"
+            class="inline-flex h-11 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius)] border border-transparent bg-primary px-5 text-[15px] font-medium leading-none text-primary-foreground transition-colors hover:bg-primary/90"
             {...(primaryCta.external ? { target: "_blank", rel: "noopener" } : {})}
             data-event="hero_cta_click"
             data-event-source="hero"
@@ -231,7 +227,7 @@ const primaryCta: CTA | undefined = ctas.find((c) => c.variant === 'primary') ??
         </div>
       )}
 
-      {/* Social proof under the CTA — press, contributors, stars. */}
+      {/* Social proof under the CTA — see HeroProof. */}
       <slot name="proof" />
     </div>
   </Container>

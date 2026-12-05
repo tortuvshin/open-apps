@@ -12,7 +12,7 @@ interface Props {
 const {
   itemLabel = 'item',
   itemsLabel = 'items',
-  browseHref = '/items',
+  browseHref = '/items/',
   submitHref = '/submit/',
   class: className = '',
 } = Astro.props;
@@ -22,7 +22,7 @@ const {
   <div class="mx-auto w-full max-w-container px-5 sm:px-7">
     <div class="rounded-[calc(var(--radius)+0.25rem)] border border-border bg-card px-6 py-7 sm:flex sm:items-center sm:justify-between sm:gap-10 sm:px-8 sm:py-8 dark:border-ink-800">
       <div class="max-w-2xl">
-        <p class="m-0 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400">Keep the directory useful</p>
+        <p class="m-0 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400">Keep the directory useful</p>
         <h2 id="grove-final-cta-heading" class="m-0 mt-1.5 text-[1.5rem] font-semibold tracking-tight text-ink-900 sm:text-[1.75rem] dark:text-ink-100">
           Know {itemLabel === "app" ? "an" : "a"} {itemLabel} that belongs here?
         </h2>

@@ -1,6 +1,8 @@
-# Optional per-stack search copy, read by `src/pages/stacks/[name].astro`:
-#   seoTitle     <title> override        (default: the heading)
-#   heading      H1 override             (default: "Open Source {name} Apps")
+# Optional per-stack search copy, read by Grove's stack page model and
+# `src/components/grove/taxonomy-list.astro`:
+#   seoTitle     <title> override        (default: the heading, else "Apps built with {name} on Open App Scout")
+#   heading      H1 override             (default: "Open Source {name} Apps"; set it on an
+#                                         indexable term so the <title> carries it too)
 #   description  lede + meta description (default: a generic stack sentence)
 - id: flutter
   name: Flutter

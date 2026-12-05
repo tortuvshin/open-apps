@@ -51,7 +51,7 @@ const {
   id,
   eyebrow = 'Collections',
   title = 'Collections',
-  description = 'Curated and generated directories of related items.',
+  description = 'Side-by-side alternatives, hand-picked shortlists and live rankings.',
   viewAllHref,
   viewAllLabel = 'View all',
   emptyLabel = 'No collections yet.',
@@ -74,7 +74,7 @@ const headerActions = Astro.slots.has('header-actions');
           {viewAllHref && (
             <a
               href={viewAllHref}
-              class="text-2xs font-medium text-ink-500 transition-colors hover:text-ink-900 sm:inline dark:text-ink-400 dark:hover:text-ink-100"
+              class="text-xs font-medium text-ink-500 transition-colors hover:text-ink-900 sm:inline dark:text-ink-400 dark:hover:text-ink-100"
             >
               {viewAllLabel} →
             </a>

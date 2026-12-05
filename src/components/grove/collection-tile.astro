@@ -1,0 +1,84 @@
+---
+/**
+ * CollectionTile — one collection as a card: kind, title, a one-line
+ * takeaway, faces of the entries inside and the review date. Used on
+ * /collections/ and for "Related collections" on a collection page.
+ * Takes a tile from `getCollectionTiles`.
+ */
+import type { CollectionTile } from '@grove-dev/astro/server';
+
+interface Props {
+  tile: CollectionTile;
+  headingLevel?: 'h2' | 'h3';
+  /** Small label above the title, e.g. the reader's intent. */
+  label?: string;
+  eventSource?: string;
+}
+
+const { tile, headingLevel: Heading = 'h3', label, eventSource = 'collection_index' } = Astro.props;
+const faces = tile.faces.slice(0, 5);
+const extra = Math.max(0, tile.count - faces.length);
+const names = tile.examples.slice(0, 2).map((e) => e.title);
+const namesText = names.length
+  ? `${names.join(', ')}${tile.count > names.length ? ` and ${tile.count - names.length} more` : ''}`
+  : '';
+const reviewedText = tile.reviewedAt
+  ? new Date(tile.reviewedAt).toLocaleDateString('en', {
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric',
+      timeZone: 'UTC',
+    })
+  : undefined;
+---
+
+<a
+  href={tile.url}
+  data-event="collection_card_click"
+  data-event-source={eventSource}
+  data-event-item={tile.slug}
+  class="group flex h-full min-w-0 flex-col rounded-[var(--radius-lg)] border border-border bg-card p-5 no-underline transition-[border-color,box-shadow,transform] hover:-translate-y-0.5 hover:border-ink-300 hover:shadow-md dark:hover:border-ink-700"
+>
+  <div class="flex items-center justify-between gap-3">
+    {tile.editorial ? (
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-success-subtle px-2 py-0.5 text-xs font-semibold text-success-fg">
+        <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true" fill="currentColor"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path></svg>
+        Editor's picks
+      </span>
+    ) : (
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-secondary px-2 py-0.5 text-xs font-semibold text-secondary-foreground">
+        {tile.intent === 'live' && <span class="h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true"></span>}
+        {tile.intent === 'alternatives' ? 'Alternatives' : tile.intent === 'curated' ? 'Curated list' : 'Live view'}
+      </span>
+    )}
+    <span class="text-xs tabular-nums text-muted-foreground">{tile.countLabel}</span>
+  </div>
+
+  {label && <p class="m-0 mt-4 text-xs font-medium uppercase tracking-wider text-muted-foreground">{label}</p>}
+  <Heading class:list={["m-0 text-[1.125rem] font-semibold leading-snug tracking-tight text-foreground group-hover:underline", label ? "mt-1" : "mt-4"]}>
+    {tile.title}
+  </Heading>
+  {tile.takeaway && (
+    <p class="m-0 mt-2 line-clamp-2 text-sm leading-relaxed text-muted-foreground">{tile.takeaway}</p>
+  )}
+
+  <div class="mt-auto flex items-center gap-3 pt-5">
+    {faces.length > 0 && (
+      <span class="flex shrink-0 -space-x-2" aria-hidden="true">
+        {faces.map((face) => (
+          <img src={face.avatarUrl} alt="" width="28" height="28" loading="lazy" decoding="async" class="h-7 w-7 rounded-full border-2 border-card bg-secondary object-cover" />
+        ))}
+        {extra > 0 && (
+          <span class="inline-flex h-7 min-w-7 items-center justify-center rounded-full border-2 border-card bg-secondary px-1 text-xs font-semibold tabular-nums text-secondary-foreground">+{extra}</span>
+        )}
+      </span>
+    )}
+    <span class="min-w-0 flex-1 truncate text-xs text-muted-foreground">{namesText}</span>
+  </div>
+  {reviewedText && (
+    <p class="m-0 mt-3 flex items-center justify-between border-t border-border pt-3 text-xs text-muted-foreground">
+      <span>Reviewed <time datetime={tile.reviewedAt}>{reviewedText}</time></span>
+      <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5">→</span>
+    </p>
+  )}
+</a>

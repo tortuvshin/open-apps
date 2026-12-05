@@ -35,7 +35,7 @@ const segments = languages.slice(0, maxSegments).map(([name, bytes]) => {
 
 {segments.length > 0 && (
   <div class="grove-langbreak mt-4 border-t border-ink-100 pt-4 dark:border-ink-800">
-    <h3 class="m-0 text-2xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400">
+    <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400">
       Code composition
     </h3>
     <div
@@ -51,7 +51,7 @@ const segments = languages.slice(0, maxSegments).map(([name, bytes]) => {
         />
       ))}
     </div>
-    <ul class="grove-langbreak-list mt-2 flex flex-wrap gap-x-3 gap-y-1 text-2xs text-ink-500 dark:text-ink-400">
+    <ul class="grove-langbreak-list mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-ink-500 dark:text-ink-400">
       {segments.map((s) => (
         <li class="inline-flex items-center gap-1">
           <span
