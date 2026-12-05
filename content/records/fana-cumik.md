@@ -39,7 +39,7 @@ bestFor:
   - Kotlin developers looking for a shipped Compose Multiplatform app that also compiles to Kotlin/Wasm for the browser.
 whyListed:
   - Tall webtoon strips are sliced from the image cache into tiles of at most 2048 px, so 900x16000 px chapters stay sharp instead of being downscaled by the GPU texture limit.
-  - Reader state is one shared ViewModel: webtoon scroll offsets and page indices are checkpointed to bundled SQLite, and the history list compacts many chapters into one row per series.
+  - "Reader state is one shared ViewModel: webtoon scroll offsets and page indices are checkpointed to bundled SQLite, and the history list compacts many chapters into one row per series."
   - The browser build is a real Kotlin/Wasm app on Cloudflare Pages with two same-origin proxy functions, so the desktop and Android builds talk to the API directly while the web build keeps working without CORS headers upstream.
 caveats:
   - The catalog is a client for the separate FanaCumik-API service, which scrapes third-party manga sites; what those sites host is outside the app's control.
