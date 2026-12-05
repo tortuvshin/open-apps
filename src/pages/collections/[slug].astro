@@ -12,7 +12,6 @@
  *     it is ranked when it ranks on activity, and links to the same
  *     slice of the directory.
  *   - The editor's verdict shows in full: on a hub it names each pick.
- *   - Logos are the records' own (`withOwnLogos`).
  *   - The page enters the header quick-find, with "X alternatives" as
  *     an alias for a hub.
  */
@@ -36,7 +35,6 @@ import {
   refreshedAt,
   splitBody,
 } from '../../lib/collection-guide';
-import { withOwnLogos } from '../../lib/logos';
 
 export async function getStaticPaths() {
   const collections = await loadCollections(process.cwd());
@@ -49,10 +47,7 @@ const collection = collections.find((c) => c.slug === slug);
 if (!collection) return Astro.redirect('/404');
 
 const allRecords = (records as { records: unknown[] }).records;
-const entries = withOwnLogos(
-  recordsToCollectionEntries(allRecords as never, siteConfig),
-  allRecords as { slug: string; logoUrl?: string }[],
-);
+const entries = recordsToCollectionEntries(allRecords as never, siteConfig);
 const model = getCollectionPageModel(collection, entries, collections, siteConfig);
 const body = splitBody(getCollectionBodyHtml(collection.content));
 const relatedTiles = getCollectionTiles(

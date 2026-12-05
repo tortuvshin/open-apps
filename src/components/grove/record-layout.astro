@@ -15,7 +15,13 @@
  *   - `rail`        in the right rail, after Install and the facts,
  *                   before the table of contents
  *   - `afterBody`   after the article, before related records
+ *   - `related`     replaces the default `<RelatedRecords>` block
  *   - default       after the metadata panels at the end of the page
+ *
+ * Props: `factsInRail={false}` drops the rail's facts block when your
+ * header shows the fact strip on every screen size. `related` (heading,
+ * "More <Category> items" link, chip cap) passes through to
+ * `RelatedRecords`, which still renders nothing without a close match.
  *
  * Layout: on lg the rail sits to the right of the article, sticky —
  * Install and the facts first, then the table of contents. Below lg the
@@ -43,6 +49,23 @@ interface Props {
    * the notes block lists everything. Default true.
    */
   verdictInHeader?: boolean;
+  /**
+   * Show the facts block in the right rail on large screens. Set false
+   * when the `header` slot's `RecordHeader` shows the fact strip on
+   * every screen size (no `factsHiddenFrom`), so the facts appear once.
+   * Default true.
+   */
+  factsInRail?: boolean;
+  /**
+   * Options for the related block at the foot of the page: a heading
+   * over it, a closing link (e.g. to the record's category page), and a
+   * cap on "Featured in" chips. Ignored when the `related` slot is filled.
+   */
+  related?: {
+    heading?: string;
+    moreLink?: { href: string; label: string };
+    featuredLimit?: number;
+  };
 }
 
 const {
@@ -50,6 +73,8 @@ const {
   context,
   emptyBodyText = "This record doesn't have notes yet.",
   verdictInHeader = true,
+  factsInRail = true,
+  related = {},
 } = Astro.props;
 const { record, install, facts } = detail;
 const notes = verdictInHeader
@@ -60,7 +85,7 @@ const notes = verdictInHeader
       whyListed: detail.whyListed,
       caveats: detail.caveats,
     };
-const railFacts = facts.length > 0;
+const railFacts = factsInRail && facts.length > 0;
 const railInstall = install.length > 0;
 ---
 
@@ -160,7 +185,16 @@ const railInstall = install.length > 0;
 
     <slot name="afterBody" />
 
-    <RelatedRecords context={context} />
+    {Astro.slots.has("related") ? (
+      <slot name="related" />
+    ) : (
+      <RelatedRecords
+        context={context}
+        heading={related.heading}
+        moreLink={related.moreLink}
+        featuredLimit={related.featuredLimit}
+      />
+    )}
 
     {/* Metadata panels — full width below the article. */}
     <section class="mt-12 border-t border-border pt-8" aria-label="Project details">

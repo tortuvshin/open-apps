@@ -14,10 +14,6 @@ import Icon from './icon.astro';
  * Generic: no blueprint-specific terms. A "stack" here is just a
  * slug + display name + status; consumers derive both from their
  * own data.
- *
- * Open App Scout fork: `heading` and `lede` props (dropped in Grove
- * 1.8). As the /stacks/ page (level 1) the heading names what the page
- * lists, "Open source apps by stack", instead of "Browse by stack".
  */
 
 interface StackEntry {
@@ -54,17 +50,17 @@ interface Props {
    * (Home › Stacks) — the same trail as the page's JSON-LD.
    */
   breadcrumbs?: ReadonlyArray<{ href?: string; name: string }>;
-  /** Section heading. Default: "Browse by stack"; on the index page, "Open source {plural} by stack". */
+  /** Section heading. Default "Browse by stack". */
   heading?: string;
-  /** Copy under the heading. */
+  /** Line under the heading. Default "Pick a stack to see real {items} built with it." */
   lede?: string;
 }
 
 const {
   breadcrumbs,
-  stacks,
   heading,
   lede,
+  stacks,
   pathPrefix = '/',
   iconAliases,
   class: className = '',
@@ -115,12 +111,10 @@ function statusLabel(s: StackEntry['status']): string | null {
           id="grove-stackgrid-heading"
           class="m-0 mt-1 text-[1.5rem] sm:text-[1.625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100"
         >
-          {heading ?? (level === 1 ? `Open source ${itemLabelPlural} by stack` : 'Browse by stack')}
+          {heading ?? "Browse by stack"}
         </Heading>
         <p class="m-0 max-w-[60ch] text-[0.9375rem] text-ink-500 dark:text-ink-400">
-          {lede ?? (level === 1
-            ? `Pick a stack to see real, production ${itemLabelPlural} built with it — with source code you can run and study.`
-            : `Pick a stack to see real ${itemLabelPlural} built with it.`)}
+          {lede ?? `Pick a stack to see real ${itemLabelPlural} built with it.`}
         </p>
       </header>
     )}

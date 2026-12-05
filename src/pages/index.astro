@@ -41,7 +41,6 @@ import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { applySort, recordIndexable, recordIndexInput, runCollection } from "@grove-dev/core";
 import type { RecordIndexPolicy } from "@grove-dev/core";
-import { withOwnLogos } from "../lib/logos";
 import { HOME_TITLE } from "../lib/seo";
 import type { IndexRecord } from "@grove-dev/core";
 import Container from "../layouts/container.astro";
@@ -55,10 +54,9 @@ const { seo } = home;
 
 // ── Collections (teaser + the trending strip) ───────────────────
 const allCollections = await loadCollections(process.cwd());
-// Logos are the records' own, never the GitHub owner avatar.
-const entries = withOwnLogos(
-  recordsToCollectionEntries((records as { records: unknown[] }).records as never, siteConfig),
-  (records as { records: { slug: string; logoUrl?: string }[] }).records,
+const entries = recordsToCollectionEntries(
+  (records as { records: unknown[] }).records as never,
+  siteConfig,
 );
 const collectionTeaser = getCollectionTeaserModel(allCollections, entries, 3);
 

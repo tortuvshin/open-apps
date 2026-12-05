@@ -16,9 +16,11 @@
  * fills the panel from the collection files. The item whose `href` (or
  * a child's) prefixes the current path is marked `aria-current`.
  *
- * Open App Scout fork: the quick-find trigger (button, ⌘K / Ctrl+K and
- * `/`), which opens the Pagefind dialog in `src/lib/quick-find.ts`.
- * Everything else is the registry header.
+ * Header search: add `src/components/site/header-search.astro` and the
+ * header renders it at the start of its right-hand group on every page,
+ * with a `directoryPath` prop (the browse page, e.g. `/apps/`). Use it
+ * for a quick-find button; its own `<script>` ships with it. Without
+ * the file the header is unchanged. A `search` slot replaces it.
  */
 
 import { loadCollections } from '@grove-dev/astro/server';
@@ -90,6 +92,13 @@ const defaultNavItems = site.blueprintConfig
     ]
   : [];
 const navItems: NavItem[] = site.nav?.length ? site.nav : defaultNavItems;
+
+// The site's own header search, if it ships one (see the note above).
+// A glob, not an import, so a site without the file still builds.
+const headerSearchModules = import.meta.glob<{
+  default: (props: { directoryPath: string }) => unknown;
+}>('../components/site/header-search.astro', { eager: true });
+const HeaderSearch = Object.values(headerSearchModules)[0]?.default;
 
 // Resolve menus: explicit children, or the collection files for
 // `menu: "collections"` (loaded only when a nav item asks for them).
@@ -238,32 +247,9 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
     </nav>
 
     <div class="ml-auto flex items-center gap-2">
-      {/* Quick-find trigger. A plain button so the header has its final
-          size before any search code loads: Pagefind's modal, bundle and
-          index are fetched on first open (src/lib/quick-find.ts). */}
-      <button
-        type="button"
-        data-search-trigger
-        data-directory={directoryPath}
-        aria-haspopup="dialog"
-        aria-expanded="false"
-        aria-keyshortcuts="Meta+K Control+K /"
-        aria-label="Search apps, collections and categories"
-        title="Search (⌘K or /)"
-        class="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius)] border border-border bg-secondary p-0 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground pointer-coarse:h-11 pointer-coarse:w-11 aria-busy:cursor-progress lg:w-52 lg:justify-start lg:px-2.5"
-      >
-        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" class="shrink-0">
-          <circle cx="7" cy="7" r="4.75"></circle>
-          <path d="m10.5 10.5 3.5 3.5"></path>
-        </svg>
-        <span class="hidden lg:inline">Search</span>
-        <kbd
-          data-search-shortcut
-          aria-hidden="true"
-          class="ml-auto hidden h-5 min-w-5 items-center justify-center gap-0.5 rounded-[calc(var(--radius)-4px)] border border-border bg-background px-1.5 font-sans text-xs font-medium leading-none text-muted-foreground lg:inline-flex"
-        >⌘K</kbd>
-      </button>
-
+      <slot name="search">
+        {HeaderSearch && <HeaderSearch directoryPath={directoryPath} />}
+      </slot>
       <details class="group relative md:hidden" data-nav-menu>
         <summary class="inline-flex h-11 cursor-pointer list-none items-center justify-center gap-1.5 rounded-[var(--radius)] border border-border bg-secondary px-3 text-sm font-medium text-foreground hover:bg-accent [&::-webkit-details-marker]:hidden">
           <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"></path></svg>
@@ -382,38 +368,4 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
   });
   // In-page anchor scrolling and focus live in base-layout.astro, so
   // they work on pages that replace this header through its slot.
-
-  // Quick-find: the button, ⌘K / Ctrl+K from anywhere, and `/` when the
-  // user is not typing. Everything else lives in a chunk that is only
-  // imported on first open.
-  const searchTrigger = document.querySelector<HTMLButtonElement>("[data-search-trigger]");
-  if (searchTrigger) {
-    const isMac = /mac|iphone|ipad/i.test(navigator.userAgent);
-    if (!isMac) {
-      const hint = searchTrigger.querySelector("[data-search-shortcut]");
-      if (hint) hint.textContent = "Ctrl K";
-      searchTrigger.title = "Search (Ctrl+K or /)";
-    }
-    const openSearch = () =>
-      import("../lib/quick-find.ts")
-        .then(({ openQuickFind }) => openQuickFind(searchTrigger))
-        .catch(() => {
-          // No index (e.g. `astro dev`) or offline: the directory's own
-          // filter is the next best search.
-          window.location.href = searchTrigger.dataset.directory ?? "/";
-        });
-    const isTyping = (target: EventTarget | null) =>
-      target instanceof HTMLElement &&
-      (target.isContentEditable || !!target.closest("input, textarea, select"));
-    searchTrigger.addEventListener("click", openSearch);
-    document.addEventListener("keydown", (e) => {
-      if (e.defaultPrevented || e.isComposing || e.altKey || e.shiftKey) return;
-      const modK = (isMac ? e.metaKey : e.ctrlKey) && e.key.toLowerCase() === "k";
-      const slash = e.key === "/" && !e.metaKey && !e.ctrlKey && !isTyping(e.target);
-      if (!modK && !slash) return;
-      if (searchTrigger.getAttribute("aria-expanded") === "true") return;
-      e.preventDefault();
-      openSearch();
-    });
-  }
 </script>

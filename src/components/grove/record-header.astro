@@ -30,7 +30,7 @@
  * from static `[data-activity-tone]` rules in `system.css`.
  */
 import siteConfig from '@grove/generated/site-config.json';
-import type { RecordDetailModel } from '@grove-dev/astro/server';
+import { contributorsHref, type RecordDetailModel } from '@grove-dev/astro/server';
 import { withRef } from '@grove-dev/core';
 import { buttonClass } from '../../lib/classnames.ts';
 import Badge from '../ui/badge.astro';
@@ -84,15 +84,18 @@ const outbound =
   (siteConfig as { outbound?: { ref?: string | false; skipHosts?: string[] } }).outbound ?? {};
 const homepageHref = withRef(homepageUrl, outbound);
 const submittedBy = (record as { submittedBy?: string }).submittedBy;
+// "Submitted by" links to the contributors page wherever
+// `contributors.path` puts it.
+const contributorsPage = contributorsHref(siteConfig as { contributors?: { path?: string } });
+// The category pill reads the taxonomy name, not the id.
+const categoryText = detail.categoryLabel ?? category;
 const [primaryInstall, ...moreInstall] = install;
 const hasVerdict =
   verdict.bestFor.length > 0 || verdict.whyListed.length > 0 || verdict.caveats.length > 0;
 const pill = 'rounded-full px-2 py-0.5 text-xs font-medium';
 // Narrowed explicitly: sites without strictNullChecks do not narrow the
 // `reviewed` union.
-const unreviewed = review.reviewed
-  ? undefined
-  : (review as { href?: string; label: string });
+const unreviewed = review.reviewed ? undefined : (review as { href?: string; label: string });
 ---
 
 <header class="mb-8">
@@ -189,9 +192,9 @@ const unreviewed = review.reviewed
         {unreviewed.label}
       </span>
     )}
-    {category && (
+    {categoryText && (
       <span class:list={[pill, "border border-ink-200 text-ink-700 dark:border-ink-800 dark:text-ink-300"]}>
-        {category}
+        {categoryText}
       </span>
     )}
     {curationLabels.map((l) => (
@@ -199,7 +202,7 @@ const unreviewed = review.reviewed
     ))}
     {submittedBy && (
       <a
-        href={`/contributors/#${submittedBy.toLowerCase()}`}
+        href={`${contributorsPage}#${submittedBy.toLowerCase()}`}
         class="inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-0.5 pr-2 text-xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:text-ink-300"
         title={`Submitted by @${submittedBy}`}
         data-submitted-by={submittedBy}

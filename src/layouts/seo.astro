@@ -21,7 +21,8 @@
  * `noindex,follow`, so links on the page are still followed. By
  * default everything is indexable; noindex targets today are /submit,
  * /404, and /empty. `robots` sets the exact value instead. The 404 page
- * emits no canonical link (`canonical` overrides that).
+ * and every noindex page emit no canonical link (`canonical` overrides
+ * that).
  *
  * Any URL with a query string (`?q=`, `?sort=`, facet filters) is a
  * filtered view of a static page: the server sends the base page's
@@ -67,7 +68,8 @@ interface Props {
   robots?: string;
   /**
    * Emit `<link rel="canonical">`. Default: on, except on the 404 page —
-   * a canonical there would claim every missing URL is a real page.
+   * a canonical there would claim every missing URL is a real page —
+   * and on a noindex page.
    */
   canonical?: boolean;
   /** Extra JSON-LD payload (object) — typically SoftwareSourceCode on item pages. */
@@ -91,10 +93,10 @@ const {
 const robotsContent =
   robots ?? (noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large');
 const isNotFoundPage = /^\/404(?:\.html|\/)?$/.test(Astro.url.pathname);
-// Open App Scout fork: a page that asks not to be indexed names no
-// canonical either — "index this URL instead" and "do not index this"
-// are mixed signals on the same page. Filtered `?…` views still keep
-// the base page's canonical: their noindex is set at runtime below.
+// A page that asks not to be indexed names no canonical either: "index
+// this URL" and "do not index this" are mixed signals on one page.
+// Filtered `?…` views keep the base page's canonical — their noindex is
+// set at runtime, after this render.
 const emitCanonical = canonicalProp ?? (!isNotFoundPage && !/noindex/i.test(robotsContent));
 
 // `Astro.site` is required for canonical / OG / Twitter / JSON-LD URLs to

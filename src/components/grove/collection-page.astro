@@ -41,8 +41,7 @@ import type { CollectionPageModel, CollectionTile as Tile } from '@grove-dev/ast
  *     (`hasComparison`).
  *   - A live view's header says when the list was refreshed
  *     (`refreshedAt`), not reviewed.
- *   - Licenses, stacks and topics by name ("MIT License"), not by id;
- *     logos are the record's own, never the GitHub owner avatar.
+ *   - Licenses, stacks and topics by name ("MIT License"), not by id.
  *   - "Submit an app", not "Submit a app".
  */
 import records from '@grove/generated/records.json';
@@ -169,12 +168,9 @@ type PickRecord = {
 const recordsBySlug = new Map(
   (records as { records: PickRecord[] }).records.map((record) => [record.slug, record]),
 );
-// The record's own logo only: the entry's fallback, the GitHub owner
-// avatar, is often a photo or GitHub's grey placeholder.
-const logoFor = (slug: string) => recordsBySlug.get(slug)?.logoUrl;
 const faces = model.entries
-  .map((entry) => ({ slug: entry.slug, src: logoFor(entry.slug) }))
-  .filter((face) => face.src)
+  .filter((entry) => entry.avatarUrl)
+  .map((entry) => ({ slug: entry.slug, src: entry.avatarUrl }))
   .slice(0, 6);
 const licenseLabels = (ids: string[] | undefined) =>
   (ids ?? []).filter((id) => isDetectedLicense(id)).map((id) => taxonomyLabel('licenses', id.toLowerCase()));
@@ -327,7 +323,7 @@ const jumpLinks = [
                 return (
                   <li id={`pick-${entry.slug}`} class="m-0 scroll-mt-20 rounded-[var(--radius-lg)] border border-border bg-card p-4 sm:p-5">
                     <div class="flex items-start gap-3 sm:gap-4">
-                      <Avatar src={logoFor(entry.slug)} title={entry.title} size="lg" />
+                      <Avatar src={entry.avatarUrl} title={entry.title} size="lg" />
                       <div class="min-w-0 flex-1">
                         <h3 class="m-0 flex flex-wrap items-baseline gap-x-2 text-[1.1875rem] font-semibold leading-snug text-foreground">
                           <span class="tabular-nums text-muted-foreground">{i + 1}.</span>
@@ -398,7 +394,7 @@ const jumpLinks = [
               {model.entries.map((entry, i) => (
                 <li id={`pick-${entry.slug}`} class="group relative m-0 flex flex-col rounded-[var(--radius-lg)] border border-border bg-card p-4 transition-[border-color,box-shadow] focus-within:border-ring focus-within:ring-3 focus-within:ring-ring/35 hover:border-ink-300 hover:shadow-md dark:hover:border-ink-700">
                   <div class="flex items-start gap-3">
-                    <Avatar src={logoFor(entry.slug)} title={entry.title} />
+                    <Avatar src={entry.avatarUrl} title={entry.title} />
                     <div class="min-w-0 flex-1">
                       <h3 class="m-0 text-[1rem] font-semibold leading-snug text-foreground">
                         <a href={entry.url} class="text-foreground no-underline after:absolute after:inset-0 after:content-[''] focus-visible:underline focus-visible:outline-none group-hover:underline">{entry.title}</a>

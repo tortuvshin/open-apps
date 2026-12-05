@@ -15,7 +15,7 @@
  * or overridden per page with `gaId`. Omit both for privacy-first deployments.
  */
 import '../styles/system.css';
-import { derivePrimaryPalette } from '@grove-dev/astro/server';
+import { contributorsHref, derivePrimaryPalette } from '@grove-dev/astro/server';
 import Footer from './footer.astro';
 import Header from './header.astro';
 import Seo from './seo.astro';
@@ -106,6 +106,8 @@ interface Site {
     labelSingular?: string;
     labelPlural?: string;
   };
+  /** `contributors.path`: where the footer's "Community" link points. */
+  contributors?: { path?: string; showContributionCount?: boolean };
 }
 
 interface Props {
@@ -409,7 +411,7 @@ const favicon =
             ...(site.stats?.totalApps
               ? [{ label: "Browse all", href: directoryPath }]
               : []),
-            { label: "Community", href: "/contributors/" },
+            { label: "Community", href: contributorsHref(site) },
             ...(site.stats?.originalRepo
               ? [{ label: "View on GitHub", href: site.stats.originalRepo, external: true }]
               : []),

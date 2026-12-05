@@ -43,6 +43,8 @@ const breadcrumbs = [
     itemNoun={itemNoun}
     level={1}
     breadcrumbs={breadcrumbs}
+    heading={`Open source ${itemLabelPlural()} by stack`}
+    lede={`Pick a stack to see real, production ${itemLabelPlural()} built with it — with source code you can run and study.`}
     hrefFor={(stackSlug: string) => `/stacks/${stackSlug}/`}
   />
   <NextSteps divider={false} class="pt-8" />

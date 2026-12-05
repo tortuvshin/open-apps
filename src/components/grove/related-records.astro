@@ -11,27 +11,51 @@
  * "Featured in" lists only collections whose page is indexable. Similar
  * records link by name only; the description sits beside the link.
  *
- * Renders nothing when there is nothing to show.
+ * Renders nothing when there is nothing to show: no indexable
+ * collection, no sibling and no close match. The `moreLink` alone never
+ * makes the block render.
+ *
+ * Optional: `heading` titles the block (an `h2`; the group labels stay
+ * visually the same), `moreLink` adds a closing link such as "More Notes
+ * apps →" to the category page, and `featuredLimit` caps the
+ * "Featured in" chips.
  */
 import type { RecordContextModel } from '@grove-dev/astro/server';
 
 interface Props {
   context: RecordContextModel;
+  /** Heading over the whole block, e.g. "Explore similar apps". Default none. */
+  heading?: string;
+  /** Closing link under the block, e.g. `{ href: '/categories/notes/', label: 'More Notes apps' }`. */
+  moreLink?: { href: string; label: string };
+  /** Most "Featured in" chips to show. Default all. */
+  featuredLimit?: number;
 }
 
-const { context } = Astro.props;
-const featured = context.collectionMembership.filter((c) => c.indexable);
+const { context, heading, moreLink, featuredLimit } = Astro.props;
+const featured = context.collectionMembership.filter((c) => c.indexable).slice(0, featuredLimit);
 const similar = context.similarRecords;
 const hasAny =
   context.relatedRecords.length > 0 || featured.length > 0 || (similar?.records.length ?? 0) > 0;
+// Under a block heading the group labels become h3s, so the outline nests.
+const GroupHeading = heading ? 'h3' : 'h2';
 ---
 
 {hasAny && (
-  <section class="mt-12 border-t border-border pt-8" aria-label="Related">
+  <section
+    class="mt-12 border-t border-border pt-8"
+    aria-label={heading ? undefined : "Related"}
+    aria-labelledby={heading ? "related-records-heading" : undefined}
+  >
+    {heading && (
+      <h2 id="related-records-heading" class="m-0 mb-4 text-[1.25rem] font-semibold tracking-tight text-foreground">
+        {heading}
+      </h2>
+    )}
     {/* Collections are destinations, not reading: titles only, as chips. */}
     {featured.length > 0 && (
       <div class="flex flex-wrap items-center gap-2">
-        <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Featured in</h2>
+        <GroupHeading class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Featured in</GroupHeading>
         {featured.map((c) => (
           <a href={c.url} class="rounded-full border border-border bg-card px-3 py-1 text-[0.8125rem] font-medium text-foreground no-underline hover:border-ink-400">
             {c.title}
@@ -40,12 +64,12 @@ const hasAny =
       </div>
     )}
 
-    {context.relatedRecords.map((group) => (
-      <div class:list={[featured.length > 0 ? "mt-7" : ""]}>
+    {context.relatedRecords.map((group, index) => (
+      <div class:list={[featured.length > 0 || index > 0 ? "mt-7" : ""]}>
         <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-          <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          <GroupHeading class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             Other {group.label.toLowerCase().replace(/ to$/, 's to')} {group.subject.name}
-          </h2>
+          </GroupHeading>
           {group.hub && (
             <a href={group.hub.url} aria-label={`Compare them all: ${group.hub.title}`} class="text-sm font-medium text-foreground no-underline hover:underline">
               Compare them all →
@@ -70,9 +94,9 @@ const hasAny =
 
     {similar && similar.records.length > 0 && (
       <div class:list={[featured.length > 0 || context.relatedRecords.length > 0 ? "mt-7" : ""]}>
-        <h2 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <GroupHeading class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           {similar.label}
-        </h2>
+        </GroupHeading>
         <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {similar.records.map((r) => (
             <li class="m-0 flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3">
@@ -84,6 +108,14 @@ const hasAny =
           ))}
         </ul>
       </div>
+    )}
+
+    {moreLink && (
+      <p class="m-0 mt-6 text-sm">
+        <a href={moreLink.href} class="font-medium text-foreground underline decoration-border underline-offset-2 hover:decoration-foreground">
+          {moreLink.label} →
+        </a>
+      </p>
     )}
   </section>
 )}

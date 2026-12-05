@@ -160,6 +160,9 @@ export default defineConfig({
   contributors: { showContributionCount: false, path: "community/" },
 
   browse: {
+    title: "Open Source Apps by Category & Stack",
+    description:
+      "Real open-source apps you can run, study or contribute to, in one list. Filter by category, stack, platform and license, then open any app for details.",
     facets: ["category", "stack", "platform", "license", "tags"],
     // Reviewed apps first, then activity and stars, so the first page
     // is not just the most-starred repositories.
@@ -172,10 +175,10 @@ export default defineConfig({
   card: {
     signals: ["license", "platforms", "reviewed", "replaces"],
     updated: "stale",
-    // No GitHub owner avatar as a logo fallback: for many repositories
-    // it is a personal photo or GitHub's grey placeholder. A record
-    // without its own logo shows its initials.
-    ownerAvatar: false,
+    // A record without its own logo shows the GitHub owner's image
+    // (github.com/<owner>.png), usually the organization logo, on cards,
+    // collection entries and the app header.
+    ownerAvatar: true,
   },
 
   recordPage: {

@@ -8,19 +8,14 @@
  *     sibling lists only for those subjects.
  *   - Similar apps link only to pages offered to search engines, and
  *     never to apps for adult sites.
- *   - The editorial-review date shows only on a reviewed record: an
- *     unreviewed one's `reviewedAt` is an import timestamp.
- *   - "Submitted by" links to /community/, where contributors live.
  *   - A visible trail (Home / Apps / name), the same as the JSON-LD.
- *   - The header carries the facts strip on every viewport and no
- *     verdict: the notes are one block at the top of the reading
- *     column, so "Why it's listed" never appears twice and the rail
- *     starts beside the notes.
- *   - The category pill uses the category's name; the logo is the
- *     record's own or its initials, never the GitHub owner avatar.
- *   - "Explore similar apps" (`ExploreSimilar`) replaces Grove's related
- *     block: the comparison hub leads "Featured in", and an app Grove
- *     finds no close match for still gets apps from its category.
+ *   - The header carries the facts strip on every viewport (so the rail
+ *     drops its copy) and no verdict: the notes are one block at the top
+ *     of the reading column, so "Why it's listed" never appears twice
+ *     and the rail starts beside the notes.
+ *   - "Explore similar apps" (`ExploreSimilar`) fills the related slot:
+ *     the comparison hub leads "Featured in", and an app Grove finds no
+ *     close match for still gets apps from its category.
  *   - The page enters the header quick-find (Pagefind body + SearchMeta)
  *     with aliases people type: its search title, "X alternative", the
  *     stack and tags. Related apps, the rail and the details panels are
@@ -55,9 +50,7 @@ const model = getRecordDetailModel(
 if (!model) return Astro.redirect(`/${dirSlug}/`);
 const { record, itemSingular, seo } = model;
 const project = record.kind === 'project' ? record : undefined;
-
-// The review date belongs to a review.
-const detail = record.curation?.reviewed ? model : { ...model, reviewedAtLabel: null };
+const detail = model;
 
 type RecordRow = {
   slug: string;
@@ -93,14 +86,8 @@ const verifiedSubjects = new Set(relations.map((relation) => relation.subject.id
 const relatedRecords = fullContext.relatedRecords.filter((group) =>
   verifiedSubjects.has(group.subject.id),
 );
-// Grove's related block stays empty; `ExploreSimilar` renders it.
-const context = {
-  ...fullContext,
-  relations,
-  relatedRecords: [],
-  similarRecords: undefined,
-  collectionMembership: [],
-};
+// `ExploreSimilar` renders the related block (the `related` slot).
+const context = { ...fullContext, relations };
 
 const taxonomy = siteConfig.taxonomy;
 const termName = (terms: { id: string; name: string }[] | undefined, id: string | undefined) =>
@@ -147,18 +134,6 @@ const categoryLink =
     ? { url: `/categories/${record.category}/`, label: categoryName }
     : undefined;
 
-// The header renders "Submitted by" itself, linked to /contributors/;
-// this site's contributors page is /community/. The category pill gets
-// the category's name, and the logo is the record's own: Grove falls
-// back to the GitHub owner avatar, often a photo or GitHub's grey
-// placeholder, where the initials say more.
-const submittedBy = (record as { submittedBy?: string }).submittedBy;
-const headerDetail = {
-  ...detail,
-  category: categoryName ?? detail.category,
-  avatarSrc: project?.logoUrl ?? null,
-  ...(submittedBy ? { record: { ...detail.record, submittedBy: undefined } } : {}),
-};
 const breadcrumbs = [
   { href: '/', name: 'Home' },
   { href: `/${dirSlug}/`, name: `${(siteConfig.blueprintConfig?.labelPlural ?? 'apps').replace(/^./, (c) => c.toUpperCase())}` },
@@ -200,24 +175,11 @@ const searchMeta = {
 >
   <div data-pagefind-body={searchable ? "" : undefined}>
     {searchable && <SearchMeta type="App" meta={searchMeta} />}
-    <RecordLayout detail={detail} context={context} verdictInHeader={false}>
+    <RecordLayout detail={detail} context={context} verdictInHeader={false} factsInRail={false}>
       <Breadcrumb slot="header" items={breadcrumbs} class="mb-5" />
-      <RecordHeader slot="header" detail={headerDetail} showVerdict={false}>
-        {submittedBy && (
-          <a
-            slot="badges"
-            href={`/community/#${submittedBy.toLowerCase()}`}
-            class="inline-flex items-center gap-1.5 rounded-full border border-border py-0.5 pl-0.5 pr-2 text-xs font-medium text-ink-700 no-underline hover:border-ink-400 dark:text-ink-300"
-            title={`Submitted by @${submittedBy}`}
-            data-submitted-by={submittedBy}
-          >
-            <img src={`https://github.com/${submittedBy}.png?size=32`} alt="" width="16" height="16" loading="lazy" decoding="async" class="h-4 w-4 rounded-full" />
-            Submitted by @{submittedBy}
-          </a>
-        )}
-      </RecordHeader>
+      <RecordHeader slot="header" detail={detail} showVerdict={false} />
       <ExploreSimilar
-        slot="afterBody"
+        slot="related"
         collections={featuredIn}
         relatedRecords={relatedRecords}
         similar={similar}

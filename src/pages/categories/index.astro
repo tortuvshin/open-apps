@@ -42,6 +42,8 @@ const breadcrumbs = [
     itemNoun={itemNoun}
     level={1}
     breadcrumbs={breadcrumbs}
+    heading={`Open source ${itemLabelPlural()} by category`}
+    lede={`Find open-source ${itemLabelPlural()} by what they do, not by which stack they use.`}
     hrefFor={(categorySlug: string) => `/categories/${categorySlug}/`}
   />
   <NextSteps divider={false} class="pt-8" />

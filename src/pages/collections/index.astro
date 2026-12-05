@@ -18,13 +18,11 @@ import {
 import { runCollection } from '@grove-dev/core';
 import CollectionDirectory from '../../components/grove/collection-directory.astro';
 import BaseLayout from '../../layouts/base-layout.astro';
-import { withOwnLogos } from '../../lib/logos';
 
 const collections = await loadCollections(process.cwd());
-// Logos are the records' own, never the GitHub owner avatar.
-const entries = withOwnLogos(
-  recordsToCollectionEntries((records as { records: unknown[] }).records as never, siteConfig),
-  (records as { records: { slug: string; logoUrl?: string }[] }).records,
+const entries = recordsToCollectionEntries(
+  (records as { records: unknown[] }).records as never,
+  siteConfig,
 );
 const model = getCollectionIndexModel(collections, entries, siteConfig, {
   title: 'Open Source Alternatives to Popular Apps, Compared',

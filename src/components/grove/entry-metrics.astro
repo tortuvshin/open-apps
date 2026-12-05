@@ -1,6 +1,13 @@
 ---
 /** Stars · last push · licence, with icons. Renders nothing when all are missing. */
-import { formatRelative, formatStars, isDetectedLicense, licenseDisplay } from '@grove-dev/core';
+import siteConfig from '@grove/generated/site-config.json';
+import {
+  formatRelative,
+  formatStars,
+  isDetectedLicense,
+  licenseDisplay,
+  licenseDisplayLabel,
+} from '@grove-dev/core';
 
 interface Props {
   stars?: number;
@@ -17,12 +24,17 @@ interface Props {
   bordered?: boolean;
 }
 const { stars, pushedAt, bordered = false } = Astro.props;
+// A license reads by its taxonomy name when data/taxonomy/licenses.yml
+// gives one ("MIT License"), else by its SPDX spelling ("MIT").
+const licenseNames =
+  (siteConfig as { taxonomy?: { licenses?: Array<{ id: string; name?: string }> } }).taxonomy
+    ?.licenses ?? [];
 // GitHub's placeholders (NOASSERTION, OTHER…) say nothing useful here.
 const licenseLabels = [
   ...new Set(
     (Astro.props.licenses?.length ? Astro.props.licenses : [Astro.props.license])
       .filter((id): id is string => isDetectedLicense(id))
-      .map((id) => licenseDisplay(id)),
+      .map((id) => licenseDisplayLabel(licenseDisplay(id), licenseNames)),
   ),
 ];
 const license = licenseLabels.length > 0 ? licenseLabels.join(' · ') : undefined;
