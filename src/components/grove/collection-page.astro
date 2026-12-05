@@ -240,7 +240,7 @@ const jumpLinks = [
             <span class="inline-flex items-center gap-1.5 rounded-full bg-secondary px-2 py-0.5 font-semibold text-secondary-foreground">{isLive && <span class="h-1.5 w-1.5 rounded-full bg-success" aria-hidden="true"></span>}{finalEyebrow}</span>
           )}
         </p>
-        <Heading class="m-0 mt-2 text-[2rem] font-semibold leading-[1.1] tracking-tight text-foreground sm:text-[2.625rem]">{finalTitle}</Heading>
+        <Heading class="m-0 mt-2 type-page-title text-foreground">{finalTitle}</Heading>
         {verdictParts.lead && <p class="m-0 mt-4 text-[1.0625rem] leading-relaxed text-foreground sm:text-[1.125rem]">{verdictParts.lead}</p>}
         {verdictParts.rest && (
           <details class="group mt-2">
@@ -283,8 +283,8 @@ const jumpLinks = [
         )}
 
         {quickPicks.length > 0 && (
-          <section aria-labelledby="quick-picks" class="mb-10 max-w-[76ch] rounded-[var(--radius-lg)] border border-border bg-card p-4 sm:p-5">
-            <h2 id="quick-picks" class="m-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">Quick picks</h2>
+          <section aria-labelledby="quick-picks" class="mb-10 max-w-[76ch] p-4 sm:p-5 surface-card">
+            <h2 id="quick-picks" class="m-0 type-eyebrow text-muted-foreground">Quick picks</h2>
             <ul class="m-0 mt-3 flex list-none flex-col gap-2 p-0">
               {quickPicks.map((p) => (
                 <li class="m-0 text-[0.9375rem] leading-relaxed text-foreground">
@@ -299,7 +299,7 @@ const jumpLinks = [
         <slot name="intro" />
 
         <section id="entries" aria-labelledby="entries-heading" class="scroll-mt-20">
-          <h2 id="entries-heading" class="m-0 mb-4 text-[1.375rem] font-semibold tracking-tight text-foreground">
+          <h2 id="entries-heading" class="m-0 mb-4 type-section-title text-foreground">
             {editorial ? `The ${countText}` : `All ${countText}, ranked`}
           </h2>
 
@@ -321,7 +321,7 @@ const jumpLinks = [
                 const reviewedAt = record?.curation?.reviewed ? record.curation.reviewedAt : undefined;
                 const reviewedOn = dateText(reviewedAt);
                 return (
-                  <li id={`pick-${entry.slug}`} class="m-0 scroll-mt-20 rounded-[var(--radius-lg)] border border-border bg-card p-4 sm:p-5">
+                  <li id={`pick-${entry.slug}`} class="m-0 scroll-mt-20 p-4 sm:p-5 surface-card">
                     <div class="flex items-start gap-3 sm:gap-4">
                       <Avatar src={entry.avatarUrl} title={entry.title} size="lg" />
                       <div class="min-w-0 flex-1">
@@ -343,7 +343,7 @@ const jumpLinks = [
                       <div class="mt-4 grid gap-4 md:grid-cols-2">
                         {whyListed.length > 0 && (
                           <div>
-                            <h4 class="m-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">Why it is listed</h4>
+                            <h4 class="m-0 type-eyebrow text-muted-foreground">Why it's listed</h4>
                             <ul class="m-0 mt-2 flex list-disc flex-col gap-1 pl-5 text-sm leading-relaxed text-foreground">
                               {whyListed.map((line) => <li>{line}</li>)}
                             </ul>
@@ -351,7 +351,7 @@ const jumpLinks = [
                         )}
                         {caveats.length > 0 && (
                           <div>
-                            <h4 class="m-0 text-xs font-medium uppercase tracking-wider text-warning">Caveats</h4>
+                            <h4 class="m-0 type-eyebrow text-warning">Watch out for</h4>
                             <ul class="m-0 mt-2 flex list-disc flex-col gap-1 pl-5 text-sm leading-relaxed text-foreground">
                               {caveats.map((line) => <li>{line}</li>)}
                             </ul>
@@ -372,7 +372,7 @@ const jumpLinks = [
                         </a>
                       )}
                       {entry.repoHref && (
-                        <a href={entry.repoHref} rel="noopener" target="_blank" class={buttonClass('ghost', 'sm')} data-event="external_repo_click" data-event-source="collection_pick" data-event-item={entry.slug}>
+                        <a href={entry.repoHref} rel="noopener" target="_blank" class={buttonClass('secondary', 'sm')} data-event="external_repo_click" data-event-source="collection_pick" data-event-item={entry.slug}>
                           Source<span class="sr-only"> code of {entry.title}</span>
                         </a>
                       )}
@@ -392,7 +392,7 @@ const jumpLinks = [
           ) : (
             <ol class="m-0 grid list-none grid-cols-1 gap-3 p-0 md:grid-cols-2">
               {model.entries.map((entry, i) => (
-                <li id={`pick-${entry.slug}`} class="group relative m-0 flex flex-col rounded-[var(--radius-lg)] border border-border bg-card p-4 transition-[border-color,box-shadow] focus-within:border-ring focus-within:ring-3 focus-within:ring-ring/35 hover:border-ink-300 hover:shadow-md dark:hover:border-ink-700">
+                <li id={`pick-${entry.slug}`} class="group relative m-0 flex flex-col p-4 surface-card surface-link">
                   <div class="flex items-start gap-3">
                     <Avatar src={entry.avatarUrl} title={entry.title} />
                     <div class="min-w-0 flex-1">
@@ -430,7 +430,7 @@ const jumpLinks = [
 
         {model.faq.length > 0 && (
           <section id="faq" class="mt-12 max-w-[76ch]">
-            <h2 class="m-0 mb-4 text-[1.375rem] font-semibold tracking-tight text-foreground">Frequently asked questions</h2>
+            <h2 class="m-0 mb-4 type-section-title text-foreground">Frequently asked questions</h2>
             <dl class="m-0 flex flex-col gap-5">
               {model.faq.map((item) => (
                 <div>
@@ -446,8 +446,8 @@ const jumpLinks = [
       <aside class="hidden lg:block" data-pagefind-ignore>
         <div class="sticky top-20 flex flex-col gap-4">
           {jumpLinks.length > 1 && (
-            <nav aria-label="On this page" class="rounded-[var(--radius-lg)] border border-border bg-card p-3">
-              <p class="m-0 px-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">On this page</p>
+            <nav aria-label="On this page" class="p-3 surface-card">
+              <p class="m-0 px-2 type-eyebrow text-muted-foreground">On this page</p>
               <ul class="m-0 mt-2 flex list-none flex-col p-0">
                 {jumpLinks.map((link) => (
                   <li class="m-0"><a href={link.href} class="block rounded-[var(--radius)] px-2 py-1.5 text-sm text-foreground no-underline hover:bg-accent">{link.label}</a></li>

@@ -108,11 +108,11 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
 <BaseLayout title={seoTitle(pageName, siteConfig.name)} description={description} image={seo.image} jsonLd={jsonLd} site={siteConfig}>
   <section class="pt-10 pb-8 sm:pt-14 sm:pb-10">
     <Container>
-      <span class="text-2xs font-medium uppercase tracking-wider text-muted-foreground">Community</span>
-      <h1 class="m-0 mt-2 text-[1.875rem] font-semibold leading-tight tracking-tight text-foreground sm:text-[2.375rem]">
+      <span class="type-eyebrow text-muted-foreground">Community</span>
+      <h1 class="m-0 mt-2 type-page-title text-foreground">
         Help build {siteConfig.name}
       </h1>
-      <p class="m-0 mt-3 max-w-[64ch] text-[0.9375rem] leading-relaxed text-muted-foreground">
+      <p class="m-0 mt-3 type-lede">
         Every app page is a text file in a public GitHub repository. Adding an app, fixing a listing or
         reporting a broken link all happen there, and a maintainer reviews each change before it goes live.
         {repo && (
@@ -130,10 +130,10 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
   {helpItems.length > 0 && (
     <section aria-labelledby="how-to-help" class="pb-10 sm:pb-12">
       <Container>
-        <h2 id="how-to-help" class="m-0 mb-4 text-[1.25rem] font-semibold tracking-tight text-foreground">How to help</h2>
+        <h2 id="how-to-help" class="m-0 mb-4 type-section-title text-foreground">How to help</h2>
         <ul class="m-0 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-4">
           {helpItems.map((item) => (
-            <li class="m-0 flex flex-col gap-2 rounded-[var(--radius-lg)] border border-border bg-card p-4">
+            <li class="m-0 flex flex-col gap-2 p-4 surface-card">
               <h3 class="m-0 text-[1rem] font-semibold text-foreground">{item.title}</h3>
               <p class="m-0 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
               <div class="mt-auto flex flex-col items-start gap-2 pt-2">
@@ -164,7 +164,7 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
     <section aria-labelledby="recent-collaboration" class="pb-10 sm:pb-12">
       <Container>
         <header class="mb-4 flex flex-col gap-1">
-          <h2 id="recent-collaboration" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Recently merged</h2>
+          <h2 id="recent-collaboration" class="m-0 type-section-title text-foreground">Recently merged</h2>
           <p class="m-0 text-sm text-muted-foreground">
             The latest changes from contributors that went live on the site
             {formatDate(pullData?.generatedAt) && (
@@ -172,7 +172,7 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
             )}.
           </p>
         </header>
-        <ol class="m-0 list-none divide-y divide-border overflow-hidden rounded-[var(--radius-lg)] border border-border bg-card p-0">
+        <ol class="m-0 list-none divide-y divide-border overflow-hidden p-0 surface-card">
           {recentPulls.map((pull) => (
             <li class="relative m-0 flex items-start gap-3 px-3 py-3 transition-colors focus-within:bg-accent hover:bg-accent sm:px-4">
               {pull.avatarUrl && (
@@ -198,14 +198,14 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
     <section aria-labelledby="apps-added" class="pb-10 sm:pb-12">
       <Container>
         <header class="mb-4 flex flex-col gap-1">
-          <h2 id="apps-added" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Apps added by the community</h2>
+          <h2 id="apps-added" class="m-0 type-section-title text-foreground">Apps added by the community</h2>
           <p class="m-0 text-sm text-muted-foreground">
             {submittedByPeople.reduce((n, p) => n + p.items.length, 0)} apps were submitted by {submittedByPeople.length} people. Each app page credits who submitted it.
           </p>
         </header>
         <ul class="m-0 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {submittedByPeople.map((person) => (
-            <li id={person.id} class="m-0 flex scroll-mt-24 items-start gap-3 rounded-[var(--radius-lg)] border border-border bg-card p-3 target:border-ring target:ring-3 target:ring-ring/35">
+            <li id={person.id} class="m-0 flex scroll-mt-24 items-start gap-3 p-3 surface-card target:border-ring target:ring-3 target:ring-ring/35">
               <img src={`https://github.com/${person.login}.png?size=64`} alt="" width="32" height="32" loading="lazy" decoding="async" class="h-8 w-8 shrink-0 rounded-full border border-border" />
               <div class="min-w-0">
                 <a href={`https://github.com/${person.login}`} target="_blank" rel="noopener" class="text-sm font-semibold text-foreground no-underline hover:underline" data-event="contributor_click" data-event-source="apps_added">
@@ -228,7 +228,7 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
     <Container>
       <header class="mb-4 flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
         <div class="flex flex-col gap-1">
-          <h2 id="people" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">Everyone who has contributed</h2>
+          <h2 id="people" class="m-0 type-section-title text-foreground">Everyone who has contributed</h2>
           {total > 0 && (
             <p class="m-0 text-sm text-muted-foreground">
               {total} people have changes in the site's GitHub repository.
@@ -263,7 +263,7 @@ const jsonLd = ((seo.jsonLd ?? []) as LdNode[]).map((node) => {
                   href={href}
                   target="_blank"
                   rel="noopener"
-                  class="group flex min-w-0 items-center gap-2 rounded-[var(--radius)] border border-border bg-card px-2 py-1.5 no-underline outline-none transition-colors hover:border-ink-300 focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35 dark:hover:border-ink-700"
+                  class="group flex min-w-0 items-center gap-2 px-2 py-1.5 surface-card surface-link outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/35"
                   data-event="contributor_click"
                   data-event-source="contributors_page"
                 >

@@ -210,7 +210,7 @@ const starsLabel = typeof stars === 'number' ? compact(stars) : null;
                     {menu.groups ? (
                       menu.groups.map((group) => (
                         <div class="px-1 pb-1 pt-1.5">
-                          <p class="m-0 px-2 pb-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">{group.label}</p>
+                          <p class="m-0 px-2 pb-1 type-eyebrow text-muted-foreground">{group.label}</p>
                           <ul class:list={["m-0 grid list-none gap-0 p-0", group.items.length > 3 ? "grid-cols-2" : "grid-cols-1"]}>
                             {group.items.map((item) => (
                               <li>

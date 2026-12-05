@@ -128,7 +128,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
     >
       <h2
         id="sidebar-activity-title"
-        class="grove-card-title m-0 mb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-3 type-eyebrow text-muted-foreground"
       >
         Activity
       </h2>
@@ -228,7 +228,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
     >
       <h2
         id="sidebar-freshness-title"
-        class="grove-card-title m-0 mb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-3 type-eyebrow text-muted-foreground"
       >
         Freshness
       </h2>
@@ -324,14 +324,14 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
     >
       <h2
         id="sidebar-ecosystem-title"
-        class="grove-card-title m-0 mb-3 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-3 type-eyebrow text-muted-foreground"
       >
         Ecosystem
       </h2>
 
       {stacks.length > 0 && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Stack</h3>
+          <h3 class="m-0 mb-1.5 type-eyebrow text-muted-foreground">Stack</h3>
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {stacks.map((s) => (
               <li>
@@ -347,7 +347,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
 
       {platforms.length > 0 && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Platforms</h3>
+          <h3 class="m-0 mb-1.5 type-eyebrow text-muted-foreground">Platforms</h3>
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {platforms.map((p) => (
               <li class="inline-flex items-center gap-1.5 rounded-full border border-ink-200 py-0.5 pl-1.5 pr-2 text-xs font-medium text-ink-700 dark:border-ink-800 dark:text-ink-300">
@@ -361,7 +361,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
 
       {category && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Category</h3>
+          <h3 class="m-0 mb-1.5 type-eyebrow text-muted-foreground">Category</h3>
           <a href={`/categories/${category}/`} class="rounded-full bg-secondary px-2 py-0.5 text-xs font-medium text-secondary-foreground no-underline">
             {taxonomyLabel("categories", category)}
           </a>
@@ -370,7 +370,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
 
       {tags.length > 0 && (
         <div class="mb-3">
-          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Tags</h3>
+          <h3 class="m-0 mb-1.5 type-eyebrow text-muted-foreground">Tags</h3>
           <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
             {tags.map((t) => (
               <li>
@@ -385,7 +385,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
 
       {contributionSignals.length > 0 && (
         <div>
-          <h3 class="m-0 mb-1.5 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">Repository hygiene</h3>
+          <h3 class="m-0 mb-1.5 type-eyebrow text-muted-foreground">Repository hygiene</h3>
           <ul class="m-0 flex list-none flex-col gap-1 p-0 text-sm">
             {contributionSignals.map((s) => (
               <li class="inline-flex items-center gap-1.5 text-ink-700 dark:text-ink-200">
@@ -425,7 +425,7 @@ const siteOrigin = new URL((siteConfig as { siteUrl?: string }).siteUrl ?? 'http
     >
       <h2
         id="sidebar-source-title"
-        class="grove-card-title m-0 mb-1.5 text-xs font-semibold uppercase tracking-wider text-ink-500 dark:text-ink-400"
+        class="grove-card-title m-0 mb-1.5 type-eyebrow text-muted-foreground"
       >
         Source
       </h2>

@@ -84,11 +84,11 @@ const reviewedText = (date?: string) =>
 <section class="border-b border-border pb-6 pt-8 sm:pb-8 sm:pt-10">
   <Container>
     <div class="max-w-[60ch]">
-      <p class="m-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+      <p class="m-0 type-eyebrow text-muted-foreground">
         {tiles.length} {tiles.length === 1 ? 'collection' : 'collections'}{typeof covered === 'number' && covered > 0 ? ` · ${covered} ${itemsLabel}` : ''}
       </p>
-      <h1 class="m-0 mt-2 text-[2rem] font-semibold leading-tight tracking-tight text-foreground sm:text-[2.625rem]">{title}</h1>
-      {description && <p class="m-0 mt-3 text-[1.0625rem] leading-relaxed text-muted-foreground">{description}</p>}
+      <h1 class="m-0 mt-2 type-page-title text-foreground">{title}</h1>
+      {description && <p class="m-0 mt-3 type-lede">{description}</p>}
       {sections.length > 1 && (
         <nav aria-label="Collection groups" class="mt-4">
           <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
@@ -118,11 +118,11 @@ const reviewedText = (date?: string) =>
           between the takeaway and the button. */}
       <article class:list={["grid overflow-hidden rounded-[var(--radius-lg)] border border-border bg-card", featured.examples.length > 0 && "lg:grid-cols-2"]}>
         <div class="flex min-w-0 flex-col justify-center p-6 sm:p-8">
-          <p class="m-0 flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+          <p class="m-0 flex items-center gap-2 type-eyebrow text-muted-foreground">
             <span class="inline-flex items-center rounded-full bg-success-subtle px-2 py-0.5 font-semibold normal-case tracking-normal text-success-fg">Featured</span>
             Editor's picks
           </p>
-          <h2 id="featured-heading" class="m-0 mt-4 text-[1.625rem] font-semibold leading-tight tracking-tight text-foreground sm:text-[2rem]">
+          <h2 id="featured-heading" class="m-0 mt-4 type-section-title text-foreground">
             <a href={featured.url} class="text-foreground no-underline hover:underline">{featured.title}</a>
           </h2>
           {featured.takeaway && <p class="m-0 mt-4 max-w-[58ch] text-[0.9375rem] leading-relaxed text-foreground">{featured.takeaway}</p>}
@@ -136,7 +136,7 @@ const reviewedText = (date?: string) =>
         </div>
         {featured.examples.length > 0 && (
           <div class="min-w-0 border-t border-border bg-surface-sunken p-4 sm:p-6 lg:border-l lg:border-t-0">
-            <h3 class="m-0 px-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">Quick picks</h3>
+            <h3 class="m-0 px-2 type-eyebrow text-muted-foreground">Quick picks</h3>
             <ol class="m-0 mt-2 flex list-none flex-col p-0">
               {featured.examples.map((ex, i) => (
                 <li class="m-0">
@@ -167,7 +167,7 @@ const reviewedText = (date?: string) =>
 {sections.map((section) => (
   <section id={section.intent} aria-labelledby={`${section.intent}-heading`} class="pt-12">
     <Container>
-      <h2 id={`${section.intent}-heading`} class="m-0 text-[1.375rem] font-semibold tracking-tight text-foreground">
+      <h2 id={`${section.intent}-heading`} class="m-0 type-section-title text-foreground">
         {section.title}
       </h2>
       {section.description && <p class="m-0 mt-1 text-sm leading-relaxed text-muted-foreground">{section.description}</p>}

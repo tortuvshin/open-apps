@@ -37,7 +37,7 @@ const reviewedText = tile.reviewedAt
   data-event="collection_card_click"
   data-event-source={eventSource}
   data-event-item={tile.slug}
-  class="group flex h-full min-w-0 flex-col rounded-[var(--radius-lg)] border border-border bg-card p-5 no-underline transition-[border-color,box-shadow,transform] hover:-translate-y-0.5 hover:border-ink-300 hover:shadow-md dark:hover:border-ink-700"
+  class="group flex h-full min-w-0 flex-col p-5 surface-card surface-link"
 >
   <div class="flex items-center justify-between gap-3">
     {tile.editorial ? (
@@ -54,7 +54,7 @@ const reviewedText = tile.reviewedAt
     <span class="text-xs tabular-nums text-muted-foreground">{tile.countLabel}</span>
   </div>
 
-  {label && <p class="m-0 mt-4 text-xs font-medium uppercase tracking-wider text-muted-foreground">{label}</p>}
+  {label && <p class="m-0 mt-4 type-eyebrow text-muted-foreground">{label}</p>}
   <Heading class:list={["m-0 text-[1.125rem] font-semibold leading-snug tracking-tight text-foreground group-hover:underline", label ? "mt-1" : "mt-4"]}>
     {tile.title}
   </Heading>

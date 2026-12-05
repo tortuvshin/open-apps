@@ -39,10 +39,10 @@ const introHtml = getPageContentHtml('licenses/index');
     <div class="mx-auto w-full max-w-container px-5 sm:px-7">
       <header class="mb-8">
         <Breadcrumb items={model.breadcrumbs} class="mb-3" />
-        <h1 class="m-0 text-[1.875rem] font-semibold tracking-tight text-foreground sm:text-[2.125rem]">
+        <h1 class="m-0 type-page-title text-foreground">
           {model.heading}
         </h1>
-        <p class="m-0 mt-3 max-w-[64ch] text-[0.9375rem] leading-relaxed text-muted-foreground">
+        <p class="m-0 mt-3 type-lede">
           {`Every license used by ${itemLabelPlural()} in this directory, grouped by what it asks of you when you change or share the software.`}
         </p>
         {introHtml && <div class="grove-prose mt-6 max-w-[72ch]" set:html={introHtml} />}
@@ -66,7 +66,7 @@ const introHtml = getPageContentHtml('licenses/index');
                   <li class="m-0">
                     <a
                       href={term.href}
-                      class="group flex h-full min-h-11 flex-col gap-1 rounded-[calc(var(--radius)+0.25rem)] border border-border bg-card p-3.5 no-underline transition-colors hover:border-ink-300 dark:hover:border-ink-700"
+                      class="group flex h-full min-h-11 flex-col gap-1 p-4 surface-card surface-link"
                     >
                       <span class="flex items-center justify-between gap-2">
                         <span class="text-[0.9375rem] font-semibold tracking-tight text-foreground group-hover:underline">

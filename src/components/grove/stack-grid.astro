@@ -103,17 +103,17 @@ function statusLabel(s: StackEntry['status']): string | null {
         {breadcrumbs && breadcrumbs.length > 1 ? (
           <Breadcrumb items={breadcrumbs} class="mb-3" />
         ) : (
-          <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+          <span class="type-eyebrow text-muted-foreground">
             Stacks
           </span>
         )}
         <Heading
           id="grove-stackgrid-heading"
-          class="m-0 mt-1 text-[1.5rem] sm:text-[1.625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100"
+          class:list={["m-0 mt-1 text-foreground", level === 1 ? "type-page-title" : "type-section-title"]}
         >
           {heading ?? "Browse by stack"}
         </Heading>
-        <p class="m-0 max-w-[60ch] text-[0.9375rem] text-ink-500 dark:text-ink-400">
+        <p class="m-0 mt-2 type-lede">
           {lede ?? `Pick a stack to see real ${itemLabelPlural} built with it.`}
         </p>
       </header>
@@ -123,7 +123,7 @@ function statusLabel(s: StackEntry['status']): string | null {
       {stacks.map((s) => (
         <a
           href={buildHref(s.slug)}
-          class="rounded-[calc(var(--radius)+0.25rem)] border border-border bg-card shadow-none transition-colors hover:border-ink-300 dark:hover:border-ink-700 group flex h-full items-center gap-3 p-3.5 no-underline"
+          class="group flex h-full items-center gap-3 p-4 surface-card surface-link"
           data-event="stack_grid_click"
           data-event-source="stack_grid"
         >
@@ -136,11 +136,11 @@ function statusLabel(s: StackEntry['status']): string | null {
               {/* Not a heading: these tiles are links in a grid, and
                   heading-per-card breaks the outline when the grid
                   sits directly under the page h1 (/stacks). */}
-              <span class="m-0 text-[0.875rem] font-semibold tracking-tight text-ink-900 group-hover:underline dark:text-ink-100">
+              <span class="m-0 text-[0.9375rem] font-semibold tracking-tight text-foreground group-hover:underline">
                 {s.name}
               </span>
               {typeof s.count === "number" && (
-                <span class="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-ink-200 bg-ink-50 px-1.5 py-0.5 text-xs font-medium tabular-nums text-ink-600 dark:border-ink-800 dark:bg-ink-900/60 dark:text-ink-400">
+                <span class="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-border bg-muted px-1.5 py-0.5 text-xs font-medium tabular-nums text-muted-foreground">
                   {formatCount(s.count, itemNoun)}
                 </span>
               )}

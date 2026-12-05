@@ -163,11 +163,11 @@
   --text-display--line-height: 1.05;
   --text-display--letter-spacing: -0.03em;
   --text-display--font-weight: 700;
-  --text-h1: clamp(1.75rem, 1.5rem + 1.1vw, 2.25rem);
-  --text-h1--line-height: 1.15;
-  --text-h1--letter-spacing: -0.02em;
+  --text-h1: clamp(2rem, 1.6rem + 1.6vw, 2.5rem);
+  --text-h1--line-height: 1.1;
+  --text-h1--letter-spacing: -0.025em;
   --text-h1--font-weight: 600;
-  --text-h2: 1.5rem;
+  --text-h2: clamp(1.375rem, 1.3rem + 0.3vw, 1.5rem);
   --text-h2--line-height: 1.25;
   --text-h2--letter-spacing: -0.015em;
   --text-h2--font-weight: 600;
@@ -318,6 +318,9 @@
     --grove-surface-overlay: var(--grove-background);
     --grove-card: var(--grove-surface-raised);
     --grove-card-foreground: var(--grove-foreground);
+    /* Hover state of every linked card/tile (surface-link). */
+    --grove-card-hover: var(--color-ink-50);
+    --grove-border-hover: var(--color-ink-400);
     --grove-popover: var(--grove-surface-overlay);
     --grove-popover-foreground: var(--grove-foreground);
     /* Selection: neutral inversion (vite.dev-style), never the brand
@@ -381,6 +384,8 @@
     --grove-surface-overlay: var(--grove-gray-7);
     --grove-card: var(--grove-surface-raised);
     --grove-card-foreground: var(--grove-foreground);
+    --grove-card-hover: var(--color-ink-900);
+    --grove-border-hover: var(--color-ink-600);
     --grove-popover: var(--grove-surface-overlay);
     --grove-popover-foreground: var(--grove-foreground);
     /* Selection: neutral inversion, mirrored. */
@@ -558,6 +563,88 @@
 }
 
 /* ──────────────────────────────────────────────────────────────────
+ * Type scale
+ *
+ * One role per utility; components use these instead of their own
+ * font-size/weight/tracking stacks, so the same role looks the same on
+ * every page. Color stays a separate utility (text-foreground, …).
+ *
+ *   type-page-title     the page's h1 (every route except the home hero)
+ *   type-section-title  h2 that starts a page section (and prose h2)
+ *   type-subsection     h3 inside a section, card and panel titles
+ *   type-eyebrow        the small uppercase label above a title or a
+ *                       panel; pair with text-muted-foreground (or a tone)
+ *   type-lede           the paragraph under a page title
+ * ────────────────────────────────────────────────────────────────── */
+@utility type-page-title {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  font-weight: var(--text-h1--font-weight);
+  line-height: var(--text-h1--line-height);
+  letter-spacing: var(--text-h1--letter-spacing);
+  text-wrap: balance;
+}
+
+@utility type-section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: var(--text-h2--font-weight);
+  line-height: var(--text-h2--line-height);
+  letter-spacing: var(--text-h2--letter-spacing);
+  text-wrap: balance;
+}
+
+@utility type-subsection {
+  font-size: var(--text-h3);
+  font-weight: var(--text-h3--font-weight);
+  line-height: var(--text-h3--line-height);
+}
+
+@utility type-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@utility type-lede {
+  font-size: var(--text-lead);
+  line-height: var(--text-lead--line-height);
+  max-width: 64ch;
+  color: var(--grove-muted-foreground);
+}
+
+/* ──────────────────────────────────────────────────────────────────
+ * Surfaces
+ *
+ *   surface-card   a bordered card: radius-lg, border, card background
+ *   surface-link   the hover/focus state of a card that is a link (or
+ *                  holds a stretched link); same in every component
+ *
+ * Every card and tile that navigates uses both, so a project card, a
+ * collection tile, a stack tile and a license card react the same way.
+ * ────────────────────────────────────────────────────────────────── */
+@utility surface-card {
+  border: 1px solid var(--grove-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--grove-card);
+  color: var(--grove-card-foreground);
+}
+
+@utility surface-link {
+  text-decoration: none;
+  transition:
+    border-color 150ms,
+    background-color 150ms;
+  &:hover,
+  &:has(:focus-visible) {
+    border-color: var(--grove-border-hover);
+    background-color: var(--grove-card-hover);
+  }
+}
+
+/* ──────────────────────────────────────────────────────────────────
  * Rendered record Markdown
  *
  * The `.grove-prose` class wraps any rendered Markdown body (record
@@ -677,18 +764,16 @@ body:has(h1:not(.grove-prose h1)) .grove-prose > h1:first-child {
   margin-top: 2.5rem;
   margin-bottom: 1rem;
 }
+/* Prose h2/h3 follow the type scale (type-section-title / a step
+ * above type-subsection), so a Markdown section and a component
+ * section on the same page look the same: no rule under h2. */
 .grove-prose h2 {
-  font-size: 1.75rem; /* 28px */
+  font-size: var(--text-h2);
   margin-top: 2.5rem;
   margin-bottom: 0.75rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--color-ink-200, #e5e5e5);
-}
-.dark .grove-prose h2 {
-  border-bottom-color: var(--color-ink-800, #2a2a2a);
 }
 .grove-prose h3 {
-  font-size: 1.3125rem; /* 21px */
+  font-size: var(--text-h3);
   margin-top: 2rem;
   margin-bottom: 0.5rem;
 }

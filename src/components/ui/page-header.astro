@@ -21,17 +21,13 @@ const { eyebrow, title, description, level = 1, class: className = '' } = Astro.
 const Heading = `h${level}` as 'h1' | 'h2';
 ---
 
-<header class={`flex flex-col gap-1 ${className}`}>
-  {eyebrow && (
-    <span class="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-      {eyebrow}
-    </span>
-  )}
-  <Heading class="m-0 text-[1.875rem] font-semibold tracking-tight text-foreground sm:text-[2.125rem]">
+<header class:list={["flex flex-col gap-2", className]}>
+  {eyebrow && <span class="type-eyebrow text-muted-foreground">{eyebrow}</span>}
+  <Heading class="m-0 type-page-title text-foreground">
     {title}
   </Heading>
   {description && (
-    <p class="m-0 mt-1 max-w-[64ch] text-[0.9375rem] leading-relaxed text-muted-foreground">
+    <p class="m-0 type-lede">
       {description}
     </p>
   )}

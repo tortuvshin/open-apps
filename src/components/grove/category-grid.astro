@@ -76,61 +76,53 @@ function buildHref(slug: string): string {
         {breadcrumbs && breadcrumbs.length > 1 ? (
           <Breadcrumb items={breadcrumbs} class="mb-3" />
         ) : (
-          <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+          <span class="type-eyebrow text-muted-foreground">
             Categories
           </span>
         )}
         <Heading
           id="grove-categorygrid-heading"
-          class="m-0 mt-1 text-[1.5rem] sm:text-[1.625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100"
+          class:list={["m-0 mt-1 text-foreground", level === 1 ? "type-page-title" : "type-section-title"]}
         >
           {heading ?? "Browse by category"}
         </Heading>
-        <p class="m-0 max-w-[60ch] text-[0.9375rem] text-ink-500 dark:text-ink-400">
+        <p class="m-0 mt-2 type-lede">
           {lede ?? `Find ${itemLabelPlural} by what they do, not by which stack they use.`}
         </p>
       </header>
     )}
 
-    <div class="overflow-hidden rounded-lg border border-ink-200 dark:border-ink-800">
-      {/* Every cell draws its own right and bottom rule; the list is
-          pulled 1px past the wrapper on those sides so the outer cells'
-          rules hide under the wrapper's border. Works for any column
-          count and a short last row (divide-x on a wrapping grid draws
-          rules on the first cell of each new row). */}
-      <ul class="m-0 -mb-px -mr-px grid list-none grid-cols-1 p-0 sm:grid-cols-2 lg:grid-cols-3">
-        {categories.map((c) => (
-          <li class="min-w-0 border-b border-r border-ink-200 dark:border-ink-800">
-            <a
-              href={buildHref(c.slug)}
-              class="group flex h-full items-center gap-3 p-4 no-underline transition-colors hover:bg-ink-50 focus-visible:-outline-offset-2 dark:hover:bg-ink-900"
-            >
-              <div class="flex min-w-0 flex-1 flex-col gap-0.5">
-                <div class="flex items-center gap-2">
-                  {/* Not a heading — see StackGrid: link tiles under a
-                      page h1 must not introduce h3 skips. */}
-                  <span class="m-0 text-[0.9375rem] font-semibold tracking-tight text-ink-900 group-hover:underline dark:text-ink-100">
-                    {c.name}
+    {/* The same taxonomy tile as StackGrid and the licenses index:
+        surface-card + surface-link, name, count, optional blurb. */}
+    <ul class="m-0 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
+      {categories.map((c) => (
+        <li class="m-0 min-w-0">
+          <a
+            href={buildHref(c.slug)}
+            class="group flex h-full items-center gap-3 p-4 surface-card surface-link"
+          >
+            <div class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <div class="flex items-center gap-2">
+                {/* Not a heading — see StackGrid: link tiles under a
+                    page h1 must not introduce h3 skips. */}
+                <span class="m-0 text-[0.9375rem] font-semibold tracking-tight text-foreground group-hover:underline">
+                  {c.name}
+                </span>
+                {typeof c.count === "number" && (
+                  <span class="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-border bg-muted px-1.5 py-0.5 text-xs font-medium tabular-nums text-muted-foreground">
+                    {formatCount(c.count, itemNoun)}
                   </span>
-                  {typeof c.count === "number" && (
-                    <span class="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-ink-200 bg-ink-50 px-1.5 py-0.5 text-xs font-medium tabular-nums text-ink-600 dark:border-ink-800 dark:bg-ink-900/60 dark:text-ink-400">
-                      {formatCount(c.count, itemNoun)}
-                    </span>
-                  )}
-                </div>
-                {c.blurb && (
-                  <p class="m-0 text-xs leading-relaxed text-ink-500 dark:text-ink-400">
-                    {c.blurb}
-                  </p>
                 )}
               </div>
-              <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" class="shrink-0 text-ink-300 transition-colors group-hover:text-ink-500 dark:text-ink-700 dark:group-hover:text-ink-400" fill="currentColor">
-                <path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z" />
-              </svg>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
+              {c.blurb && (
+                <p class="m-0 text-xs leading-relaxed text-muted-foreground">
+                  {c.blurb}
+                </p>
+              )}
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
   </div>
 </section>

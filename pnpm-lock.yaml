@@ -19,14 +19,14 @@ importers:
         specifier: 0.9.10
         version: 0.9.10(prettier@3.9.6)(typescript@5.9.3)
       '@grove-dev/astro':
-        specifier: 1.10.2
-        version: 1.10.2(astro@7.4.7(@types/node@25.9.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0))
+        specifier: 1.11.0
+        version: 1.11.0(astro@7.4.7(@types/node@25.9.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0))
       '@grove-dev/cli':
-        specifier: 1.10.2
-        version: 1.10.2(ajv@8.20.0)(yauzl@2.10.0)
+        specifier: 1.11.0
+        version: 1.11.0(ajv@8.20.0)(yauzl@2.10.0)
       '@grove-dev/core':
-        specifier: 1.10.2
-        version: 1.10.2
+        specifier: 1.11.0
+        version: 1.11.0
       '@tailwindcss/vite':
         specifier: ^4.3.0
         version: 4.3.3(vite@8.3.8(@types/node@25.9.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0))
@@ -457,19 +457,19 @@ packages:
   '@formatjs/intl-localematcher@0.6.2':
     resolution: {integrity: sha512-XOMO2Hupl0wdd172Y06h6kLpBz6Dv+J4okPLl4LPtzbr8f66WbIoy4ev98EBuZ6ZK4h5ydTN6XneT4QVpD7cdA==}
 
-  '@grove-dev/astro@1.10.2':
-    resolution: {integrity: sha512-GG19C1015skYAHnXnBS/dSNknnLqjJxHu0Bhxc+rRl/C6uH158qusTwATOQVaFgbIv7crZVvnerRTXKjtuqgew==}
+  '@grove-dev/astro@1.11.0':
+    resolution: {integrity: sha512-7wE2t/b22Wdj7LY09vZwscHG6QHoYQy+QdaFq7FfWwlogjBH6ivsS2Yy7AzFzbYHVVMSRml8GBq9vwsnEa6nVA==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       astro: ^6.0.0 || ^7.0.0
 
-  '@grove-dev/cli@1.10.2':
-    resolution: {integrity: sha512-M1AEH7ctow8aRBcm0g8sEJRejcwfKysblIqbvL02UjuHZqZxMrhUjKpSuotRJ1+izghMHLSIkNfi4k+6Fn9ssA==}
+  '@grove-dev/cli@1.11.0':
+    resolution: {integrity: sha512-hjsinHZnFp/nEmNYUGsSCanIIrxTJhSuF8GUufRr4D+1FVn4ohAmjIRuWlGOqGvXw2Li4mSb2+h1ZFPJXPVrag==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@grove-dev/core@1.10.2':
-    resolution: {integrity: sha512-+mMH43VHA4Zynu5B9Fki/MVsQye7iyGNnLNbP1xps87YwQ65+0ukUO0U406Ytwx3Ykcliehr0BpB7Qbtdy1n0Q==}
+  '@grove-dev/core@1.11.0':
+    resolution: {integrity: sha512-d0FSo7wi2Jjbk9mZLXosVHF1b7LOuQ4bWnWNvsfCIF9mGpyGNgc/k7/m6PywBuP8nPOyh3yNxeqmn7PV1VDuhw==}
     engines: {node: '>=22.12.0'}
 
   '@img/colour@1.1.0':
@@ -3209,9 +3209,9 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@grove-dev/astro@1.10.2(astro@7.4.7(@types/node@25.9.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0))':
+  '@grove-dev/astro@1.11.0(astro@7.4.7(@types/node@25.9.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0))':
     dependencies:
-      '@grove-dev/core': 1.10.2
+      '@grove-dev/core': 1.11.0
       astro: 7.4.7(@types/node@25.9.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.0)
       marked: 18.0.9
       sanitize-html: 2.18.2
@@ -3220,9 +3220,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@grove-dev/cli@1.10.2(ajv@8.20.0)(yauzl@2.10.0)':
+  '@grove-dev/cli@1.11.0(ajv@8.20.0)(yauzl@2.10.0)':
     dependencies:
-      '@grove-dev/core': 1.10.2
+      '@grove-dev/core': 1.11.0
       chrome-launcher: 1.2.3
       commander: 15.0.0
       lighthouse: 13.6.0(ajv@8.20.0)(yauzl@2.10.0)
@@ -3238,7 +3238,7 @@ snapshots:
       - webpack
       - yauzl
 
-  '@grove-dev/core@1.10.2':
+  '@grove-dev/core@1.11.0':
     dependencies:
       '@resvg/resvg-js': 2.6.2
       jiti: 2.7.0

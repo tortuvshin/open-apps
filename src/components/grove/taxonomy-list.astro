@@ -146,12 +146,12 @@ const intro =
     {showTrail ? (
       <Breadcrumb items={breadcrumbs ?? []} />
     ) : (
-      <p class="m-0 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">{eyebrow}</p>
+      <p class="m-0 type-eyebrow text-muted-foreground">{eyebrow}</p>
     )}
-    <h1 class="m-0 mt-3 text-balance text-[1.875rem] font-semibold leading-tight tracking-tight text-ink-900 sm:text-[2.125rem] dark:text-ink-100">
+    <h1 class="m-0 mt-3 type-page-title text-foreground">
       {h1}
     </h1>
-    <p class="m-0 mt-3 max-w-2xl text-[0.9375rem] leading-relaxed text-ink-500 dark:text-ink-400">{intro}</p>
+    <p class="m-0 mt-3 type-lede">{intro}</p>
   </div>
 </section>
 
@@ -194,7 +194,7 @@ const intro =
 <div data-pagefind-ignore>
 {count === 0 ? (
   <section class="mx-auto w-full max-w-container px-5 sm:px-7">
-    <p class="m-0 text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+    <p class="m-0 type-eyebrow text-muted-foreground">
       {formatCount(count, itemNoun)}
     </p>
     <EmptyState class="mt-4" title={`No ${itemNoun.plural} yet in ${displayName}.`} />

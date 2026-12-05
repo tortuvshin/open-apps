@@ -10,34 +10,19 @@ interface Props {
 
 const { eyebrow, title, description, align = 'left', level = 2 } = Astro.props;
 const Heading = `h${level}` as 'h1' | 'h2' | 'h3';
+// The type scale decides the size from the role, not per page: an h1
+// is a page title, anything below is a section title.
+const titleClass = level === 1 ? 'type-page-title' : 'type-section-title';
 ---
 
-<header
-  class={`mb-6 flex flex-col gap-2 ${
-    align === "center" ? "items-center text-center" : ""
-  }`}
->
-  {
-    eyebrow && (
-      <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
-        {eyebrow}
-      </span>
-    )
-  }
-  <Heading
-    class="text-[1.5rem] sm:text-[1.625rem] font-semibold tracking-tight text-ink-900 dark:text-ink-100 m-0"
-  >
+<header class:list={["mb-6 flex flex-col gap-2", align === "center" && "items-center text-center"]}>
+  {eyebrow && <span class="type-eyebrow text-muted-foreground">{eyebrow}</span>}
+  <Heading class:list={["m-0 text-foreground", titleClass]}>
     {title}
   </Heading>
-  {
-    description && (
-      <p
-        class={`text-[0.9375rem] leading-relaxed text-ink-500 dark:text-ink-400 m-0 ${
-          align === "center" ? "max-w-2xl" : "max-w-[56ch]"
-        }`}
-      >
-        {description}
-      </p>
-    )
-  }
+  {description && (
+    <p class:list={["m-0 type-lede", align === "center" && "mx-auto"]}>
+      {description}
+    </p>
+  )}
 </header>

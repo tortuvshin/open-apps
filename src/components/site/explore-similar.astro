@@ -36,13 +36,13 @@ const hasAny =
     aria-labelledby="explore-similar-title"
     data-pagefind-ignore
   >
-    <h2 id="explore-similar-title" class="m-0 text-[1.25rem] font-semibold tracking-tight text-foreground">
+    <h2 id="explore-similar-title" class="m-0 type-section-title text-foreground">
       Explore similar apps
     </h2>
 
     {collections.length > 0 && (
       <div class="mt-4 flex flex-wrap items-center gap-2">
-        <span class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Featured in</span>
+        <span class="type-eyebrow text-muted-foreground">Featured in</span>
         {collections.map((c) => (
           <a href={c.url} class="rounded-full border border-border bg-card px-3 py-1 text-[0.8125rem] font-medium text-foreground no-underline hover:border-ink-400">
             {c.title}
@@ -54,7 +54,7 @@ const hasAny =
     {relatedRecords.map((group) => (
       <div class="mt-7">
         <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-          <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          <h3 class="m-0 type-eyebrow text-muted-foreground">
             Other {group.label.toLowerCase().replace(/ to$/, 's to')} {group.subject.name}
           </h3>
           {group.hub && (
@@ -66,7 +66,7 @@ const hasAny =
         <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {group.records.map((r) => (
             <li class="m-0">
-              <a href={r.url} class="flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3 no-underline hover:border-ink-400">
+              <a href={r.url} class="flex h-full flex-col px-4 py-3 surface-card surface-link">
                 <span class="text-sm font-medium text-foreground">{r.title}</span>
                 {r.description && (
                   <span class="mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</span>
@@ -80,13 +80,13 @@ const hasAny =
 
     {similar && similar.records.length > 0 && (
       <div class="mt-7">
-        <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <h3 class="m-0 type-eyebrow text-muted-foreground">
           {similar.label}
         </h3>
         <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {similar.records.map((r) => (
             <li class="m-0">
-              <a href={r.url} class="flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3 no-underline hover:border-ink-400">
+              <a href={r.url} class="flex h-full flex-col px-4 py-3 surface-card surface-link">
                 <span class="text-sm font-medium text-foreground">{r.title}</span>
                 {r.description && (
                   <span class="mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</span>

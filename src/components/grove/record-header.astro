@@ -130,7 +130,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
     </span>
 
     <div class="min-w-0 flex-1">
-      <h1 class="m-0 text-[1.75rem] font-semibold leading-tight tracking-tight text-ink-900 dark:text-ink-100 sm:text-[2rem]">
+      <h1 class="m-0 type-page-title text-foreground">
         {name}
       </h1>
       {ownerRepo && (
@@ -317,7 +317,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
     >
       {facts.map((fact) => (
         <div class="flex flex-col">
-          <dt class="text-xs font-medium uppercase tracking-wider text-muted-foreground">{fact.label}</dt>
+          <dt class="type-eyebrow text-muted-foreground">{fact.label}</dt>
           <dd class="m-0 text-ink-900 dark:text-ink-100" title={fact.title || undefined}>
             {fact.href ? (
               <a href={fact.href} target="_blank" rel="noopener" class="font-medium no-underline hover:underline">{fact.value}</a>
@@ -343,13 +343,13 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
       aria-labelledby="record-verdict-title"
       data-record-verdict={review.reviewed ? "reviewed" : "unreviewed"}
     >
-      <h2 id="record-verdict-title" class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+      <h2 id="record-verdict-title" class="m-0 type-eyebrow text-muted-foreground">
         {notes.title}
       </h2>
       <div class="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-3">
         {verdict.bestFor.length > 0 && (
           <div>
-            <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-success">Best for</h3>
+            <h3 class="m-0 type-eyebrow text-success">Best for</h3>
             <ul class="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 text-sm text-ink-700 dark:text-ink-200">
               {verdict.bestFor.map((item) => <li class="leading-snug">{item}</li>)}
             </ul>
@@ -357,7 +357,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
         )}
         {verdict.whyListed.length > 0 && (
           <div>
-            <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Why it's listed</h3>
+            <h3 class="m-0 type-eyebrow text-muted-foreground">Why it's listed</h3>
             <ul class="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 text-sm text-ink-700 dark:text-ink-200">
               {verdict.whyListed.map((item) => <li class="leading-snug">{item}</li>)}
             </ul>
@@ -365,7 +365,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
         )}
         {verdict.caveats.length > 0 && (
           <div>
-            <h3 class="m-0 text-xs font-semibold uppercase tracking-wider text-warning">Watch out for</h3>
+            <h3 class="m-0 type-eyebrow text-warning">Watch out for</h3>
             <ul class="m-0 mt-1.5 flex list-none flex-col gap-1 p-0 text-sm text-ink-700 dark:text-ink-200">
               {verdict.caveats.map((item) => <li class="leading-snug">{item}</li>)}
             </ul>

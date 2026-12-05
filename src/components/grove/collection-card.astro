@@ -42,11 +42,11 @@ const {
   data-event-source={eventSource}
   data-event-item={c.slug}
   class:list={[
-    'group relative flex h-full min-w-0 flex-col gap-2 rounded-xl border border-ink-200 bg-card p-5 no-underline transition-[border-color,background-color,transform] duration-150 hover:-translate-y-0.5 hover:border-ink-400 hover:bg-ink-50 dark:border-ink-800 dark:hover:border-ink-600 dark:hover:bg-ink-900',
+    'group relative flex h-full min-w-0 flex-col gap-2 p-5 surface-card surface-link',
     className,
   ]}
 >
-  <span class="text-xs font-medium uppercase tracking-wider text-ink-500 dark:text-ink-400">
+  <span class="type-eyebrow text-muted-foreground">
     {c.intent === "alternatives"
       ? "Alternatives"
       : c.intent === "live" || (!c.intent && c.kind !== "curated")
