@@ -155,10 +155,37 @@ export default defineConfig({
   // The contributors grid is a community wall, not a leaderboard —
   // per-user counts are a GitHub commit tally, not curation or review
   // credit, so only the avatar and handle are shown.
-  contributors: { showContributionCount: false },
+  // The page lives at /community/; Grove links there instead of
+  // /contributors/ (which redirects).
+  contributors: { showContributionCount: false, path: "community/" },
 
   browse: {
     facets: ["category", "stack", "platform", "license", "tags"],
+    // Reviewed apps first, then activity and stars, so the first page
+    // is not just the most-starred repositories.
+    defaultSort: "best-overall",
+  },
+
+  // What a card shows under its summary: the license, where it runs,
+  // whether it was reviewed and what it replaces. The update date only
+  // when it is old enough to matter.
+  card: {
+    signals: ["license", "platforms", "reviewed", "replaces"],
+    updated: "stale",
+  },
+
+  recordPage: {
+    // GitHub-activity labels in words readers use.
+    curationLabels: { hot: "Trending", mature: "Established" },
+    // An imported app is listed, not endorsed: say so, and link to how
+    // review works.
+    unreviewed: {
+      label: "Listed, not yet reviewed",
+      href: "/about/#how-apps-are-reviewed",
+      notesTitle: "Listing notes",
+    },
+    // SoftwareApplication JSON-LD (license, platforms, install links).
+    softwareApplication: true,
   },
   routes: { directory: "apps", item: "app" },
   labels: { singular: "app", plural: "apps" },
