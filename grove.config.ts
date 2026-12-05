@@ -209,9 +209,8 @@ export default defineConfig({
   // `--grove-foreground`, the neutral treatment the design system
   // ships. Set one only to deliberately brand away from that.
   theme: {
-    // Brand accent (teal, matches the lens mark). Grove derives the
-    // button text and the dark-theme shade with WCAG contrast math.
-    primaryColor: "#0f766e",
+    // No primaryColor: buttons stay neutral ink (near-black on light,
+    // near-white on dark). The brand color lives in the logo only.
     radius: "soft",
     density: "comfortable",
     containerWidth: "72rem",
