@@ -3,7 +3,7 @@
   "slug": "ehpanda",
   "repoUrl": "https://github.com/EhPanda-Team/EhPanda",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:33:37.207Z",
+  "lastSuccessAt": "2026-12-05T01:12:00.234Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:09:39.642Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/EhPanda-Team/EhPanda/releases{/id}",
       "deployments_url": "https://api.github.com/repos/EhPanda-Team/EhPanda/deployments",
       "created_at": "2020-10-28T14:32:59Z",
-      "updated_at": "2026-12-01T08:58:25Z",
-      "pushed_at": "2026-12-01T16:03:20Z",
+      "updated_at": "2026-12-04T16:13:32Z",
+      "pushed_at": "2026-12-05T00:12:31Z",
       "git_url": "git://github.com/EhPanda-Team/EhPanda.git",
       "ssh_url": "git@github.com:EhPanda-Team/EhPanda.git",
       "clone_url": "https://github.com/EhPanda-Team/EhPanda.git",
       "svn_url": "https://github.com/EhPanda-Team/EhPanda",
       "homepage": "https://ehpanda.app",
       "size": 78381,
-      "stargazers_count": 4084,
+      "stargazers_count": 4091,
       "watchers_count": 3907,
       "language": "Swift",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 267,
+      "forks_count": 266,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 11,
+      "open_issues_count": 12,
       "license": {
         "spdx_id": "MIT",
         "name": "MIT"
@@ -208,7 +208,7 @@
       "contributorsKnown": 22
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:33:37.207Z",
+      "syncedAt": "2026-12-05T01:12:00.234Z",
       "source": "api"
     },
     "languages": {
@@ -248,14 +248,17 @@
           "tag": "3.1.0",
           "assets": [
             "EhPanda-AltStore.ipa",
-            "EhPanda-GitHub.ipa",
-            "EhPanda-SideStore.ipa"
+            "EhPanda-AltStorePAL-a671a9ea-75f5-3394-a04b-e5d07a685143.ipa",
+            "EhPanda-AltStorePAL-d69423af-b784-33ec-a6f9-9bb93560771a.ipa",
+            "EhPanda-AltStorePAL-de28dd0c-12b7-354a-b801-ddd7ccd37d2e.ipa",
+            "EhPanda-AltStorePAL-fbd2a0ec-5470-3fbe-9bb7-afe5939543d3.ipa",
+            "EhPanda-GitHub.ipa"
           ]
         },
         "provenance": {
           "source": "github-releases",
           "url": "https://github.com/EhPanda-Team/EhPanda/releases/tag/3.1.0",
-          "fetchedAt": "2026-12-01T14:44:53.908Z"
+          "fetchedAt": "2026-12-05T01:11:57.615Z"
         }
       }
     ],
