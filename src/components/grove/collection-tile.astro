@@ -55,7 +55,7 @@ const reviewedText = tile.reviewedAt
   </div>
 
   {label && <p class="m-0 mt-4 type-eyebrow text-muted-foreground">{label}</p>}
-  <Heading class:list={["m-0 text-[1.125rem] font-semibold leading-snug tracking-tight text-foreground group-hover:underline", label ? "mt-1" : "mt-4"]}>
+  <Heading class:list={["m-0 type-subsection text-foreground group-hover:underline", label ? "mt-1" : "mt-4"]}>
     {tile.title}
   </Heading>
   {tile.takeaway && (

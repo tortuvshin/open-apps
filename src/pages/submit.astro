@@ -127,7 +127,7 @@ const steps = [
       <form id="submit-form" class="grid gap-6" novalidate>
         {/* ── 1. Repository ───────────────────────────── */}
         <section aria-labelledby="step-repo" class="p-5 sm:p-6 surface-card">
-          <h2 id="step-repo" class="m-0 flex items-center gap-2 text-[1.0625rem] font-semibold text-foreground">
+          <h2 id="step-repo" class="m-0 flex items-center gap-2 type-subsection text-foreground">
             <span class="text-muted-foreground">1.</span> Repository
           </h2>
           <label class="mt-4 grid gap-1.5">
@@ -150,7 +150,7 @@ const steps = [
 
         {/* ── 2. Details ──────────────────────────────── */}
         <section aria-labelledby="step-details" class="p-5 sm:p-6 surface-card">
-          <h2 id="step-details" class="m-0 flex items-center gap-2 text-[1.0625rem] font-semibold text-foreground">
+          <h2 id="step-details" class="m-0 flex items-center gap-2 type-subsection text-foreground">
             <span class="text-muted-foreground">2.</span> Details
           </h2>
           <p class="m-0 mt-1 text-xs text-muted-foreground">Filled from GitHub where possible. Rewrite anything that sounds like marketing copy in plain words.</p>
@@ -294,7 +294,7 @@ const steps = [
       {/* ── 3. Review & open the pull request ─────────── */}
       <aside class="flex flex-col gap-4 lg:sticky lg:top-20" aria-labelledby="step-review">
         <section class="p-5 surface-card">
-          <h2 id="step-review" class="m-0 flex items-center gap-2 text-[1.0625rem] font-semibold text-foreground">
+          <h2 id="step-review" class="m-0 flex items-center gap-2 type-subsection text-foreground">
             <span class="text-muted-foreground">3.</span> Open the pull request
           </h2>
 
@@ -379,13 +379,13 @@ const steps = [
           </summary>
           <div class="grid gap-4 border-t border-border px-5 pb-5 pt-4 text-xs sm:grid-cols-2 lg:grid-cols-1">
             <div>
-              <p class="m-0 type-eyebrow text-success">Good fit</p>
+              <p class="m-0 type-eyebrow text-success-fg">Good fit</p>
               <ul class="m-0 mt-2 list-none space-y-1.5 p-0 text-foreground">
                 {goodSubmissions.map((item) => <li class="flex gap-2"><span class="text-success">✓</span><span>{item}</span></li>)}
               </ul>
             </div>
             <div>
-              <p class="m-0 type-eyebrow text-warning">Not a fit</p>
+              <p class="m-0 type-eyebrow text-warning-fg">Not a fit</p>
               <ul class="m-0 mt-2 list-none space-y-1.5 p-0 text-foreground">
                 {pleaseAvoid.map((item) => <li class="flex gap-2"><span class="text-warning">×</span><span>{item}</span></li>)}
               </ul>

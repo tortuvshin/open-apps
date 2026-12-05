@@ -241,13 +241,13 @@ const jumpLinks = [
           )}
         </p>
         <Heading class="m-0 mt-2 type-page-title text-foreground">{finalTitle}</Heading>
-        {verdictParts.lead && <p class="m-0 mt-4 text-[1.0625rem] leading-relaxed text-foreground sm:text-[1.125rem]">{verdictParts.lead}</p>}
+        {verdictParts.lead && <p class="m-0 mt-3 type-lede">{verdictParts.lead}</p>}
         {verdictParts.rest && (
           <details class="group mt-2">
             <summary class="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 text-sm font-medium text-muted-foreground underline decoration-border underline-offset-2 hover:text-foreground focus-visible:rounded-[var(--radius)] [&::-webkit-details-marker]:hidden">
               <span class="group-open:hidden">Read more</span><span class="hidden group-open:inline">Show less</span>
             </summary>
-            <p class="m-0 text-[1.0625rem] leading-relaxed text-foreground sm:text-[1.125rem]">{verdictParts.rest}</p>
+            <p class="m-0 type-lede">{verdictParts.rest}</p>
           </details>
         )}
         <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted-foreground">
@@ -335,8 +335,8 @@ const jumpLinks = [
                     <p class="m-0 mt-3 max-w-[72ch] text-[0.9375rem] leading-relaxed text-foreground">{entry.note ?? entry.description}</p>
                     {bestFor && (
                       <p class="m-0 mt-3 max-w-[72ch] text-sm leading-relaxed">
-                        <span class="block font-semibold text-foreground">{labels.bestFor}</span>
-                        <span class="text-muted-foreground">{bestFor}</span>
+                        <span class="block type-eyebrow text-success">{labels.bestFor}</span>
+                        <span class="mt-1.5 block text-foreground">{bestFor}</span>
                       </p>
                     )}
                     {(whyListed.length > 0 || caveats.length > 0) && (

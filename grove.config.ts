@@ -13,10 +13,8 @@ export default defineConfig({
       "Find open-source alternatives to ChatGPT, Notion and Figma, and apps built with Flutter, React Native, Swift and Tauri, with notes on license and install.",
     url: "https://openappscout.com",
     repoUrl: "https://github.com/tortuvshin/open-apps",
-    // Both files carry their own `prefers-color-scheme` swap: an SVG
-    // served through `<img src>` is a separate document, so page CSS
-    // cannot repaint it. That is correct for the favicon (browser
-    // chrome follows the OS) and a known tradeoff for the header mark.
+    // A teal tile with a white lens: readable on both themes, so the
+    // files need no colour-scheme swap.
     logo: "/logo.svg",
     favicon: "/favicon.svg",
     // Shown in the home hero and on /about. Link the exact post only.
@@ -211,6 +209,9 @@ export default defineConfig({
   // `--grove-foreground`, the neutral treatment the design system
   // ships. Set one only to deliberately brand away from that.
   theme: {
+    // Brand accent (teal, matches the lens mark). Grove derives the
+    // button text and the dark-theme shade with WCAG contrast math.
+    primaryColor: "#0f766e",
     radius: "soft",
     density: "comfortable",
     containerWidth: "72rem",

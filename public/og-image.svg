@@ -5,23 +5,25 @@
       <stop offset="100%" stop-color="#18181b"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1f6feb"/>
-      <stop offset="100%" stop-color="#6ee7b7"/>
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#5eead4"/>
     </linearGradient>
     <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.5">
-      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow2" cx="0.85" cy="0.9" r="0.5">
-      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
   <rect width="1200" height="630" fill="url(#glow1)"/>
   <rect width="1200" height="630" fill="url(#glow2)"/>
-  <g transform="translate(96,96)">
-    <rect width="48" height="48" rx="9" fill="#fafafa"/>
+  <g transform="translate(96,96) scale(2)">
+    <rect width="24" height="24" rx="6" fill="#0f766e"/>
+    <circle cx="10.5" cy="10.5" r="4.5" fill="none" stroke="#fff" stroke-width="2.4"/>
+    <path d="M14 14l4.5 4.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
   </g>
   <g transform="translate(96,260)">
     <text x="0" y="0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#fafafa" letter-spacing="-2.5">

@@ -71,7 +71,7 @@ const withEvidence = relations.filter((r) => r.evidence);
         </summary>
         <ul class="m-0 mt-2 flex list-none flex-col gap-2 p-0">
           {withEvidence.map((relation) => (
-            <li class="m-0 rounded-[var(--radius-lg)] border border-border bg-card px-3 py-2">
+            <li class="m-0 px-3 py-2 surface-card">
               <p class="m-0 text-foreground">
                 <span class="font-medium">{relation.label} {relation.subject.name}</span>
                 <span class="text-muted-foreground"> · {EVIDENCE_LABELS[relation.evidence!.type] ?? relation.evidence!.type}</span>

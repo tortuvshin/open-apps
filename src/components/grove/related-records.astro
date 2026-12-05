@@ -99,7 +99,7 @@ const GroupHeading = heading ? 'h3' : 'h2';
         </GroupHeading>
         <ul class="m-0 mt-3 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {similar.records.map((r) => (
-            <li class="m-0 flex h-full flex-col rounded-[var(--radius-lg)] border border-border bg-card px-4 py-3">
+            <li class="m-0 flex h-full flex-col px-4 py-3 surface-card">
               <a href={r.url} class="text-sm font-medium text-foreground no-underline hover:underline">{r.title}</a>
               {r.description && (
                 <p class="m-0 mt-1 line-clamp-2 text-[0.8125rem] leading-snug text-muted-foreground">{r.description}</p>

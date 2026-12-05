@@ -226,7 +226,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
   )}
   {sourceDescription && sourceDescription !== summary && (
     <p class="m-0 mt-2 max-w-[72ch] text-sm leading-relaxed text-ink-500 dark:text-ink-400">
-      <span class="text-xs font-semibold uppercase tracking-wider">{sourceDescriptionLabel}: </span>
+      <span class="font-medium text-ink-700 dark:text-ink-300">{sourceDescriptionLabel}: </span>
       {sourceDescription}
     </p>
   )}
@@ -339,7 +339,7 @@ const unreviewed = review.reviewed ? undefined : (review as { href?: string; lab
     <slot name="verdict" />
   ) : showVerdict && hasVerdict && (
     <section
-      class="mt-6 rounded-[var(--radius-lg)] border border-border bg-card p-4"
+      class="mt-6 p-4 surface-card"
       aria-labelledby="record-verdict-title"
       data-record-verdict={review.reviewed ? "reviewed" : "unreviewed"}
     >
