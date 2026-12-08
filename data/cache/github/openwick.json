@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "slug": "openwick",
+  "repoUrl": "https://github.com/openwickhq/OpenWick",
+  "source": "api",
+  "lastSuccessAt": "2026-12-07T12:45:52.713Z",
+  "partialFailures": [],
+  "sourceDescription": "Free, open-source charting app for stocks, indices, crypto and forex in six markets: 92 indicators, up to 16 charts, screener, heatmap, alerts, trade journal, backtesting and bar replay. No account. Windows, macOS and Linux, in 10 languages.",
+  "github": {
+    "repository": {
+      "full_name": "openwickhq/OpenWick",
+      "stargazers_count": 15,
+      "forks_count": 2,
+      "open_issues_count": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-07T11:04:00Z",
+      "updated_at": "2026-12-07T10:40:37Z",
+      "created_at": "2026-11-25T12:55:46Z",
+      "owner": {
+        "login": "openwickhq",
+        "type": "Organization",
+        "html_url": "https://github.com/openwickhq"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "algorithmic-trading-platform",
+        "backtesting",
+        "candlestick-chart",
+        "charting",
+        "crypto",
+        "desktop-app",
+        "electron",
+        "finance",
+        "forex",
+        "local-first",
+        "open-source",
+        "paper-trading-platform",
+        "screener",
+        "stock-charts",
+        "stock-market",
+        "stocks",
+        "technical-analysis",
+        "technical-indicators",
+        "trading",
+        "trading-journal-software"
+      ]
+    },
+    "latestReleaseAt": "2026-12-03T20:28:01Z",
+    "homepage": "https://openwick.netlify.app",
+    "sync": {
+      "syncedAt": "2026-12-07T12:45:52.713Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/openwickhq/OpenWick/releases/latest",
+        "facts": {
+          "tag": "v0.4.3",
+          "assets": [
+            "OpenWick-0.4.3-linux-amd64.deb",
+            "OpenWick-0.4.3-linux-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.4.3",
+          "fetchedAt": "2026-12-07T12:45:48.841Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/openwickhq/OpenWick/releases/latest",
+        "facts": {
+          "tag": "v0.4.3",
+          "assets": [
+            "OpenWick-0.4.3-mac-arm64.dmg",
+            "OpenWick-0.4.3-mac-x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.4.3",
+          "fetchedAt": "2026-12-07T12:45:48.841Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/openwickhq/OpenWick/releases/latest",
+        "facts": {
+          "tag": "v0.4.3",
+          "assets": [
+            "OpenWick-0.4.3-win-x64.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.4.3",
+          "fetchedAt": "2026-12-07T12:45:48.841Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/openwickhq/OpenWick/blob/1284e33cf9fb393e0989d649af8a362cf0775c44/public/img/logo.svg",
+        "path": "public/img/logo.svg",
+        "blobSha": "0911fb9d3402dd684c047d75b540b524b4aae431",
+        "format": "svg",
+        "bytes": 376,
+        "width": 64,
+        "height": 64,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/openwickhq/OpenWick/blob/1284e33cf9fb393e0989d649af8a362cf0775c44/public/img/logo.svg",
+          "fetchedAt": "2026-12-07T12:45:48.841Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
