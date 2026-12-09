@@ -1,7 +1,7 @@
 ---
 submittedBy: EthanYoQ
-name: AI Novel Writer
-repoUrl: https://github.com/EthanYoQ/AI-Novel-Writer
+name: Pagekin
+repoUrl: https://github.com/EthanYoQ/Pagekin
 projectType: real-app
 category: productivity
 summary: A Windows and macOS writing workspace for authors who want structured AI help without
@@ -16,20 +16,20 @@ platforms:
 licenses:
   - gpl-3.0
 links:
-  github: https://github.com/EthanYoQ/AI-Novel-Writer
+  github: https://github.com/EthanYoQ/Pagekin
   website: https://www.orz.md/ai-novel-writer/
-  download: https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest
+  download: https://github.com/EthanYoQ/Pagekin/releases/latest
 distribution:
   channels:
     - type: github-releases
       platform: windows
       label: Windows installer
-      url: https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest
+      url: https://github.com/EthanYoQ/Pagekin/releases/latest
       verified: true
     - type: github-releases
       platform: macos
       label: macOS disk images
-      url: https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest
+      url: https://github.com/EthanYoQ/Pagekin/releases/latest
       verified: true
 tags:
   - ai
@@ -54,9 +54,8 @@ caveats:
   - Ollama is optional and must be installed and configured separately when local model use is
     desired.
 seo:
-  title: "AI Novel Writer: AI Writing App for Authors"
-  description: AI Novel Writer keeps characters, worldbuilding, outlines and chapters in one
-    AI-assisted project on Windows and macOS. GPL-3.0, with optional Ollama.
+  title: "Pagekin: AI Novel Writing Software"
+  description: Pagekin plans and revises novels on Windows and macOS. It is open source under GPL-3.0 and can use a local Ollama model you configure.
 addedAt: 2026-09-09
 updatedAt: 2026-12-02
 source:
@@ -64,14 +63,14 @@ source:
   provider: github
   owner: EthanYoQ
   repo: AI-Novel-Writer
-  url: https://github.com/EthanYoQ/AI-Novel-Writer
+  url: https://github.com/EthanYoQ/Pagekin
 curation:
   reviewed: false
   labels: []
   lenses: []
 visibility: keep
 ---
-AI Novel Writer is an open-source desktop workspace for planning, drafting, reviewing, and revising long-form fiction.
+Pagekin (书童), formerly AI Novel Writer, is an open-source desktop workspace for planning, drafting, reviewing, and revising long-form fiction.
 
 ## What it does
 
@@ -91,6 +90,6 @@ Writing quality and continuity depend on the chosen model and the context suppli
 
 ## Links
 
-- [Source code](https://github.com/EthanYoQ/AI-Novel-Writer)
-- [Latest release](https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest)
+- [Source code](https://github.com/EthanYoQ/Pagekin)
+- [Latest release](https://github.com/EthanYoQ/Pagekin/releases/latest)
 - [Product page](https://www.orz.md/ai-novel-writer/)
