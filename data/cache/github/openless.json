@@ -3,7 +3,7 @@
   "slug": "openless",
   "repoUrl": "https://github.com/Open-Less/openless",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:24:48.655Z",
+  "lastSuccessAt": "2026-12-11T19:07:31.360Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:26.823Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Open-Less/openless",
-      "stargazers_count": 4210,
-      "forks_count": 410,
-      "open_issues_count": 79,
+      "stargazers_count": 4264,
+      "forks_count": 418,
+      "open_issues_count": 98,
       "language": "Rust",
-      "pushed_at": "2026-12-01T17:27:36Z",
-      "updated_at": "2026-12-01T17:38:37Z",
+      "pushed_at": "2026-12-11T15:28:30Z",
+      "updated_at": "2026-12-11T08:09:08Z",
       "archived": false,
       "disabled": false,
       "default_branch": "beta",
@@ -65,12 +65,18 @@
         "voice-input",
         "windows",
         "wispr-flow-alternative"
-      ]
+      ],
+      "created_at": "2026-04-27T07:25:49Z",
+      "owner": {
+        "login": "Open-Less",
+        "type": "Organization",
+        "html_url": "https://github.com/Open-Less"
+      }
     },
-    "latestReleaseAt": "2026-12-01T10:39:51Z",
+    "latestReleaseAt": "2026-12-02T16:31:51Z",
     "homepage": "https://openless.top",
     "sync": {
-      "syncedAt": "2026-12-01T18:24:48.655Z",
+      "syncedAt": "2026-12-11T19:07:31.360Z",
       "source": "api"
     },
     "html": {
@@ -98,22 +104,20 @@
     "channels": [
       {
         "type": "github-releases",
-        "platform": "android",
+        "platform": "linux",
         "label": "GitHub Releases",
         "url": "https://github.com/Open-Less/openless/releases/latest",
         "facts": {
-          "tag": "v2.0.3-tauri",
+          "tag": "v2.0.4-tauri",
           "assets": [
-            "OpenLess_2.0.3_arm64-v8a.apk",
-            "OpenLess_2.0.3_armeabi-v7a.apk",
-            "OpenLess_2.0.3_x86.apk",
-            "OpenLess_2.0.3_x86_64.apk"
+            "OpenLess-Linux-egui-2.0.4-152-x86_64.deb",
+            "OpenLess-Linux-egui-2.0.4-152-x86_64.rpm"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-tauri",
-          "fetchedAt": "2026-12-01T16:59:01.531Z"
+          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.4-tauri",
+          "fetchedAt": "2026-12-11T19:07:28.367Z"
         }
       },
       {
@@ -122,16 +126,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Open-Less/openless/releases/latest",
         "facts": {
-          "tag": "v2.0.3-tauri",
+          "tag": "v2.0.4-tauri",
           "assets": [
-            "OpenLess_2.0.3_aarch64.dmg",
-            "OpenLess_2.0.3_x64.dmg"
+            "OpenLess_2.0.4_aarch64.dmg",
+            "OpenLess_2.0.4_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-tauri",
-          "fetchedAt": "2026-12-01T16:59:01.531Z"
+          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.4-tauri",
+          "fetchedAt": "2026-12-11T19:07:28.367Z"
         }
       },
       {
@@ -140,16 +144,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Open-Less/openless/releases/latest",
         "facts": {
-          "tag": "v2.0.3-tauri",
+          "tag": "v2.0.4-tauri",
           "assets": [
-            "OpenLess_2.0.3_x64-setup.exe",
-            "OpenLess_2.0.3_x64_en-US.msi"
+            "OpenLess_2.0.4_x64-setup.exe",
+            "OpenLess_2.0.4_x64_en-US.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-tauri",
-          "fetchedAt": "2026-12-01T16:59:01.531Z"
+          "url": "https://github.com/Open-Less/openless/releases/tag/v2.0.4-tauri",
+          "fetchedAt": "2026-12-11T19:07:28.367Z"
         }
       },
       {
@@ -199,20 +203,6 @@
           "source": "repo-asset",
           "url": "https://github.com/Open-Less/openless/blob/5b39599486e3a0abe596fdb0dcc7451febaf9060/openless-all/app/src-tauri/icons/ios/AppIcon-512%402x.png",
           "fetchedAt": "2026-09-28T17:11:59.616Z"
-        }
-      },
-      {
-        "url": "https://github.com/Open-Less/openless/blob/f0744e1029898a44f288be1bc2248be59997ffe7/openless-all/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-        "path": "openless-all/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-        "blobSha": "9aad3c23971ba196e8610254be37548e7c6039d0",
-        "format": "png",
-        "bytes": 324394,
-        "width": 1024,
-        "height": 1024,
-        "provenance": {
-          "source": "repo-asset",
-          "url": "https://github.com/Open-Less/openless/blob/f0744e1029898a44f288be1bc2248be59997ffe7/openless-all/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-          "fetchedAt": "2026-10-22T15:07:38.279Z"
         }
       }
     ],

@@ -3,7 +3,7 @@
   "slug": "notesnook",
   "repoUrl": "https://github.com/streetwriters/notesnook",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:23:43.308Z",
+  "lastSuccessAt": "2026-12-11T19:06:55.879Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:17:59.439Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/streetwriters/notesnook/releases{/id}",
       "deployments_url": "https://api.github.com/repos/streetwriters/notesnook/deployments",
       "created_at": "2021-04-01T17:25:54Z",
-      "updated_at": "2026-12-01T18:14:41Z",
-      "pushed_at": "2026-12-01T13:30:24Z",
+      "updated_at": "2026-12-11T19:01:08Z",
+      "pushed_at": "2026-12-11T08:17:51Z",
       "git_url": "git://github.com/streetwriters/notesnook.git",
       "ssh_url": "git@github.com:streetwriters/notesnook.git",
       "clone_url": "https://github.com/streetwriters/notesnook.git",
       "svn_url": "https://github.com/streetwriters/notesnook",
       "homepage": "https://notesnook.com/",
       "size": 291745,
-      "stargazers_count": 14989,
+      "stargazers_count": 15043,
       "watchers_count": 14314,
       "language": "TypeScript",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": true,
       "has_pages": true,
       "has_discussions": true,
-      "forks_count": 1063,
+      "forks_count": 1061,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1192,
+      "open_issues_count": 1222,
       "license": {
         "spdx_id": "GPL-3.0",
         "name": "GPL-3.0"
@@ -239,7 +239,7 @@
       "openPullRequests": 63
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:23:43.308Z",
+      "syncedAt": "2026-12-11T19:06:55.879Z",
       "source": "api"
     },
     "html": {
@@ -275,13 +275,13 @@
         "facts": {
           "appId": "com.streetwriters.notesnook",
           "suggestedVersionCode": 15594,
-          "evidence": "https://github.com/streetwriters/notesnook/blob/bb69d390904753c258d27330011f5b3dc0e7c7bc/apps/mobile/android/app/build.gradle",
+          "evidence": "https://github.com/streetwriters/notesnook/blob/70811a0627969e63e4c1038fc57771aa0eca3389/apps/mobile/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.streetwriters.notesnook",
-          "fetchedAt": "2026-12-01T16:58:21.238Z"
+          "fetchedAt": "2026-12-11T19:06:53.208Z"
         }
       },
       {

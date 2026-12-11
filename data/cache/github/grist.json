@@ -3,7 +3,7 @@
   "slug": "grist",
   "repoUrl": "https://github.com/gristlabs/grist-core",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:34:36.612Z",
+  "lastSuccessAt": "2026-12-11T19:04:21.988Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:14:01.063Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "gristlabs/grist-core",
-      "stargazers_count": 12153,
-      "forks_count": 695,
-      "open_issues_count": 778,
+      "stargazers_count": 12184,
+      "forks_count": 702,
+      "open_issues_count": 771,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T19:24:53Z",
-      "updated_at": "2026-12-01T16:42:13Z",
+      "pushed_at": "2026-12-11T16:08:09Z",
+      "updated_at": "2026-12-11T14:14:30Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -42,12 +42,18 @@
         "awesome",
         "database",
         "spreadsheet"
-      ]
+      ],
+      "created_at": "2020-05-22T06:16:02Z",
+      "owner": {
+        "login": "gristlabs",
+        "type": "Organization",
+        "html_url": "https://github.com/gristlabs"
+      }
     },
     "latestReleaseAt": "2026-11-28T19:51:05Z",
     "homepage": "https://www.getgrist.com",
     "sync": {
-      "syncedAt": "2026-12-01T17:34:36.612Z",
+      "syncedAt": "2026-12-11T19:04:21.988Z",
       "source": "api"
     }
   },
@@ -76,15 +82,15 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "grist-core",
-          "version": "1.7.22",
+          "version": "1.7.23",
           "project": "grist-core",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/grist-core/versions",
-          "fetchedAt": "2026-11-30T03:21:16.314Z"
+          "fetchedAt": "2026-12-11T19:04:19.995Z"
         }
       }
     ],

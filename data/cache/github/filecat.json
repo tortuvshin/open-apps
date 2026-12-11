@@ -4,7 +4,18 @@
   "repoUrl": "https://github.com/benny-cz/FileCat",
   "source": "api",
   "lastSuccessAt": "2026-12-01T18:21:46.107Z",
-  "partialFailures": [],
+  "partialFailures": [
+    {
+      "at": "2026-12-11T19:06:34.797Z",
+      "source": "api",
+      "reason": "repository not found"
+    },
+    {
+      "at": "2026-12-11T19:06:34.797Z",
+      "source": "html",
+      "reason": "not found"
+    }
+  ],
   "sourceDescription": "A cross-platform file manager with multiple panels and tabs, deep file inspection, deleted-file recovery, and support for archives and remote servers.",
   "github": {
     "repository": {

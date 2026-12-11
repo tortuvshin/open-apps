@@ -3,7 +3,7 @@
   "slug": "lotti",
   "repoUrl": "https://github.com/matthiasn/lotti",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:36:30.489Z",
+  "lastSuccessAt": "2026-12-11T19:06:00.127Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:48:13.886Z",
@@ -20,12 +20,12 @@
   "github": {
     "repository": {
       "full_name": "matthiasn/lotti",
-      "stargazers_count": 1210,
-      "forks_count": 122,
-      "open_issues_count": 17,
+      "stargazers_count": 1215,
+      "forks_count": 125,
+      "open_issues_count": 5,
       "language": "Dart",
-      "pushed_at": "2026-12-01T11:05:07Z",
-      "updated_at": "2026-12-01T15:36:37Z",
+      "pushed_at": "2026-12-11T15:44:09Z",
+      "updated_at": "2026-12-10T08:59:19Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -54,12 +54,18 @@
         "task-management",
         "task-manager",
         "time-tracker"
-      ]
+      ],
+      "created_at": "2016-03-16T15:01:59Z",
+      "owner": {
+        "login": "matthiasn",
+        "type": "User",
+        "html_url": "https://github.com/matthiasn"
+      }
     },
     "latestReleaseAt": "2026-11-29T00:43:39Z",
     "homepage": "https://matthiasn.github.io/lotti/",
     "sync": {
-      "syncedAt": "2026-12-01T17:36:30.489Z",
+      "syncedAt": "2026-12-11T19:06:00.127Z",
       "source": "api"
     },
     "html": {
@@ -93,12 +99,12 @@
         "facts": {
           "appId": "com.matthiasn.lotti",
           "match": "metainfo",
-          "evidence": "https://github.com/matthiasn/lotti/blob/3cf610d746cf02305785e745ff56dc820479069a/flatpak/com.matthiasn.lotti.metainfo.xml"
+          "evidence": "https://github.com/matthiasn/lotti/blob/8a11c0d6d9db433100e3ceaf3426ce69aff9d083/flatpak/com.matthiasn.lotti.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/com.matthiasn.lotti",
-          "fetchedAt": "2026-12-01T16:57:24.571Z"
+          "fetchedAt": "2026-12-11T19:05:57.833Z"
         }
       },
       {
@@ -162,7 +168,7 @@
         "facts": {
           "repository": "aur",
           "package": "lotti-bin",
-          "version": "1.1.117",
+          "version": "1.1.128",
           "project": "lotti",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -170,7 +176,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/lotti/versions",
-          "fetchedAt": "2026-12-01T14:48:12.378Z"
+          "fetchedAt": "2026-12-11T19:05:57.833Z"
         }
       }
     ],
@@ -210,8 +216,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/matthiasn/lotti/blob/3cf610d746cf02305785e745ff56dc820479069a/flatpak/com.matthiasn.lotti.metainfo.xml",
-          "fetchedAt": "2026-12-01T16:57:24.571Z"
+          "url": "https://github.com/matthiasn/lotti/blob/8a11c0d6d9db433100e3ceaf3426ce69aff9d083/flatpak/com.matthiasn.lotti.metainfo.xml",
+          "fetchedAt": "2026-12-11T19:05:57.833Z"
         }
       }
     ]

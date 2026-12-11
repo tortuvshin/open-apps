@@ -3,18 +3,18 @@
   "slug": "lumaview",
   "repoUrl": "https://github.com/ixiehao/LumaView",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:36:33.125Z",
+  "lastSuccessAt": "2026-12-11T19:06:02.691Z",
   "partialFailures": [],
   "sourceDescription": "Lightweight, minimal native image viewer for Mac",
   "github": {
     "repository": {
       "full_name": "ixiehao/LumaView",
-      "stargazers_count": 21,
+      "stargazers_count": 29,
       "forks_count": 0,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "language": "Swift",
-      "pushed_at": "2026-12-01T00:59:40Z",
-      "updated_at": "2026-12-01T08:31:40Z",
+      "pushed_at": "2026-12-11T18:21:55Z",
+      "updated_at": "2026-12-11T02:53:07Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -33,12 +33,18 @@
         "photo-viewer",
         "privacy",
         "swiftui"
-      ]
+      ],
+      "created_at": "2026-10-15T07:19:00Z",
+      "owner": {
+        "login": "ixiehao",
+        "type": "User",
+        "html_url": "https://github.com/ixiehao"
+      }
     },
-    "latestReleaseAt": "2026-11-20T00:18:39Z",
+    "latestReleaseAt": "2026-12-10T02:13:02Z",
     "homepage": "https://ixiehao.github.io/LumaView/",
     "sync": {
-      "syncedAt": "2026-12-01T17:36:33.125Z",
+      "syncedAt": "2026-12-11T19:06:02.691Z",
       "source": "api"
     }
   },
@@ -64,16 +70,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ixiehao/LumaView/releases/latest",
         "facts": {
-          "tag": "v1.3.5",
+          "tag": "v1.3.10",
           "assets": [
-            "LumaView-1.3.5-arm64.dmg",
-            "LumaView-1.3.5-x86_64.dmg"
+            "LumaView-1.3.10-Mac-AppleSilicon.dmg",
+            "LumaView-1.3.10-Mac-Intel.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ixiehao/LumaView/releases/tag/v1.3.5",
-          "fetchedAt": "2026-12-01T17:36:30.905Z"
+          "url": "https://github.com/ixiehao/LumaView/releases/tag/v1.3.10",
+          "fetchedAt": "2026-12-11T19:06:00.598Z"
         }
       }
     ],
@@ -90,6 +96,20 @@
           "source": "web-manifest",
           "url": "https://github.com/ixiehao/LumaView/blob/cf1a10f7a37c1ba69a59f172e325a59a5f05dd4c/website/manifest.webmanifest",
           "fetchedAt": "2026-12-01T17:36:30.905Z"
+        }
+      },
+      {
+        "url": "https://github.com/ixiehao/LumaView/blob/f11ce173cb2106d6398884dc467b052bd3698e88/website/assets/lumaview-app-icon-144.webp",
+        "path": "website/assets/lumaview-app-icon-144.webp",
+        "blobSha": "02843bb876f34e3ae569b4ee8b2e12d1f26afef7",
+        "format": "webp",
+        "bytes": 7454,
+        "width": 144,
+        "height": 144,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ixiehao/LumaView/blob/f11ce173cb2106d6398884dc467b052bd3698e88/website/assets/lumaview-app-icon-144.webp",
+          "fetchedAt": "2026-12-11T19:06:00.598Z"
         }
       }
     ],

@@ -3,7 +3,7 @@
   "slug": "morphic",
   "repoUrl": "https://github.com/miurla/morphic",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:23:31.119Z",
+  "lastSuccessAt": "2026-12-11T19:06:49.907Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:17:52.739Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "miurla/morphic",
-      "stargazers_count": 9380,
-      "forks_count": 2380,
-      "open_issues_count": 55,
+      "stargazers_count": 9412,
+      "forks_count": 2383,
+      "open_issues_count": 53,
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T00:04:01Z",
-      "updated_at": "2026-12-01T02:44:15Z",
+      "pushed_at": "2026-12-11T02:50:20Z",
+      "updated_at": "2026-12-11T16:11:36Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -61,12 +61,18 @@
         "typescript",
         "upstash",
         "vercel-ai-sdk"
-      ]
+      ],
+      "created_at": "2024-04-05T13:55:29Z",
+      "owner": {
+        "login": "miurla",
+        "type": "User",
+        "html_url": "https://github.com/miurla"
+      }
     },
     "latestReleaseAt": "2026-11-28T02:10:15Z",
     "homepage": "https://chat.morphic.sh",
     "sync": {
-      "syncedAt": "2026-12-01T18:23:31.119Z",
+      "syncedAt": "2026-12-11T19:06:49.907Z",
       "source": "api"
     },
     "html": {
@@ -92,7 +98,36 @@
   },
   "candidates": {
     "channels": [],
-    "logos": [],
+    "logos": [
+      {
+        "url": "https://github.com/miurla/morphic/blob/3962dfccc51b9b1243326982769ae3d1e6b5e19e/public/icons/icon-192.png",
+        "path": "public/icons/icon-192.png",
+        "blobSha": "af32af5b86761a86cf4bbfa0ae13a6e55d4ccb65",
+        "format": "png",
+        "bytes": 4113,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/miurla/morphic/blob/3962dfccc51b9b1243326982769ae3d1e6b5e19e/public/icons/icon-192.png",
+          "fetchedAt": "2026-12-11T19:06:47.679Z"
+        }
+      },
+      {
+        "url": "https://github.com/miurla/morphic/blob/3962dfccc51b9b1243326982769ae3d1e6b5e19e/public/icons/icon-512.png",
+        "path": "public/icons/icon-512.png",
+        "blobSha": "a332c3ae7d0fd14a9fc1bac0de46c1e6813ddca4",
+        "format": "png",
+        "bytes": 13697,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/miurla/morphic/blob/3962dfccc51b9b1243326982769ae3d1e6b5e19e/public/icons/icon-512.png",
+          "fetchedAt": "2026-12-11T19:06:47.679Z"
+        }
+      }
+    ],
     "screenshots": []
   }
 }

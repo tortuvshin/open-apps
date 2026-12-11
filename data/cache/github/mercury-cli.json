@@ -3,7 +3,7 @@
   "slug": "mercury-cli",
   "repoUrl": "https://github.com/Whq02/MercuryCLI",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:37:02.092Z",
+  "lastSuccessAt": "2026-12-11T19:06:26.589Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:48:34.464Z",
@@ -16,7 +16,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "Open-source terminal coding agent that sets breakpoints, reads live values and rewrites code by syntax tree in 57 languages. Runs on cloud or local models.",
+  "sourceDescription": "An autonomous agent loyal to you.",
   "github": {
     "html": {
       "license": "Apache-2.0",
@@ -24,17 +24,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:37:02.092Z",
+      "syncedAt": "2026-12-11T19:06:26.589Z",
       "source": "api"
     },
     "repository": {
       "full_name": "Whq02/MercuryCLI",
-      "stargazers_count": 34,
-      "forks_count": 3,
+      "stargazers_count": 91,
+      "forks_count": 11,
       "open_issues_count": 0,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T13:56:41Z",
-      "updated_at": "2026-11-29T11:20:36Z",
+      "pushed_at": "2026-12-11T01:46:19Z",
+      "updated_at": "2026-12-10T22:07:05Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -63,15 +63,21 @@
         "qwen",
         "terminal",
         "tree-sitter"
-      ]
+      ],
+      "created_at": "2026-09-04T00:25:34Z",
+      "owner": {
+        "login": "Whq02",
+        "type": "User",
+        "html_url": "https://github.com/Whq02"
+      }
     },
-    "latestReleaseAt": "2026-12-01T13:48:46Z",
+    "latestReleaseAt": "2026-12-10T19:32:35Z",
     "homepage": "https://mercury-cli.ai"
   },
   "health": {
     "status": "active",
     "maturity": "useful",
-    "tier": "experimental",
+    "tier": "listed",
     "visibility": "keep",
     "cleanupCandidate": false,
     "staleReason": null,

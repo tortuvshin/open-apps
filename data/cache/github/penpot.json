@@ -3,7 +3,7 @@
   "slug": "penpot",
   "repoUrl": "https://github.com/penpot/penpot",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:26:19.071Z",
+  "lastSuccessAt": "2026-12-11T19:08:12.372Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:19:01.635Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "penpot/penpot",
-      "stargazers_count": 63034,
-      "forks_count": 4514,
-      "open_issues_count": 945,
+      "stargazers_count": 63406,
+      "forks_count": 4557,
+      "open_issues_count": 890,
       "language": "Clojure",
-      "pushed_at": "2026-12-01T17:31:41Z",
-      "updated_at": "2026-12-01T16:52:30Z",
+      "pushed_at": "2026-12-11T18:30:04Z",
+      "updated_at": "2026-12-11T18:55:25Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -56,12 +56,18 @@
         "ui",
         "ux-design",
         "ux-experience"
-      ]
+      ],
+      "created_at": "2015-12-29T22:09:07Z",
+      "owner": {
+        "login": "penpot",
+        "type": "Organization",
+        "html_url": "https://github.com/penpot"
+      }
     },
-    "latestReleaseAt": "2026-11-24T09:22:02Z",
+    "latestReleaseAt": "2026-12-09T14:19:25Z",
     "homepage": "https://penpot.app",
     "sync": {
-      "syncedAt": "2026-12-01T18:26:19.071Z",
+      "syncedAt": "2026-12-11T19:08:12.372Z",
       "source": "api"
     },
     "html": {
@@ -95,15 +101,15 @@
         "facts": {
           "repository": "aur",
           "package": "penpot",
-          "version": "2.19.3",
+          "version": "2.20.0",
           "project": "penpot",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/penpot/versions",
-          "fetchedAt": "2026-11-30T03:25:36.944Z"
+          "fetchedAt": "2026-12-11T19:08:10.128Z"
         }
       }
     ],
