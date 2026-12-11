@@ -3,7 +3,7 @@ name: Mercury CLI
 repoUrl: https://github.com/Whq02/MercuryCLI
 projectType: real-app
 category: developer-tools
-description: Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 20+ model providers or local models.
+description: Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 80+ model providers or local models.
 platforms:
   - macos
   - windows
@@ -37,7 +37,7 @@ caveats:
 seo:
   index: false
   title: "Mercury CLI: Terminal Coding Agent"
-  description: "Mercury CLI is an Apache-2.0 terminal coding agent that runs parallel sessions and git-worktree crewmates on 20+ model providers or local models."
+  description: "Mercury CLI is an Apache-2.0 terminal coding agent that runs parallel sessions and git-worktree crewmates on 80+ model providers or local models."
 addedAt: 2026-11-01
 updatedAt: 2026-12-03
 submittedBy: Whq02
@@ -45,4 +45,4 @@ submittedBy: Whq02
 
 ## What it does
 
-Mercury CLI is an Apache-2.0 terminal coding agent for macOS, Linux and Windows. It runs parallel sessions on one screen, delegates to crewmates in isolated git worktrees with project file leases, and works with 20+ model providers or local models through Ollama, LM Studio, vLLM or llama.cpp.
+Mercury CLI is an Apache-2.0 terminal coding agent for macOS, Linux and Windows. It runs parallel sessions on one screen, delegates to crewmates in isolated git worktrees with project file leases, and works with 80+ model providers or local models through Ollama, LM Studio, vLLM or llama.cpp.
