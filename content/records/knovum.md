@@ -16,6 +16,7 @@ tags:
   - local-first
   - offline-first
   - ai
+  - mcp
 distribution:
   channels:
     - type: github-releases
@@ -27,6 +28,7 @@ bestFor:
 whyListed:
   - Answers cite the exact page, paragraph or timestamp they came from, and a citation is marked stale when its source is edited instead of quietly drifting.
   - Notes, webpages, documents, video and recordings live in one workspace, with transcription and OCR running on the machine after the models download.
+  - A loopback-only MCP server lets an outside AI client search and read a Space on the user's own machine, with a scoped bearer token per client.
 caveats:
   - Young project, public since September 2026 and maintained by a small team.
   - No Linux build. macOS 14+ (Apple Silicon and Intel) and Windows 10 2004+ (x64) only.
@@ -36,13 +38,13 @@ seo:
   title: "Knovum: Local-First AI Knowledge Workspace"
   description: "Knovum is an MIT-licensed, local-first AI workspace for macOS and Windows that turns notes, PDFs and recordings into connected knowledge and cited answers."
 addedAt: 2026-12-04
-updatedAt: 2026-12-04
+updatedAt: 2026-12-08
 submittedBy: madebyzan
 ---
 
 ## What it does
 
-Knovum is for people whose research is scattered across notes, browser tabs, PDFs and recordings. You gather it into one Space, arrange it visually, and mark up claims, evidence and questions so the connections between sources stay visible. Ask a question and the answer points back to the page in the PDF, the second in the recording or the heading in the note. When a source is edited afterwards, its citations are marked stale rather than left pointing somewhere else.
+Knovum is for people whose research is scattered across notes, browser tabs, PDFs and recordings. You gather it into one Space, arrange it visually, and mark up claims, evidence and questions so the connections between sources stay visible. Ask a question and the answer points back to the page in the PDF, the second in the recording or the heading in the note. When a source is edited afterwards, its citations are marked stale rather than left pointing somewhere else. An MCP-compatible desktop agent can be pointed at the same Space through a loopback-only server on the machine, so the assistant answers from your sources under a scoped token instead of a pasted prompt.
 
 The same selection can then become a document, an image, a subtitled video or a voiceover, with a record of what it was built from. The library lives on your machine, there is no Knovum account, and search, transcription and OCR run on-device after their models download. For answers and generation you pick the provider, which can be a local endpoint such as Ollama, and a cloud call sends only the context that task needs.
 
