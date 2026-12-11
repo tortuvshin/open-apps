@@ -3,7 +3,7 @@
   "slug": "pocketbase",
   "repoUrl": "https://github.com/pocketbase/pocketbase",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:26:39.560Z",
+  "lastSuccessAt": "2026-12-11T19:08:24.155Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:19:13.160Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "pocketbase/pocketbase",
-      "stargazers_count": 61615,
-      "forks_count": 3768,
+      "stargazers_count": 61620,
+      "forks_count": 3782,
       "open_issues_count": 1,
       "language": "Go",
       "pushed_at": "2026-10-26T18:07:11Z",
-      "updated_at": "2026-12-01T16:44:03Z",
+      "updated_at": "2026-12-11T09:15:32Z",
       "archived": true,
       "disabled": false,
       "default_branch": "master",
@@ -53,12 +53,18 @@
         "backend",
         "golang",
         "realtime"
-      ]
+      ],
+      "created_at": "2022-07-05T06:06:21Z",
+      "owner": {
+        "login": "pocketbase",
+        "type": "Organization",
+        "html_url": "https://github.com/pocketbase"
+      }
     },
     "latestReleaseAt": "2026-10-23T11:21:45Z",
     "homepage": "https://pocketbase.io",
     "sync": {
-      "syncedAt": "2026-12-01T18:26:39.560Z",
+      "syncedAt": "2026-12-11T19:08:24.155Z",
       "source": "api"
     },
     "html": {
@@ -91,7 +97,7 @@
         "facts": {
           "repository": "aur",
           "package": "pocketbase-bin",
-          "version": "0.43.0",
+          "version": "0.43.1",
           "project": "pocketbase",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -99,7 +105,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/pocketbase/versions",
-          "fetchedAt": "2026-12-01T14:50:11.501Z"
+          "fetchedAt": "2026-12-11T19:08:22.222Z"
         }
       },
       {
@@ -148,7 +154,7 @@
         "facts": {
           "repository": "scoop",
           "package": "pocketbase",
-          "version": "0.43.0",
+          "version": "0.43.1",
           "project": "pocketbase",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -156,7 +162,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/pocketbase/versions",
-          "fetchedAt": "2026-12-01T14:50:11.501Z"
+          "fetchedAt": "2026-12-11T19:08:22.222Z"
         }
       }
     ],

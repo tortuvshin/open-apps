@@ -3,7 +3,7 @@
   "slug": "jan",
   "repoUrl": "https://github.com/janhq/jan",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:35:27.492Z",
+  "lastSuccessAt": "2026-12-11T19:05:02.586Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:14:38.414Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "janhq/jan",
-      "stargazers_count": 46321,
-      "forks_count": 3301,
-      "open_issues_count": 581,
+      "stargazers_count": 46611,
+      "forks_count": 3352,
+      "open_issues_count": 612,
       "language": "Rust",
       "pushed_at": "2026-11-23T07:01:13Z",
-      "updated_at": "2026-12-01T17:34:13Z",
+      "updated_at": "2026-12-11T18:54:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,12 +57,18 @@
         "open-source",
         "self-hosted",
         "tauri"
-      ]
+      ],
+      "created_at": "2023-08-17T02:17:10Z",
+      "owner": {
+        "login": "janhq",
+        "type": "Organization",
+        "html_url": "https://github.com/janhq"
+      }
     },
     "latestReleaseAt": "2026-10-28T03:31:54Z",
     "homepage": "https://jan.ai/",
     "sync": {
-      "syncedAt": "2026-12-01T17:35:27.492Z",
+      "syncedAt": "2026-12-11T19:05:02.586Z",
       "source": "api"
     },
     "html": {
@@ -165,15 +171,15 @@
         "facts": {
           "repository": "aur",
           "package": "jan",
-          "version": "0.8.7",
+          "version": "0.8.8",
           "project": "jan",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/jan/versions",
-          "fetchedAt": "2026-11-01T10:14:41.933Z"
+          "fetchedAt": "2026-12-11T19:05:01.590Z"
         }
       },
       {

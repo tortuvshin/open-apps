@@ -3,7 +3,7 @@
   "slug": "immich",
   "repoUrl": "https://github.com/immich-app/immich",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:35:06.895Z",
+  "lastSuccessAt": "2026-12-11T19:04:47.679Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:10:34.423Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/immich-app/immich/releases{/id}",
       "deployments_url": "https://api.github.com/repos/immich-app/immich/deployments",
       "created_at": "2022-02-03T15:56:27Z",
-      "updated_at": "2026-12-01T17:10:35Z",
-      "pushed_at": "2026-12-01T17:06:30Z",
+      "updated_at": "2026-12-11T18:52:49Z",
+      "pushed_at": "2026-12-11T18:51:49Z",
       "git_url": "git://github.com/immich-app/immich.git",
       "ssh_url": "git@github.com:immich-app/immich.git",
       "clone_url": "https://github.com/immich-app/immich.git",
       "svn_url": "https://github.com/immich-app/immich",
       "homepage": "https://immich.app",
       "size": 324461,
-      "stargazers_count": 120613,
+      "stargazers_count": 121289,
       "watchers_count": 108423,
       "language": "TypeScript",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 7741,
+      "forks_count": 7833,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 675,
+      "open_issues_count": 646,
       "license": {
         "spdx_id": "AGPL-3.0",
         "name": "AGPL-3.0"
@@ -220,7 +220,7 @@
       "contributorsKnown": 955
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:35:06.895Z",
+      "syncedAt": "2026-12-11T19:04:47.679Z",
       "source": "api"
     },
     "languages": {
@@ -279,13 +279,13 @@
         "facts": {
           "appId": "app.alextran.immich",
           "suggestedVersionCode": 3040299,
-          "evidence": "https://github.com/immich-app/immich/blob/9e6503e4e5eb7e9368f61adfb841c7dab088a0cb/mobile/android/app/build.gradle",
+          "evidence": "https://github.com/immich-app/immich/blob/e9384569034152b8c383985173d38c6aa053d460/mobile/android/app/build.gradle",
           "fastlane": "mobile/android/fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/app.alextran.immich",
-          "fetchedAt": "2026-12-01T16:55:57.787Z"
+          "fetchedAt": "2026-12-11T19:04:44.987Z"
         }
       },
       {

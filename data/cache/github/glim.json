@@ -3,18 +3,18 @@
   "slug": "glim",
   "repoUrl": "https://github.com/glimapp/glim",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:34:30.724Z",
+  "lastSuccessAt": "2026-12-11T19:04:16.715Z",
   "partialFailures": [],
-  "sourceDescription": "A free, open-source file viewer for macOS.",
+  "sourceDescription": "Free, open-source Mac file viewer for AI-generated work. Explore 50+ formats in one workspace, from Markdown and JSON to PDFs and SQLite.",
   "github": {
     "repository": {
       "full_name": "glimapp/glim",
-      "stargazers_count": 52,
-      "forks_count": 7,
-      "open_issues_count": 20,
+      "stargazers_count": 62,
+      "forks_count": 8,
+      "open_issues_count": 10,
       "language": "Rust",
-      "pushed_at": "2026-12-01T14:02:28Z",
-      "updated_at": "2026-12-01T01:28:58Z",
+      "pushed_at": "2026-12-11T08:46:40Z",
+      "updated_at": "2026-12-10T03:33:31Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -42,12 +42,18 @@
         "rust",
         "safetensors",
         "sqlite-viewer"
-      ]
+      ],
+      "created_at": "2026-10-09T05:56:00Z",
+      "owner": {
+        "login": "glimapp",
+        "type": "Organization",
+        "html_url": "https://github.com/glimapp"
+      }
     },
-    "latestReleaseAt": "2026-11-25T12:31:53Z",
+    "latestReleaseAt": "2026-12-10T11:08:27Z",
     "homepage": "https://glimapp.github.io/",
     "sync": {
-      "syncedAt": "2026-12-01T17:34:30.724Z",
+      "syncedAt": "2026-12-11T19:04:16.715Z",
       "source": "api"
     }
   },
@@ -73,16 +79,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/glimapp/glim/releases/latest",
         "facts": {
-          "tag": "v0.3.1",
+          "tag": "v0.3.6",
           "assets": [
-            "Glim-0.3.1-macos-arm64.dmg",
-            "Glim-0.3.1-macos-x86_64.dmg"
+            "Glim-0.3.6-macos-arm64.dmg",
+            "Glim-0.3.6-macos-x86_64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/glimapp/glim/releases/tag/v0.3.1",
-          "fetchedAt": "2026-12-01T17:34:28.550Z"
+          "url": "https://github.com/glimapp/glim/releases/tag/v0.3.6",
+          "fetchedAt": "2026-12-11T19:04:14.478Z"
         }
       },
       {

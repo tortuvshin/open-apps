@@ -3,7 +3,7 @@
   "slug": "librechat",
   "repoUrl": "https://github.com/LibreChat-AI/LibreChat",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:36:09.895Z",
+  "lastSuccessAt": "2026-12-11T19:05:39.068Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:09.027Z",
@@ -31,16 +31,16 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
+  "sourceDescription": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
   "github": {
     "repository": {
       "full_name": "LibreChat-AI/LibreChat",
-      "stargazers_count": 47729,
-      "forks_count": 9851,
-      "open_issues_count": 1105,
+      "stargazers_count": 48115,
+      "forks_count": 9925,
+      "open_issues_count": 1023,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T17:30:54Z",
-      "updated_at": "2026-12-01T17:30:55Z",
+      "pushed_at": "2026-12-11T19:02:53Z",
+      "updated_at": "2026-12-11T18:50:09Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -49,31 +49,37 @@
         "name": "MIT"
       },
       "topics": [
+        "agentic-ai",
         "ai",
+        "ai-agents",
         "anthropic",
-        "artifacts",
-        "aws",
-        "azure",
-        "chatgpt",
-        "chatgpt-clone",
+        "artificial-intelligence",
         "claude",
-        "clone",
         "deepseek",
         "gemini",
-        "google",
-        "gpt-5",
+        "generative-ai",
         "librechat",
+        "llm",
+        "llm-ui",
         "mcp",
-        "o1",
+        "mcp-client",
+        "multi-agent",
+        "ollama",
         "openai",
-        "responses-api",
-        "vision",
-        "webui"
-      ]
+        "rag",
+        "self-hosted",
+        "skills"
+      ],
+      "created_at": "2023-02-12T01:06:52Z",
+      "owner": {
+        "login": "LibreChat-AI",
+        "type": "Organization",
+        "html_url": "https://github.com/LibreChat-AI"
+      }
     },
     "homepage": "https://librechat.ai/",
     "sync": {
-      "syncedAt": "2026-12-01T17:36:09.895Z",
+      "syncedAt": "2026-12-11T19:05:39.068Z",
       "source": "api"
     },
     "html": {

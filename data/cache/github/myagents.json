@@ -3,7 +3,7 @@
   "slug": "myagents",
   "repoUrl": "https://github.com/hAcKlyc/MyAgents",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:23:36.034Z",
+  "lastSuccessAt": "2026-12-11T19:06:52.727Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:48:52.143Z",
@@ -34,23 +34,23 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:23:36.034Z",
+      "syncedAt": "2026-12-11T19:06:52.727Z",
       "source": "api"
     },
     "repository": {
       "full_name": "hAcKlyc/MyAgents",
-      "stargazers_count": 611,
-      "forks_count": 95,
+      "stargazers_count": 617,
+      "forks_count": 97,
       "open_issues_count": 50,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T08:11:30Z",
-      "updated_at": "2026-12-01T12:50:55Z",
+      "pushed_at": "2026-12-10T17:59:11Z",
+      "updated_at": "2026-12-11T06:47:51Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
       "license": {
-        "spdx_id": "AGPL-3.0",
-        "name": "AGPL-3.0"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
       },
       "topics": [
         "ai",
@@ -61,9 +61,15 @@
         "desktop",
         "manus",
         "skills"
-      ]
+      ],
+      "created_at": "2026-01-23T10:41:42Z",
+      "owner": {
+        "login": "hAcKlyc",
+        "type": "User",
+        "html_url": "https://github.com/hAcKlyc"
+      }
     },
-    "latestReleaseAt": "2026-11-29T08:11:41Z",
+    "latestReleaseAt": "2026-12-10T15:34:47Z",
     "homepage": "https://myagents.io"
   },
   "health": {
@@ -89,16 +95,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/hAcKlyc/MyAgents/releases/latest",
         "facts": {
-          "tag": "v0.5.18",
+          "tag": "v0.6.0",
           "assets": [
-            "MyAgents_0.5.18_aarch64.dmg",
-            "MyAgents_0.5.18_x64.dmg"
+            "MyAgents_0.6.0_aarch64.dmg",
+            "MyAgents_0.6.0_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.18",
-          "fetchedAt": "2026-12-01T16:58:16.053Z"
+          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.0",
+          "fetchedAt": "2026-12-11T19:06:50.341Z"
         }
       },
       {
@@ -107,15 +113,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/hAcKlyc/MyAgents/releases/latest",
         "facts": {
-          "tag": "v0.5.18",
+          "tag": "v0.6.0",
           "assets": [
-            "MyAgents_0.5.18_x64-setup.exe"
+            "MyAgents_0.6.0_x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.18",
-          "fetchedAt": "2026-12-01T16:58:16.053Z"
+          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.0",
+          "fetchedAt": "2026-12-11T19:06:50.341Z"
         }
       }
     ],

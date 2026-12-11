@@ -3,7 +3,7 @@
   "slug": "openwhispr",
   "repoUrl": "https://github.com/OpenWhispr/openwhispr",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:25:26.135Z",
+  "lastSuccessAt": "2026-12-11T19:07:45.439Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:45.133Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "OpenWhispr/openwhispr",
-      "stargazers_count": 12510,
-      "forks_count": 1673,
-      "open_issues_count": 504,
+      "stargazers_count": 13096,
+      "forks_count": 1746,
+      "open_issues_count": 507,
       "language": "JavaScript",
-      "pushed_at": "2026-12-01T17:41:46Z",
-      "updated_at": "2026-12-01T18:14:30Z",
+      "pushed_at": "2026-12-11T18:28:46Z",
+      "updated_at": "2026-12-11T18:54:26Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -64,12 +64,18 @@
         "transcribe",
         "whisper",
         "windows"
-      ]
+      ],
+      "created_at": "2025-06-19T00:58:14Z",
+      "owner": {
+        "login": "OpenWhispr",
+        "type": "Organization",
+        "html_url": "https://github.com/OpenWhispr"
+      }
     },
-    "latestReleaseAt": "2026-11-25T14:07:24Z",
+    "latestReleaseAt": "2026-12-11T08:20:00Z",
     "homepage": "https://openwhispr.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:25:26.135Z",
+      "syncedAt": "2026-12-11T19:07:45.439Z",
       "source": "api"
     },
     "html": {
@@ -101,17 +107,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/OpenWhispr/openwhispr/releases/latest",
         "facts": {
-          "tag": "v1.12.2",
+          "tag": "v1.12.6",
           "assets": [
-            "OpenWhispr-1.12.2-linux-amd64.deb",
-            "OpenWhispr-1.12.2-linux-x86_64.AppImage",
-            "OpenWhispr-1.12.2-linux-x86_64.rpm"
+            "OpenWhispr-1.12.6-linux-amd64.deb",
+            "OpenWhispr-1.12.6-linux-x86_64.AppImage",
+            "OpenWhispr-1.12.6-linux-x86_64.rpm"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.2",
-          "fetchedAt": "2026-11-30T03:25:07.257Z"
+          "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+          "fetchedAt": "2026-12-11T19:07:43.332Z"
         }
       },
       {
@@ -120,16 +126,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/OpenWhispr/openwhispr/releases/latest",
         "facts": {
-          "tag": "v1.12.2",
+          "tag": "v1.12.6",
           "assets": [
-            "OpenWhispr-1.12.2-arm64.dmg",
-            "OpenWhispr-1.12.2.dmg"
+            "OpenWhispr-1.12.6-arm64.dmg",
+            "OpenWhispr-1.12.6.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.2",
-          "fetchedAt": "2026-11-30T03:25:07.257Z"
+          "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+          "fetchedAt": "2026-12-11T19:07:43.332Z"
         }
       },
       {
@@ -138,15 +144,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/OpenWhispr/openwhispr/releases/latest",
         "facts": {
-          "tag": "v1.12.2",
+          "tag": "v1.12.6",
           "assets": [
-            "OpenWhispr-Setup-1.12.2.exe"
+            "OpenWhispr-Setup-1.12.6.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.2",
-          "fetchedAt": "2026-11-30T03:25:07.257Z"
+          "url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+          "fetchedAt": "2026-12-11T19:07:43.332Z"
         }
       },
       {
@@ -176,7 +182,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "openwhispr",
-          "version": "1.12.2",
+          "version": "1.12.6",
           "project": "openwhispr",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -184,7 +190,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openwhispr/versions",
-          "fetchedAt": "2026-12-01T18:25:22.787Z"
+          "fetchedAt": "2026-12-11T19:07:43.332Z"
         }
       },
       {
@@ -195,7 +201,7 @@
         "facts": {
           "repository": "scoop",
           "package": "openwhispr",
-          "version": "1.12.2",
+          "version": "1.12.6",
           "project": "openwhispr",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -203,7 +209,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openwhispr/versions",
-          "fetchedAt": "2026-12-01T18:25:22.787Z"
+          "fetchedAt": "2026-12-11T19:07:43.332Z"
         }
       }
     ],

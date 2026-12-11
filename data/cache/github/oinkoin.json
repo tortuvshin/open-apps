@@ -3,7 +3,7 @@
   "slug": "oinkoin",
   "repoUrl": "https://github.com/emavgl/oinkoin",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:23:58.665Z",
+  "lastSuccessAt": "2026-12-11T19:07:06.171Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:04.871Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:23:58.665Z",
+      "syncedAt": "2026-12-11T19:07:06.171Z",
       "source": "api"
     },
     "repository": {
       "full_name": "emavgl/oinkoin",
-      "stargazers_count": 492,
+      "stargazers_count": 493,
       "forks_count": 67,
-      "open_issues_count": 31,
+      "open_issues_count": 29,
       "language": "Dart",
-      "pushed_at": "2026-11-30T17:35:17Z",
-      "updated_at": "2026-11-30T20:09:45Z",
+      "pushed_at": "2026-12-11T11:27:48Z",
+      "updated_at": "2026-12-05T17:05:29Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -57,9 +57,15 @@
         "spdx_id": "GPL-3.0",
         "name": "GPL-3.0"
       },
-      "topics": []
+      "topics": [],
+      "created_at": "2019-11-27T16:49:50Z",
+      "owner": {
+        "login": "emavgl",
+        "type": "User",
+        "html_url": "https://github.com/emavgl"
+      }
     },
-    "latestReleaseAt": "2026-11-24T06:00:07Z",
+    "latestReleaseAt": "2026-12-11T11:14:03Z",
     "homepage": "https://oinkoin.com"
   },
   "health": {
@@ -85,13 +91,13 @@
         "url": "https://f-droid.org/packages/com.github.emavgl.piggybankpro/",
         "facts": {
           "appId": "com.github.emavgl.piggybankpro",
-          "suggestedVersionCode": 8163004,
-          "evidence": "https://github.com/emavgl/oinkoin/blob/ebd9457d2bbaf2c9430bf4c5b469073e38b89d9c/android/app/build.gradle"
+          "suggestedVersionCode": 8167004,
+          "evidence": "https://github.com/emavgl/oinkoin/blob/e7aa668bba42e8ca54ddfa01452b25802f5bbd8a/android/app/build.gradle"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.github.emavgl.piggybankpro",
-          "fetchedAt": "2026-12-01T16:58:33.121Z"
+          "fetchedAt": "2026-12-11T19:07:02.783Z"
         }
       },
       {
@@ -100,7 +106,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/emavgl/oinkoin/releases/latest",
         "facts": {
-          "tag": "1.17.2",
+          "tag": "1.20.0",
           "assets": [
             "app-arm64-v8a-pro-release.apk",
             "app-armeabi-v7a-pro-release.apk",
@@ -109,8 +115,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/emavgl/oinkoin/releases/tag/1.17.2",
-          "fetchedAt": "2026-11-30T03:24:15.415Z"
+          "url": "https://github.com/emavgl/oinkoin/releases/tag/1.20.0",
+          "fetchedAt": "2026-12-11T19:07:02.783Z"
         }
       },
       {
@@ -119,17 +125,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/emavgl/oinkoin/releases/latest",
         "facts": {
-          "tag": "1.17.2",
+          "tag": "1.20.0",
           "assets": [
-            "oinkoin-1.17.2-8163.x86_64.rpm",
-            "piggybank-1.17.2+8163-linux.AppImage",
-            "piggybank-1.17.2+8163-linux.deb"
+            "oinkoin-1.20.0-8168.x86_64.rpm",
+            "piggybank-1.20.0+8168-linux.AppImage",
+            "piggybank-1.20.0+8168-linux.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/emavgl/oinkoin/releases/tag/1.17.2",
-          "fetchedAt": "2026-11-30T03:24:15.415Z"
+          "url": "https://github.com/emavgl/oinkoin/releases/tag/1.20.0",
+          "fetchedAt": "2026-12-11T19:07:02.783Z"
         }
       },
       {
@@ -138,15 +144,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/emavgl/oinkoin/releases/latest",
         "facts": {
-          "tag": "1.17.2",
+          "tag": "1.20.0",
           "assets": [
             "oinkoin-windows-x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/emavgl/oinkoin/releases/tag/1.17.2",
-          "fetchedAt": "2026-11-30T03:24:15.415Z"
+          "url": "https://github.com/emavgl/oinkoin/releases/tag/1.20.0",
+          "fetchedAt": "2026-12-11T19:07:02.783Z"
         }
       },
       {

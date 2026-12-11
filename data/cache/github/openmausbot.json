@@ -3,7 +3,7 @@
   "slug": "openmausbot",
   "repoUrl": "https://github.com/milind-soni/OpenMausBot",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:24:54.581Z",
+  "lastSuccessAt": "2026-12-11T19:07:34.406Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:30.302Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "milind-soni/OpenMausBot",
-      "stargazers_count": 29700,
-      "forks_count": 4231,
-      "open_issues_count": 1411,
+      "stargazers_count": 31897,
+      "forks_count": 4566,
+      "open_issues_count": 1572,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T18:11:20Z",
-      "updated_at": "2026-12-01T18:20:03Z",
+      "pushed_at": "2026-12-11T18:48:43Z",
+      "updated_at": "2026-12-11T19:01:16Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -60,12 +60,18 @@
         "grok-bot-alternative",
         "self-hosted",
         "typescript"
-      ]
+      ],
+      "created_at": "2026-08-11T18:58:55Z",
+      "owner": {
+        "login": "milind-soni",
+        "type": "User",
+        "html_url": "https://github.com/milind-soni"
+      }
     },
-    "latestReleaseAt": "2026-12-01T11:15:49Z",
+    "latestReleaseAt": "2026-12-11T17:24:00Z",
     "homepage": "https://www.mausbot.com/",
     "sync": {
-      "syncedAt": "2026-12-01T18:24:54.581Z",
+      "syncedAt": "2026-12-11T19:07:34.406Z",
       "source": "api"
     },
     "html": {
@@ -97,11 +103,11 @@
         "label": "GitHub Releases",
         "url": "https://github.com/milind-soni/OpenMausBot/releases/latest",
         "facts": {
-          "tag": "v0.1.190",
+          "tag": "v0.1.202",
           "assets": [
-            "OpenMausBot-0.1.190-amd64.deb",
-            "OpenMausBot-0.1.190-x86_64.AppImage",
-            "OpenMausBot-0.1.190-x86_64.rpm",
+            "OpenMausBot-0.1.202-amd64.deb",
+            "OpenMausBot-0.1.202-x86_64.AppImage",
+            "OpenMausBot-0.1.202-x86_64.rpm",
             "OpenMausBot-amd64.deb",
             "OpenMausBot-x86_64.rpm",
             "OpenMausBot.AppImage"
@@ -109,8 +115,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.190",
-          "fetchedAt": "2026-12-01T16:59:05.545Z"
+          "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.202",
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       },
       {
@@ -119,18 +125,18 @@
         "label": "GitHub Releases",
         "url": "https://github.com/milind-soni/OpenMausBot/releases/latest",
         "facts": {
-          "tag": "v0.1.190",
+          "tag": "v0.1.202",
           "assets": [
-            "OpenMausBot-0.1.190-arm64.dmg",
-            "OpenMausBot-0.1.190-x64.dmg",
+            "OpenMausBot-0.1.202-arm64.dmg",
+            "OpenMausBot-0.1.202-x64.dmg",
             "OpenMausBot-intel.dmg",
             "OpenMausBot.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.190",
-          "fetchedAt": "2026-12-01T16:59:05.545Z"
+          "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.202",
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       },
       {
@@ -139,16 +145,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/milind-soni/OpenMausBot/releases/latest",
         "facts": {
-          "tag": "v0.1.190",
+          "tag": "v0.1.202",
           "assets": [
-            "OpenMausBot-0.1.190-setup.exe",
+            "OpenMausBot-0.1.202-setup.exe",
             "OpenMausBot-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.190",
-          "fetchedAt": "2026-12-01T16:59:05.545Z"
+          "url": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.202",
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       },
       {
@@ -159,7 +165,7 @@
         "facts": {
           "repository": "aur",
           "package": "openmausbot-bin",
-          "version": "0.1.187",
+          "version": "0.1.201",
           "project": "openmausbot",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -167,51 +173,51 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openmausbot/versions",
-          "fetchedAt": "2026-12-01T14:49:26.428Z"
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       }
     ],
     "logos": [
       {
-        "url": "https://github.com/milind-soni/OpenMausBot/blob/295f947dac548af954d0f792b8631269bb423fd0/public/app-icon-512.png",
+        "url": "https://github.com/milind-soni/OpenMausBot/blob/bbb4d7c07a5df1a9fedbcaf42b2ab785bee7bf75/public/app-icon-512.png",
         "path": "public/app-icon-512.png",
-        "blobSha": "030685d013dad402667dff5725a17a2239f6bf93",
+        "blobSha": "ccd46d6ebf732f198325a0e808f1b64f1e99c53f",
         "format": "png",
-        "bytes": 48638,
+        "bytes": 79276,
         "width": 512,
         "height": 512,
         "provenance": {
           "source": "web-manifest",
-          "url": "https://github.com/milind-soni/OpenMausBot/blob/295f947dac548af954d0f792b8631269bb423fd0/public/manifest.webmanifest",
-          "fetchedAt": "2026-10-12T13:52:35.283Z"
+          "url": "https://github.com/milind-soni/OpenMausBot/blob/bbb4d7c07a5df1a9fedbcaf42b2ab785bee7bf75/public/manifest.webmanifest",
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       },
       {
-        "url": "https://github.com/milind-soni/OpenMausBot/blob/295f947dac548af954d0f792b8631269bb423fd0/public/app-icon-192.png",
+        "url": "https://github.com/milind-soni/OpenMausBot/blob/bbb4d7c07a5df1a9fedbcaf42b2ab785bee7bf75/public/app-icon-192.png",
         "path": "public/app-icon-192.png",
-        "blobSha": "ca4d779a41302e3ae20a23dbe43b5cdbad53e05c",
+        "blobSha": "8282ecee9226c89602c0339ca78032e70d6f802e",
         "format": "png",
-        "bytes": 17051,
+        "bytes": 17113,
         "width": 192,
         "height": 192,
         "provenance": {
           "source": "repo-asset",
-          "url": "https://github.com/milind-soni/OpenMausBot/blob/295f947dac548af954d0f792b8631269bb423fd0/public/app-icon-192.png",
-          "fetchedAt": "2026-10-12T13:52:35.283Z"
+          "url": "https://github.com/milind-soni/OpenMausBot/blob/bbb4d7c07a5df1a9fedbcaf42b2ab785bee7bf75/public/app-icon-192.png",
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       },
       {
-        "url": "https://github.com/milind-soni/OpenMausBot/blob/55d475ef75558221c35212ed4d9499f15b694967/public/app-icon.svg",
+        "url": "https://github.com/milind-soni/OpenMausBot/blob/bbb4d7c07a5df1a9fedbcaf42b2ab785bee7bf75/public/app-icon.svg",
         "path": "public/app-icon.svg",
-        "blobSha": "58df22898042f2cc0bf80a37076851557066f9ed",
+        "blobSha": "05c487b993f98cf1be23c96eec8134097f5a51d0",
         "format": "svg",
-        "bytes": 7946,
+        "bytes": 275168,
         "width": 1024,
         "height": 1024,
         "provenance": {
           "source": "repo-asset",
-          "url": "https://github.com/milind-soni/OpenMausBot/blob/55d475ef75558221c35212ed4d9499f15b694967/public/app-icon.svg",
-          "fetchedAt": "2026-09-28T17:12:02.741Z"
+          "url": "https://github.com/milind-soni/OpenMausBot/blob/bbb4d7c07a5df1a9fedbcaf42b2ab785bee7bf75/public/app-icon.svg",
+          "fetchedAt": "2026-12-11T19:07:31.920Z"
         }
       }
     ],

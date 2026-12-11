@@ -3,7 +3,7 @@
   "slug": "openproject",
   "repoUrl": "https://github.com/opf/openproject",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:25:21.668Z",
+  "lastSuccessAt": "2026-12-11T19:07:42.942Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:40.967Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "opf/openproject",
-      "stargazers_count": 17905,
-      "forks_count": 3868,
-      "open_issues_count": 378,
+      "stargazers_count": 18185,
+      "forks_count": 3927,
+      "open_issues_count": 341,
       "language": "Ruby",
-      "pushed_at": "2026-12-01T18:09:25Z",
-      "updated_at": "2026-12-01T17:32:36Z",
+      "pushed_at": "2026-12-11T18:59:52Z",
+      "updated_at": "2026-12-11T18:54:09Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -69,12 +69,18 @@
         "scrum",
         "timeline",
         "workflows"
-      ]
+      ],
+      "created_at": "2012-11-28T09:59:11Z",
+      "owner": {
+        "login": "opf",
+        "type": "Organization",
+        "html_url": "https://github.com/opf"
+      }
     },
-    "latestReleaseAt": "2026-11-19T12:07:25Z",
+    "latestReleaseAt": "2026-12-09T08:13:44Z",
     "homepage": "https://www.openproject.org",
     "sync": {
-      "syncedAt": "2026-12-01T18:25:21.668Z",
+      "syncedAt": "2026-12-11T19:07:42.942Z",
       "source": "api"
     },
     "html": {
@@ -108,7 +114,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "openproject",
-          "version": "17.9.8",
+          "version": "18.0.1",
           "project": "openproject",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -116,7 +122,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openproject/versions",
-          "fetchedAt": "2026-11-30T03:24:59.112Z"
+          "fetchedAt": "2026-12-11T19:07:40.221Z"
         }
       }
     ],
