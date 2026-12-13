@@ -41,7 +41,6 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [AFFiNE](https://openappscout.com/apps/affine/) - Docs, databases and a whiteboard on one local-first canvas, with desktop apps and Docker self-hosting. ([Source](https://github.com/toeverything/AFFiNE))
 - [AgenticSeek](https://openappscout.com/apps/agenticseek/) - An AI agent that browses, codes and plans tasks on your own computer with local models, no API bills. ([Source](https://github.com/Fosowl/agenticSeek))
-- [AI Novel Writer](https://openappscout.com/apps/ai-novel-writer/) - A desktop workspace for novelists that keeps characters, outlines, chapters and AI drafting in one project. ([Source](https://github.com/EthanYoQ/AI-Novel-Writer))
 - [akou](https://openappscout.com/apps/akou/) - Records and transcribes calls on your Mac with speaker labels, no meeting bot and no account. ([Source](https://github.com/GeiserX/akou))
 - [Amical](https://openappscout.com/apps/amical/) - Local-first AI dictation for Mac and Windows that formats your speech for the app you're typing in. ([Source](https://github.com/amicalhq/amical))
 - [anarlog](https://openappscout.com/apps/anarlog/) - Local-first AI meeting notes for Mac, Windows and Linux, with no bot joining your call. ([Source](https://github.com/fastrepl/anarlog))
@@ -97,6 +96,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [OpnForm](https://openappscout.com/apps/opnform/) - No-code form builder with unlimited forms, logic and embeds, self-hosted or cloud, a Typeform alternative. ([Source](https://github.com/OpnForm/OpnForm))
 - [Orbit by Noveum](https://openappscout.com/apps/orbit/) - Free realtime task manager for issues, boards, sprints and docs, with an MCP endpoint for AI agents. ([Source](https://github.com/Noveum/orbit))
 - [Orkas](https://openappscout.com/apps/orkas/) - Desktop app where a lead AI agent plans your goal and runs specialist agents for research, documents, media and code, on your own machine. ([Source](https://github.com/Orkas-AI/Orkas))
+- [Pagekin](https://openappscout.com/apps/ai-novel-writer/) - A desktop workspace for novelists that keeps characters, outlines, chapters and AI drafting in one project. ([Source](https://github.com/EthanYoQ/Pagekin))
 - [ParrotFlow](https://openappscout.com/apps/parrotflow/) - Scriptable local dictation that uses the text on your screen to fix names, and your rules to format numbers, dates, and links. ([Source](https://github.com/znat/parrotflow))
 - [Plainsay](https://openappscout.com/apps/plainsay/) - Free on-device dictation for Mac that pastes text where you type, with no account or telemetry. ([Source](https://github.com/conrader/plainsay))
 - [Plane](https://openappscout.com/apps/plane/) - Self-hostable project management and issue tracker, a Linear and Jira alternative. ([Source](https://github.com/makeplane/plane))
