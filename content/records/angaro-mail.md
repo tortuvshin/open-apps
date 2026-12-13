@@ -34,3 +34,17 @@ seo:
 addedAt: 2026-12-12
 submittedBy: Dunraven1982
 ---
+
+## What it does
+
+Angaro Mail is an email client for iOS, macOS, Windows, Linux and Android. It works with any IMAP/SMTP account, including Gmail and Outlook via OAuth, and talks to the mail server directly. Remote images and tracking pixels are blocked by default. It combines a unified inbox, calendar, contacts with groups, snooze and one-tap unsubscribe in one app.
+
+An optional account syncs settings, contacts and calendars between devices. The data is encrypted on the device with AES-256-GCM, using a key derived from the password, so the server only stores ciphertext. Credentials for push notifications are sealed with ML-KEM-768, a post-quantum algorithm.
+
+## Install
+
+Ready-made builds are linked on angaro.io (App Store, Google Play and desktop downloads). To build it yourself, install Flutter, generate the platform folders, run the included configuration script and start the app; the README lists the exact commands.
+
+## Compared with
+
+Like Thunderbird and FairEmail, it is open source and connects to any IMAP provider. Angaro runs the same codebase on all five platforms and adds a phishing check that explains its warnings in plain words. That check is part of the paid plan, while both alternatives are fully free.
