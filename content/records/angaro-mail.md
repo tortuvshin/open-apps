@@ -1,30 +1,36 @@
 ---
-name: "Angaro Mail"
+name: Angaro Mail
 repoUrl: https://github.com/Angaro-Mail/angaro-mail
 category: productivity
 stack: flutter
-description: "Angaro Mail – email app for iPhone, iPad, Mac, Windows, Linux and Android. Works with any IMAP/SMTP account, keeps mail on your device and warns about phishing. Flutter, AGPL-3.0."
+description: Cross-platform email client that blocks tracking pixels and syncs end-to-end encrypted.
 platforms:
   - ios
   - android
-  - web
   - macos
   - windows
   - linux
-  - desktop
 tags:
-  - agpl
-  - agpl-license
-  - cross-platform
-  - dart
-  - email
   - email-client
-  - flutter
   - imap
+  - privacy
+  - phishing-detection
 links:
   website: https://angaro.io
 whyListed:
-  - "A complete, actively maintained email client for iOS, macOS, Windows, Linux and Android from a single Flutter codebase. Worth studying for its own IMAP/SMTP engine, end-to-end encrypted device sync (PBKDF2 and AES-256-GCM) and post-quantum sealing of push credentials with ML-KEM-768. It blocks tracking pixels by default and has a tested phishing-detection engine. The app is free; the Safety Check, OpenPGP and AI features are part of a paid Pro plan."
+  - A complete, actively maintained email client for five platforms from one Flutter codebase, with its own IMAP/SMTP engine and end-to-end encrypted sync.
+bestFor:
+  - People who want one email app on all their devices, including Linux.
+  - Privacy-minded users who want tracking pixels blocked by default.
+  - Developers studying a full Flutter app with its own IMAP/SMTP engine.
+caveats:
+  - Young project (public repository since December 2026), listed as an exception to the 50-star guideline because it is a complete, maintained email client for five platforms with tests.
+  - The sync and push backend and the webmailer are closed source; the apps work without an account.
+  - The phishing Safety Check, OpenPGP and AI features require a paid Pro plan.
+seo:
+  title: "Angaro Mail: Open Source Email App"
+  description: Angaro Mail is an open source email app for iOS, Android, Mac, Windows and Linux that blocks tracking pixels. Its phishing check is a paid Pro feature.
+  index: false
 addedAt: 2026-12-12
-submittedBy: dunraven1982
+submittedBy: Dunraven1982
 ---
