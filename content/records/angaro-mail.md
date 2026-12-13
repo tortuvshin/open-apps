@@ -1,7 +1,7 @@
 ---
 name: Angaro Mail
 repoUrl: https://github.com/Angaro-Mail/angaro-mail
-category: productivity
+category: communication
 stack: flutter
 description: Cross-platform email client that blocks tracking pixels and syncs end-to-end encrypted.
 platforms:
