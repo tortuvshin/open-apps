@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "slug": "yogurt",
+  "repoUrl": "https://github.com/FrigadeHQ/yogurt",
+  "source": "api",
+  "lastSuccessAt": "2026-12-18T14:31:01.718Z",
+  "partialFailures": [],
+  "sourceDescription": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+  "github": {
+    "repository": {
+      "full_name": "FrigadeHQ/yogurt",
+      "stargazers_count": 5032,
+      "forks_count": 477,
+      "open_issues_count": 112,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-17T22:49:43Z",
+      "updated_at": "2026-12-18T14:18:58Z",
+      "created_at": "2026-11-10T20:01:01Z",
+      "owner": {
+        "login": "FrigadeHQ",
+        "type": "Organization",
+        "html_url": "https://github.com/FrigadeHQ"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ai-meeting-assistant",
+        "ai-notetaker",
+        "electron",
+        "granola-alternative",
+        "linux",
+        "llama-cpp",
+        "local-ai",
+        "local-first",
+        "macos",
+        "mcp",
+        "meeting-minutes",
+        "meeting-notes",
+        "offline-first",
+        "open-source",
+        "privacy",
+        "speech-to-text",
+        "transcription",
+        "whisper",
+        "whisper-cpp",
+        "windows"
+      ]
+    },
+    "latestReleaseAt": "2026-12-17T05:45:08Z",
+    "homepage": "https://yogurt.so",
+    "sync": {
+      "syncedAt": "2026-12-18T14:31:01.718Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/FrigadeHQ/yogurt/releases/latest",
+        "facts": {
+          "tag": "v0.3.122",
+          "assets": [
+            "Yogurt-linux-x86_64-setup.AppImage",
+            "Yogurt-linux-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.122",
+          "fetchedAt": "2026-12-18T14:30:59.650Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/FrigadeHQ/yogurt/releases/latest",
+        "facts": {
+          "tag": "v0.3.122",
+          "assets": [
+            "Yogurt-mac-arm64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.122",
+          "fetchedAt": "2026-12-18T14:30:59.650Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/FrigadeHQ/yogurt/releases/latest",
+        "facts": {
+          "tag": "v0.3.122",
+          "assets": [
+            "Yogurt-windows-x64-setup.exe",
+            "Yogurt-windows-x64.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.122",
+          "fetchedAt": "2026-12-18T14:30:59.650Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/yogurt",
+        "facts": {
+          "repository": "aur",
+          "package": "yogurt",
+          "version": "0.3.46",
+          "project": "yogurt",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/yogurt/versions",
+          "fetchedAt": "2026-12-18T14:30:59.650Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "macos",
+        "label": "Homebrew Cask",
+        "url": "https://formulae.brew.sh/cask/yogurt",
+        "facts": {
+          "repository": "homebrew_casks",
+          "package": "yogurt",
+          "version": "0.3.122",
+          "project": "yogurt",
+          "match": "project-name",
+          "versionMatchesRelease": true
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/yogurt/versions",
+          "fetchedAt": "2026-12-18T14:30:59.650Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/FrigadeHQ/yogurt/blob/49caa55aaf50645636d21870e6a408101b890cd6/integrations/raycast/assets/icon.png",
+        "path": "integrations/raycast/assets/icon.png",
+        "blobSha": "c4ef3e9478b8f444a9ffaa91290440371d72e3dd",
+        "format": "png",
+        "bytes": 230790,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/FrigadeHQ/yogurt/blob/49caa55aaf50645636d21870e6a408101b890cd6/integrations/raycast/assets/icon.png",
+          "fetchedAt": "2026-12-18T14:30:59.650Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
