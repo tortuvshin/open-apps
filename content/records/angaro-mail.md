@@ -4,6 +4,9 @@ repoUrl: https://github.com/Angaro-Mail/angaro-mail
 category: productivity
 stack: flutter
 description: "Cross-platform email client that blocks tracking pixels and syncs end-to-end encrypted."
+seo:
+  title: "Angaro Mail: Open Source Email Client"
+  description: "Angaro Mail is an open source email client for iOS, Android, macOS, Windows and Linux with phishing checks, unified inbox, calendar and contacts."
 platforms:
   - ios
   - android
@@ -13,10 +16,11 @@ platforms:
   - desktop
 tags:
   - email-client
-  - imap
-  - cross-platform
+  - phishing-protection
+  - unified-inbox
+  - calendar
+  - contacts
   - privacy
-  - phishing-detection
 links:
   website: https://angaro.io
 whyListed:
@@ -31,7 +35,7 @@ caveats:
   - "The phishing Safety Check, OpenPGP and AI features require a paid Pro plan."
   - "Push notifications in self-built versions need your own Firebase and APNs setup."
 addedAt: 2026-12-12
-submittedBy: dunraven1982
+submittedBy: Dunraven1982
 ---
 
 ## What it does
