@@ -3,7 +3,7 @@
   "slug": "kaeso",
   "repoUrl": "https://github.com/logicplanes/kaeso",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:35:35.300Z",
+  "lastSuccessAt": "2026-12-18T14:37:11.911Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:47:33.449Z",
@@ -20,12 +20,12 @@
   "github": {
     "repository": {
       "full_name": "logicplanes/kaeso",
-      "stargazers_count": 62,
-      "forks_count": 3,
-      "open_issues_count": 8,
+      "stargazers_count": 99,
+      "forks_count": 7,
+      "open_issues_count": 9,
       "language": "Rust",
-      "pushed_at": "2026-12-01T09:59:34Z",
-      "updated_at": "2026-11-25T22:44:46Z",
+      "pushed_at": "2026-12-18T11:04:20Z",
+      "updated_at": "2026-12-18T07:51:59Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -54,12 +54,18 @@
         "rust",
         "self-hosted",
         "vllm"
-      ]
+      ],
+      "created_at": "2026-10-16T04:45:52Z",
+      "owner": {
+        "login": "logicplanes",
+        "type": "Organization",
+        "html_url": "https://github.com/logicplanes"
+      }
     },
-    "latestReleaseAt": "2026-11-25T23:52:49Z",
+    "latestReleaseAt": "2026-12-16T18:46:40Z",
     "homepage": "https://kaeso.app",
     "sync": {
-      "syncedAt": "2026-12-01T17:35:35.300Z",
+      "syncedAt": "2026-12-18T14:37:11.911Z",
       "source": "api"
     },
     "html": {
@@ -83,7 +89,64 @@
     ]
   },
   "candidates": {
-    "channels": [],
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/logicplanes/kaeso/releases/latest",
+        "facts": {
+          "tag": "v0.10.2",
+          "assets": [
+            "Kaeso-0.10.2-linux-aarch64.AppImage",
+            "Kaeso-0.10.2-linux-aarch64.deb",
+            "Kaeso-0.10.2-linux-aarch64.rpm",
+            "Kaeso-0.10.2-linux-x86_64.AppImage",
+            "Kaeso-0.10.2-linux-x86_64.deb",
+            "Kaeso-0.10.2-linux-x86_64.rpm"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/logicplanes/kaeso/releases/tag/v0.10.2",
+          "fetchedAt": "2026-12-18T14:37:09.653Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/logicplanes/kaeso/releases/latest",
+        "facts": {
+          "tag": "v0.10.2",
+          "assets": [
+            "Kaeso-0.10.2.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/logicplanes/kaeso/releases/tag/v0.10.2",
+          "fetchedAt": "2026-12-18T14:37:09.653Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/logicplanes/kaeso/releases/latest",
+        "facts": {
+          "tag": "v0.10.2",
+          "assets": [
+            "Kaeso-0.10.2-windows-x86_64-setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/logicplanes/kaeso/releases/tag/v0.10.2",
+          "fetchedAt": "2026-12-18T14:37:09.653Z"
+        }
+      }
+    ],
     "logos": [
       {
         "url": "https://github.com/logicplanes/kaeso/blob/b6835c14e95f4098fedcf8bea309d6cf8d649d2a/apps/console/public/android-chrome-512.png",
@@ -97,6 +160,20 @@
           "source": "web-manifest",
           "url": "https://github.com/logicplanes/kaeso/blob/b6835c14e95f4098fedcf8bea309d6cf8d649d2a/apps/console/public/site.webmanifest",
           "fetchedAt": "2026-11-15T10:33:15.923Z"
+        }
+      },
+      {
+        "url": "https://github.com/logicplanes/kaeso/blob/ec681f36854dd6b44a33b72e5ff48869e92a591f/apps/desktop-windows-linux/src-tauri/icons/icon.png",
+        "path": "apps/desktop-windows-linux/src-tauri/icons/icon.png",
+        "blobSha": "cb88d7749239488583ef680c7b42c225bc21dc90",
+        "format": "png",
+        "bytes": 12939,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/logicplanes/kaeso/blob/ec681f36854dd6b44a33b72e5ff48869e92a591f/apps/desktop-windows-linux/src-tauri/icons/icon.png",
+          "fetchedAt": "2026-12-18T14:37:09.653Z"
         }
       },
       {
