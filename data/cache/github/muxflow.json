@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "slug": "muxflow",
+  "repoUrl": "https://github.com/gal064/muxflow",
+  "source": "api",
+  "lastSuccessAt": "2026-12-18T14:36:56.961Z",
+  "partialFailures": [],
+  "sourceDescription": "Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git.",
+  "github": {
+    "repository": {
+      "full_name": "gal064/muxflow",
+      "stargazers_count": 131,
+      "forks_count": 10,
+      "open_issues_count": 6,
+      "language": "Rust",
+      "pushed_at": "2026-12-18T10:30:40Z",
+      "updated_at": "2026-12-18T03:17:32Z",
+      "created_at": "2026-09-17T01:01:08Z",
+      "owner": {
+        "login": "gal064",
+        "type": "User",
+        "html_url": "https://github.com/gal064"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ai-agents",
+        "android",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "gpui",
+        "linux",
+        "macos",
+        "rust",
+        "ssh",
+        "terminal",
+        "tmux"
+      ]
+    },
+    "latestReleaseAt": "2026-12-18T10:30:32Z",
+    "homepage": "https://gal064.github.io/muxflow/",
+    "sync": {
+      "syncedAt": "2026-12-18T14:36:56.961Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/gal064/muxflow/releases/latest",
+        "facts": {
+          "tag": "v0.1.55-ios-internal",
+          "assets": [
+            "muxflow-0.1.55-android.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/gal064/muxflow/releases/tag/v0.1.55-ios-internal",
+          "fetchedAt": "2026-12-18T14:36:54.997Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/gal064/muxflow/releases/latest",
+        "facts": {
+          "tag": "v0.1.55-ios-internal",
+          "assets": [
+            "Muxflow_0.1.55_aarch64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/gal064/muxflow/releases/tag/v0.1.55-ios-internal",
+          "fetchedAt": "2026-12-18T14:36:54.997Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/gal064/muxflow/blob/a6da62fe1cb4d1233403b005c3d68cc2818de1f8/apps/desktop-gpui/assets/icons/icon.png",
+        "path": "apps/desktop-gpui/assets/icons/icon.png",
+        "blobSha": "a6c3cdc2d5b82f6d43bceb9f9e19ef3301aaa298",
+        "format": "png",
+        "bytes": 364479,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/gal064/muxflow/blob/a6da62fe1cb4d1233403b005c3d68cc2818de1f8/apps/desktop-gpui/assets/icons/icon.png",
+          "fetchedAt": "2026-12-18T14:36:54.997Z"
+        }
+      },
+      {
+        "url": "https://github.com/gal064/muxflow/blob/a6da62fe1cb4d1233403b005c3d68cc2818de1f8/apps/mobile/assets/icon.png",
+        "path": "apps/mobile/assets/icon.png",
+        "blobSha": "b6fda89c2f259128f61e1d1e0102ebbbcb8ecd80",
+        "format": "png",
+        "bytes": 1381489,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/gal064/muxflow/blob/a6da62fe1cb4d1233403b005c3d68cc2818de1f8/apps/mobile/assets/icon.png",
+          "fetchedAt": "2026-12-18T14:36:54.997Z"
+        }
+      },
+      {
+        "url": "https://github.com/gal064/muxflow/blob/a6da62fe1cb4d1233403b005c3d68cc2818de1f8/site/assets/icon-128.png",
+        "path": "site/assets/icon-128.png",
+        "blobSha": "e0853f9c428d80b158be2bfd0bd7fa689914a6bb",
+        "format": "png",
+        "bytes": 21486,
+        "width": 128,
+        "height": 128,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/gal064/muxflow/blob/a6da62fe1cb4d1233403b005c3d68cc2818de1f8/site/assets/icon-128.png",
+          "fetchedAt": "2026-12-18T14:36:54.997Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

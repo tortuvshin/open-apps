@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "slug": "dawarich",
+  "repoUrl": "https://github.com/Freika/dawarich",
+  "source": "api",
+  "lastSuccessAt": "2026-12-18T14:36:54.507Z",
+  "partialFailures": [],
+  "sourceDescription": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+  "github": {
+    "repository": {
+      "full_name": "Freika/dawarich",
+      "stargazers_count": 11169,
+      "forks_count": 442,
+      "open_issues_count": 117,
+      "language": "Ruby",
+      "pushed_at": "2026-12-15T19:09:16Z",
+      "updated_at": "2026-12-18T11:56:26Z",
+      "created_at": "2024-03-24T19:46:00Z",
+      "owner": {
+        "login": "Freika",
+        "type": "User",
+        "html_url": "https://github.com/Freika"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "google-maps",
+        "gpslogger",
+        "hacktoberfest",
+        "homelab",
+        "maps",
+        "memory",
+        "owntracks",
+        "self-hosted",
+        "timeline"
+      ]
+    },
+    "latestReleaseAt": "2026-12-10T21:33:26Z",
+    "homepage": "https://dawarich.app?utm_source=github&utm_medium=project_description",
+    "sync": {
+      "syncedAt": "2026-12-18T14:36:54.507Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "Nixpkgs",
+        "url": "https://search.nixos.org/packages?channel=unstable&query=dawarich",
+        "facts": {
+          "repository": "nix_unstable",
+          "package": "dawarich",
+          "version": "1.24.0",
+          "project": "dawarich",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/dawarich/versions",
+          "fetchedAt": "2026-12-18T14:36:52.479Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/Freika/dawarich/blob/32ee5dbf06ceb401ad49b1b0854f6cf0d7e56165/public/icon-512.png",
+        "path": "public/icon-512.png",
+        "blobSha": "7ed342ad69b1a145476f8e65502517926c43fe8e",
+        "format": "png",
+        "bytes": 48881,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/Freika/dawarich/blob/32ee5dbf06ceb401ad49b1b0854f6cf0d7e56165/public/site.webmanifest",
+          "fetchedAt": "2026-12-18T14:36:52.479Z"
+        }
+      },
+      {
+        "url": "https://github.com/Freika/dawarich/blob/32ee5dbf06ceb401ad49b1b0854f6cf0d7e56165/public/icon-192.png",
+        "path": "public/icon-192.png",
+        "blobSha": "b9d346279558d475678921ecc9ce64644aa88ed1",
+        "format": "png",
+        "bytes": 15672,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Freika/dawarich/blob/32ee5dbf06ceb401ad49b1b0854f6cf0d7e56165/public/icon-192.png",
+          "fetchedAt": "2026-12-18T14:36:52.479Z"
+        }
+      },
+      {
+        "url": "https://github.com/Freika/dawarich/blob/32ee5dbf06ceb401ad49b1b0854f6cf0d7e56165/public/icon.svg",
+        "path": "public/icon.svg",
+        "blobSha": "cfe2843ee905506690bf8825723250db6dc273cd",
+        "format": "svg",
+        "bytes": 26722,
+        "width": 1206,
+        "height": 1206,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Freika/dawarich/blob/32ee5dbf06ceb401ad49b1b0854f6cf0d7e56165/public/icon.svg",
+          "fetchedAt": "2026-12-18T14:36:52.479Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
