@@ -175,6 +175,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Dyad](https://openappscout.com/apps/dyad/) - Build apps from prompts on your own computer with your own AI keys or local models, no sign-up. ([Source](https://github.com/dyad-sh/dyad))
 - [Emdash](https://openappscout.com/apps/emdash/) - Run several AI coding agents side by side and review their diffs and pull requests in one app. ([Source](https://github.com/generalaction/emdash))
 - [GitUp](https://openappscout.com/apps/gitup/) - A fast Git client for Mac where you edit history directly on a live commit graph. ([Source](https://github.com/git-up/GitUp))
+- [Gold VM Manager](https://openappscout.com/apps/gold-vm-manager/) - Run Claude Code, Codex and other coding agents in isolated VMs on Mac and Windows, each guest with its own proxy exit. ([Source](https://github.com/wbw20000/gold-vm-manager))
 - [Goose](https://openappscout.com/apps/goose/) - An AI agent for Mac, Windows and Linux that codes, researches and automates tasks with any model. ([Source](https://github.com/aaif-goose/goose))
 - [Harbour](https://openappscout.com/apps/harbour/) - Manage Docker containers and stacks from iPhone, iPad and Mac through your Portainer server. ([Source](https://github.com/rrroyal/Harbour))
 - [iSH](https://openappscout.com/apps/ish/) - Run a Linux shell and command-line tools on your iPhone and iPad. ([Source](https://github.com/ish-app/ish))
