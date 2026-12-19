@@ -3,7 +3,7 @@
   "slug": "mhabit",
   "repoUrl": "https://github.com/FriesI23/mhabit",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:37:07.113Z",
+  "lastSuccessAt": "2026-12-19T08:56:33.449Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:52.946Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T17:37:07.113Z",
+      "syncedAt": "2026-12-19T08:56:33.449Z",
       "source": "api"
     },
     "repository": {
       "full_name": "FriesI23/mhabit",
-      "stargazers_count": 1731,
-      "forks_count": 103,
-      "open_issues_count": 96,
+      "stargazers_count": 1764,
+      "forks_count": 104,
+      "open_issues_count": 98,
       "language": "Dart",
-      "pushed_at": "2026-12-01T01:12:29Z",
-      "updated_at": "2026-12-01T16:40:07Z",
+      "pushed_at": "2026-12-15T12:09:36Z",
+      "updated_at": "2026-12-17T22:52:32Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -78,9 +78,15 @@
         "self-improvement",
         "webdav",
         "windows"
-      ]
+      ],
+      "created_at": "2023-04-26T00:03:15Z",
+      "owner": {
+        "login": "FriesI23",
+        "type": "User",
+        "html_url": "https://github.com/FriesI23"
+      }
     },
-    "latestReleaseAt": "2026-11-24T03:02:07Z",
+    "latestReleaseAt": "2026-12-14T01:22:28Z",
     "homepage": "https://github.com/FriesI23/mhabit"
   },
   "health": {
@@ -108,13 +114,13 @@
         "facts": {
           "appId": "io.github.friesi23.mhabit",
           "suggestedVersionCode": 214,
-          "evidence": "https://github.com/FriesI23/mhabit/blob/4a0cde7d036a4276f494b935b29ed388809082d7/android/app/build.gradle",
+          "evidence": "https://github.com/FriesI23/mhabit/blob/4fa1ec3bd5cf8bd9a6f9363fc72fea1d2543754b/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/io.github.friesi23.mhabit",
-          "fetchedAt": "2026-12-01T16:58:02.376Z"
+          "fetchedAt": "2026-12-19T08:56:31.868Z"
         }
       },
       {
@@ -125,12 +131,12 @@
         "facts": {
           "appId": "io.github.friesi23.mhabit",
           "match": "metainfo",
-          "evidence": "https://github.com/FriesI23/mhabit/blob/4a0cde7d036a4276f494b935b29ed388809082d7/flatpak/io.github.friesi23.mhabit.metainfo.xml"
+          "evidence": "https://github.com/FriesI23/mhabit/blob/4fa1ec3bd5cf8bd9a6f9363fc72fea1d2543754b/flatpak/io.github.friesi23.mhabit.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/io.github.friesi23.mhabit",
-          "fetchedAt": "2026-12-01T16:58:02.376Z"
+          "fetchedAt": "2026-12-19T08:56:31.868Z"
         }
       },
       {
@@ -139,7 +145,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/FriesI23/mhabit/releases/latest",
         "facts": {
-          "tag": "v1.27.24+213",
+          "tag": "v1.27.27+216",
           "assets": [
             "app-arm64-v8a-release.apk",
             "app-armeabi-v7a-release.apk",
@@ -149,8 +155,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.24%2B213",
-          "fetchedAt": "2026-11-30T03:23:45.062Z"
+          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.27%2B216",
+          "fetchedAt": "2026-12-19T08:56:31.868Z"
         }
       },
       {
@@ -159,7 +165,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/FriesI23/mhabit/releases/latest",
         "facts": {
-          "tag": "v1.27.24+213",
+          "tag": "v1.27.27+216",
           "assets": [
             "mhabit-aarch64.flatpak",
             "mhabit-x86_64.flatpak"
@@ -167,8 +173,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.24%2B213",
-          "fetchedAt": "2026-11-30T03:23:45.062Z"
+          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.27%2B216",
+          "fetchedAt": "2026-12-19T08:56:31.868Z"
         }
       },
       {
@@ -177,15 +183,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/FriesI23/mhabit/releases/latest",
         "facts": {
-          "tag": "v1.27.24+213",
+          "tag": "v1.27.27+216",
           "assets": [
             "mhabit.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.24%2B213",
-          "fetchedAt": "2026-11-30T03:23:45.062Z"
+          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.27%2B216",
+          "fetchedAt": "2026-12-19T08:56:31.868Z"
         }
       },
       {
@@ -194,7 +200,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/FriesI23/mhabit/releases/latest",
         "facts": {
-          "tag": "v1.27.24+213",
+          "tag": "v1.27.27+216",
           "assets": [
             "mhabit_arm64.msix",
             "mhabit_x64.msix"
@@ -202,8 +208,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.24%2B213",
-          "fetchedAt": "2026-11-30T03:23:45.062Z"
+          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.27%2B216",
+          "fetchedAt": "2026-12-19T08:56:31.868Z"
         }
       },
       {

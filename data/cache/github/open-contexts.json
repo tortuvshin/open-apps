@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slug": "open-contexts",
+  "repoUrl": "https://github.com/zshnb/open-contexts",
+  "source": "api",
+  "lastSuccessAt": "2026-12-19T08:55:38.667Z",
+  "partialFailures": [],
+  "sourceDescription": "Free, open-source macOS window switcher and app bar. Switch individual windows with ⌘Tab, group windows, and keep them one click away.",
+  "github": {
+    "repository": {
+      "full_name": "zshnb/open-contexts",
+      "stargazers_count": 82,
+      "forks_count": 16,
+      "open_issues_count": 19,
+      "language": "Swift",
+      "pushed_at": "2026-12-17T04:17:32Z",
+      "updated_at": "2026-12-14T12:04:47Z",
+      "created_at": "2026-09-22T09:54:54Z",
+      "owner": {
+        "login": "zshnb",
+        "type": "User",
+        "html_url": "https://github.com/zshnb"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
+      },
+      "topics": [
+        "alttab",
+        "alttab-macos",
+        "cmdtab",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui",
+        "switcher",
+        "window-manager"
+      ]
+    },
+    "latestReleaseAt": "2026-11-21T15:49:52Z",
+    "homepage": "https://opencontexts.app",
+    "sync": {
+      "syncedAt": "2026-12-19T08:55:38.667Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/zshnb/open-contexts/releases/latest",
+        "facts": {
+          "tag": "v0.7.0",
+          "assets": [
+            "OpenContexts-0.7.0-universal.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/zshnb/open-contexts/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-19T08:55:36.089Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/zshnb/open-contexts/blob/24e1a13ec660b30e501b2b0c88a05306a0470ff4/assets/AppIcon.png",
+        "path": "assets/AppIcon.png",
+        "blobSha": "2817101ed27b6ab9452c984e540239e2d52509ad",
+        "format": "png",
+        "bytes": 18263,
+        "width": 128,
+        "height": 128,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/zshnb/open-contexts/blob/24e1a13ec660b30e501b2b0c88a05306a0470ff4/assets/AppIcon.png",
+          "fetchedAt": "2026-12-19T08:55:36.089Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
