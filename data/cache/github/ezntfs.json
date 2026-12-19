@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "slug": "ezntfs",
+  "repoUrl": "https://github.com/ixiehao/ezNTFS",
+  "source": "api",
+  "lastSuccessAt": "2026-12-19T08:55:33.424Z",
+  "partialFailures": [],
+  "sourceDescription": "Read and write external NTFS disks on macOS with per-drive auto mount, verified copying, and safe ejection.",
+  "github": {
+    "repository": {
+      "full_name": "ixiehao/ezNTFS",
+      "stargazers_count": 439,
+      "forks_count": 13,
+      "open_issues_count": 0,
+      "language": "Swift",
+      "pushed_at": "2026-12-19T06:37:20Z",
+      "updated_at": "2026-12-19T08:09:52Z",
+      "created_at": "2026-11-21T00:24:52Z",
+      "owner": {
+        "login": "ixiehao",
+        "type": "User",
+        "html_url": "https://github.com/ixiehao"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "macfuse",
+        "macos",
+        "ntfs",
+        "swiftui"
+      ]
+    },
+    "latestReleaseAt": "2026-12-19T06:41:34Z",
+    "homepage": "https://ixiehao.github.io/ezNTFS/",
+    "sync": {
+      "syncedAt": "2026-12-19T08:55:33.424Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ixiehao/ezNTFS/releases/latest",
+        "facts": {
+          "tag": "v0.5.11",
+          "assets": [
+            "ezNTFS-0.5.11-Mac-AppleSilicon.pkg",
+            "ezNTFS-0.5.11-Mac-Intel-Monterey.pkg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ixiehao/ezNTFS/releases/tag/v0.5.11",
+          "fetchedAt": "2026-12-19T08:55:30.921Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/ixiehao/ezNTFS/blob/e7067c623e26ba94691ffce68dfbe4b19359c079/Resources/Brand/AppIcon.svg",
+        "path": "Resources/Brand/AppIcon.svg",
+        "blobSha": "6c80a098636141d97c6555a9b8de4b5428e635a2",
+        "format": "svg",
+        "bytes": 1486,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ixiehao/ezNTFS/blob/e7067c623e26ba94691ffce68dfbe4b19359c079/Resources/Brand/AppIcon.svg",
+          "fetchedAt": "2026-12-19T08:55:30.921Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

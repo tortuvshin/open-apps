@@ -3,7 +3,7 @@
   "slug": "solidping",
   "repoUrl": "https://github.com/fclairamb/solidping",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:28:28.229Z",
+  "lastSuccessAt": "2026-12-19T08:59:34.261Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:57.465Z",
@@ -21,16 +21,16 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "Distributed, self-hostable uptime monitoring: 40 check types, multi-region workers, private agents, status pages, incidents and on-call escalation — in a single Go binary.",
+  "sourceDescription": "The next step after Uptime Kuma: a REST API, checks from several locations, PostgreSQL, SSO, and an importer that brings your monitors over in one command. Self-hostable, 47 check types, in a single Go binary.",
   "github": {
     "repository": {
       "full_name": "fclairamb/solidping",
-      "stargazers_count": 74,
-      "forks_count": 6,
-      "open_issues_count": 8,
+      "stargazers_count": 91,
+      "forks_count": 7,
+      "open_issues_count": 16,
       "language": "Go",
-      "pushed_at": "2026-12-01T17:41:46Z",
-      "updated_at": "2026-12-01T05:09:39Z",
+      "pushed_at": "2026-12-19T08:49:36Z",
+      "updated_at": "2026-12-18T22:30:12Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,12 +59,18 @@
         "uptime-kuma-alternative",
         "uptime-monitoring",
         "website-monitoring"
-      ]
+      ],
+      "created_at": "2026-03-22T22:29:37Z",
+      "owner": {
+        "login": "fclairamb",
+        "type": "User",
+        "html_url": "https://github.com/fclairamb"
+      }
     },
-    "latestReleaseAt": "2026-12-01T11:31:16Z",
+    "latestReleaseAt": "2026-12-19T00:37:33Z",
     "homepage": "https://www.solidping.io",
     "sync": {
-      "syncedAt": "2026-12-01T18:28:28.229Z",
+      "syncedAt": "2026-12-19T08:59:34.261Z",
       "source": "api"
     },
     "html": {
@@ -88,7 +94,27 @@
     ]
   },
   "candidates": {
-    "channels": [],
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "windows",
+        "label": "Chocolatey",
+        "url": "https://community.chocolatey.org/packages/solidping",
+        "facts": {
+          "repository": "chocolatey",
+          "package": "solidping",
+          "version": "0.67.0",
+          "project": "solidping",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/solidping/versions",
+          "fetchedAt": "2026-12-19T08:59:31.578Z"
+        }
+      }
+    ],
     "logos": [
       {
         "url": "https://github.com/fclairamb/solidping/blob/b74bf7c2807feaecd325f9431cb05ca6c96173ea/web/dash0/public/assets/favicon.svg",

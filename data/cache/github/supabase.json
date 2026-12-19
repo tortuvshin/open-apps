@@ -3,7 +3,7 @@
   "slug": "supabase",
   "repoUrl": "https://github.com/supabase/supabase",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:29:10.432Z",
+  "lastSuccessAt": "2026-12-19T08:59:59.213Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:04.434Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "supabase/supabase",
-      "stargazers_count": 115724,
-      "forks_count": 15113,
-      "open_issues_count": 1363,
+      "stargazers_count": 116168,
+      "forks_count": 14761,
+      "open_issues_count": 1502,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T18:27:37Z",
-      "updated_at": "2026-12-01T17:52:41Z",
+      "pushed_at": "2026-12-19T08:59:41Z",
+      "updated_at": "2026-12-19T08:00:31Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -68,12 +68,18 @@
         "supabase",
         "vectors",
         "websockets"
-      ]
+      ],
+      "created_at": "2019-10-12T05:56:49Z",
+      "owner": {
+        "login": "supabase",
+        "type": "Organization",
+        "html_url": "https://github.com/supabase"
+      }
     },
     "latestReleaseAt": "2026-08-07T13:57:57Z",
     "homepage": "https://supabase.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:29:10.432Z",
+      "syncedAt": "2026-12-19T08:59:59.213Z",
       "source": "api"
     },
     "html": {
@@ -145,7 +151,7 @@
         "facts": {
           "repository": "homebrew",
           "package": "supabase",
-          "version": "3.4.0",
+          "version": "3.7.0",
           "project": "supabase",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -153,7 +159,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/supabase/versions",
-          "fetchedAt": "2026-11-30T03:27:06.871Z"
+          "fetchedAt": "2026-12-19T08:59:56.308Z"
         }
       },
       {
@@ -164,7 +170,7 @@
         "facts": {
           "repository": "scoop",
           "package": "supabase",
-          "version": "3.4.0",
+          "version": "3.7.0",
           "project": "supabase",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -172,7 +178,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/supabase/versions",
-          "fetchedAt": "2026-11-30T03:27:06.871Z"
+          "fetchedAt": "2026-12-19T08:59:56.308Z"
         }
       }
     ],

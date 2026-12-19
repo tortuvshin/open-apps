@@ -3,7 +3,7 @@
   "slug": "terax-ai",
   "repoUrl": "https://github.com/crynta/terax-ai",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:29:43.657Z",
+  "lastSuccessAt": "2026-12-19T09:00:18.053Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:51:29.884Z",
@@ -26,7 +26,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "Lightweight (7MB) terminal-first AI-native development environment",
+  "sourceDescription": "Lightweight (7MB) terminal-first agentic development environment",
   "github": {
     "html": {
       "license": "Apache-2.0",
@@ -34,17 +34,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:29:43.657Z",
+      "syncedAt": "2026-12-19T09:00:18.053Z",
       "source": "api"
     },
     "repository": {
       "full_name": "crynta/terax-ai",
-      "stargazers_count": 9507,
-      "forks_count": 1075,
-      "open_issues_count": 517,
+      "stargazers_count": 9525,
+      "forks_count": 1079,
+      "open_issues_count": 473,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T00:09:21Z",
-      "updated_at": "2026-12-01T17:10:55Z",
+      "pushed_at": "2026-12-19T00:07:26Z",
+      "updated_at": "2026-12-19T07:34:58Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,13 +59,19 @@
         "libghostty",
         "linux",
         "macos",
-        "reactjs",
         "rust",
+        "solidjs",
         "tauri",
         "terminal",
         "webgpu",
         "windows"
-      ]
+      ],
+      "created_at": "2026-04-21T18:33:12Z",
+      "owner": {
+        "login": "crynta",
+        "type": "User",
+        "html_url": "https://github.com/crynta"
+      }
     },
     "latestReleaseAt": "2026-10-16T11:55:46Z",
     "homepage": "https://terax.app"
