@@ -86,6 +86,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [MyAgents](https://openappscout.com/apps/myagents/) - Desktop workspace for running AI agents with different runtimes and scheduling recurring tasks. ([Source](https://github.com/hAcKlyc/MyAgents))
 - [Notesnook](https://openappscout.com/apps/notesnook/) - End-to-end encrypted notes app and Evernote alternative for mobile, desktop and web. ([Source](https://github.com/streetwriters/notesnook))
 - [Off Grid AI Desktop](https://openappscout.com/apps/off-grid-ai-desktop/) - Run open AI models on your own computer for chat, images, voice and document search, with no account. ([Source](https://github.com/off-grid-ai/OGAD))
+- [Open Contexts](https://openappscout.com/apps/open-contexts/) - A free, open-source macOS window switcher and app bar that lets you switch by window title or pinyin and group windows by project. ([Source](https://github.com/zshnb/open-contexts))
 - [Open Cowork](https://openappscout.com/apps/open-cowork/) - Desktop AI agent for Windows and Mac that works on your files and runs its commands in a safe local VM. ([Source](https://github.com/OpenCoworkAI/open-cowork))
 - [OpenLess](https://openappscout.com/apps/openless/) - Voice typing for Windows, Mac, Linux and Android that turns speech into polished text in the style you choose. ([Source](https://github.com/Open-Less/openless))
 - [OpenMausBot](https://openappscout.com/apps/openmausbot/) - Desktop chat app where each contact is an AI bot with its own computer, using your local Claude or Codex. ([Source](https://github.com/milind-soni/OpenMausBot))
@@ -106,6 +107,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Rome](https://openappscout.com/apps/rome/) - A self-hosted AI agent that turns repeated work into small scheduled apps you reach from chat. ([Source](https://github.com/rome-os/rome))
 - [Sol](https://openappscout.com/apps/sol/) - A Mac launcher with app search, window management, clipboard history and many built-in utilities. ([Source](https://github.com/ospfranco/sol))
 - [SpeakoFlow](https://openappscout.com/apps/speakoflow/) - Offline voice dictation for Windows, macOS and Linux, with a voice assistant that drafts replies. ([Source](https://github.com/AbhishekBarali/SpeakoFlow))
+- [Stenografista](https://openappscout.com/apps/stenografista/) - Call recorder for macOS that transcribes calls, labels speakers and writes summaries with local models. ([Source](https://github.com/pantafive/stenografista))
 - [StoryPad](https://openappscout.com/apps/storypad/) - A private diary app with a timeline, mood tags, photos, a PIN or biometric lock and optional Google Drive sync. ([Source](https://github.com/theachoem/storypad))
 - [Table Habit](https://openappscout.com/apps/mhabit/) - Habit tracker with growth-curve scores, local storage and WebDAV sync, for Android, iOS and desktop. ([Source](https://github.com/FriesI23/mhabit))
 - [Taiga](https://openappscout.com/apps/taiga/) - Agile project management with Scrum backlogs, sprints and Kanban boards, self-hosted or hosted. ([Source](https://github.com/taigaio/taiga-back))
@@ -121,6 +123,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Voquill](https://openappscout.com/apps/voquill/) - Voice typing for Mac, Windows and Linux with AI cleanup and a personal glossary for names and terms. ([Source](https://github.com/voquill/voquill))
 - [WeKan](https://openappscout.com/apps/wekan/) - A self-hosted, real-time Kanban board for teams, with swimlanes and import from Trello. ([Source](https://github.com/wekan/wekan))
 - [Wox](https://openappscout.com/apps/wox/) - A keyboard launcher for Windows, macOS and Linux with app and file search and a plugin store. ([Source](https://github.com/Wox-launcher/Wox))
+- [Yogurt](https://openappscout.com/apps/yogurt/) - Meeting notes app for Mac, Windows and Linux that records, transcribes and summarizes meetings on your own computer, with no meeting bot and no account. ([Source](https://github.com/FrigadeHQ/yogurt))
 
 ## Finance
 
@@ -150,6 +153,8 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Brethap](https://openappscout.com/apps/brethap/) - A breathing and meditation timer with custom breathing patterns, tones, vibration and a session log. ([Source](https://github.com/jithware/brethap))
 - [Cap](https://openappscout.com/apps/cap/) - Record your screen, mic and camera and share a link that plays in any browser, like Loom. ([Source](https://github.com/CapSoftware/Cap))
 - [Ejimo](https://openappscout.com/apps/ejimo/) - Search and copy from 1,800+ emoji and 17,000+ symbols on desktop and mobile, offline. ([Source](https://github.com/albemala/emoji-picker))
+- [ezNTFS](https://openappscout.com/apps/ezntfs/) - Write to an external Windows NTFS drive from Finder, verify important copies, and safely eject the disk. ([Source](https://github.com/ixiehao/ezNTFS))
+- [Fader](https://openappscout.com/apps/fader/) - Menu bar mixer for macOS with output switching, per-app volume and per-app output device. ([Source](https://github.com/pantafive/fader))
 - [FileCat](https://openappscout.com/apps/filecat/) - Multi-panel file manager with tabs, built-in viewers, archive browsing, and remote access. ([Source](https://github.com/benny-cz/FileCat))
 - [Glim](https://openappscout.com/apps/glim/) - A free Mac file viewer for Markdown, PDFs, images, JSON, CSV and code in one workspace. ([Source](https://github.com/glimapp/glim))
 - [ItsPaint](https://openappscout.com/apps/itspaint/) - Paint and mark up screenshots on your Mac, fully offline. ([Source](https://github.com/joshlin2201/itspaint))
@@ -165,6 +170,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [AEGIS](https://openappscout.com/apps/aegis/) - Monitor local AI-agent processes, configured file activity and TCP endpoints on Windows. ([Source](https://github.com/antropos17/Aegis))
 - [AgentConnect](https://openappscout.com/apps/agentconnect/) - Self-hosted AI agents that work alongside your team in Slack, Discord, GitHub and Linear. ([Source](https://github.com/agentconnect-md/agentconnect))
+- [AntelopeJS DMS](https://openappscout.com/apps/dms/) - Open-source back office for your product. Connect Postgres, MySQL/MariaDB or MongoDB, mock up the dashboard with your coding agent, then it builds the pages as TypeScript in your repo. Self-hosted. ([Source](https://github.com/AntelopeJS/dms))
 - [Appsmith](https://openappscout.com/apps/appsmith/) - Build admin panels, dashboards and internal tools on your databases and APIs, self-hosted. ([Source](https://github.com/appsmithorg/appsmith))
 - [Appwrite](https://openappscout.com/apps/appwrite/) - A ready-made backend for web and mobile apps — auth, database, storage and functions — self-hosted or cloud. ([Source](https://github.com/appwrite/appwrite))
 - [Budibase](https://openappscout.com/apps/budibase/) - Build internal apps, automations and AI agents on your own databases, self-hosted or in the cloud. ([Source](https://github.com/Budibase/budibase))
@@ -182,7 +188,8 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Keycloak](https://openappscout.com/apps/keycloak/) - Add single sign-on, social login and user management to your apps with a self-hosted server. ([Source](https://github.com/keycloak/keycloak))
 - [Kilo Code](https://openappscout.com/apps/kilo-code/) - An AI coding agent and autocomplete for VS Code, JetBrains and the terminal, with any model. ([Source](https://github.com/Kilo-Org/kilocode))
 - [LoopTroop](https://openappscout.com/apps/looptroop/) - Run AI coding agents in parallel on your repo, compare their plans and approve each pull request. ([Source](https://github.com/looptroop-ai/LoopTroop))
-- [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 20+ model providers or local models. ([Source](https://github.com/Whq02/MercuryCLI))
+- [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 80+ model providers or local models. ([Source](https://github.com/Whq02/MercuryCLI))
+- [Muxflow](https://openappscout.com/apps/muxflow/) - A tmux workspace for local and remote coding agents with desktop and phone notifications when a session needs input. ([Source](https://github.com/gal064/muxflow))
 - [Oh My Android](https://openappscout.com/apps/oh-my-android/) - Mac control panel for the Android Emulator and phones, with an MCP server for AI coding agents. ([Source](https://github.com/ateymoori/oh-my-android))
 - [OpenCode](https://openappscout.com/apps/opencode/) - AI coding agent for the terminal that works with any model, including local ones, plus a desktop app. ([Source](https://github.com/anomalyco/opencode))
 - [OpenDesign](https://openappscout.com/apps/open-design/) - AI design app that turns your coding agent into a designer for prototypes, decks, PDFs and videos. ([Source](https://github.com/nexu-io/open-design))
@@ -202,6 +209,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Supabase](https://openappscout.com/apps/supabase/) - A Firebase-style app backend with a Postgres database, auth, APIs, realtime and storage, hosted or self-hosted. ([Source](https://github.com/supabase/supabase))
 - [Terax](https://openappscout.com/apps/terax-ai/) - Small terminal-first workspace with an editor, git graph and AI panel that uses your own keys or local models. ([Source](https://github.com/crynta/terax-ai))
 - [Termphin](https://openappscout.com/apps/termphin/) - SSH client for Android and iOS whose sessions survive a locked phone, lost signal or a network change. ([Source](https://github.com/Termphin/Termphin))
+- [Textida](https://openappscout.com/apps/textida/) - Text editor for Windows, macOS and Linux that reads large files from disk in pages, so a log bigger than the computer's memory still opens. ([Source](https://github.com/nks-hub/textida))
 - [ToolJet](https://openappscout.com/apps/tooljet/) - A low-code builder for internal tools, admin panels and dashboards, self-hosted or in the cloud. ([Source](https://github.com/ToolJet/ToolJet))
 - [Tracexy](https://openappscout.com/apps/tracexy/) - A Mac app that captures live network traffic and opens PCAP files for analysis, all locally. ([Source](https://github.com/RockxyApp/Tracexy))
 - [Tura](https://openappscout.com/apps/tura/) - A coding agent for desktop and terminal built to finish tasks in fewer tokens and model turns. ([Source](https://github.com/Tura-AI/tura))
@@ -215,10 +223,12 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Keybase](https://openappscout.com/apps/keybase/) - Encrypted chat and file sharing tied to identities you prove on your public social accounts. ([Source](https://github.com/keybase/client))
 - [Mattermost Mobile](https://openappscout.com/apps/mattermost-mobile/) - Official Mattermost team chat app for iOS and Android, with channels, threads, calls and push notifications. ([Source](https://github.com/mattermost/mattermost-mobile))
 - [Pomelu](https://openappscout.com/apps/pomelu/) - Open-source Android and iOS app to chat with your self-hosted Hermes Agent bots. ([Source](https://github.com/ateymoori/pomelu))
+- [ReactPing](https://openappscout.com/apps/reactping/) - ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation. ([Source](https://github.com/ElliotDrel/reactping))
 - [Rocket.Chat](https://openappscout.com/apps/rocket-chat-react-native/) - Rocket.Chat's official team chat app for iOS and Android, with channels, threads, calls and file sharing. ([Source](https://github.com/RocketChat/Rocket.Chat.ReactNative))
 
 ## Health and Fitness
 
+- [Bloodboy](https://openappscout.com/apps/bloodboy/) - Browser app that keeps a history of blood test results and charts biomarker trends. ([Source](https://github.com/ashugaev/bloodboy-biomarkers-tracker))
 - [Medito](https://openappscout.com/apps/medito-app/) - Free meditation app for Android and iOS with guided sessions and courses, and no ads, sign-up or paywall. ([Source](https://github.com/meditohq/medito-app))
 - [Open Food Facts](https://openappscout.com/apps/open-food-facts/) - Scan food barcodes on Android and iOS to see ingredients and nutrition, and add products to the open database. ([Source](https://github.com/openfoodfacts/smooth-app))
 - [wger](https://openappscout.com/apps/wger/) - Workout and nutrition tracker that syncs with wger.de or your own wger server. ([Source](https://github.com/wger-project/flutter))
@@ -226,6 +236,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Business
 
 - [Chatwoot](https://openappscout.com/apps/chatwoot/) - One support inbox for live chat, email, WhatsApp and social channels, with a help centre. ([Source](https://github.com/chatwoot/chatwoot))
+- [Colliedesk](https://openappscout.com/apps/colliedesk/) - Open-source helpdesk for small support teams, with a shared email inbox, a help center, AI reply drafts and an MCP server. ([Source](https://github.com/colliedesk/colliedesk))
 - [Flutter POS System](https://openappscout.com/apps/flutter-pos-system/) - An offline point-of-sale app for small restaurants and shops, with menus, orders, stock and receipt printing. ([Source](https://github.com/evan361425/flutter-pos-system))
 - [Frappe Helpdesk](https://openappscout.com/apps/frappe-helpdesk/) - A customer service and ticketing app from the makers of ERPNext, self-hosted or on Frappe Cloud. ([Source](https://github.com/frappe/helpdesk))
 - [FreeScout](https://openappscout.com/apps/freescout/) - A self-hosted help desk and shared inbox with unlimited agents, a free Zendesk and Help Scout alternative. ([Source](https://github.com/freescout-help-desk/freescout))
@@ -284,6 +295,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Travel
 
+- [Dawarich](https://openappscout.com/apps/dawarich/) - Import GPS history and browse your trips on a map hosted on your own server. ([Source](https://github.com/Freika/dawarich))
 - [Pumperly](https://openappscout.com/apps/pumperly/) - Map of fuel prices and EV chargers that plans the cheapest stops on your route, free online or self-hosted. ([Source](https://github.com/GeiserX/Pumperly))
 <!-- grove-readme:end -->
 
