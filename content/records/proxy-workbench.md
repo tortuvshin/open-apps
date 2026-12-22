@@ -3,10 +3,7 @@ name: Proxy Workbench
 repoUrl: https://github.com/DavidVoitenko/proxy-workbench
 projectType: real-app
 category: tools
-summary: A desktop app, CLI and local API that collects HTTP, HTTPS and SOCKS proxies from over 100 public
-  lists or your own file, checks each one with a real request to the site you choose and serves the
-  working ones on one rotating local port. It also exports Clash, sing-box, PAC, proxychains, TXT, CSV
-  and JSON.
+summary: A free, open source app that finds free proxies, checks them on the site you need and lets you use them right away in your browser, scraper or other programs.
 description: Finds free proxies, checks them on the site you need and lets you use them right away.
 platforms:
   - windows
@@ -53,7 +50,7 @@ submittedBy: DavidVoitenko
 ---
 ## What it does
 
-Proxy Workbench collects candidate proxies from 106 public lists (or your own TXT, CSV, JSON, Clash or sing-box file), drops dead ones with a quick TCP pre-check, then sends a real request through each survivor to the site you name and keeps only the ones that return the expected answer. Results show latency, country, anonymity and the reason for every failure, and can be re-checked on a schedule.
+Proxy Workbench finds free proxies on its own, checks each one on the site you need and keeps the ones that really open it. You can check proxies you bought yourself, too. Results show latency, country, anonymity and the reason for every failure, and can be re-checked on a schedule.
 
 Working proxies are served on `127.0.0.1:8899` for HTTP and SOCKS5 at once, with a new upstream per connection and automatic retry on the next one. You can also export them for Clash or sing-box clients, as a PAC file or proxychains config, or read them from the local API.
 
