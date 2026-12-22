@@ -21,11 +21,11 @@ distribution:
       platform: android
       label: GitHub Releases
       url: https://github.com/Leadaxe/LxBox/releases/latest
-    - type: google-play
+    - type: play-store
       platform: android
       label: Google Play
       url: https://play.google.com/store/apps/details?id=com.leadaxe.lxbox
-    - type: f-droid
+    - type: fdroid
       platform: android
       label: F-Droid
       url: https://f-droid.org/en/packages/com.leadaxe.lxbox/
