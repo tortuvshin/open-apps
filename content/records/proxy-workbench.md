@@ -7,7 +7,7 @@ summary: A desktop app, CLI and local API that collects HTTP, HTTPS and SOCKS pr
   lists or your own file, checks each one with a real request to the site you choose and serves the
   working ones on one rotating local port. It also exports Clash, sing-box, PAC, proxychains, TXT, CSV
   and JSON.
-description: Finds proxies that actually open your target site and serves them through one rotating local address.
+description: Finds free proxies, checks them on the site you need and lets you use them right away.
 platforms:
   - windows
   - macos
