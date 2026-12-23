@@ -3,7 +3,7 @@
   "slug": "rustdesk",
   "repoUrl": "https://github.com/rustdesk/rustdesk",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:28:08.325Z",
+  "lastSuccessAt": "2026-12-23T09:43:18.779Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:21:12.029Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:28:08.325Z",
+      "syncedAt": "2026-12-23T09:43:18.779Z",
       "source": "api"
     },
     "repository": {
       "full_name": "rustdesk/rustdesk",
-      "stargazers_count": 132496,
-      "forks_count": 21518,
-      "open_issues_count": 234,
+      "stargazers_count": 137109,
+      "forks_count": 22669,
+      "open_issues_count": 274,
       "language": "Rust",
-      "pushed_at": "2026-12-01T15:51:18Z",
-      "updated_at": "2026-12-01T18:00:30Z",
+      "pushed_at": "2026-12-23T09:42:48Z",
+      "updated_at": "2026-12-23T09:43:11Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -77,9 +77,15 @@
         "vnc",
         "wayland",
         "windows"
-      ]
+      ],
+      "created_at": "2020-09-28T15:36:08Z",
+      "owner": {
+        "login": "rustdesk",
+        "type": "User",
+        "html_url": "https://github.com/rustdesk"
+      }
     },
-    "latestReleaseAt": "2026-11-09T09:43:52Z",
+    "latestReleaseAt": "2026-12-08T11:40:02Z",
     "homepage": "https://rustdesk.com"
   },
   "health": {
@@ -106,14 +112,14 @@
         "url": "https://f-droid.org/packages/com.carriez.flutter_hbb/",
         "facts": {
           "appId": "com.carriez.flutter_hbb",
-          "suggestedVersionCode": 105030003,
-          "evidence": "https://github.com/rustdesk/rustdesk/blob/621cace69651f9b4ad4651bc053ab484d2d96ed2/flutter/android/app/build.gradle",
+          "suggestedVersionCode": 105050003,
+          "evidence": "https://github.com/rustdesk/rustdesk/blob/024d2def16a17e120197edcfcf7d0a4df330b253/flutter/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.carriez.flutter_hbb",
-          "fetchedAt": "2026-12-01T17:01:05.439Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -124,12 +130,12 @@
         "facts": {
           "appId": "com.rustdesk.RustDesk",
           "match": "metainfo",
-          "evidence": "https://github.com/rustdesk/rustdesk/blob/621cace69651f9b4ad4651bc053ab484d2d96ed2/flatpak/com.rustdesk.RustDesk.metainfo.xml"
+          "evidence": "https://github.com/rustdesk/rustdesk/blob/024d2def16a17e120197edcfcf7d0a4df330b253/flatpak/com.rustdesk.RustDesk.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/com.rustdesk.RustDesk",
-          "fetchedAt": "2026-12-01T18:28:04.836Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -138,18 +144,18 @@
         "label": "GitHub Releases",
         "url": "https://github.com/rustdesk/rustdesk/releases/latest",
         "facts": {
-          "tag": "1.5.3",
+          "tag": "1.5.5",
           "assets": [
-            "rustdesk-1.5.3-aarch64-signed.apk",
-            "rustdesk-1.5.3-armv7-signed.apk",
-            "rustdesk-1.5.3-universal-signed.apk",
-            "rustdesk-1.5.3-x86_64-signed.apk"
+            "rustdesk-1.5.5-aarch64-signed.apk",
+            "rustdesk-1.5.5-armv7-signed.apk",
+            "rustdesk-1.5.5-universal-signed.apk",
+            "rustdesk-1.5.5-x86_64-signed.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
-          "fetchedAt": "2026-11-15T10:37:41.005Z"
+          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -158,20 +164,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/rustdesk/rustdesk/releases/latest",
         "facts": {
-          "tag": "1.5.3",
+          "tag": "1.5.5",
           "assets": [
-            "rustdesk-1.5.3-0.aarch64-suse.rpm",
-            "rustdesk-1.5.3-0.aarch64.rpm",
-            "rustdesk-1.5.3-0.x86_64-suse.rpm",
-            "rustdesk-1.5.3-0.x86_64.rpm",
-            "rustdesk-1.5.3-aarch64.AppImage",
-            "rustdesk-1.5.3-aarch64.deb"
+            "rustdesk-1.5.5-0.aarch64-suse.rpm",
+            "rustdesk-1.5.5-0.aarch64.rpm",
+            "rustdesk-1.5.5-0.x86_64-suse.rpm",
+            "rustdesk-1.5.5-0.x86_64.rpm",
+            "rustdesk-1.5.5-aarch64.AppImage",
+            "rustdesk-1.5.5-aarch64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
-          "fetchedAt": "2026-11-15T10:37:41.005Z"
+          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -180,16 +186,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/rustdesk/rustdesk/releases/latest",
         "facts": {
-          "tag": "1.5.3",
+          "tag": "1.5.5",
           "assets": [
-            "rustdesk-1.5.3-aarch64.dmg",
-            "rustdesk-1.5.3-x86_64.dmg"
+            "rustdesk-1.5.5-aarch64.dmg",
+            "rustdesk-1.5.5-x86_64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
-          "fetchedAt": "2026-11-15T10:37:41.005Z"
+          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -198,19 +204,19 @@
         "label": "GitHub Releases",
         "url": "https://github.com/rustdesk/rustdesk/releases/latest",
         "facts": {
-          "tag": "1.5.3",
+          "tag": "1.5.5",
           "assets": [
-            "rustdesk-1.5.3-aarch64.exe",
-            "rustdesk-1.5.3-aarch64.msi",
-            "rustdesk-1.5.3-x86-sciter.exe",
-            "rustdesk-1.5.3-x86_64.exe",
-            "rustdesk-1.5.3-x86_64.msi"
+            "rustdesk-1.5.5-aarch64.exe",
+            "rustdesk-1.5.5-aarch64.msi",
+            "rustdesk-1.5.5-x86-sciter.exe",
+            "rustdesk-1.5.5-x86_64.exe",
+            "rustdesk-1.5.5-x86_64.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
-          "fetchedAt": "2026-11-15T10:37:41.005Z"
+          "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -221,7 +227,7 @@
         "facts": {
           "repository": "aur",
           "package": "rustdesk-appimage",
-          "version": "1.5.3",
+          "version": "1.5.5",
           "project": "rustdesk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -229,7 +235,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rustdesk/versions",
-          "fetchedAt": "2026-12-01T18:28:04.836Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -240,7 +246,7 @@
         "facts": {
           "repository": "arch",
           "package": "rustdesk",
-          "version": "1.5.3",
+          "version": "1.5.5",
           "project": "rustdesk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -248,7 +254,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rustdesk/versions",
-          "fetchedAt": "2026-12-01T18:28:04.836Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -259,7 +265,7 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "rustdesk",
-          "version": "1.5.0",
+          "version": "1.5.3",
           "project": "rustdesk",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -267,7 +273,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rustdesk/versions",
-          "fetchedAt": "2026-11-08T10:04:17.550Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -278,7 +284,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "rustdesk",
-          "version": "1.5.3",
+          "version": "1.5.5",
           "project": "rustdesk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -286,7 +292,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rustdesk/versions",
-          "fetchedAt": "2026-12-01T18:28:04.836Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -297,7 +303,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "rustdesk",
-          "version": "1.5.3",
+          "version": "1.5.5",
           "project": "rustdesk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -305,7 +311,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rustdesk/versions",
-          "fetchedAt": "2026-12-01T18:28:04.836Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       },
       {
@@ -316,7 +322,7 @@
         "facts": {
           "repository": "scoop",
           "package": "rustdesk",
-          "version": "1.5.3",
+          "version": "1.5.5",
           "project": "rustdesk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -324,7 +330,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/rustdesk/versions",
-          "fetchedAt": "2026-12-01T18:28:04.836Z"
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       }
     ],
@@ -423,8 +429,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/rustdesk/rustdesk/blob/621cace69651f9b4ad4651bc053ab484d2d96ed2/flatpak/com.rustdesk.RustDesk.metainfo.xml",
-          "fetchedAt": "2026-12-01T17:01:05.439Z"
+          "url": "https://github.com/rustdesk/rustdesk/blob/024d2def16a17e120197edcfcf7d0a4df330b253/flatpak/com.rustdesk.RustDesk.metainfo.xml",
+          "fetchedAt": "2026-12-23T09:43:17.239Z"
         }
       }
     ]

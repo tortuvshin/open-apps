@@ -3,7 +3,7 @@
   "slug": "myagents",
   "repoUrl": "https://github.com/hAcKlyc/MyAgents",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:23:36.034Z",
+  "lastSuccessAt": "2026-12-23T09:40:07.160Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:48:52.143Z",
@@ -26,7 +26,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "MyAgents - 优雅、易用的 Agent 桌面端 ，一站式 Agent 工作台与任务中心",
+  "sourceDescription": "Local-first personal AI assistant workbench & autonomous task system (Apache-2.0, Tauri 2). Zero-token conditional tasks, Claude/Codex/Antigravity/DeepSeek handoff, IM sync & AgentNet. 本地优先开源个人 AI 助理工作台。",
   "github": {
     "html": {
       "license": "AGPL-3.0",
@@ -34,36 +34,54 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:23:36.034Z",
+      "syncedAt": "2026-12-23T09:40:07.160Z",
       "source": "api"
     },
     "repository": {
       "full_name": "hAcKlyc/MyAgents",
-      "stargazers_count": 611,
-      "forks_count": 95,
-      "open_issues_count": 50,
+      "stargazers_count": 607,
+      "forks_count": 97,
+      "open_issues_count": 51,
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T08:11:30Z",
-      "updated_at": "2026-12-01T12:50:55Z",
+      "pushed_at": "2026-12-20T07:38:44Z",
+      "updated_at": "2026-12-23T09:07:13Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
       "license": {
-        "spdx_id": "AGPL-3.0",
-        "name": "AGPL-3.0"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
       },
       "topics": [
+        "agent-network",
         "ai",
         "ai-agents",
+        "antigravity",
+        "apache-2",
+        "automation",
         "claude-code",
-        "code-agent",
+        "codex",
         "deepseek-harness",
-        "desktop",
-        "manus",
-        "skills"
-      ]
+        "desktop-app",
+        "feishu",
+        "local-first",
+        "macos",
+        "mcp",
+        "openclaw",
+        "personal-assistant",
+        "skills",
+        "tauri",
+        "telegram",
+        "windows"
+      ],
+      "created_at": "2026-01-23T10:41:42Z",
+      "owner": {
+        "login": "hAcKlyc",
+        "type": "User",
+        "html_url": "https://github.com/hAcKlyc"
+      }
     },
-    "latestReleaseAt": "2026-11-29T08:11:41Z",
+    "latestReleaseAt": "2026-12-20T07:38:59Z",
     "homepage": "https://myagents.io"
   },
   "health": {
@@ -89,16 +107,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/hAcKlyc/MyAgents/releases/latest",
         "facts": {
-          "tag": "v0.5.18",
+          "tag": "v0.6.3",
           "assets": [
-            "MyAgents_0.5.18_aarch64.dmg",
-            "MyAgents_0.5.18_x64.dmg"
+            "MyAgents_0.6.3_aarch64.dmg",
+            "MyAgents_0.6.3_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.18",
-          "fetchedAt": "2026-12-01T16:58:16.053Z"
+          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.3",
+          "fetchedAt": "2026-12-23T09:40:04.163Z"
         }
       },
       {
@@ -107,15 +125,34 @@
         "label": "GitHub Releases",
         "url": "https://github.com/hAcKlyc/MyAgents/releases/latest",
         "facts": {
-          "tag": "v0.5.18",
+          "tag": "v0.6.3",
           "assets": [
-            "MyAgents_0.5.18_x64-setup.exe"
+            "MyAgents_0.6.3_x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.18",
-          "fetchedAt": "2026-12-01T16:58:16.053Z"
+          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.3",
+          "fetchedAt": "2026-12-23T09:40:04.163Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "macos",
+        "label": "Homebrew Cask",
+        "url": "https://formulae.brew.sh/cask/myagents",
+        "facts": {
+          "repository": "homebrew_casks",
+          "package": "myagents",
+          "version": "0.6.3",
+          "project": "myagents",
+          "match": "project-name",
+          "versionMatchesRelease": true
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/myagents/versions",
+          "fetchedAt": "2026-12-23T09:40:04.163Z"
         }
       }
     ],

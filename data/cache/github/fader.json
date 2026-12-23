@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slug": "fader",
+  "repoUrl": "https://github.com/pantafive/fader",
+  "source": "api",
+  "lastSuccessAt": "2026-12-23T09:37:40.033Z",
+  "partialFailures": [],
+  "sourceDescription": "Menu bar volume mixer for macOS: per-app volume, one-click audio output switching, Bluetooth headphone control. Free, native, no telemetry.",
+  "github": {
+    "repository": {
+      "full_name": "pantafive/fader",
+      "stargazers_count": 103,
+      "forks_count": 7,
+      "open_issues_count": 1,
+      "language": "Swift",
+      "pushed_at": "2026-12-22T12:11:23Z",
+      "updated_at": "2026-12-19T01:27:16Z",
+      "created_at": "2026-06-04T12:12:08Z",
+      "owner": {
+        "login": "pantafive",
+        "type": "User",
+        "html_url": "https://github.com/pantafive"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "audio",
+        "audio-control",
+        "audio-output",
+        "audio-switcher",
+        "bluetooth",
+        "coreaudio",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar",
+        "menubar-app",
+        "multi-output",
+        "per-app-volume",
+        "swift",
+        "swiftui",
+        "utility",
+        "volume-control",
+        "volume-mixer"
+      ]
+    },
+    "latestReleaseAt": "2026-12-22T12:14:19Z",
+    "homepage": "https://fader.pantafive.dev",
+    "sync": {
+      "syncedAt": "2026-12-23T09:37:40.033Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/pantafive/fader/releases/latest",
+        "facts": {
+          "tag": "v0.29.0",
+          "assets": [
+            "Fader-0.29.0.dmg",
+            "Fader.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/pantafive/fader/releases/tag/v0.29.0",
+          "fetchedAt": "2026-12-23T09:37:37.441Z"
+        }
+      }
+    ],
+    "logos": [],
+    "screenshots": []
+  }
+}

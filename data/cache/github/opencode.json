@@ -3,7 +3,7 @@
   "slug": "opencode",
   "repoUrl": "https://github.com/anomalyco/opencode",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:24:31.139Z",
+  "lastSuccessAt": "2026-12-23T09:40:50.574Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:18.986Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "anomalyco/opencode",
-      "stargazers_count": 230434,
-      "forks_count": 31449,
-      "open_issues_count": 4191,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-01T18:21:34Z",
-      "updated_at": "2026-12-01T18:21:47Z",
+      "stargazers_count": 235467,
+      "forks_count": 32465,
+      "open_issues_count": 4682,
+      "language": "Rust",
+      "pushed_at": "2026-12-23T09:37:00Z",
+      "updated_at": "2026-12-23T09:35:56Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -48,12 +48,18 @@
         "spdx_id": "MIT",
         "name": "MIT"
       },
-      "topics": []
+      "topics": [],
+      "created_at": "2025-04-30T20:08:00Z",
+      "owner": {
+        "login": "anomalyco",
+        "type": "Organization",
+        "html_url": "https://github.com/anomalyco"
+      }
     },
-    "latestReleaseAt": "2026-11-17T07:21:32Z",
+    "latestReleaseAt": "2026-12-22T10:06:34Z",
     "homepage": "https://opencode.ai",
     "sync": {
-      "syncedAt": "2026-12-01T18:24:31.139Z",
+      "syncedAt": "2026-12-23T09:40:50.574Z",
       "source": "api"
     },
     "html": {
@@ -100,7 +106,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/anomalyco/opencode/releases/latest",
         "facts": {
-          "tag": "v1.19.6",
+          "tag": "v2.6.7",
           "assets": [
             "opencode-desktop-linux-aarch64.rpm",
             "opencode-desktop-linux-amd64.deb",
@@ -112,8 +118,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.6",
-          "fetchedAt": "2026-11-30T03:24:35.661Z"
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
@@ -122,7 +128,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/anomalyco/opencode/releases/latest",
         "facts": {
-          "tag": "v1.19.6",
+          "tag": "v2.6.7",
           "assets": [
             "opencode-desktop-mac-arm64.dmg",
             "opencode-desktop-mac-x64.dmg"
@@ -130,8 +136,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.6",
-          "fetchedAt": "2026-11-30T03:24:35.661Z"
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
@@ -140,7 +146,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/anomalyco/opencode/releases/latest",
         "facts": {
-          "tag": "v1.19.6",
+          "tag": "v2.6.7",
           "assets": [
             "opencode-desktop-win-arm64.exe",
             "opencode-desktop-win-x64.exe"
@@ -148,19 +154,19 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.6",
-          "fetchedAt": "2026-11-30T03:24:35.661Z"
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
         "type": "package-manager",
         "platform": "linux",
         "label": "AUR",
-        "url": "https://aur.archlinux.org/packages/opencode-bin",
+        "url": "https://aur.archlinux.org/packages/opencode-beta",
         "facts": {
           "repository": "aur",
-          "package": "opencode-bin",
-          "version": "1.19.6",
+          "package": "opencode-beta",
+          "version": "2.6.7",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -168,26 +174,26 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-01T18:24:24.981Z"
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
         "type": "package-manager",
         "platform": "linux",
         "label": "Arch Linux",
-        "url": "https://archlinux.org/packages/?q=opencode-desktop",
+        "url": "https://archlinux.org/packages/?q=opencode",
         "facts": {
           "repository": "arch",
-          "package": "opencode-desktop",
-          "version": "2.4.3",
+          "package": "opencode",
+          "version": "2.6.7",
           "project": "opencode",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-01T14:49:18.139Z"
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
@@ -198,7 +204,7 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "opencode",
-          "version": "2.4.1",
+          "version": "2.5.1",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -206,7 +212,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-11-30T03:24:35.661Z"
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
@@ -217,7 +223,7 @@
         "facts": {
           "repository": "homebrew",
           "package": "opencode",
-          "version": "2.4.3",
+          "version": "2.5.1",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -225,7 +231,26 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-01T14:49:18.139Z"
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "macos",
+        "label": "Homebrew Cask",
+        "url": "https://formulae.brew.sh/cask/opencode-desktop",
+        "facts": {
+          "repository": "homebrew_casks",
+          "package": "opencode-desktop",
+          "version": "2.6.7",
+          "project": "opencode",
+          "match": "project-name",
+          "versionMatchesRelease": true
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/opencode/versions",
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
@@ -236,15 +261,15 @@
         "facts": {
           "repository": "chocolatey",
           "package": "opencode",
-          "version": "1.19.6",
+          "version": "2.6.6",
           "project": "opencode",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-01T18:24:24.981Z"
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       },
       {
@@ -255,15 +280,15 @@
         "facts": {
           "repository": "scoop",
           "package": "opencode",
-          "version": "2.4.3",
+          "version": "2.6.7",
           "project": "opencode",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-11-30T03:24:35.661Z"
+          "fetchedAt": "2026-12-23T09:40:47.455Z"
         }
       }
     ],
