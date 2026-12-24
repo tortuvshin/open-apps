@@ -3,7 +3,7 @@
   "slug": "meetily",
   "repoUrl": "https://github.com/Zackriya-Solutions/meetily",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T17:36:55.464Z",
+  "lastSuccessAt": "2026-12-23T09:39:08.712Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:45.206Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Zackriya-Solutions/meetily",
-      "stargazers_count": 33186,
-      "forks_count": 3688,
-      "open_issues_count": 429,
+      "stargazers_count": 33646,
+      "forks_count": 3728,
+      "open_issues_count": 449,
       "language": "Rust",
-      "pushed_at": "2026-11-14T14:05:41Z",
-      "updated_at": "2026-12-01T17:36:42Z",
+      "pushed_at": "2026-12-17T16:13:48Z",
+      "updated_at": "2026-12-23T08:52:35Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -69,12 +69,18 @@
         "whisper",
         "whisper-cpp",
         "windows"
-      ]
+      ],
+      "created_at": "2024-12-26T12:52:14Z",
+      "owner": {
+        "login": "Zackriya-Solutions",
+        "type": "Organization",
+        "html_url": "https://github.com/Zackriya-Solutions"
+      }
     },
-    "latestReleaseAt": "2026-11-14T13:53:36Z",
+    "latestReleaseAt": "2026-12-17T15:11:25Z",
     "homepage": "https://meetily.ai",
     "sync": {
-      "syncedAt": "2026-12-01T17:36:55.464Z",
+      "syncedAt": "2026-12-23T09:39:08.712Z",
       "source": "api"
     },
     "html": {
@@ -106,16 +112,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Zackriya-Solutions/meetily/releases/latest",
         "facts": {
-          "tag": "v0.5.0",
+          "tag": "v0.5.1",
           "assets": [
-            "meetily_0.5.0_amd64.AppImage",
-            "meetily_0.5.0_amd64.deb"
+            "meetily_0.5.1_amd64.AppImage",
+            "meetily_0.5.1_amd64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.0",
-          "fetchedAt": "2026-11-15T10:34:39.092Z"
+          "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.1",
+          "fetchedAt": "2026-12-23T09:39:06.835Z"
         }
       },
       {
@@ -124,15 +130,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Zackriya-Solutions/meetily/releases/latest",
         "facts": {
-          "tag": "v0.5.0",
+          "tag": "v0.5.1",
           "assets": [
-            "meetily_0.5.0_aarch64.dmg"
+            "meetily_0.5.1_aarch64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.0",
-          "fetchedAt": "2026-11-15T10:34:39.092Z"
+          "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.1",
+          "fetchedAt": "2026-12-23T09:39:06.835Z"
         }
       },
       {
@@ -141,16 +147,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Zackriya-Solutions/meetily/releases/latest",
         "facts": {
-          "tag": "v0.5.0",
+          "tag": "v0.5.1",
           "assets": [
-            "meetily_0.5.0_x64-setup.exe",
-            "meetily_0.5.0_x64_en-US.msi"
+            "meetily_0.5.1_x64-setup.exe",
+            "meetily_0.5.1_x64_en-US.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.0",
-          "fetchedAt": "2026-11-15T10:34:39.092Z"
+          "url": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.1",
+          "fetchedAt": "2026-12-23T09:39:06.835Z"
         }
       },
       {
@@ -180,7 +186,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "meetily",
-          "version": "0.5.0",
+          "version": "0.5.1",
           "project": "meetily",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -188,7 +194,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/meetily/versions",
-          "fetchedAt": "2026-12-01T16:57:49.741Z"
+          "fetchedAt": "2026-12-23T09:39:06.835Z"
         }
       },
       {
@@ -199,7 +205,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "meetily",
-          "version": "0.5.0",
+          "version": "0.5.1",
           "project": "meetily",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -207,7 +213,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/meetily/versions",
-          "fetchedAt": "2026-12-01T16:57:49.741Z"
+          "fetchedAt": "2026-12-23T09:39:06.835Z"
         }
       }
     ],

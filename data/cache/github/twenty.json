@@ -3,13 +3,8 @@
   "slug": "twenty",
   "repoUrl": "https://github.com/twentyhq/twenty",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:30:07.432Z",
+  "lastSuccessAt": "2026-12-23T09:44:38.943Z",
   "partialFailures": [
-    {
-      "at": "2026-12-01T14:51:40.265Z",
-      "source": "candidates",
-      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
-    },
     {
       "at": "2026-12-01T17:02:30.216Z",
       "source": "candidates",
@@ -29,6 +24,11 @@
       "at": "2026-12-01T18:30:07.432Z",
       "source": "candidates",
       "reason": "tree: GitHub truncated the file tree"
+    },
+    {
+      "at": "2026-12-23T09:44:38.943Z",
+      "source": "candidates",
+      "reason": "tree: GitHub truncated the file tree"
     }
   ],
   "sourceDescription": "The open alternative to Salesforce, designed for AI.",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:30:07.432Z",
+      "syncedAt": "2026-12-23T09:44:38.943Z",
       "source": "api"
     },
     "repository": {
       "full_name": "twentyhq/twenty",
-      "stargazers_count": 61760,
-      "forks_count": 10264,
-      "open_issues_count": 172,
+      "stargazers_count": 62614,
+      "forks_count": 10557,
+      "open_issues_count": 192,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T18:26:01Z",
-      "updated_at": "2026-12-01T18:07:34Z",
+      "pushed_at": "2026-12-23T09:41:49Z",
+      "updated_at": "2026-12-23T09:17:06Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -75,9 +75,15 @@
         "sales",
         "typescript",
         "web"
-      ]
+      ],
+      "created_at": "2022-12-01T13:04:40Z",
+      "owner": {
+        "login": "twentyhq",
+        "type": "Organization",
+        "html_url": "https://github.com/twentyhq"
+      }
     },
-    "latestReleaseAt": "2026-11-27T16:05:14Z",
+    "latestReleaseAt": "2026-12-18T15:01:18Z",
     "homepage": "https://twenty.com"
   },
   "health": {
@@ -96,8 +102,42 @@
     ]
   },
   "candidates": {
-    "channels": [],
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "Nixpkgs",
+        "url": "https://search.nixos.org/packages?channel=unstable&query=twenty",
+        "facts": {
+          "repository": "nix_unstable",
+          "package": "twenty",
+          "version": "2.65.0",
+          "project": "twenty",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/twenty/versions",
+          "fetchedAt": "2026-12-23T09:44:34.777Z"
+        }
+      }
+    ],
     "logos": [
+      {
+        "url": "https://github.com/twentyhq/twenty/blob/5074815ba32f838f2d9416f79f0b6aa33c6bcf20/packages/twenty-front/public/images/icons/pwa/1024.png",
+        "path": "packages/twenty-front/public/images/icons/pwa/1024.png",
+        "blobSha": "846e61069fa25f8e3bc36d15948f4e25ae21d910",
+        "format": "png",
+        "bytes": 18525,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/twentyhq/twenty/blob/5074815ba32f838f2d9416f79f0b6aa33c6bcf20/packages/twenty-front/public/manifest.json",
+          "fetchedAt": "2026-12-23T09:44:34.777Z"
+        }
+      },
       {
         "url": "https://github.com/twentyhq/twenty/blob/19bb8009e0b43f10e9ab801b9cd84b04fefe168b/packages/twenty-front/public/images/icons/windows11/Wide310x150Logo.scale-400.png",
         "path": "packages/twenty-front/public/images/icons/windows11/Wide310x150Logo.scale-400.png",
@@ -124,6 +164,20 @@
           "source": "repo-asset",
           "url": "https://github.com/twentyhq/twenty/blob/19bb8009e0b43f10e9ab801b9cd84b04fefe168b/packages/twenty-agent-skills/assets/twenty-logo.png",
           "fetchedAt": "2026-09-26T14:40:58.406Z"
+        }
+      },
+      {
+        "url": "https://github.com/twentyhq/twenty/blob/5074815ba32f838f2d9416f79f0b6aa33c6bcf20/packages/twenty-apps/public/allo/public/logo.svg",
+        "path": "packages/twenty-apps/public/allo/public/logo.svg",
+        "blobSha": "beefec75fed0e4d057f93f08a8f8b36e3ac89482",
+        "format": "svg",
+        "bytes": 14100,
+        "width": 64,
+        "height": 64,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/twentyhq/twenty/blob/5074815ba32f838f2d9416f79f0b6aa33c6bcf20/packages/twenty-apps/public/allo/public/logo.svg",
+          "fetchedAt": "2026-12-23T09:44:34.777Z"
         }
       },
       {

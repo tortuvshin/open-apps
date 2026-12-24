@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "slug": "dms",
+  "repoUrl": "https://github.com/AntelopeJS/dms",
+  "source": "api",
+  "lastSuccessAt": "2026-12-23T09:37:33.648Z",
+  "partialFailures": [],
+  "sourceDescription": "Open-source back office for your product. Connect Postgres, MySQL/MariaDB or MongoDB, mock up the dashboard with your coding agent, then it builds the pages as TypeScript in your repo. Self-hosted.",
+  "github": {
+    "repository": {
+      "full_name": "AntelopeJS/dms",
+      "stargazers_count": 70,
+      "forks_count": 13,
+      "open_issues_count": 4,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-23T09:36:08Z",
+      "updated_at": "2026-12-20T23:21:00Z",
+      "created_at": "2026-09-16T21:58:38Z",
+      "owner": {
+        "login": "AntelopeJS",
+        "type": "Organization",
+        "html_url": "https://github.com/AntelopeJS"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
+      },
+      "topics": [
+        "admin-dashboard",
+        "admin-panel",
+        "ai-agents",
+        "analytics",
+        "antelopejs",
+        "back-office",
+        "claude-code",
+        "dashboard",
+        "internal-tools",
+        "low-code",
+        "mariadb",
+        "mongodb",
+        "mysql",
+        "nodejs",
+        "open-source",
+        "postgresql",
+        "rethinkdb",
+        "self-hosted",
+        "typescript",
+        "vue"
+      ]
+    },
+    "latestReleaseAt": "2026-12-22T20:46:31Z",
+    "homepage": "https://dms.antelopejs.com",
+    "sync": {
+      "syncedAt": "2026-12-23T09:37:33.648Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/dms",
+        "facts": {
+          "repository": "aur",
+          "package": "dms",
+          "version": "1.8.0",
+          "project": "dms",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/dms/versions",
+          "fetchedAt": "2026-12-23T09:37:28.854Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "Nixpkgs",
+        "url": "https://search.nixos.org/packages?channel=unstable&query=dms",
+        "facts": {
+          "repository": "nix_unstable",
+          "package": "dms",
+          "version": "1.9.0",
+          "project": "dms",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/dms/versions",
+          "fetchedAt": "2026-12-23T09:37:28.854Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/AntelopeJS/dms/blob/b230c88bcc375c965863f1fbf558fdbb7177ac9b/packages/dms/frontend-vue/layers/dms-layout/public/images/antelope-logo/icon.svg",
+        "path": "packages/dms/frontend-vue/layers/dms-layout/public/images/antelope-logo/icon.svg",
+        "blobSha": "03fccc9420d58159563de9de4d6984a6bbf4a6f9",
+        "format": "svg",
+        "bytes": 4234,
+        "width": 45,
+        "height": 44,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/AntelopeJS/dms/blob/b230c88bcc375c965863f1fbf558fdbb7177ac9b/packages/dms/frontend-vue/layers/dms-layout/public/images/antelope-logo/icon.svg",
+          "fetchedAt": "2026-12-23T09:37:28.854Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
