@@ -12,36 +12,36 @@ platforms:
   - linux
   - desktop
 tags:
-  - self-hosted
   - ai-agents
+  - self-hosted
+  - automation
+  - approvals
   - multi-agent
-  - foss-alternative
-  - rust
 licenses:
   - agpl-3.0
 links:
   website: https://kwant.si
-distribution:
-  channels:
-    - type: github-releases
-      label: GitHub Releases
-      url: https://github.com/alexsergivan/kwant/releases/latest
-      verified: false
-    - type: self-host
-      label: Self-host
-      url: https://github.com/alexsergivan/kwant/pkgs/container/kwnt
-      verified: false
-whyListed:
-  - "Bots share chats, hand work to each other with @mentions, run routines on a schedule, and ask before risky steps."
-  - "Separate spaces for work and private use, each with its own bots, accounts and approval rule."
-  - "Works with Claude, Codex or Grok CLI logins, API keys, local Ollama or any OpenAI-compatible server."
-  - "One ~50 MB download with the web app inside; desktop apps for macOS, Linux and Windows, plus a Docker image."
+  docs: https://kwant.si/#features
+  github: https://github.com/alexsergivan/kwant
+alternatives:
+  - name: Grok Bot
+  - name: Claude Duet
+  - name: OpenAI Dots
+whyListed: "A self-hosted team of AI agents in shared spaces with handoffs, approvals and routines, where your keys and data stay on your own machine."
 bestFor:
-  - "People who want a team of always-on AI bots on their own computer or server."
-  - "Self-hosters looking for an open-source alternative to Grok Bot, Claude Duet or OpenAI Dots."
+  - "People who want a team of AI agents they host themselves"
+  - "Shared agent spaces with handoffs and approvals"
+  - "Running agents on a laptop, a VPS or with Docker"
 caveats:
-  - "Needs at least one AI account or API key, or a local model server."
-  - "The Docker image listens on port 8799 and keeps data in /data."
+  - "kwant is young and moving fast, so expect frequent releases and check the changelog before updating a setup you rely on."
+  - "Needs your own model or API key and a machine to run the binary on."
+  - "A young project: check the README for setup and what is stable before relying on it."
+seo:
+  title: "kwant: Open Source AI Bot Team"
+  description: "kwant is a self-hosted team of AI bots that work in shared rooms, use tools, ask for approval on risky steps, and leave receipts you can check."
 addedAt: 2026-12-24
+updatedAt: 2026-12-24
 submittedBy: alexsergivan
 ---
+
+kwant runs a team of AI bots on your own machine instead of a single chat window. Bots share rooms, split work, use tools, and stop for your approval before risky steps like payments or sending mail. Every finished task leaves a receipt, so you can check what was done instead of trusting a summary. It fits people who want agent help with their data and keys staying at home. The trade off is setup: you host it, you pick the models, and you keep it updated.
