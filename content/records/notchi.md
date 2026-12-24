@@ -21,7 +21,7 @@ bestFor:
   - People who want a personal AI in the Mac notch and menu bar
   - People who want one conversation across memory, reminders, web search and connected apps
 whyListed: A real, actively released open-source Mac app with a distinct notch/menu-bar personal AI interface and local-first chat storage.
-reviewNotes: Young project caveat: at submission the repository had 40 stars and pre-1.0 releases, so this is proposed as a young-app exception. The README states the app is not yet notarized. Chats and memory stay on the Mac; model inference uses managed models or BYOK, so it should not be described as offline AI. Minimum macOS version is not stated in the README checked at submission, so no version is claimed here.
+reviewNotes: "Young project caveat: at submission the repository had 40 stars and pre-1.0 releases, so this is proposed as a young-app exception. The README states the app is not yet notarized. Chats and memory stay on the Mac; model inference uses managed models or BYOK, so it should not be described as offline AI. Minimum macOS version is not stated in the README checked at submission, so no version is claimed here."
 seo:
   index: false
 addedAt: 2026-12-19
