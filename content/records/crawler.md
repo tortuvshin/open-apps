@@ -31,8 +31,14 @@ bestFor:
   - Developers who run coding agents on large repositories and pay for every token the agent reads.
   - People who want to study a native C++20 indexer with a small MCP server on top.
 caveats:
+  - Young project (first release December 2026), listed as an exception to the 50-star guideline because its benchmark ships in the repository and can be repeated on any codebase, and the prebuilt binary is signed and notarized by Apple.
   - The prebuilt binary is for macOS 11 or later on Apple Silicon only.
   - Main development and releases are on GitLab. The GitHub repository is a mirror.
+  - The license is GPLv3 with added Section 7 attribution terms, so GitHub shows it as Other.
+seo:
+  index: false
+  title: "Crawler MCP: Code Recon for AI Agents"
+  description: "Crawler MCP gives AI coding agents a folder map, a method with its call sites or exact lines on Apple Silicon Macs. Open source, with Homebrew install."
 addedAt: 2026-12-24
 submittedBy: YaroslavKupriyanov
 ---
