@@ -3,7 +3,7 @@
   "slug": "shotmap",
   "repoUrl": "https://github.com/ixiehao/ShotMap",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:28:17.744Z",
+  "lastSuccessAt": "2026-12-23T09:43:24.961Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:52.826Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "ixiehao/ShotMap",
-      "stargazers_count": 11,
+      "stargazers_count": 12,
       "forks_count": 0,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "language": "C",
-      "pushed_at": "2026-12-01T08:02:28Z",
-      "updated_at": "2026-11-30T11:53:55Z",
+      "pushed_at": "2026-12-23T08:58:21Z",
+      "updated_at": "2026-12-20T05:39:19Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -47,12 +47,18 @@
         "privacy",
         "video-storyboard",
         "video-thumbnail"
-      ]
+      ],
+      "created_at": "2026-09-15T13:26:00Z",
+      "owner": {
+        "login": "ixiehao",
+        "type": "User",
+        "html_url": "https://github.com/ixiehao"
+      }
     },
-    "latestReleaseAt": "2026-11-21T00:24:47Z",
+    "latestReleaseAt": "2026-12-23T08:58:21Z",
     "homepage": "https://ixiehao.github.io/ShotMap/",
     "sync": {
-      "syncedAt": "2026-12-01T18:28:17.744Z",
+      "syncedAt": "2026-12-23T09:43:24.961Z",
       "source": "api"
     },
     "html": {
@@ -83,16 +89,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ixiehao/ShotMap/releases/latest",
         "facts": {
-          "tag": "v0.2.20",
+          "tag": "v0.2.26",
           "assets": [
-            "ShotMap-0.2.20-arm64.dmg",
-            "ShotMap-0.2.20-x86_64.dmg"
+            "ShotMap-0.2.26-Mac-AppleSilicon.dmg",
+            "ShotMap-0.2.26-Mac-Intel.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ixiehao/ShotMap/releases/tag/v0.2.20",
-          "fetchedAt": "2026-12-01T17:01:12.599Z"
+          "url": "https://github.com/ixiehao/ShotMap/releases/tag/v0.2.26",
+          "fetchedAt": "2026-12-23T09:43:22.365Z"
         }
       }
     ],

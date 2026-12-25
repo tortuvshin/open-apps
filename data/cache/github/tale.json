@@ -3,7 +3,7 @@
   "slug": "tale",
   "repoUrl": "https://github.com/tale-project/tale",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:29:27.888Z",
+  "lastSuccessAt": "2026-12-23T09:44:15.868Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:51:23.791Z",
@@ -30,12 +30,12 @@
   "github": {
     "repository": {
       "full_name": "tale-project/tale",
-      "stargazers_count": 49,
-      "forks_count": 9,
-      "open_issues_count": 176,
+      "stargazers_count": 54,
+      "forks_count": 11,
+      "open_issues_count": 332,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T11:51:34Z",
-      "updated_at": "2026-11-26T08:48:28Z",
+      "pushed_at": "2026-12-22T23:37:41Z",
+      "updated_at": "2026-12-23T02:44:30Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -64,12 +64,18 @@
         "team-collaboration",
         "typescript",
         "workflow-automation"
-      ]
+      ],
+      "created_at": "2025-11-30T10:41:32Z",
+      "owner": {
+        "login": "tale-project",
+        "type": "Organization",
+        "html_url": "https://github.com/tale-project"
+      }
     },
-    "latestReleaseAt": "2026-12-01T11:50:43Z",
+    "latestReleaseAt": "2026-12-13T09:02:48Z",
     "homepage": "https://tale.dev",
     "sync": {
-      "syncedAt": "2026-12-01T18:29:27.888Z",
+      "syncedAt": "2026-12-23T09:44:15.868Z",
       "source": "api"
     },
     "html": {
@@ -81,7 +87,7 @@
   "health": {
     "status": "active",
     "maturity": "useful",
-    "tier": "experimental",
+    "tier": "listed",
     "visibility": "keep",
     "cleanupCandidate": false,
     "staleReason": null,
@@ -100,15 +106,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/tale-project/tale/releases/latest",
         "facts": {
-          "tag": "v0.5.112",
+          "tag": "v0.5.114",
           "assets": [
             "tale_windows.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/tale-project/tale/releases/tag/v0.5.112",
-          "fetchedAt": "2026-12-01T17:02:00.606Z"
+          "url": "https://github.com/tale-project/tale/releases/tag/v0.5.114",
+          "fetchedAt": "2026-12-23T09:44:12.440Z"
         }
       },
       {

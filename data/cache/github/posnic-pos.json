@@ -3,7 +3,7 @@
   "slug": "posnic-pos",
   "repoUrl": "https://github.com/Posnic/POS",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:26:52.349Z",
+  "lastSuccessAt": "2026-12-23T09:42:26.034Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:20:43.013Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Posnic/POS",
-      "stargazers_count": 38,
-      "forks_count": 47,
-      "open_issues_count": 429,
+      "stargazers_count": 55,
+      "forks_count": 56,
+      "open_issues_count": 450,
       "language": "JavaScript",
-      "pushed_at": "2026-12-01T09:29:27Z",
-      "updated_at": "2026-11-30T20:42:29Z",
+      "pushed_at": "2026-12-23T09:41:43Z",
+      "updated_at": "2026-12-23T03:38:28Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -69,12 +69,18 @@
         "retail-pos",
         "self-hosted",
         "windows"
-      ]
+      ],
+      "created_at": "2026-08-07T15:56:04Z",
+      "owner": {
+        "login": "Posnic",
+        "type": "Organization",
+        "html_url": "https://github.com/Posnic"
+      }
     },
-    "latestReleaseAt": "2026-11-21T05:03:43Z",
+    "latestReleaseAt": "2026-12-20T17:52:01Z",
     "homepage": "https://www.posnic.com/",
     "sync": {
-      "syncedAt": "2026-12-01T18:26:52.349Z",
+      "syncedAt": "2026-12-23T09:42:26.034Z",
       "source": "api"
     },
     "html": {
@@ -86,7 +92,7 @@
   "health": {
     "status": "active",
     "maturity": "useful",
-    "tier": "experimental",
+    "tier": "listed",
     "visibility": "keep",
     "cleanupCandidate": false,
     "staleReason": null,
@@ -105,17 +111,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Posnic/POS/releases/latest",
         "facts": {
-          "tag": "v1.9.4",
+          "tag": "v1.10.0",
           "assets": [
-            "Posnic-1.9.4-linux-x86_64.AppImage",
-            "posnic_1.9.4_amd64.deb",
-            "posnic_1.9.4_amd64.snap"
+            "Posnic-1.10.0-linux-x86_64.AppImage",
+            "posnic_1.10.0_amd64.deb",
+            "posnic_1.10.0_amd64.snap"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Posnic/POS/releases/tag/v1.9.4",
-          "fetchedAt": "2026-11-30T03:25:56.770Z"
+          "url": "https://github.com/Posnic/POS/releases/tag/v1.10.0",
+          "fetchedAt": "2026-12-23T09:42:23.058Z"
         }
       },
       {
@@ -124,16 +130,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Posnic/POS/releases/latest",
         "facts": {
-          "tag": "v1.9.4",
+          "tag": "v1.10.0",
           "assets": [
-            "Posnic-1.9.4-macos-arm64.dmg",
-            "Posnic-1.9.4-macos-x64.dmg"
+            "Posnic-1.10.0-macos-arm64.dmg",
+            "Posnic-1.10.0-macos-x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Posnic/POS/releases/tag/v1.9.4",
-          "fetchedAt": "2026-11-30T03:25:56.770Z"
+          "url": "https://github.com/Posnic/POS/releases/tag/v1.10.0",
+          "fetchedAt": "2026-12-23T09:42:23.058Z"
         }
       },
       {
@@ -142,16 +148,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Posnic/POS/releases/latest",
         "facts": {
-          "tag": "v1.9.4",
+          "tag": "v1.10.0",
           "assets": [
-            "Posnic-1.9.4-windows-x64-installer.exe",
-            "Posnic-1.9.4-windows-x64-portable.exe"
+            "Posnic-1.10.0-windows-x64-installer.exe",
+            "Posnic-1.10.0-windows-x64-portable.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Posnic/POS/releases/tag/v1.9.4",
-          "fetchedAt": "2026-11-30T03:25:56.770Z"
+          "url": "https://github.com/Posnic/POS/releases/tag/v1.10.0",
+          "fetchedAt": "2026-12-23T09:42:23.058Z"
         }
       }
     ],

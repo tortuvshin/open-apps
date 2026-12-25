@@ -4,12 +4,12 @@ repoUrl: https://github.com/hAcKlyc/MyAgents
 category: productivity
 projectType: real-app
 stack: tauri
-description: Desktop workspace for running AI agents with different runtimes and scheduling recurring tasks.
+description: Local-first personal AI assistant workbench and autonomous task system with zero-token conditional triggers, multi-runtime handoff, and IM sync.
 platforms:
   - macos
   - windows
 licenses:
-  - agpl-3.0
+  - apache-2.0
 links:
   github: https://github.com/hAcKlyc/MyAgents
   website: https://myagents.io/
@@ -20,34 +20,34 @@ distribution:
       url: https://github.com/hAcKlyc/MyAgents/releases/latest
 tags:
   - ai-agents
+  - personal-assistant
   - task-automation
   - task-scheduling
 whyListed:
-  - Gives each project its own agent workspace with its own runtime, model, skills and tools, so you can run Claude, Codex or DeepSeek agents side by side.
-  - Turns recurring work into scheduled tasks with run history, and can run a local script on a schedule that wakes the agent only when a condition is met.
+  - Gives each project its own local workspace with built-in Claude Agent SDK, DeepSeek Harness, and Managed Codex, plus local Claude Code, Codex, and Antigravity CLIs, with one-click session handoff when switching runtimes.
+  - Runs scheduled tasks with local Command Detector scripts that stay silent at zero token cost when nothing changes, waking the AI only when a condition is met.
+  - Supports Agent Assistant mode to share one Primary Chat across desktop and private IM channels (Telegram, Feishu, DingTalk, WeChat), offline audio Records, and optional end-to-end encrypted multi-device AgentNet.
 bestFor:
-  - People who run AI agents on recurring work and want schedules and run history in one desktop app.
-  - Users who switch between Claude, Codex and DeepSeek agent runtimes on different projects.
+  - Builders and knowledge workers who want a lightweight local-first desktop AI assistant instead of self-hosting complex bots.
+  - Developers who switch between Claude, Codex, DeepSeek, and Antigravity runtimes inside the same project workspace.
 caveats:
-  - macOS and Windows only; there is no Linux build.
-  - The app is free, but models need your own subscription sign-in or API key, which may cost extra.
-  - Handing work between your computers needs a MyAgents account.
-  - Still before version 1.0 and updated often; much of the documentation and screenshots are in
-    Chinese.
+  - macOS 13+ and Windows 10+ only; there is no Linux build yet.
+  - The app is free and Apache-2.0 licensed, but model usage requires your own provider subscription or API key.
+  - Optional cross-device task routing via AgentNet requires a MyAgents account.
 addedAt: 2026-11-22
-updatedAt: 2026-12-02
+updatedAt: 2026-12-20
 submittedBy: hAcKlyc
 seo:
-  title: "MyAgents: Open Source AI Agent Workspace"
-  description: MyAgents is an AGPL-3.0 desktop app that runs AI agents in workspaces and keeps schedules and run history for recurring work on macOS and Windows.
+  title: "MyAgents: Open Source AI Agent Workbench"
+  description: MyAgents is an Apache-2.0 desktop app for multi-runtime AI agents, zero-token conditional tasks, and desktop-IM sync on macOS and Windows.
 ---
 
 ## Why it's worth listing
 
-MyAgents is a desktop app for keeping agent work with the project files it uses. Each workspace can use its own runtime and tools. The task center keeps schedules and run history, so repeated work does not have to start with a new chat each time.
+MyAgents is a free, Apache-2.0, local-first desktop workbench built with Tauri 2 that keeps AI agent work directly inside your project folders. Each workspace can pair built-in runtimes (Claude Agent SDK, DeepSeek Harness, Managed Codex) or local external CLIs (Claude Code, Codex, Antigravity CLI), and switching engines lets you hand off recent context with one click.
 
-Tasks can run on a one-time schedule, a fixed interval or a cron expression, and a scheduled local script can wake the agent only when something changes, such as a finished build or a new file. Releases include installers for Apple Silicon and Intel Macs and for Windows x64. The app is free; model access requires a compatible provider subscription or API configuration and may incur separate charges.
+Its Task center supports one-time schedules, intervals, cron expressions, and local Command Detector scripts, letting cheap local checks run quietly with zero token spend until a real change occurs. You can also turn any workspace into an Agent Assistant that shares a single Primary Chat with private IM bots, capture offline audio Records with local transcription, search and reference past conversations, and optionally connect multiple personal computers through end-to-end encrypted AgentNet. Releases include native installers for Apple Silicon Macs, Intel Macs, and Windows x64.
 
-- [Repository and license](https://github.com/hAcKlyc/MyAgents)
-- [English documentation](https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md)
+- [Repository and Apache-2.0 license](https://github.com/hAcKlyc/MyAgents)
+- [English documentation](https://myagents.io/en/docs)
 - [Latest release and installers](https://github.com/hAcKlyc/MyAgents/releases/latest)
