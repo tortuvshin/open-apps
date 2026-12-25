@@ -16,7 +16,7 @@ licenses:
   - gpl-3.0
 links:
   github: https://github.com/DavidVoitenko/proxy-workbench
-  website: https://davidvoitenko.github.io/proxy-workbench/
+  website: https://proxyworkbench.com/
 distribution:
   channels:
     - type: github-releases
