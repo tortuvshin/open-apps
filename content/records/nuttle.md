@@ -18,13 +18,18 @@ licenses:
 links:
   website: https://nuttle.dev/en/
 whyListed:
-  - "Captures posts with their full reply trees, group chats, video transcripts, email and local files into one searchable library on your computer"
-  - "Outputs cite the exact quote, post or chat line; a quote that cannot be matched is dropped"
-  - "Built-in MCP server, so Claude Code, Codex or other AI tools can search the same library"
+  - "Captures posts with their full reply trees, group chats, video transcripts, email and local files into one searchable library on your computer."
+  - "Outputs cite the exact quote, post or chat line; a quote that cannot be matched is dropped."
+  - "Built-in MCP server, so Claude Code, Codex or other AI tools can search the same library."
 bestFor:
-  - "People who want an AI to work from what they have actually read and discussed rather than generic web results"
+  - "People who want an AI to work from what they have actually read and discussed rather than generic web results."
 caveats:
-  - "macOS build is Apple Silicon only"
+  - "Young project (first open source release December 2026), listed as an exception to the 50-star guideline because it saves full reply threads, group chats and video transcripts as you go through them and links every answer back to the original text."
+  - "The macOS build needs Apple silicon, and the Windows build is 64-bit only."
+seo:
+  title: "Nuttle: Open Source Local Reading Library"
+  description: "Nuttle keeps the posts, chats and files you read in a local library on macOS and Windows that AI tools can search. Open source under the AGPL-3.0 License."
+  index: false
 addedAt: 2026-12-19
 submittedBy: shiyue1250
 ---
