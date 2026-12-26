@@ -17,21 +17,12 @@ tags:
   - internal-tools
   - self-hosted
   - ai-agents
-  - mcp
   - mcp-gateway
-  - developer-tools
   - deployment
   - app-hosting
   - sso
-  - workflows
-  - claude-code
-  - codex
-  - retool-alternative
-  - docker
-  - rust
-  - citizen-developer
-  - developer-tools
-  - deployment
+licenses:
+  - mit
 links:
   website: https://widefleet.com
 distribution:
@@ -56,7 +47,11 @@ bestFor:
   - "IT and platform teams that want centralized access controls for employee-built applications."
   - "Operations teams building dashboards, approval workflows and business applications with AI."
   - "Companies looking for a self-hosted, open-source alternative to Retool or other internal tool platforms."
+seo:
+  title: "Widefleet: Host Internal Tools Built by AI"
+  description: "Widefleet hosts internal tools built with AI coding agents, with company sign-in, access rules and a database for each. Open source under the MIT License."
 caveats:
+  - "Young project (first release October 2026), so expect changes between versions."
   - "Widefleet focuses on code-based applications and does not include a visual drag-and-drop app builder."
   - "Self-hosting requires maintaining your own infrastructure, including updates and backups."
 addedAt: 2026-12-15
