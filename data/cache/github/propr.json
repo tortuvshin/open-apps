@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slug": "propr",
+  "repoUrl": "https://github.com/integry/propr",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:49.234Z",
+  "partialFailures": [],
+  "sourceDescription": "Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.",
+  "github": {
+    "repository": {
+      "full_name": "integry/propr",
+      "stargazers_count": 62,
+      "forks_count": 22,
+      "open_issues_count": 27,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-26T17:12:47Z",
+      "updated_at": "2026-12-24T09:59:32Z",
+      "created_at": "2025-05-23T13:09:47Z",
+      "owner": {
+        "login": "integry",
+        "type": "User",
+        "html_url": "https://github.com/integry"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
+      },
+      "topics": [
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-code-review",
+        "ai-coding",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "code-review",
+        "codex",
+        "coding-agent",
+        "coding-agents",
+        "devtools",
+        "github-automation",
+        "github-bot",
+        "mcp",
+        "mistral",
+        "opencode",
+        "pull-requests",
+        "self-hosted"
+      ]
+    },
+    "latestReleaseAt": "2026-12-02T00:43:33Z",
+    "homepage": "https://propr.dev",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:49.234Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [
+      {
+        "url": "https://github.com/integry/propr/blob/c15616f0c399156aba2fbb22045f4a75f84db812/propr-ui/public/icons/pwa-512x512.png",
+        "path": "propr-ui/public/icons/pwa-512x512.png",
+        "blobSha": "5b391dd3ef5427c7f55e5e033e8d74a4545a6317",
+        "format": "png",
+        "bytes": 75843,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/integry/propr/blob/c15616f0c399156aba2fbb22045f4a75f84db812/propr-ui/public/manifest.webmanifest",
+          "fetchedAt": "2026-12-26T17:17:46.881Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

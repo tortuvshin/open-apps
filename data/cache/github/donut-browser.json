@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "slug": "donut-browser",
+  "repoUrl": "https://github.com/donutbrowser/donutbrowser",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:11.392Z",
+  "partialFailures": [],
+  "sourceDescription": "The Most Private Anti-Detect Browser 🍩",
+  "github": {
+    "repository": {
+      "full_name": "donutbrowser/donutbrowser",
+      "stargazers_count": 5134,
+      "forks_count": 564,
+      "open_issues_count": 12,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T13:10:01Z",
+      "updated_at": "2026-12-26T15:50:36Z",
+      "created_at": "2025-05-29T06:13:50Z",
+      "owner": {
+        "login": "donutbrowser",
+        "type": "Organization",
+        "html_url": "https://github.com/donutbrowser"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "anti-detect",
+        "anti-detect-browser",
+        "anti-detection",
+        "browser",
+        "browser-automation",
+        "browser-fingerprint-bypass",
+        "browser-fingerprinting",
+        "browser-management",
+        "chromium",
+        "management",
+        "manager",
+        "orchestration",
+        "orchestrator",
+        "privacy",
+        "profile-management"
+      ]
+    },
+    "latestReleaseAt": "2026-12-12T05:01:33Z",
+    "homepage": "https://donutbrowser.com",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:11.392Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/donutbrowser/donutbrowser/releases/latest",
+        "facts": {
+          "tag": "v0.38.0",
+          "assets": [
+            "Donut-0.38.0-1.aarch64.rpm",
+            "Donut-0.38.0-1.x86_64.rpm",
+            "Donut_0.38.0_aarch64.AppImage",
+            "Donut_0.38.0_amd64.AppImage",
+            "Donut_0.38.0_amd64.deb",
+            "Donut_0.38.0_amd64.snap"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/donutbrowser/donutbrowser/releases/tag/v0.38.0",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/donutbrowser/donutbrowser/releases/latest",
+        "facts": {
+          "tag": "v0.38.0",
+          "assets": [
+            "Donut_0.38.0_aarch64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/donutbrowser/donutbrowser/releases/tag/v0.38.0",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/donutbrowser/donutbrowser/releases/latest",
+        "facts": {
+          "tag": "v0.38.0",
+          "assets": [
+            "Donut_0.38.0_x64-setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/donutbrowser/donutbrowser/releases/tag/v0.38.0",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/donutbrowser-bin",
+        "facts": {
+          "repository": "aur",
+          "package": "donutbrowser-bin",
+          "version": "0.38.0",
+          "project": "donutbrowser",
+          "match": "project-name",
+          "versionMatchesRelease": true
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/donutbrowser/versions",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/donutbrowser/donutbrowser/blob/9beb16d97bbad00f175e9535780b2f647e84aae0/assets/logo.png",
+        "path": "assets/logo.png",
+        "blobSha": "9ac1c48112c9a614178cee6314cc23420835a195",
+        "format": "png",
+        "bytes": 161899,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/donutbrowser/donutbrowser/blob/9beb16d97bbad00f175e9535780b2f647e84aae0/assets/logo.png",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      },
+      {
+        "url": "https://github.com/donutbrowser/donutbrowser/blob/9beb16d97bbad00f175e9535780b2f647e84aae0/src-tauri/icons/icon.png",
+        "path": "src-tauri/icons/icon.png",
+        "blobSha": "24f5656d134b752f9ac28cc359fc1e8b16c9a910",
+        "format": "png",
+        "bytes": 56917,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/donutbrowser/donutbrowser/blob/9beb16d97bbad00f175e9535780b2f647e84aae0/src-tauri/icons/icon.png",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://github.com/donutbrowser/donutbrowser/blob/9beb16d97bbad00f175e9535780b2f647e84aae0/assets/donut-preview.png",
+        "path": "assets/donut-preview.png",
+        "blobSha": "5fec86c6d61cd8dfc7a2bf7234c847b83b51b5ab",
+        "format": "png",
+        "bytes": 520583,
+        "width": 1984,
+        "height": 1226,
+        "provenance": {
+          "source": "appstream",
+          "url": "https://github.com/donutbrowser/donutbrowser/blob/9beb16d97bbad00f175e9535780b2f647e84aae0/packaging/linux/com.donutbrowser.DonutBrowser.metainfo.xml",
+          "fetchedAt": "2026-12-26T17:17:08.847Z"
+        }
+      }
+    ]
+  }
+}

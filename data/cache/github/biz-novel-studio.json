@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "biz-novel-studio",
+  "repoUrl": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:08.303Z",
+  "partialFailures": [],
+  "sourceDescription": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured planning, worldbuilding, and agent-driven workflows.",
+  "github": {
+    "repository": {
+      "full_name": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+      "stargazers_count": 3892,
+      "forks_count": 715,
+      "open_issues_count": 196,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-26T07:46:27Z",
+      "updated_at": "2026-12-26T16:27:44Z",
+      "created_at": "2025-02-18T01:35:12Z",
+      "owner": {
+        "login": "ExplosiveCoderflome",
+        "type": "User",
+        "html_url": "https://github.com/ExplosiveCoderflome"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "agent-workflow",
+        "ai",
+        "ai-novel",
+        "ai-writing",
+        "chinese-novel",
+        "creative-writing",
+        "deepseek",
+        "desktop-app",
+        "electron",
+        "llm",
+        "local-first",
+        "long-form-fiction",
+        "narrative-engine",
+        "novel-writing",
+        "rag",
+        "story-generation",
+        "web-novel",
+        "webnovel",
+        "worldbuilding",
+        "writing-assistant"
+      ]
+    },
+    "latestReleaseAt": "2026-12-25T06:10:35Z",
+    "homepage": "https://biznovelstudio.com",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:08.303Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/latest",
+        "facts": {
+          "tag": "v0.9.10",
+          "assets": [
+            "Biz-Novel-Studio-0.9.10-linux-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/tag/v0.9.10",
+          "fetchedAt": "2026-12-26T17:17:06.262Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/latest",
+        "facts": {
+          "tag": "v0.9.10",
+          "assets": [
+            "Biz-Novel-Studio-0.9.10-mac-arm64.dmg",
+            "Biz-Novel-Studio-0.9.10-mac-x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/tag/v0.9.10",
+          "fetchedAt": "2026-12-26T17:17:06.262Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/latest",
+        "facts": {
+          "tag": "v0.9.10",
+          "assets": [
+            "Biz-Novel-Studio-0.9.10-portable-x64.exe",
+            "Biz-Novel-Studio-0.9.10-setup-x64.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/tag/v0.9.10",
+          "fetchedAt": "2026-12-26T17:17:06.262Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/7328469dc52007d876e205b69d16577250606499/site/src/assets/app-icon.png",
+        "path": "site/src/assets/app-icon.png",
+        "blobSha": "e955810322ec2830e2d1b683d24583ec17c2e37f",
+        "format": "png",
+        "bytes": 6636,
+        "width": 256,
+        "height": 256,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/blob/7328469dc52007d876e205b69d16577250606499/site/src/assets/app-icon.png",
+          "fetchedAt": "2026-12-26T17:17:06.262Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

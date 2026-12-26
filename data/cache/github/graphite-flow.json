@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "slug": "graphite-flow",
+  "repoUrl": "https://github.com/Webforgelabs-projects/Notes",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:14.068Z",
+  "partialFailures": [],
+  "sourceDescription": "A free, open-source, privacy-first notes app for Android by Webforgelabs.",
+  "github": {
+    "repository": {
+      "full_name": "Webforgelabs-projects/Notes",
+      "stargazers_count": 53,
+      "forks_count": 2,
+      "open_issues_count": 1,
+      "language": "Java",
+      "pushed_at": "2026-12-11T12:01:28Z",
+      "updated_at": "2026-12-16T03:23:39Z",
+      "created_at": "2026-11-27T14:55:13Z",
+      "owner": {
+        "login": "Webforgelabs-projects",
+        "type": "User",
+        "html_url": "https://github.com/Webforgelabs-projects"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": []
+    },
+    "latestReleaseAt": "2026-12-11T12:01:29Z",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:14.068Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/Webforgelabs-projects/Notes/releases/latest",
+        "facts": {
+          "tag": "v1.7.2",
+          "assets": [
+            "Graphite.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/Webforgelabs-projects/Notes/releases/tag/v1.7.2",
+          "fetchedAt": "2026-12-26T17:17:11.860Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/icon.png",
+        "path": "fastlane/metadata/android/en-US/images/icon.png",
+        "blobSha": "78d3372a400f337ea565bf1b03cffd2c6f6e347a",
+        "locale": "en-US",
+        "format": "png",
+        "bytes": 11206,
+        "width": 432,
+        "height": 432,
+        "provenance": {
+          "source": "fastlane",
+          "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/icon.png",
+          "fetchedAt": "2026-12-26T17:17:11.860Z"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/01-first.png",
+        "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/01-first.png",
+        "blobSha": "dbe2b2fca12d75809224b8ada97b3f576076233a",
+        "locale": "en-US",
+        "format": "png",
+        "bytes": 1486844,
+        "width": 941,
+        "height": 1672,
+        "provenance": {
+          "source": "fastlane",
+          "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/01-first.png",
+          "fetchedAt": "2026-12-26T17:17:11.860Z"
+        }
+      },
+      {
+        "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/02-second.png",
+        "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/02-second.png",
+        "blobSha": "972f78674966d81bee70665d77e0add7351b0537",
+        "locale": "en-US",
+        "format": "png",
+        "bytes": 1437579,
+        "width": 941,
+        "height": 1672,
+        "provenance": {
+          "source": "fastlane",
+          "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/02-second.png",
+          "fetchedAt": "2026-12-26T17:17:11.860Z"
+        }
+      },
+      {
+        "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/03-third.png",
+        "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/03-third.png",
+        "blobSha": "96cdbfe048ccfc630d1d604e7c31c6da6ce3e697",
+        "locale": "en-US",
+        "format": "png",
+        "bytes": 1470692,
+        "width": 941,
+        "height": 1672,
+        "provenance": {
+          "source": "fastlane",
+          "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/03-third.png",
+          "fetchedAt": "2026-12-26T17:17:11.860Z"
+        }
+      },
+      {
+        "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/04-fourth.png",
+        "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/04-fourth.png",
+        "blobSha": "234e99225f71ec8e1989385770f61317af041122",
+        "locale": "en-US",
+        "format": "png",
+        "bytes": 1509837,
+        "provenance": {
+          "source": "fastlane",
+          "url": "https://github.com/Webforgelabs-projects/Notes/blob/c214891165005285b43c565561f8b17d6187f6e2/fastlane/metadata/android/en-US/images/phoneScreenshots/04-fourth.png",
+          "fetchedAt": "2026-12-26T17:17:11.860Z"
+        }
+      }
+    ]
+  }
+}

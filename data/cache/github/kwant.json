@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "slug": "kwant",
+  "repoUrl": "https://github.com/alexsergivan/kwant",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:22.275Z",
+  "partialFailures": [],
+  "sourceDescription": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.",
+  "github": {
+    "repository": {
+      "full_name": "alexsergivan/kwant",
+      "stargazers_count": 746,
+      "forks_count": 90,
+      "open_issues_count": 175,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T16:30:53Z",
+      "updated_at": "2026-12-26T06:18:17Z",
+      "created_at": "2026-10-22T18:41:24Z",
+      "owner": {
+        "login": "alexsergivan",
+        "type": "User",
+        "html_url": "https://github.com/alexsergivan"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "ai-bot",
+        "automation",
+        "bmad",
+        "bmad-method",
+        "bots-team",
+        "claude-duet",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "harness",
+        "local-llm",
+        "multi-agent",
+        "openai-dots",
+        "openclaw-alternative",
+        "personal-agent",
+        "rust",
+        "self-hosted",
+        "selfhosted-ai"
+      ]
+    },
+    "latestReleaseAt": "2026-12-26T08:43:29Z",
+    "homepage": "https://kwant.si",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:22.275Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/alexsergivan/kwant/releases/latest",
+        "facts": {
+          "tag": "mac-v0.12.42",
+          "assets": [
+            "kwant_amd64.deb",
+            "kwant_x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.42",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/alexsergivan/kwant/releases/latest",
+        "facts": {
+          "tag": "mac-v0.12.42",
+          "assets": [
+            "kwant_universal.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.42",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/alexsergivan/kwant/releases/latest",
+        "facts": {
+          "tag": "mac-v0.12.42",
+          "assets": [
+            "kwant_0.12.42_windows_x64_beta_setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.42",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/kwant-bin",
+        "facts": {
+          "repository": "aur",
+          "package": "kwant-bin",
+          "version": "0.12.42",
+          "project": "kwant",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/kwant/versions",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/frontend/public/icon.svg",
+        "path": "frontend/public/icon.svg",
+        "blobSha": "be30972dbb736e9fc3587d5ce8d5c5bfdc39b63e",
+        "format": "svg",
+        "bytes": 1100,
+        "width": 16,
+        "height": 16,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/frontend/public/manifest.webmanifest",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      },
+      {
+        "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/apps/mac/icons/icon.png",
+        "path": "apps/mac/icons/icon.png",
+        "blobSha": "0d34590191d4ae258b569b83895c1a38be58e01f",
+        "format": "png",
+        "bytes": 14084,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/apps/mac/icons/icon.png",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      },
+      {
+        "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/frontend/public/icons/icon-192.png",
+        "path": "frontend/public/icons/icon-192.png",
+        "blobSha": "f474517e08fbb67e93acac7c3212ca09f803540a",
+        "format": "png",
+        "bytes": 3499,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/frontend/public/icons/icon-192.png",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://kwant.si/assets/media/desktop-team-discussion-1440.webp",
+        "format": "webp",
+        "provenance": {
+          "source": "appstream",
+          "url": "https://github.com/alexsergivan/kwant/blob/a7e9d10c3ef3b2d88615edfb790abf902b1f3c74/apps/mac/linux/si.kwant.kwant.appdata.xml",
+          "fetchedAt": "2026-12-26T17:17:19.752Z"
+        }
+      }
+    ]
+  }
+}

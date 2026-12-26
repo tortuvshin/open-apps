@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slug": "natrium",
+  "repoUrl": "https://github.com/appditto/natrium_wallet_flutter",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:30.113Z",
+  "partialFailures": [],
+  "sourceDescription": "Natrium - Fast, Robust & Secure NANO Wallet, now written with Flutter.",
+  "github": {
+    "repository": {
+      "full_name": "appditto/natrium_wallet_flutter",
+      "stargazers_count": 909,
+      "forks_count": 329,
+      "open_issues_count": 105,
+      "language": "Dart",
+      "pushed_at": "2026-11-29T18:19:40Z",
+      "updated_at": "2026-12-19T08:28:07Z",
+      "created_at": "2019-02-04T16:05:15Z",
+      "owner": {
+        "login": "appditto",
+        "type": "User",
+        "html_url": "https://github.com/appditto"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "NOASSERTION"
+      },
+      "topics": []
+    },
+    "latestReleaseAt": "2024-10-08T14:23:11Z",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:30.113Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "License is missing or unclear"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/appditto/natrium_wallet_flutter/releases/latest",
+        "facts": {
+          "tag": "v2.5.2",
+          "assets": [
+            "natrium_v252.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/appditto/natrium_wallet_flutter/releases/tag/v2.5.2",
+          "fetchedAt": "2026-12-26T17:17:27.769Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/appditto/natrium_wallet_flutter/blob/c2c2cde0f0d1a278d994bae379823e8c98f2df1c/android/fastlane/metadata/android/en-US/images/icon.png",
+        "path": "android/fastlane/metadata/android/en-US/images/icon.png",
+        "blobSha": "749d9df0c0a215b89ccc5f065aaa71c68da42a07",
+        "locale": "en-US",
+        "format": "png",
+        "bytes": 169740,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "fastlane",
+          "url": "https://github.com/appditto/natrium_wallet_flutter/blob/c2c2cde0f0d1a278d994bae379823e8c98f2df1c/android/fastlane/metadata/android/en-US/images/icon.png",
+          "fetchedAt": "2026-12-26T17:17:27.769Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

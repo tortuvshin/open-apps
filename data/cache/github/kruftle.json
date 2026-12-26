@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "slug": "kruftle",
+  "repoUrl": "https://github.com/dizitart/kruftle",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:19.296Z",
+  "partialFailures": [],
+  "sourceDescription": "Reclaim disk space from build artifacts across every project on your machine. A developer-oriented desktop cleaner that runs each toolchain's own clean command.",
+  "github": {
+    "repository": {
+      "full_name": "dizitart/kruftle",
+      "stargazers_count": 11,
+      "forks_count": 3,
+      "open_issues_count": 4,
+      "language": "Dart",
+      "pushed_at": "2026-12-23T09:23:46Z",
+      "updated_at": "2026-12-22T05:44:10Z",
+      "created_at": "2026-08-23T14:55:57Z",
+      "owner": {
+        "login": "dizitart",
+        "type": "Organization",
+        "html_url": "https://github.com/dizitart"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GPL-3.0"
+      },
+      "topics": [
+        "build-artifacts",
+        "cargo",
+        "cleaner",
+        "cleanup",
+        "cross-platform",
+        "dart",
+        "desktop-app",
+        "developer-tools",
+        "devtools",
+        "disk-cleanup",
+        "disk-space",
+        "flutter",
+        "flutter-app",
+        "gpl3",
+        "linux",
+        "macos",
+        "node-modules",
+        "rust",
+        "utility-application",
+        "windows"
+      ]
+    },
+    "latestReleaseAt": "2026-12-15T17:24:25Z",
+    "homepage": "https://kruftle.dizitart.com/",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:19.296Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/dizitart/kruftle/releases/latest",
+        "facts": {
+          "tag": "v0.2.20",
+          "assets": [
+            "Kruftle-0.2.20-aarch64.AppImage",
+            "Kruftle-0.2.20-amd64.deb",
+            "Kruftle-0.2.20-arm64.deb",
+            "Kruftle-0.2.20-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/dizitart/kruftle/releases/tag/v0.2.20",
+          "fetchedAt": "2026-12-26T17:17:17.096Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/dizitart/kruftle/releases/latest",
+        "facts": {
+          "tag": "v0.2.20",
+          "assets": [
+            "Kruftle-0.2.20-macos.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/dizitart/kruftle/releases/tag/v0.2.20",
+          "fetchedAt": "2026-12-26T17:17:17.096Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/dizitart/kruftle/releases/latest",
+        "facts": {
+          "tag": "v0.2.20",
+          "assets": [
+            "Kruftle-0.2.20-windows-arm64-setup.exe",
+            "Kruftle-0.2.20-windows-arm64.msix",
+            "Kruftle-0.2.20-windows-x64-setup.exe",
+            "Kruftle-0.2.20-windows-x64.msix"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/dizitart/kruftle/releases/tag/v0.2.20",
+          "fetchedAt": "2026-12-26T17:17:17.096Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/dizitart/kruftle/blob/0ad92756a090f402f5808588f578c2a64c7361d5/assets/store/kruftle-icon-150.png",
+        "path": "assets/store/kruftle-icon-150.png",
+        "blobSha": "23bd90fa9dbc983e994f522a5babd2c2ac03175a",
+        "format": "png",
+        "bytes": 7385,
+        "width": 150,
+        "height": 150,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/dizitart/kruftle/blob/0ad92756a090f402f5808588f578c2a64c7361d5/assets/store/kruftle-icon-150.png",
+          "fetchedAt": "2026-12-26T17:17:17.096Z"
+        }
+      },
+      {
+        "url": "https://github.com/dizitart/kruftle/blob/0ad92756a090f402f5808588f578c2a64c7361d5/assets/store/kruftle-icon-300.png",
+        "path": "assets/store/kruftle-icon-300.png",
+        "blobSha": "f0bed43b6a4878ed14be1b7ff30df9fd1c49b73f",
+        "format": "png",
+        "bytes": 16841,
+        "width": 300,
+        "height": 300,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/dizitart/kruftle/blob/0ad92756a090f402f5808588f578c2a64c7361d5/assets/store/kruftle-icon-300.png",
+          "fetchedAt": "2026-12-26T17:17:17.096Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
