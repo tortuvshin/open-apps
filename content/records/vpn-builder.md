@@ -4,8 +4,8 @@ repoUrl: https://github.com/NikiTea/vpn-builder
 projectType: real-app
 category: tools
 stack: javascript
-description: A desktop wizard for deploying BPB Worker Panel to Cloudflare Pages and setting up a local proxy.
-summary: VPN Builder creates a Pages project and KV namespace in your Cloudflare account. It guides you through Gcore CDN setup and produces a subscription QR code for use on a second device.
+description: Set up a personal VPN in four steps and connect a compatible phone with a QR code.
+summary: VPN Builder guides you through setup without coding or renting a server. The desktop app is free. Cloudflare and Gcore accounts, permission under their terms and available quotas are required.
 platforms:
   - windows
   - macos
@@ -30,11 +30,11 @@ whyListed:
   - The source includes tests for profile switching and restoring the system proxy.
 caveats:
   - Young project (first release December 2026), proposed as an exception to the 50-star guideline because it shows how to isolate browser sessions and deployment state across accounts in one desktop app.
-  - The interface is in Russian and requires accounts with Cloudflare and Gcore.
-  - The system proxy does not handle every connection, and the macOS downloads are unsigned.
+  - The setup screens use Russian labels. Cloudflare’s terms prohibit providing VPN or similar proxy services without written permission.
+  - The default proxy only covers apps that use it. Optional TUN routing depends on your settings. The macOS downloads are unsigned.
 seo:
-  title: "VPN Builder: Cloudflare Proxy Setup"
-  description: VPN Builder sets up a Cloudflare proxy on Windows, macOS and Linux. It is open source under the MIT license and has a Russian interface.
+  title: "VPN Builder: Personal VPN Setup"
+  description: VPN Builder guides VPN setup on Windows, macOS and Linux. This open source app has Russian setup screens and requires two provider accounts.
   index: false
 addedAt: 2026-12-21
 submittedBy: NikiTea
@@ -46,7 +46,7 @@ VPN Builder guides you from Cloudflare sign-in to a subscription you can import 
 
 ## Install
 
-Choose a file from [GitHub Releases](https://github.com/NikiTea/vpn-builder/releases/latest). Windows users can run the portable executable or use the installer. On macOS, choose the disk image for Intel or Apple Silicon. Linux packages include AppImage, deb and rpm. Check both providers’ limits before creating resources.
+Choose a file from [GitHub Releases](https://github.com/NikiTea/vpn-builder/releases/latest). Windows users can run the portable executable or use the installer. On macOS, choose the disk image for Intel or Apple Silicon. Linux packages include AppImage, deb and rpm. Check both providers’ plans, quotas and permissions before creating resources. Read [Cloudflare’s terms](https://www.cloudflare.com/terms/) before setup.
 
 ## Compared with
 
