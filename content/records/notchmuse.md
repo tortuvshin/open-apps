@@ -4,7 +4,7 @@ repoUrl: https://github.com/Xiye88/NotchMuse
 projectType: real-app
 category: media
 stack: macos
-summary: NotchMuse puts the lyrics of the song you are playing where you can see them without switching windows: a line in the Mac menu bar, a panel beside the MacBook notch, a floating island, or a single line on the Windows taskbar. It reads the track from 39+ players, including Spotify, Apple Music, NetEase and QQ Music, and it is free and open source.
+summary: "NotchMuse puts the lyrics of the song you are playing where you can see them without switching windows: a line in the Mac menu bar, a panel beside the MacBook notch, a floating island, or a single line on the Windows taskbar. It reads the track from 39+ players, including Spotify, Apple Music, NetEase and QQ Music, and it is free and open source."
 description: Real-time synced lyrics on your Mac menu bar, MacBook notch, or Windows taskbar, for 39+ music players.
 sourceDescription: Synced desktop lyrics for macOS & Windows — menu bar, notch, Win11 taskbar & click-through overlay across 39+ music players.
 platforms:
@@ -29,9 +29,9 @@ bestFor:
   - MacBook notch owners who want the notch to do something useful
   - Windows users who want lyrics on the taskbar
 whyListed:
-  - A small, focused native app that solves one everyday problem well
-  - Free and open source under the MIT license, with the full source on GitHub
-  - Works with 39+ players instead of tying lyrics to one service
+  - A small, focused native app that solves one everyday problem well.
+  - Free and open source under the MIT license, with the full source on GitHub.
+  - Works with 39+ players instead of tying lyrics to one service.
 caveats:
   - Young project (first release July 2026) with a small community, listed as an exception to the 50-star guideline because it is a working, free desktop app that covers 39+ players where most lyrics tools cover one.
   - The Mac download is unsigned and not notarised, so the first launch needs an extra step in System Settings.
