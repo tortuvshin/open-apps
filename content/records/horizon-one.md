@@ -7,14 +7,11 @@ description: "A modern, lightweight, open-source Android browser with organized 
 platforms:
   - android
 tags:
-  - android
   - browser
   - kotlin
-  - chromium
   - webview
   - privacy
   - adblock
-  - open-source
 licenses:
   - agpl-3.0
 links:
@@ -38,7 +35,11 @@ bestFor:
   - "People who want better tab organization and customization."
   - "Users who prefer browsing without ads, news feeds or unnecessary clutter."
   - "Developers interested in native Android browser architecture."
+seo:
+  title: "Horizon One: Open Source Android Browser"
+  description: "Horizon One is an Android browser with ad blocking, tab folders and private browsing, built on the system WebView. Open source under the AGPL-3.0 license."
 caveats:
+  - "Young project (first release December 2026) with a small community."
   - "Requires Android 10 or newer."
   - "Uses Android System WebView as its browsing engine."
   - "Video downloads support direct media files, not DRM-protected content or HLS/DASH streams."
