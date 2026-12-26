@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slug": "scanly",
+  "repoUrl": "https://github.com/Azyrn/Scanly",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:54.654Z",
+  "partialFailures": [],
+  "sourceDescription": "Scanly — scanner & PDF editor for Android: document scanning, offline OCR, PDF tools, AI Scan, audio to text, barcodes and QR.",
+  "github": {
+    "repository": {
+      "full_name": "Azyrn/Scanly",
+      "stargazers_count": 109,
+      "forks_count": 7,
+      "open_issues_count": 0,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-26T02:00:57Z",
+      "updated_at": "2026-12-21T13:42:59Z",
+      "created_at": "2025-12-18T22:30:29Z",
+      "owner": {
+        "login": "Azyrn",
+        "type": "User",
+        "html_url": "https://github.com/Azyrn"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
+      },
+      "topics": [
+        "android",
+        "barcode-scanner",
+        "document-ocr",
+        "document-scanner",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "ocr",
+        "ocr-recognition",
+        "offline-ocr",
+        "paddleocr",
+        "pdf",
+        "pdf-converter",
+        "pdf-editor",
+        "pdf-tools",
+        "pdfium",
+        "qr-code",
+        "speech-to-text",
+        "text-extraction"
+      ]
+    },
+    "latestReleaseAt": "2026-12-24T20:37:07Z",
+    "homepage": "https://scanlyocr.com",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:54.654Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/Azyrn/Scanly/releases/latest",
+        "facts": {
+          "tag": "3.6.8",
+          "assets": [
+            "Scanly-3.6.8.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/Azyrn/Scanly/releases/tag/3.6.8",
+          "fetchedAt": "2026-12-26T17:17:52.273Z"
+        }
+      }
+    ],
+    "logos": [],
+    "screenshots": []
+  }
+}

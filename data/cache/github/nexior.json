@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "slug": "nexior",
+  "repoUrl": "https://github.com/AceDataCloud/Nexior",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:32.757Z",
+  "partialFailures": [],
+  "sourceDescription": "Consumer AI app for chat, image generation, video generation, and music creation powered by Ace Data Cloud APIs.",
+  "github": {
+    "repository": {
+      "full_name": "AceDataCloud/Nexior",
+      "stargazers_count": 407,
+      "forks_count": 525,
+      "open_issues_count": 16,
+      "language": "Vue",
+      "pushed_at": "2026-12-26T16:17:07Z",
+      "updated_at": "2026-12-23T17:10:49Z",
+      "created_at": "2024-02-26T16:28:37Z",
+      "owner": {
+        "login": "AceDataCloud",
+        "type": "Organization",
+        "html_url": "https://github.com/AceDataCloud"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ai-app",
+        "capacitor",
+        "chatbot",
+        "image-generation",
+        "music-generation",
+        "video-generation",
+        "vue3"
+      ]
+    },
+    "latestReleaseAt": "2026-12-22T20:57:17Z",
+    "homepage": "https://studio.acedata.cloud?utm_source=github",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:32.757Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/AceDataCloud/Nexior/releases/latest",
+        "facts": {
+          "tag": "@acedatacloud/nexior_v3.396.2",
+          "assets": [
+            "nexior-3.396.2.apk",
+            "nexior.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/AceDataCloud/Nexior/releases/tag/%40acedatacloud/nexior_v3.396.2",
+          "fetchedAt": "2026-12-26T17:17:30.626Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/AceDataCloud/Nexior/releases/latest",
+        "facts": {
+          "tag": "@acedatacloud/nexior_v3.396.2",
+          "assets": [
+            "AceData-3.396.2-arm64.dmg",
+            "AceData-3.396.2.dmg",
+            "AceData-arm64.dmg",
+            "AceData.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/AceDataCloud/Nexior/releases/tag/%40acedatacloud/nexior_v3.396.2",
+          "fetchedAt": "2026-12-26T17:17:30.626Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/AceDataCloud/Nexior/releases/latest",
+        "facts": {
+          "tag": "@acedatacloud/nexior_v3.396.2",
+          "assets": [
+            "AceData.Setup.3.396.2.exe",
+            "AceData.Setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/AceDataCloud/Nexior/releases/tag/%40acedatacloud/nexior_v3.396.2",
+          "fetchedAt": "2026-12-26T17:17:30.626Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/AceDataCloud/Nexior/blob/af316b4ee99ce979290e97c5b352654c01ee9c80/src/assets/images/logo.png",
+        "path": "src/assets/images/logo.png",
+        "blobSha": "38642c46f900321a151b5b1e6b46b76e49e2e565",
+        "format": "png",
+        "bytes": 23090,
+        "width": 450,
+        "height": 143,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/AceDataCloud/Nexior/blob/af316b4ee99ce979290e97c5b352654c01ee9c80/src/assets/images/logo.png",
+          "fetchedAt": "2026-12-26T17:17:30.626Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

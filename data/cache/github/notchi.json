@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "notchi",
+  "repoUrl": "https://github.com/cyrus-cai/notchi",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:35.437Z",
+  "partialFailures": [],
+  "sourceDescription": "Your personal AI, 100% in your control. Born in the Mac notch — now beyond it.",
+  "github": {
+    "repository": {
+      "full_name": "cyrus-cai/notchi",
+      "stargazers_count": 41,
+      "forks_count": 1,
+      "open_issues_count": 2,
+      "language": "Swift",
+      "pushed_at": "2026-12-24T14:22:20Z",
+      "updated_at": "2026-12-20T03:28:39Z",
+      "created_at": "2026-06-07T11:29:53Z",
+      "owner": {
+        "login": "cyrus-cai",
+        "type": "User",
+        "html_url": "https://github.com/cyrus-cai"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ai",
+        "ai-agents",
+        "apple-notes",
+        "coding-agent",
+        "dynamic-island",
+        "llm",
+        "macbook",
+        "macos",
+        "macos-app",
+        "menubar",
+        "notch",
+        "productivity",
+        "reminders",
+        "swift",
+        "swiftui"
+      ]
+    },
+    "latestReleaseAt": "2026-12-24T14:44:31Z",
+    "homepage": "https://notch.website/",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:35.437Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "package-manager",
+        "platform": "macos",
+        "label": "Homebrew Cask",
+        "url": "https://formulae.brew.sh/cask/notchi",
+        "facts": {
+          "repository": "homebrew_casks",
+          "package": "notchi",
+          "version": "1.3.5",
+          "project": "notchi",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/notchi/versions",
+          "fetchedAt": "2026-12-26T17:17:33.300Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/cyrus-cai/notchi/blob/669100e6a803585e9395fbe440887d66c425ba55/NotchGlass/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
+        "path": "NotchGlass/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
+        "blobSha": "6f6b5e9b9cfd43035bc662b2778ac390410f8db1",
+        "format": "png",
+        "bytes": 3055,
+        "width": 128,
+        "height": 128,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/cyrus-cai/notchi/blob/669100e6a803585e9395fbe440887d66c425ba55/NotchGlass/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
+          "fetchedAt": "2026-12-26T17:17:33.300Z"
+        }
+      },
+      {
+        "url": "https://github.com/cyrus-cai/notchi/blob/669100e6a803585e9395fbe440887d66c425ba55/NotchGlass/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128%402x.png",
+        "path": "NotchGlass/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png",
+        "blobSha": "641aa68a42278f797031108f77a76d8fa4f24c48",
+        "format": "png",
+        "bytes": 6624,
+        "width": 256,
+        "height": 256,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/cyrus-cai/notchi/blob/669100e6a803585e9395fbe440887d66c425ba55/NotchGlass/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128%402x.png",
+          "fetchedAt": "2026-12-26T17:17:33.300Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

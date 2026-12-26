@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "slug": "omegastar",
+  "repoUrl": "https://github.com/itsfutsy/OmegaStar",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:41.072Z",
+  "partialFailures": [],
+  "sourceDescription": "Build your $1B one-person company on the Claude Code you've already set up. AI agents you can trust to do real work on their own, with no agent know-how. Think who you'd hire and teach them like one. OmegaStar turns what you teach into skills any coding agent can use.",
+  "github": {
+    "repository": {
+      "full_name": "itsfutsy/OmegaStar",
+      "stargazers_count": 23,
+      "forks_count": 2,
+      "open_issues_count": 4,
+      "language": "Rust",
+      "pushed_at": "2026-12-26T16:57:06Z",
+      "updated_at": "2026-12-26T16:53:59Z",
+      "created_at": "2026-10-11T01:10:55Z",
+      "owner": {
+        "login": "itsfutsy",
+        "type": "User",
+        "html_url": "https://github.com/itsfutsy"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "agent",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-employees",
+        "ai-team",
+        "anthropic",
+        "automation",
+        "claude",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "multi-agent",
+        "tauri"
+      ]
+    },
+    "latestReleaseAt": "2026-12-24T09:31:31Z",
+    "homepage": "https://abramindustries.com/#omega-star",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:41.072Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/itsfutsy/OmegaStar/releases/latest",
+        "facts": {
+          "tag": "v0.7.0",
+          "assets": [
+            "OmegaStar_0.7.0_amd64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/itsfutsy/OmegaStar/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-26T17:17:39.243Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/itsfutsy/OmegaStar/releases/latest",
+        "facts": {
+          "tag": "v0.7.0",
+          "assets": [
+            "OmegaStar_0.7.0_aarch64.dmg",
+            "OmegaStar_0.7.0_x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/itsfutsy/OmegaStar/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-26T17:17:39.243Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/itsfutsy/OmegaStar/releases/latest",
+        "facts": {
+          "tag": "v0.7.0",
+          "assets": [
+            "OmegaStar_0.7.0_x64-setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/itsfutsy/OmegaStar/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-26T17:17:39.243Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/itsfutsy/OmegaStar/blob/7b06bddd8bb3e2ed94d522cd2fd1718476a4cd04/src-tauri/icons/icon.png",
+        "path": "src-tauri/icons/icon.png",
+        "blobSha": "705c4ae9ecc1ad2e65cd05ebf00c88b313981bb9",
+        "format": "png",
+        "bytes": 19703,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/itsfutsy/OmegaStar/blob/7b06bddd8bb3e2ed94d522cd2fd1718476a4cd04/src-tauri/icons/icon.png",
+          "fetchedAt": "2026-12-26T17:17:39.243Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

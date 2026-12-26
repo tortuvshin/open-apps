@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "slug": "proxy-workbench",
+  "repoUrl": "https://github.com/DavidVoitenko/proxy-workbench",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:51.772Z",
+  "partialFailures": [],
+  "sourceDescription": "Free VPN and free proxies in one open-source app for Windows, macOS, Linux, Android and compatible Android TV. No account or subscription. Finds and checks public servers on your device, connects with one button, and can switch to another available server. Target-site proxy checker. CLI, API, MCP, n8n, Docker.",
+  "github": {
+    "repository": {
+      "full_name": "DavidVoitenko/proxy-workbench",
+      "stargazers_count": 43,
+      "forks_count": 29,
+      "open_issues_count": 36,
+      "language": "Python",
+      "pushed_at": "2026-12-26T17:17:34Z",
+      "updated_at": "2026-12-26T10:04:23Z",
+      "created_at": "2026-09-24T14:31:09Z",
+      "owner": {
+        "login": "DavidVoitenko",
+        "type": "User",
+        "html_url": "https://github.com/DavidVoitenko"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "android",
+        "android-tv",
+        "anti-censorship",
+        "arkstore",
+        "free-proxy",
+        "free-vpn",
+        "linux",
+        "mcp-server",
+        "open-source",
+        "privacy",
+        "proxy",
+        "proxy-checker",
+        "rotating-proxy",
+        "socks5",
+        "telegram-proxy",
+        "v2ray",
+        "vless",
+        "vpn",
+        "web-scraping",
+        "wireguard"
+      ]
+    },
+    "latestReleaseAt": "2026-12-26T09:39:45Z",
+    "homepage": "https://proxyworkbench.com/",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:51.772Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest",
+        "facts": {
+          "tag": "v4.4.0",
+          "assets": [
+            "workbench-vpn-4.4.0-android-arm64.apk",
+            "workbench-vpn-4.4.0-android-armv7.apk",
+            "workbench-vpn-4.4.0-android-x86_64.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/tag/v4.4.0",
+          "fetchedAt": "2026-12-26T17:17:49.786Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest",
+        "facts": {
+          "tag": "v4.4.0",
+          "assets": [
+            "proxy-workbench-4.4.0-linux-arm64.AppImage",
+            "proxy-workbench-4.4.0-linux-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/tag/v4.4.0",
+          "fetchedAt": "2026-12-26T17:17:49.786Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest",
+        "facts": {
+          "tag": "v4.4.0",
+          "assets": [
+            "proxy-workbench-4.4.0-macos-arm64.dmg",
+            "proxy-workbench-4.4.0-macos-x86_64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/tag/v4.4.0",
+          "fetchedAt": "2026-12-26T17:17:49.786Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest",
+        "facts": {
+          "tag": "v4.4.0",
+          "assets": [
+            "proxy-workbench-4.4.0-windows-x64-setup.exe",
+            "proxy-workbench-cli.exe",
+            "proxy-workbench-gui.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/tag/v4.4.0",
+          "fetchedAt": "2026-12-26T17:17:49.786Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/blob/6f2588fe98c707b81aca045b16efce499ea4776c/extensions/browser/icons/icon-128.png",
+        "path": "extensions/browser/icons/icon-128.png",
+        "blobSha": "44d41d9b3254521228f74d0277a79da868edd21c",
+        "format": "png",
+        "bytes": 24819,
+        "width": 128,
+        "height": 128,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/blob/6f2588fe98c707b81aca045b16efce499ea4776c/extensions/browser/icons/icon-128.png",
+          "fetchedAt": "2026-12-26T17:17:49.786Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

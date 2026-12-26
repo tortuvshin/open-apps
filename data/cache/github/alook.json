@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "slug": "alook",
+  "repoUrl": "https://github.com/alookai/alook",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:05.752Z",
+  "partialFailures": [],
+  "sourceDescription": "Multi-Agent Collaboration for Team and Friends",
+  "github": {
+    "repository": {
+      "full_name": "alookai/alook",
+      "stargazers_count": 1705,
+      "forks_count": 242,
+      "open_issues_count": 92,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-26T17:14:51Z",
+      "updated_at": "2026-12-26T16:58:34Z",
+      "created_at": "2026-04-03T15:53:08Z",
+      "owner": {
+        "login": "alookai",
+        "type": "Organization",
+        "html_url": "https://github.com/alookai"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
+      },
+      "topics": [
+        "agent-automation",
+        "agent-orchestration",
+        "agent-workflow",
+        "ai-agents",
+        "ai-collaboration",
+        "ai-memory",
+        "ai-workforce",
+        "autonomous-agents",
+        "claude-code",
+        "claude-code-skills",
+        "codex",
+        "coding-agent",
+        "multi-agent",
+        "multiple-agent",
+        "one-person-business",
+        "one-person-company",
+        "one-person-team",
+        "opencode",
+        "solopreneur"
+      ]
+    },
+    "latestReleaseAt": "2026-12-26T16:05:14Z",
+    "homepage": "https://alook.ai",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:05.752Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/alookai/alook/releases/latest",
+        "facts": {
+          "tag": "v0.1.124",
+          "assets": [
+            "Alook-0.1.124-1.aarch64.rpm",
+            "Alook-0.1.124-1.x86_64.rpm",
+            "Alook_0.1.124_aarch64.AppImage",
+            "Alook_0.1.124_amd64.AppImage",
+            "Alook_0.1.124_amd64.deb",
+            "Alook_0.1.124_arm64.deb"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/alookai/alook/releases/tag/v0.1.124",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/alookai/alook/releases/latest",
+        "facts": {
+          "tag": "v0.1.124",
+          "assets": [
+            "Alook_0.1.124_aarch64.dmg",
+            "Alook_0.1.124_x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/alookai/alook/releases/tag/v0.1.124",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/alookai/alook/releases/latest",
+        "facts": {
+          "tag": "v0.1.124",
+          "assets": [
+            "Alook_0.1.124_x64-setup.exe",
+            "Alook_0.1.124_x64_en-US.msi"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/alookai/alook/releases/tag/v0.1.124",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/web/public/alook.svg",
+        "path": "src/web/public/alook.svg",
+        "blobSha": "805e2e8afed33b3738b8acbdac2e669277efa33c",
+        "format": "svg",
+        "bytes": 7571,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/web/public/manifest.json",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      },
+      {
+        "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/desktop/src-tauri/icons/icon.png",
+        "path": "src/desktop/src-tauri/icons/icon.png",
+        "blobSha": "6f8714fee6e73d8b6c83b2d970ef877a70df4031",
+        "format": "png",
+        "bytes": 13270,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/desktop/src-tauri/icons/icon.png",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      },
+      {
+        "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/web/public/icon-192.png",
+        "path": "src/web/public/icon-192.png",
+        "blobSha": "3d1dc6982750ed6c1825e793e4873c31343e2629",
+        "format": "png",
+        "bytes": 6229,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/web/public/icon-192.png",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      },
+      {
+        "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/web/public/icon-512.png",
+        "path": "src/web/public/icon-512.png",
+        "blobSha": "6cd66dae91f949b63dea83f5e1630d54b5958edf",
+        "format": "png",
+        "bytes": 21122,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/alookai/alook/blob/6d9cad682d36bd42697e8c6090441074c0e1a2d0/src/web/public/icon-512.png",
+          "fetchedAt": "2026-12-26T17:17:02.961Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

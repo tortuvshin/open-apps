@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "mirabase",
+  "repoUrl": "https://github.com/mirabase/mirabase",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:27.286Z",
+  "partialFailures": [],
+  "sourceDescription": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+  "github": {
+    "repository": {
+      "full_name": "mirabase/mirabase",
+      "stargazers_count": 1706,
+      "forks_count": 114,
+      "open_issues_count": 87,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-26T17:08:35Z",
+      "updated_at": "2026-12-26T16:45:00Z",
+      "created_at": "2026-12-07T09:34:39Z",
+      "owner": {
+        "login": "mirabase",
+        "type": "Organization",
+        "html_url": "https://github.com/mirabase"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache-2.0"
+      },
+      "topics": [
+        "agent-context",
+        "agent-memory",
+        "agentic-rag",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "codex",
+        "context-database",
+        "context-engineering",
+        "knowledge-base",
+        "langchain",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "memory-management",
+        "multi-agent",
+        "rag",
+        "self-hosted",
+        "versioning"
+      ]
+    },
+    "latestReleaseAt": "2026-12-26T09:00:58Z",
+    "homepage": "https://mirabase.io",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:27.286Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [
+      {
+        "url": "https://github.com/mirabase/mirabase/blob/a800b94043153b370481a4e179ec77279f08b863/apps/developer-console/public/mirabase-icon.png",
+        "path": "apps/developer-console/public/mirabase-icon.png",
+        "blobSha": "b524a968df767d64fdd434db84cd80507c69afc6",
+        "format": "png",
+        "bytes": 114777,
+        "width": 1600,
+        "height": 1600,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/mirabase/mirabase/blob/a800b94043153b370481a4e179ec77279f08b863/apps/developer-console/public/mirabase-icon.png",
+          "fetchedAt": "2026-12-26T17:17:25.217Z"
+        }
+      },
+      {
+        "url": "https://github.com/mirabase/mirabase/blob/a800b94043153b370481a4e179ec77279f08b863/apps/developer-console/public/mirabase-logo.png",
+        "path": "apps/developer-console/public/mirabase-logo.png",
+        "blobSha": "d63fb899a9df19aa50773cb97b25f09a415faf97",
+        "format": "png",
+        "bytes": 46673,
+        "width": 660,
+        "height": 220,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/mirabase/mirabase/blob/a800b94043153b370481a4e179ec77279f08b863/apps/developer-console/public/mirabase-logo.png",
+          "fetchedAt": "2026-12-26T17:17:25.217Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

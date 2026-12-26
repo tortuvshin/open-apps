@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "slug": "horizon-one",
+  "repoUrl": "https://github.com/Webforgelabs-projects/horizon-one",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:16.603Z",
+  "partialFailures": [],
+  "sourceDescription": "A modern, lightweight, open-source Android browser with organized tab spaces, private browsing and a refined user experience.",
+  "github": {
+    "repository": {
+      "full_name": "Webforgelabs-projects/horizon-one",
+      "stargazers_count": 61,
+      "forks_count": 3,
+      "open_issues_count": 0,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-26T15:55:15Z",
+      "updated_at": "2026-12-25T17:59:51Z",
+      "created_at": "2026-12-12T13:19:56Z",
+      "owner": {
+        "login": "Webforgelabs-projects",
+        "type": "User",
+        "html_url": "https://github.com/Webforgelabs-projects"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": []
+    },
+    "latestReleaseAt": "2026-12-26T15:55:15Z",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:16.603Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "android",
+        "label": "GitHub Releases",
+        "url": "https://github.com/Webforgelabs-projects/horizon-one/releases/latest",
+        "facts": {
+          "tag": "v1.3.1",
+          "assets": [
+            "Horizon.apk"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/Webforgelabs-projects/horizon-one/releases/tag/v1.3.1",
+          "fetchedAt": "2026-12-26T17:17:14.548Z"
+        }
+      }
+    ],
+    "logos": [],
+    "screenshots": []
+  }
+}

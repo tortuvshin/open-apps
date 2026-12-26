@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "slug": "peek",
+  "repoUrl": "https://github.com/athlan20/peek",
+  "source": "api",
+  "lastSuccessAt": "2026-12-26T17:17:46.354Z",
+  "partialFailures": [],
+  "sourceDescription": "1MB native SwiftUI macOS menu bar app: system monitor, disk analyzer, app uninstaller, screenshot tool, app switcher, and find-my-cursor highlight",
+  "github": {
+    "repository": {
+      "full_name": "athlan20/peek",
+      "stargazers_count": 88,
+      "forks_count": 8,
+      "open_issues_count": 0,
+      "language": "Swift",
+      "pushed_at": "2026-12-26T01:14:05Z",
+      "updated_at": "2026-12-22T07:04:19Z",
+      "created_at": "2026-11-23T05:17:14Z",
+      "owner": {
+        "login": "athlan20",
+        "type": "User",
+        "html_url": "https://github.com/athlan20"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "annotation",
+        "app-switcher",
+        "app-uninstaller",
+        "apple-silicon",
+        "disk-analyzer",
+        "find-cursor",
+        "hardware-monitoring",
+        "homebrew",
+        "lightweight",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "port-monitoring",
+        "screenshot",
+        "screenshot-tool",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "treemap",
+        "window-switcher"
+      ]
+    },
+    "latestReleaseAt": "2026-12-26T01:46:04Z",
+    "homepage": "https://peek.yuntianyou.cc",
+    "sync": {
+      "syncedAt": "2026-12-26T17:17:46.354Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/athlan20/peek/releases/latest",
+        "facts": {
+          "tag": "v0.1.25",
+          "assets": [
+            "Peek-0.1.25-arm64.dmg",
+            "Peek-0.1.25-x86_64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/athlan20/peek/releases/tag/v0.1.25",
+          "fetchedAt": "2026-12-26T17:17:44.450Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/peek-bin",
+        "facts": {
+          "repository": "aur",
+          "package": "peek-bin",
+          "version": "2.0.12",
+          "project": "peek",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/peek/versions",
+          "fetchedAt": "2026-12-26T17:17:44.450Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "Arch Linux",
+        "url": "https://archlinux.org/packages/?q=peek",
+        "facts": {
+          "repository": "arch",
+          "package": "peek",
+          "version": "1.5.1",
+          "project": "peek",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/peek/versions",
+          "fetchedAt": "2026-12-26T17:17:44.450Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "Nixpkgs",
+        "url": "https://search.nixos.org/packages?channel=unstable&query=peek",
+        "facts": {
+          "repository": "nix_unstable",
+          "package": "peek",
+          "version": "1.5.1",
+          "project": "peek",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/peek/versions",
+          "fetchedAt": "2026-12-26T17:17:44.450Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "windows",
+        "label": "Chocolatey",
+        "url": "https://community.chocolatey.org/packages/peek",
+        "facts": {
+          "repository": "chocolatey",
+          "package": "peek",
+          "version": "0.1.0",
+          "project": "peek",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/peek/versions",
+          "fetchedAt": "2026-12-26T17:17:44.450Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/athlan20/peek/blob/bbfbad0480459115d61cf3db8bb4baa2e510daf8/website/assets/icon-512.png",
+        "path": "website/assets/icon-512.png",
+        "blobSha": "7f57996710ab79bf338e8ac532c2de5953525a32",
+        "format": "png",
+        "bytes": 212392,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/athlan20/peek/blob/bbfbad0480459115d61cf3db8bb4baa2e510daf8/website/assets/icon-512.png",
+          "fetchedAt": "2026-12-26T17:17:44.450Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
