@@ -34,6 +34,7 @@ seo:
   title: "Natrium: Nano (XNO) Mobile Wallet"
   description: Natrium is a self-custodial Nano (XNO) wallet for Android and iOS with QR payments, contacts and biometric unlock, open source under the MIT License.
 addedAt: 2026-12-23
+submittedBy: dhyabi2
 ---
 
 Natrium is a mobile wallet for Nano (XNO), a cryptocurrency with no transaction fees. It is written in Flutter and ships the same code to Android and iOS.
