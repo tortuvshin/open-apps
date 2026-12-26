@@ -25,8 +25,7 @@ distribution:
 tags:
   - self-hosted
   - llm-gateway
-  - developer-tools
-  - go
+  - ai-coding-agent
 bestFor:
   - Routing AI coding tools such as Claude Code, Codex, Cursor, and Cline through one local endpoint with automatic fallback.
   - Cutting API spend by combining free-tier models, local Ollama or LM Studio instances, and prepaid API keys behind one gateway.
@@ -35,7 +34,11 @@ whyListed:
   - Translates between OpenAI, Anthropic, and Gemini API formats so clients can switch upstream providers without code changes.
 caveats:
   - Young project (first release November 2026), actively maintained with frequent releases.
+  - It continues a Go port of 9Router and is an independent project, not affiliated with it.
   - Free-tier upstream providers can change quotas or rate limits independently of the gateway.
+seo:
+  title: "9RouterX: Self-Hosted LLM Gateway"
+  description: 9RouterX is a self-hosted LLM gateway in one Go binary that routes coding agents across many providers. Open source under the MIT License.
 addedAt: 2026-12-25
 submittedBy: yanstd888
 ---
