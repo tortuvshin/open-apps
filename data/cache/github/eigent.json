@@ -3,7 +3,7 @@
   "slug": "eigent",
   "repoUrl": "https://github.com/eigent-ai/eigent",
   "source": "api",
-  "lastSuccessAt": "2026-12-05T01:12:06.769Z",
+  "lastSuccessAt": "2026-12-26T09:32:18.960Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:09:45.474Z",
@@ -31,16 +31,16 @@
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
     }
   ],
-  "sourceDescription": "Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex",
+  "sourceDescription": "Eigent: The Open Source and Free Alternative to Claude Cowork",
   "github": {
     "repository": {
       "full_name": "eigent-ai/eigent",
-      "stargazers_count": 15967,
-      "forks_count": 1897,
-      "open_issues_count": 264,
+      "stargazers_count": 16073,
+      "forks_count": 1893,
+      "open_issues_count": 271,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T07:21:33Z",
-      "updated_at": "2026-12-04T17:32:04Z",
+      "pushed_at": "2026-12-25T11:27:18Z",
+      "updated_at": "2026-12-26T09:05:19Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,10 +66,10 @@
         "html_url": "https://github.com/eigent-ai"
       }
     },
-    "latestReleaseAt": "2026-11-30T23:20:29Z",
+    "latestReleaseAt": "2026-12-22T08:37:57Z",
     "homepage": "https://www.eigent.ai",
     "sync": {
-      "syncedAt": "2026-12-05T01:12:06.769Z",
+      "syncedAt": "2026-12-26T09:32:18.960Z",
       "source": "api"
     }
   },
@@ -96,15 +96,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/eigent-ai/eigent/releases/latest",
         "facts": {
-          "tag": "v1.0.9",
+          "tag": "v1.0.12",
           "assets": [
-            "Eigent-1.0.9.AppImage"
+            "Eigent-1.0.12.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.9",
-          "fetchedAt": "2026-12-01T14:45:01.593Z"
+          "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.12",
+          "fetchedAt": "2026-12-26T09:32:16.470Z"
         }
       },
       {
@@ -113,16 +113,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/eigent-ai/eigent/releases/latest",
         "facts": {
-          "tag": "v1.0.9",
+          "tag": "v1.0.12",
           "assets": [
-            "Eigent-1.0.9-arm64.dmg",
-            "Eigent-1.0.9.dmg"
+            "Eigent-1.0.12-arm64.dmg",
+            "Eigent-1.0.12.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.9",
-          "fetchedAt": "2026-12-01T14:45:01.593Z"
+          "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.12",
+          "fetchedAt": "2026-12-26T09:32:16.470Z"
         }
       },
       {
@@ -131,15 +131,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/eigent-ai/eigent/releases/latest",
         "facts": {
-          "tag": "v1.0.9",
+          "tag": "v1.0.12",
           "assets": [
-            "Eigent.Setup.1.0.9.exe"
+            "Eigent.Setup.1.0.12.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.9",
-          "fetchedAt": "2026-12-01T14:45:01.593Z"
+          "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.12",
+          "fetchedAt": "2026-12-26T09:32:16.470Z"
         }
       },
       {
@@ -169,7 +169,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "eigent",
-          "version": "1.0.9",
+          "version": "1.0.12",
           "project": "eigent",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -177,7 +177,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/eigent/versions",
-          "fetchedAt": "2026-12-01T14:45:01.593Z"
+          "fetchedAt": "2026-12-26T09:32:16.470Z"
         }
       }
     ],

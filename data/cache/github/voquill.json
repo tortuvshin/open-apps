@@ -3,7 +3,7 @@
   "slug": "voquill",
   "repoUrl": "https://github.com/voquill/voquill",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:31:20.965Z",
+  "lastSuccessAt": "2026-12-26T09:29:35.440Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:21:05.746Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "voquill/voquill",
-      "stargazers_count": 1036,
-      "forks_count": 141,
-      "open_issues_count": 75,
+      "stargazers_count": 1050,
+      "forks_count": 147,
+      "open_issues_count": 85,
       "language": "TypeScript",
-      "pushed_at": "2026-11-22T03:16:11Z",
-      "updated_at": "2026-12-01T11:12:05Z",
+      "pushed_at": "2026-12-07T23:02:59Z",
+      "updated_at": "2026-12-25T18:36:08Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,12 +59,18 @@
         "tauri",
         "voquill",
         "whisper"
-      ]
+      ],
+      "created_at": "2025-09-23T00:51:58Z",
+      "owner": {
+        "login": "voquill",
+        "type": "Organization",
+        "html_url": "https://github.com/voquill"
+      }
     },
-    "latestReleaseAt": "2026-11-22T03:29:31Z",
+    "latestReleaseAt": "2026-12-07T23:19:51Z",
     "homepage": "https://voquill.com/dictation",
     "sync": {
-      "syncedAt": "2026-12-01T18:31:20.965Z",
+      "syncedAt": "2026-12-26T09:29:35.440Z",
       "source": "api"
     },
     "html": {
@@ -96,17 +102,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/voquill/voquill/releases/latest",
         "facts": {
-          "tag": "desktop-v0.0.661",
+          "tag": "desktop-v0.0.663",
           "assets": [
-            "voquill-desktop-0.0.661-1.x86_64.rpm",
-            "voquill-desktop_0.0.661_amd64.AppImage",
-            "voquill-desktop_0.0.661_amd64.deb"
+            "voquill-desktop-0.0.663-1.x86_64.rpm",
+            "voquill-desktop_0.0.663_amd64.AppImage",
+            "voquill-desktop_0.0.663_amd64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/voquill/voquill/releases/tag/desktop-v0.0.661",
-          "fetchedAt": "2026-11-30T03:28:21.883Z"
+          "url": "https://github.com/voquill/voquill/releases/tag/desktop-v0.0.663",
+          "fetchedAt": "2026-12-26T09:29:31.528Z"
         }
       },
       {
@@ -115,16 +121,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/voquill/voquill/releases/latest",
         "facts": {
-          "tag": "desktop-v0.0.661",
+          "tag": "desktop-v0.0.663",
           "assets": [
-            "Voquill_0.0.661_universal.dmg",
-            "Voquill_0.0.661_universal.pkg"
+            "Voquill_0.0.663_universal.dmg",
+            "Voquill_0.0.663_universal.pkg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/voquill/voquill/releases/tag/desktop-v0.0.661",
-          "fetchedAt": "2026-11-30T03:28:21.883Z"
+          "url": "https://github.com/voquill/voquill/releases/tag/desktop-v0.0.663",
+          "fetchedAt": "2026-12-26T09:29:31.528Z"
         }
       },
       {
@@ -133,17 +139,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/voquill/voquill/releases/latest",
         "facts": {
-          "tag": "desktop-v0.0.661",
+          "tag": "desktop-v0.0.663",
           "assets": [
-            "Voquill_0.0.661_x64-setup.exe",
-            "Voquill_0.0.661_x64_en-US.msi",
+            "Voquill_0.0.663_x64-setup.exe",
+            "Voquill_0.0.663_x64_en-US.msi",
             "Voquill_Portable_Installer.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/voquill/voquill/releases/tag/desktop-v0.0.661",
-          "fetchedAt": "2026-11-30T03:28:21.883Z"
+          "url": "https://github.com/voquill/voquill/releases/tag/desktop-v0.0.663",
+          "fetchedAt": "2026-12-26T09:29:31.528Z"
         }
       },
       {
@@ -154,7 +160,7 @@
         "facts": {
           "repository": "aur",
           "package": "voquill",
-          "version": "0.0.661",
+          "version": "0.0.663",
           "project": "voquill",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -162,7 +168,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/voquill/versions",
-          "fetchedAt": "2026-11-30T03:28:21.883Z"
+          "fetchedAt": "2026-12-26T09:29:31.528Z"
         }
       }
     ],

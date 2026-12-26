@@ -3,7 +3,7 @@
   "slug": "voicestudio",
   "repoUrl": "https://github.com/debpalash/VoiceStudio",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:31:02.199Z",
+  "lastSuccessAt": "2026-12-26T09:29:24.433Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:59.670Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "debpalash/VoiceStudio",
-      "stargazers_count": 121355,
-      "forks_count": 13546,
-      "open_issues_count": 9,
+      "stargazers_count": 135800,
+      "forks_count": 15229,
+      "open_issues_count": 3,
       "language": "Python",
-      "pushed_at": "2026-12-01T18:15:44Z",
-      "updated_at": "2026-12-01T18:23:28Z",
+      "pushed_at": "2026-12-26T08:59:26Z",
+      "updated_at": "2026-12-26T09:29:18Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -68,12 +68,18 @@
         "voice-generation",
         "voicestudio",
         "workflow"
-      ]
+      ],
+      "created_at": "2026-04-09T21:40:26Z",
+      "owner": {
+        "login": "debpalash",
+        "type": "User",
+        "html_url": "https://github.com/debpalash"
+      }
     },
-    "latestReleaseAt": "2026-11-12T08:53:29Z",
+    "latestReleaseAt": "2026-12-24T11:13:28Z",
     "homepage": "https://voicestudio.sh",
     "sync": {
-      "syncedAt": "2026-12-01T18:31:02.199Z",
+      "syncedAt": "2026-12-26T09:29:24.433Z",
       "source": "api"
     },
     "html": {
@@ -105,15 +111,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/debpalash/VoiceStudio/releases/latest",
         "facts": {
-          "tag": "v0.5.8",
+          "tag": "v0.6.3",
           "assets": [
-            "VoiceStudio-0.5.8-android.apk"
+            "VoiceStudio-0.6.3-android.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8",
-          "fetchedAt": "2026-11-15T10:39:21.681Z"
+          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3",
+          "fetchedAt": "2026-12-26T09:29:21.079Z"
         }
       },
       {
@@ -122,16 +128,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/debpalash/VoiceStudio/releases/latest",
         "facts": {
-          "tag": "v0.5.8",
+          "tag": "v0.6.3",
           "assets": [
-            "VoiceStudio-0.5.8-linux-x64.AppImage",
-            "VoiceStudio-0.5.8-linux-x64.deb"
+            "VoiceStudio-0.6.3-linux-x64.AppImage",
+            "VoiceStudio-0.6.3-linux-x64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8",
-          "fetchedAt": "2026-11-15T10:39:21.681Z"
+          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3",
+          "fetchedAt": "2026-12-26T09:29:21.079Z"
         }
       },
       {
@@ -140,16 +146,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/debpalash/VoiceStudio/releases/latest",
         "facts": {
-          "tag": "v0.5.8",
+          "tag": "v0.6.3",
           "assets": [
-            "VoiceStudio-0.5.8-mac-arm64.dmg",
-            "VoiceStudio-0.5.8-mac-x64.dmg"
+            "VoiceStudio-0.6.3-mac-arm64.dmg",
+            "VoiceStudio-0.6.3-mac-x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8",
-          "fetchedAt": "2026-11-15T10:39:21.681Z"
+          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3",
+          "fetchedAt": "2026-12-26T09:29:21.079Z"
         }
       },
       {
@@ -158,16 +164,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/debpalash/VoiceStudio/releases/latest",
         "facts": {
-          "tag": "v0.5.8",
+          "tag": "v0.6.3",
           "assets": [
-            "VoiceStudio-0.5.8-win-arm64.exe",
-            "VoiceStudio-0.5.8-win-x64.exe"
+            "VoiceStudio-0.6.3-win-arm64.exe",
+            "VoiceStudio-0.6.3-win-x64.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8",
-          "fetchedAt": "2026-11-15T10:39:21.681Z"
+          "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3",
+          "fetchedAt": "2026-12-26T09:29:21.079Z"
         }
       },
       {
@@ -216,32 +222,32 @@
         "facts": {
           "repository": "scoop",
           "package": "voicestudio",
-          "version": "0.5.6",
+          "version": "0.6.3",
           "project": "voicestudio",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/voicestudio/versions",
-          "fetchedAt": "2026-11-01T10:20:36.010Z"
+          "fetchedAt": "2026-12-26T09:29:21.079Z"
         }
       }
     ],
     "logos": [
       {
-        "url": "https://github.com/debpalash/VoiceStudio/blob/4ab2c08ca5f3fe1132d8d6cb54982ab3c373d51b/fastlane/metadata/android/en-US/images/icon.png",
+        "url": "https://github.com/debpalash/VoiceStudio/blob/ca5960d698cef0ac5704024aca2d938a11fc4179/fastlane/metadata/android/en-US/images/icon.png",
         "path": "fastlane/metadata/android/en-US/images/icon.png",
-        "blobSha": "332437b29a43d1496d716a1267762b07d6fa06d5",
+        "blobSha": "2428c8e643f12eeee590695e09eabe39ffdb9e45",
         "locale": "en-US",
         "format": "png",
-        "bytes": 39342,
+        "bytes": 142154,
         "width": 512,
         "height": 512,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/debpalash/VoiceStudio/blob/4ab2c08ca5f3fe1132d8d6cb54982ab3c373d51b/fastlane/metadata/android/en-US/images/icon.png",
-          "fetchedAt": "2026-11-08T10:05:52.615Z"
+          "url": "https://github.com/debpalash/VoiceStudio/blob/ca5960d698cef0ac5704024aca2d938a11fc4179/fastlane/metadata/android/en-US/images/icon.png",
+          "fetchedAt": "2026-12-26T09:29:21.079Z"
         }
       },
       {

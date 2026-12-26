@@ -3,7 +3,7 @@
   "slug": "vikunja",
   "repoUrl": "https://github.com/go-vikunja/vikunja",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:30:46.738Z",
+  "lastSuccessAt": "2026-12-26T09:29:14.578Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:22:38.615Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "go-vikunja/vikunja",
-      "stargazers_count": 6232,
-      "forks_count": 878,
-      "open_issues_count": 270,
+      "stargazers_count": 6483,
+      "forks_count": 952,
+      "open_issues_count": 353,
       "language": "Go",
-      "pushed_at": "2026-12-01T15:15:23Z",
-      "updated_at": "2026-12-01T18:27:47Z",
+      "pushed_at": "2026-12-26T00:48:33Z",
+      "updated_at": "2026-12-26T07:18:57Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -57,12 +57,18 @@
         "todoapp",
         "todolist",
         "vuejs"
-      ]
+      ],
+      "created_at": "2018-11-28T19:52:27Z",
+      "owner": {
+        "login": "go-vikunja",
+        "type": "Organization",
+        "html_url": "https://github.com/go-vikunja"
+      }
     },
-    "latestReleaseAt": "2026-11-05T20:44:21Z",
+    "latestReleaseAt": "2026-12-18T14:52:23Z",
     "homepage": "https://vikunja.io",
     "sync": {
-      "syncedAt": "2026-12-01T18:30:46.738Z",
+      "syncedAt": "2026-12-26T09:29:14.578Z",
       "source": "api"
     },
     "html": {
@@ -109,20 +115,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/go-vikunja/vikunja/releases/latest",
         "facts": {
-          "tag": "v2.8.0",
+          "tag": "v2.9.1",
           "assets": [
-            "Vikunja.Desktop-v2.8.0.apk",
-            "veans-v2.8.0-aarch64.apk",
-            "veans-v2.8.0-armv7.apk",
-            "veans-v2.8.0-x86_64.apk",
-            "vikunja-v2.8.0-aarch64.apk",
-            "vikunja-v2.8.0-armv7.apk"
+            "Vikunja.Desktop-v2.9.1.apk",
+            "veans-v2.9.1-aarch64.apk",
+            "veans-v2.9.1-armv7.apk",
+            "veans-v2.9.1-x86_64.apk",
+            "vikunja-v2.9.1-aarch64.apk",
+            "vikunja-v2.9.1-armv7.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.8.0",
-          "fetchedAt": "2026-11-08T10:05:45.254Z"
+          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.9.1",
+          "fetchedAt": "2026-12-26T09:29:12.446Z"
         }
       },
       {
@@ -131,20 +137,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/go-vikunja/vikunja/releases/latest",
         "facts": {
-          "tag": "v2.8.0",
+          "tag": "v2.9.1",
           "assets": [
-            "Vikunja.Desktop-v2.8.0.AppImage",
-            "Vikunja.Desktop-v2.8.0.deb",
-            "Vikunja.Desktop-v2.8.0.rpm",
-            "Vikunja.Desktop-v2.8.0.snap",
-            "veans-v2.8.0-aarch64.deb",
-            "veans-v2.8.0-aarch64.rpm"
+            "Vikunja.Desktop-v2.9.1.AppImage",
+            "Vikunja.Desktop-v2.9.1.deb",
+            "Vikunja.Desktop-v2.9.1.rpm",
+            "Vikunja.Desktop-v2.9.1.snap",
+            "veans-v2.9.1-aarch64.deb",
+            "veans-v2.9.1-aarch64.rpm"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.8.0",
-          "fetchedAt": "2026-11-08T10:05:45.254Z"
+          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.9.1",
+          "fetchedAt": "2026-12-26T09:29:12.446Z"
         }
       },
       {
@@ -153,15 +159,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/go-vikunja/vikunja/releases/latest",
         "facts": {
-          "tag": "v2.8.0",
+          "tag": "v2.9.1",
           "assets": [
-            "Vikunja.Desktop-v2.8.0.dmg"
+            "Vikunja.Desktop-v2.9.1.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.8.0",
-          "fetchedAt": "2026-11-08T10:05:45.254Z"
+          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.9.1",
+          "fetchedAt": "2026-12-26T09:29:12.446Z"
         }
       },
       {
@@ -170,16 +176,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/go-vikunja/vikunja/releases/latest",
         "facts": {
-          "tag": "v2.8.0",
+          "tag": "v2.9.1",
           "assets": [
-            "Vikunja.Desktop-v2.8.0.exe",
-            "Vikunja.Desktop-v2.8.0.msi"
+            "Vikunja.Desktop-v2.9.1.exe",
+            "Vikunja.Desktop-v2.9.1.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.8.0",
-          "fetchedAt": "2026-11-08T10:05:45.254Z"
+          "url": "https://github.com/go-vikunja/vikunja/releases/tag/v2.9.1",
+          "fetchedAt": "2026-12-26T09:29:12.446Z"
         }
       },
       {
@@ -193,12 +199,12 @@
           "version": "2.8.0",
           "project": "vikunja",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vikunja/versions",
-          "fetchedAt": "2026-12-01T18:30:42.683Z"
+          "fetchedAt": "2026-12-26T09:29:12.446Z"
         }
       },
       {
@@ -209,7 +215,7 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "vikunja",
-          "version": "2.8.0",
+          "version": "2.9.1",
           "project": "vikunja",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -217,7 +223,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/vikunja/versions",
-          "fetchedAt": "2026-12-01T18:30:42.683Z"
+          "fetchedAt": "2026-12-26T09:29:12.446Z"
         }
       }
     ],

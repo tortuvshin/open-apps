@@ -3,7 +3,7 @@
   "slug": "amical",
   "repoUrl": "https://github.com/amicalhq/amical",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:33:13.253Z",
+  "lastSuccessAt": "2026-12-26T09:30:34.827Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:11:39.675Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "amicalhq/amical",
-      "stargazers_count": 1664,
-      "forks_count": 148,
-      "open_issues_count": 40,
+      "stargazers_count": 1759,
+      "forks_count": 151,
+      "open_issues_count": 43,
       "language": "TypeScript",
-      "pushed_at": "2026-11-24T19:09:52Z",
-      "updated_at": "2026-12-01T12:08:13Z",
+      "pushed_at": "2026-12-26T08:46:55Z",
+      "updated_at": "2026-12-26T01:15:23Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,12 +59,18 @@
         "whisper",
         "whisper-cpp",
         "windows-app"
-      ]
+      ],
+      "created_at": "2025-05-08T22:08:58Z",
+      "owner": {
+        "login": "amicalhq",
+        "type": "Organization",
+        "html_url": "https://github.com/amicalhq"
+      }
     },
-    "latestReleaseAt": "2026-11-12T23:40:07Z",
+    "latestReleaseAt": "2026-12-11T09:24:18Z",
     "homepage": "https://amical.ai",
     "sync": {
-      "syncedAt": "2026-12-01T18:33:13.253Z",
+      "syncedAt": "2026-12-26T09:30:34.827Z",
       "source": "api"
     }
   },
@@ -91,7 +97,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/amicalhq/amical/releases/latest",
         "facts": {
-          "tag": "v1.13.2",
+          "tag": "v1.14.2",
           "assets": [
             "Amical-macos-arm64.dmg",
             "Amical-macos-x64.dmg"
@@ -99,8 +105,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/amicalhq/amical/releases/tag/v1.13.2",
-          "fetchedAt": "2026-11-15T10:29:25.642Z"
+          "url": "https://github.com/amicalhq/amical/releases/tag/v1.14.2",
+          "fetchedAt": "2026-12-26T09:30:32.353Z"
         }
       },
       {
@@ -109,7 +115,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/amicalhq/amical/releases/latest",
         "facts": {
-          "tag": "v1.13.2",
+          "tag": "v1.14.2",
           "assets": [
             "Amical-windows-arm64.exe",
             "Amical-windows-x64.exe"
@@ -117,8 +123,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/amicalhq/amical/releases/tag/v1.13.2",
-          "fetchedAt": "2026-11-15T10:29:25.642Z"
+          "url": "https://github.com/amicalhq/amical/releases/tag/v1.14.2",
+          "fetchedAt": "2026-12-26T09:30:32.353Z"
         }
       },
       {
@@ -129,7 +135,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "amical",
-          "version": "1.13.2",
+          "version": "1.14.2",
           "project": "amical",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -137,7 +143,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/amical/versions",
-          "fetchedAt": "2026-11-15T10:29:25.642Z"
+          "fetchedAt": "2026-12-26T09:30:32.353Z"
         }
       }
     ],

@@ -3,7 +3,7 @@
   "slug": "wox",
   "repoUrl": "https://github.com/Wox-launcher/Wox",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:31:50.756Z",
+  "lastSuccessAt": "2026-12-26T09:29:51.622Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:21:18.941Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Wox-launcher/Wox",
-      "stargazers_count": 27723,
-      "forks_count": 2452,
-      "open_issues_count": 6,
+      "stargazers_count": 27870,
+      "forks_count": 2463,
+      "open_issues_count": 2,
       "language": "Go",
-      "pushed_at": "2026-12-01T18:06:13Z",
-      "updated_at": "2026-12-01T15:10:24Z",
+      "pushed_at": "2026-12-26T09:15:40Z",
+      "updated_at": "2026-12-26T08:34:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -60,12 +60,18 @@
         "spotlight",
         "wox",
         "wox-launcher"
-      ]
+      ],
+      "created_at": "2013-12-19T15:49:32Z",
+      "owner": {
+        "login": "Wox-launcher",
+        "type": "Organization",
+        "html_url": "https://github.com/Wox-launcher"
+      }
     },
-    "latestReleaseAt": "2026-11-09T06:12:08Z",
+    "latestReleaseAt": "2026-12-23T01:00:54Z",
     "homepage": "https://woxlauncher.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:31:50.756Z",
+      "syncedAt": "2026-12-26T09:29:51.622Z",
       "source": "api"
     },
     "html": {
@@ -97,7 +103,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Wox-launcher/Wox/releases/latest",
         "facts": {
-          "tag": "v2.5.0",
+          "tag": "v2.5.4",
           "assets": [
             "wox-linux-amd64.AppImage",
             "wox-linux-amd64.deb",
@@ -106,8 +112,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.0",
-          "fetchedAt": "2026-11-15T10:39:51.907Z"
+          "url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.4",
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       },
       {
@@ -116,7 +122,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Wox-launcher/Wox/releases/latest",
         "facts": {
-          "tag": "v2.5.0",
+          "tag": "v2.5.4",
           "assets": [
             "wox-mac-amd64.dmg",
             "wox-mac-arm64.dmg"
@@ -124,8 +130,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.0",
-          "fetchedAt": "2026-11-15T10:39:51.907Z"
+          "url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.4",
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       },
       {
@@ -134,15 +140,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Wox-launcher/Wox/releases/latest",
         "facts": {
-          "tag": "v2.5.0",
+          "tag": "v2.5.4",
           "assets": [
             "wox-windows-amd64.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.0",
-          "fetchedAt": "2026-11-15T10:39:51.907Z"
+          "url": "https://github.com/Wox-launcher/Wox/releases/tag/v2.5.4",
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       },
       {
@@ -153,7 +159,7 @@
         "facts": {
           "repository": "aur",
           "package": "wox-bin",
-          "version": "2.5.0",
+          "version": "2.5.4",
           "project": "wox",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -161,7 +167,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/wox/versions",
-          "fetchedAt": "2026-12-01T18:31:45.818Z"
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       },
       {
@@ -191,7 +197,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "wox",
-          "version": "2.5.0",
+          "version": "2.5.4",
           "project": "wox",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -199,7 +205,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/wox/versions",
-          "fetchedAt": "2026-12-01T18:31:45.818Z"
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       },
       {
@@ -210,7 +216,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "wox",
-          "version": "2.4.8",
+          "version": "2.5.3",
           "project": "wox",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -218,7 +224,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/wox/versions",
-          "fetchedAt": "2026-11-08T10:06:19.567Z"
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       },
       {
@@ -229,7 +235,7 @@
         "facts": {
           "repository": "scoop",
           "package": "wox",
-          "version": "2.5.0",
+          "version": "2.5.4",
           "project": "wox",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -237,7 +243,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/wox/versions",
-          "fetchedAt": "2026-12-01T18:31:45.818Z"
+          "fetchedAt": "2026-12-26T09:29:48.569Z"
         }
       }
     ],

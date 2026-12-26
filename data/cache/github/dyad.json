@@ -3,7 +3,7 @@
   "slug": "dyad",
   "repoUrl": "https://github.com/dyad-sh/dyad",
   "source": "api",
-  "lastSuccessAt": "2026-12-05T01:11:57.158Z",
+  "lastSuccessAt": "2026-12-26T09:32:08.433Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:13:01.300Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "dyad-sh/dyad",
-      "stargazers_count": 22520,
-      "forks_count": 2864,
-      "open_issues_count": 382,
+      "stargazers_count": 22710,
+      "forks_count": 2886,
+      "open_issues_count": 456,
       "language": "TypeScript",
-      "pushed_at": "2026-12-04T22:02:42Z",
-      "updated_at": "2026-12-05T00:21:11Z",
+      "pushed_at": "2026-12-24T06:31:36Z",
+      "updated_at": "2026-12-26T07:54:10Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,10 +66,10 @@
         "html_url": "https://github.com/dyad-sh"
       }
     },
-    "latestReleaseAt": "2026-11-23T18:39:59Z",
+    "latestReleaseAt": "2026-12-14T18:47:26Z",
     "homepage": "https://dyad.sh",
     "sync": {
-      "syncedAt": "2026-12-05T01:11:57.158Z",
+      "syncedAt": "2026-12-26T09:32:08.433Z",
       "source": "api"
     }
   },
@@ -96,17 +96,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/dyad-sh/dyad/releases/latest",
         "facts": {
-          "tag": "v1.24.0",
+          "tag": "v1.26.0",
           "assets": [
-            "dyad-1.24.0-1.x86_64.rpm",
-            "dyad_1.24.0_amd64.deb",
-            "dyad_1.24.0_x86_64.AppImage"
+            "dyad-1.26.0-1.x86_64.rpm",
+            "dyad_1.26.0_amd64.deb",
+            "dyad_1.26.0_x86_64.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.24.0",
-          "fetchedAt": "2026-11-30T03:20:08.157Z"
+          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.26.0",
+          "fetchedAt": "2026-12-26T09:32:05.933Z"
         }
       },
       {
@@ -115,15 +115,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/dyad-sh/dyad/releases/latest",
         "facts": {
-          "tag": "v1.24.0",
+          "tag": "v1.26.0",
           "assets": [
-            "dyad-1.24.0.Setup.exe"
+            "dyad-1.26.0.Setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.24.0",
-          "fetchedAt": "2026-11-30T03:20:08.157Z"
+          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.26.0",
+          "fetchedAt": "2026-12-26T09:32:05.933Z"
         }
       },
       {
@@ -153,7 +153,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "dyad",
-          "version": "1.24.0",
+          "version": "1.26.0",
           "project": "dyad",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -161,7 +161,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/dyad/versions",
-          "fetchedAt": "2026-11-30T03:20:08.157Z"
+          "fetchedAt": "2026-12-26T09:32:05.933Z"
         }
       },
       {
@@ -172,7 +172,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "dyad",
-          "version": "1.24.0",
+          "version": "1.26.0",
           "project": "dyad",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -180,7 +180,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/dyad/versions",
-          "fetchedAt": "2026-11-30T03:20:08.157Z"
+          "fetchedAt": "2026-12-26T09:32:05.933Z"
         }
       },
       {
@@ -191,7 +191,7 @@
         "facts": {
           "repository": "scoop",
           "package": "dyad",
-          "version": "1.24.0",
+          "version": "1.26.0",
           "project": "dyad",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -199,7 +199,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/dyad/versions",
-          "fetchedAt": "2026-11-30T03:20:08.157Z"
+          "fetchedAt": "2026-12-26T09:32:05.933Z"
         }
       }
     ],

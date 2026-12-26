@@ -3,7 +3,7 @@
   "slug": "voltip",
   "repoUrl": "https://github.com/sunerpy/voltip",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:31:13.358Z",
+  "lastSuccessAt": "2026-12-26T09:29:31.004Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:52:06.146Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "sunerpy/voltip",
-      "stargazers_count": 145,
-      "forks_count": 13,
-      "open_issues_count": 10,
+      "stargazers_count": 180,
+      "forks_count": 17,
+      "open_issues_count": 8,
       "language": "Rust",
-      "pushed_at": "2026-12-01T09:34:42Z",
-      "updated_at": "2026-12-01T13:10:40Z",
+      "pushed_at": "2026-12-26T09:03:58Z",
+      "updated_at": "2026-12-26T08:51:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -59,12 +59,18 @@
         "tauri-app",
         "voice-input",
         "voice-typing"
-      ]
+      ],
+      "created_at": "2026-09-27T15:08:15Z",
+      "owner": {
+        "login": "sunerpy",
+        "type": "User",
+        "html_url": "https://github.com/sunerpy"
+      }
     },
-    "latestReleaseAt": "2026-12-01T02:46:19Z",
+    "latestReleaseAt": "2026-12-03T00:36:43Z",
     "homepage": "https://voltip.firlab.app/",
     "sync": {
-      "syncedAt": "2026-12-01T18:31:13.358Z",
+      "syncedAt": "2026-12-26T09:29:31.004Z",
       "source": "api"
     },
     "html": {
@@ -95,15 +101,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/sunerpy/voltip/releases/latest",
         "facts": {
-          "tag": "v0.3.2",
+          "tag": "v0.3.3",
           "assets": [
-            "Voltip_0.3.2_android_arm64.apk"
+            "Voltip_0.3.3_android_arm64.apk"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.2",
-          "fetchedAt": "2026-12-01T17:03:02.778Z"
+          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.3",
+          "fetchedAt": "2026-12-26T09:29:27.943Z"
         }
       },
       {
@@ -112,16 +118,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/sunerpy/voltip/releases/latest",
         "facts": {
-          "tag": "v0.3.2",
+          "tag": "v0.3.3",
           "assets": [
-            "Voltip_0.3.2_amd64.AppImage",
-            "Voltip_0.3.2_amd64.deb"
+            "Voltip_0.3.3_amd64.AppImage",
+            "Voltip_0.3.3_amd64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.2",
-          "fetchedAt": "2026-12-01T17:03:02.778Z"
+          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.3",
+          "fetchedAt": "2026-12-26T09:29:27.943Z"
         }
       },
       {
@@ -130,16 +136,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/sunerpy/voltip/releases/latest",
         "facts": {
-          "tag": "v0.3.2",
+          "tag": "v0.3.3",
           "assets": [
-            "Voltip_0.3.2_aarch64.dmg",
-            "Voltip_0.3.2_x64.dmg"
+            "Voltip_0.3.3_aarch64.dmg",
+            "Voltip_0.3.3_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.2",
-          "fetchedAt": "2026-12-01T17:03:02.778Z"
+          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.3",
+          "fetchedAt": "2026-12-26T09:29:27.943Z"
         }
       },
       {
@@ -148,15 +154,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/sunerpy/voltip/releases/latest",
         "facts": {
-          "tag": "v0.3.2",
+          "tag": "v0.3.3",
           "assets": [
-            "Voltip_0.3.2_x64-setup.exe"
+            "Voltip_0.3.3_x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.2",
-          "fetchedAt": "2026-12-01T17:03:02.778Z"
+          "url": "https://github.com/sunerpy/voltip/releases/tag/v0.3.3",
+          "fetchedAt": "2026-12-26T09:29:27.943Z"
         }
       }
     ],

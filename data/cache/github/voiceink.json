@@ -3,7 +3,7 @@
   "slug": "voiceink",
   "repoUrl": "https://github.com/Beingpax/VoiceInk",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:30:55.946Z",
+  "lastSuccessAt": "2026-12-26T09:29:20.569Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:57.752Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Beingpax/VoiceInk",
-      "stargazers_count": 7257,
-      "forks_count": 1037,
-      "open_issues_count": 175,
+      "stargazers_count": 7459,
+      "forks_count": 1068,
+      "open_issues_count": 209,
       "language": "Swift",
-      "pushed_at": "2026-12-01T12:57:36Z",
-      "updated_at": "2026-12-01T17:37:46Z",
+      "pushed_at": "2026-12-23T19:00:25Z",
+      "updated_at": "2026-12-26T07:27:35Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -52,12 +52,18 @@
         "macos",
         "macos-app",
         "swift"
-      ]
+      ],
+      "created_at": "2024-10-20T15:11:17Z",
+      "owner": {
+        "login": "Beingpax",
+        "type": "User",
+        "html_url": "https://github.com/Beingpax"
+      }
     },
-    "latestReleaseAt": "2026-11-11T04:32:49Z",
+    "latestReleaseAt": "2026-12-23T18:57:41Z",
     "homepage": "https://tryvoiceink.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:30:55.946Z",
+      "syncedAt": "2026-12-26T09:29:20.569Z",
       "source": "api"
     },
     "html": {
@@ -89,15 +95,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Beingpax/VoiceInk/releases/latest",
         "facts": {
-          "tag": "v2.27",
+          "tag": "v2.31",
           "assets": [
             "VoiceInk.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Beingpax/VoiceInk/releases/tag/v2.27",
-          "fetchedAt": "2026-11-15T10:39:19.368Z"
+          "url": "https://github.com/Beingpax/VoiceInk/releases/tag/v2.31",
+          "fetchedAt": "2026-12-26T09:29:17.972Z"
         }
       },
       {
@@ -108,7 +114,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "voiceink",
-          "version": "2.27",
+          "version": "2.31",
           "project": "voiceink",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -116,7 +122,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/voiceink/versions",
-          "fetchedAt": "2026-12-01T18:30:52.774Z"
+          "fetchedAt": "2026-12-26T09:29:17.972Z"
         }
       }
     ],

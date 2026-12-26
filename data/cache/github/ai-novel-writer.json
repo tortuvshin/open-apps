@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "slug": "ai-novel-writer",
-  "repoUrl": "https://github.com/EthanYoQ/AI-Novel-Writer",
+  "repoUrl": "https://github.com/EthanYoQ/Pagekin",
   "source": "api",
-  "lastSuccessAt": "2026-12-04T13:32:38.037Z",
+  "lastSuccessAt": "2026-12-26T09:30:59.813Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:11:29.186Z",
@@ -31,16 +31,16 @@
       "reason": "tree: fetch failed (UND_ERR_SOCKET)"
     }
   ],
-  "sourceDescription": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.",
+  "sourceDescription": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
   "github": {
     "repository": {
       "full_name": "EthanYoQ/Pagekin",
-      "stargazers_count": 3057,
-      "forks_count": 376,
-      "open_issues_count": 33,
+      "stargazers_count": 3555,
+      "forks_count": 433,
+      "open_issues_count": 8,
       "language": "TypeScript",
-      "pushed_at": "2026-12-04T13:21:21Z",
-      "updated_at": "2026-12-04T11:00:58Z",
+      "pushed_at": "2026-12-26T05:09:56Z",
+      "updated_at": "2026-12-26T09:18:25Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -65,10 +65,10 @@
         "ollama",
         "openai",
         "pagekin",
-        "web-novel-writing",
         "webnovel",
         "worldbuilding",
-        "writing-software"
+        "writing-software",
+        "writing-tools"
       ],
       "created_at": "2026-06-20T17:27:16Z",
       "owner": {
@@ -77,9 +77,9 @@
         "html_url": "https://github.com/EthanYoQ"
       }
     },
-    "latestReleaseAt": "2026-11-22T19:47:21Z",
+    "latestReleaseAt": "2026-12-12T21:54:25Z",
     "sync": {
-      "syncedAt": "2026-12-04T13:32:38.037Z",
+      "syncedAt": "2026-12-26T09:30:59.813Z",
       "source": "api"
     },
     "homepage": "https://www.orz.md/ai-novel-writer/",
@@ -108,37 +108,54 @@
     "channels": [
       {
         "type": "github-releases",
-        "platform": "macos",
+        "platform": "linux",
         "label": "GitHub Releases",
-        "url": "https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest",
+        "url": "https://github.com/EthanYoQ/Pagekin/releases/latest",
         "facts": {
-          "tag": "v1.5.3",
+          "tag": "v1.5.6",
           "assets": [
-            "ai-novel-writer-mac-arm64-1.5.3-installer.dmg",
-            "ai-novel-writer-mac-x64-1.5.3-installer.dmg"
+            "ai-novel-writer-linux-x64-1.5.6.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.3",
-          "fetchedAt": "2026-11-30T03:18:05.844Z"
+          "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6",
+          "fetchedAt": "2026-12-26T09:30:57.345Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/EthanYoQ/Pagekin/releases/latest",
+        "facts": {
+          "tag": "v1.5.6",
+          "assets": [
+            "ai-novel-writer-mac-arm64-1.5.6-installer.dmg",
+            "ai-novel-writer-mac-x64-1.5.6-installer.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6",
+          "fetchedAt": "2026-12-26T09:30:57.345Z"
         }
       },
       {
         "type": "github-releases",
         "platform": "windows",
         "label": "GitHub Releases",
-        "url": "https://github.com/EthanYoQ/AI-Novel-Writer/releases/latest",
+        "url": "https://github.com/EthanYoQ/Pagekin/releases/latest",
         "facts": {
-          "tag": "v1.5.3",
+          "tag": "v1.5.6",
           "assets": [
-            "ai-novel-writer-setup-1.5.3.exe"
+            "ai-novel-writer-setup-1.5.6.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.3",
-          "fetchedAt": "2026-11-30T03:18:05.844Z"
+          "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6",
+          "fetchedAt": "2026-12-26T09:30:57.345Z"
         }
       }
     ],

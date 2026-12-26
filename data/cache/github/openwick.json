@@ -3,18 +3,18 @@
   "slug": "openwick",
   "repoUrl": "https://github.com/openwickhq/OpenWick",
   "source": "api",
-  "lastSuccessAt": "2026-12-07T12:45:52.713Z",
+  "lastSuccessAt": "2026-12-26T09:32:58.869Z",
   "partialFailures": [],
-  "sourceDescription": "Free, open-source charting app for stocks, indices, crypto and forex in six markets: 92 indicators, up to 16 charts, screener, heatmap, alerts, trade journal, backtesting and bar replay. No account. Windows, macOS and Linux, in 10 languages.",
+  "sourceDescription": "Free, open-source charting app for stocks, indices, crypto and forex in six markets: 96 indicators, up to 16 charts, screener, heatmap, alerts, trade journal, backtesting and bar replay. No account. Windows, macOS and Linux, in 10 languages.",
   "github": {
     "repository": {
       "full_name": "openwickhq/OpenWick",
-      "stargazers_count": 15,
-      "forks_count": 2,
+      "stargazers_count": 23,
+      "forks_count": 9,
       "open_issues_count": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T11:04:00Z",
-      "updated_at": "2026-12-07T10:40:37Z",
+      "pushed_at": "2026-12-25T22:34:34Z",
+      "updated_at": "2026-12-25T16:28:16Z",
       "created_at": "2026-11-25T12:55:46Z",
       "owner": {
         "login": "openwickhq",
@@ -51,10 +51,10 @@
         "trading-journal-software"
       ]
     },
-    "latestReleaseAt": "2026-12-03T20:28:01Z",
+    "latestReleaseAt": "2026-12-24T22:13:25Z",
     "homepage": "https://openwick.netlify.app",
     "sync": {
-      "syncedAt": "2026-12-07T12:45:52.713Z",
+      "syncedAt": "2026-12-26T09:32:58.869Z",
       "source": "api"
     }
   },
@@ -80,16 +80,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/openwickhq/OpenWick/releases/latest",
         "facts": {
-          "tag": "v0.4.3",
+          "tag": "v0.7.0",
           "assets": [
-            "OpenWick-0.4.3-linux-amd64.deb",
-            "OpenWick-0.4.3-linux-x86_64.AppImage"
+            "OpenWick-0.7.0-linux-amd64.deb",
+            "OpenWick-0.7.0-linux-x86_64.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.4.3",
-          "fetchedAt": "2026-12-07T12:45:48.841Z"
+          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-26T09:32:56.426Z"
         }
       },
       {
@@ -98,16 +98,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/openwickhq/OpenWick/releases/latest",
         "facts": {
-          "tag": "v0.4.3",
+          "tag": "v0.7.0",
           "assets": [
-            "OpenWick-0.4.3-mac-arm64.dmg",
-            "OpenWick-0.4.3-mac-x64.dmg"
+            "OpenWick-0.7.0-mac-arm64.dmg",
+            "OpenWick-0.7.0-mac-x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.4.3",
-          "fetchedAt": "2026-12-07T12:45:48.841Z"
+          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-26T09:32:56.426Z"
         }
       },
       {
@@ -116,15 +116,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/openwickhq/OpenWick/releases/latest",
         "facts": {
-          "tag": "v0.4.3",
+          "tag": "v0.7.0",
           "assets": [
-            "OpenWick-0.4.3-win-x64.exe"
+            "OpenWick-0.7.0-win-x64-portable.exe",
+            "OpenWick-0.7.0-win-x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.4.3",
-          "fetchedAt": "2026-12-07T12:45:48.841Z"
+          "url": "https://github.com/openwickhq/OpenWick/releases/tag/v0.7.0",
+          "fetchedAt": "2026-12-26T09:32:56.426Z"
         }
       }
     ],

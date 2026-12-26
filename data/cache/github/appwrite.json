@@ -3,7 +3,7 @@
   "slug": "appwrite",
   "repoUrl": "https://github.com/appwrite/appwrite",
   "source": "api",
-  "lastSuccessAt": "2026-12-04T13:32:41.053Z",
+  "lastSuccessAt": "2026-12-26T09:31:03.740Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:11:57.994Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "appwrite/appwrite",
-      "stargazers_count": 58843,
-      "forks_count": 5924,
-      "open_issues_count": 641,
+      "stargazers_count": 59411,
+      "forks_count": 5944,
+      "open_issues_count": 515,
       "language": "TypeScript",
-      "pushed_at": "2026-12-04T13:28:43Z",
-      "updated_at": "2026-12-04T13:30:54Z",
+      "pushed_at": "2026-12-26T07:12:53Z",
+      "updated_at": "2026-12-26T09:22:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -67,10 +67,10 @@
         "html_url": "https://github.com/appwrite"
       }
     },
-    "latestReleaseAt": "2026-12-02T09:58:25Z",
+    "latestReleaseAt": "2026-12-23T19:30:41Z",
     "homepage": "https://appwrite.io",
     "sync": {
-      "syncedAt": "2026-12-04T13:32:41.053Z",
+      "syncedAt": "2026-12-26T09:31:03.740Z",
       "source": "api"
     }
   },
@@ -99,7 +99,7 @@
         "facts": {
           "repository": "homebrew",
           "package": "appwrite",
-          "version": "28.19.0",
+          "version": "29.0.1",
           "project": "appwrite",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -107,11 +107,25 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/appwrite/versions",
-          "fetchedAt": "2026-12-04T13:32:38.418Z"
+          "fetchedAt": "2026-12-26T09:31:00.297Z"
         }
       }
     ],
     "logos": [
+      {
+        "url": "https://github.com/appwrite/appwrite/blob/c53dfd56101e553cb78c1c9d9bc2c96db362de9d/apps/console/public/icon-512.png",
+        "path": "apps/console/public/icon-512.png",
+        "blobSha": "95bace268e7b23ff462fdb378af6c474db6f14c9",
+        "format": "png",
+        "bytes": 6443,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/appwrite/appwrite/blob/c53dfd56101e553cb78c1c9d9bc2c96db362de9d/apps/console/public/manifest.json",
+          "fetchedAt": "2026-12-26T09:31:00.297Z"
+        }
+      },
       {
         "url": "https://github.com/appwrite/appwrite/blob/ab112e0b5a2764ace6169bb1bed0d0fec5cd29da/apps/console/public/logo-white%202.svg",
         "path": "apps/console/public/logo-white 2.svg",
@@ -127,17 +141,17 @@
         }
       },
       {
-        "url": "https://github.com/appwrite/appwrite/blob/ab112e0b5a2764ace6169bb1bed0d0fec5cd29da/apps/console/public/logo.svg",
+        "url": "https://github.com/appwrite/appwrite/blob/c53dfd56101e553cb78c1c9d9bc2c96db362de9d/apps/console/public/logo.svg",
         "path": "apps/console/public/logo.svg",
-        "blobSha": "bd847aa86d6752b2c14bbec00e9ed99f6da109c2",
+        "blobSha": "4c8a874914b694286bce5a1b290ea2ce5671d2cc",
         "format": "svg",
-        "bytes": 976,
+        "bytes": 1025,
         "width": 24,
         "height": 24,
         "provenance": {
           "source": "repo-asset",
-          "url": "https://github.com/appwrite/appwrite/blob/ab112e0b5a2764ace6169bb1bed0d0fec5cd29da/apps/console/public/logo.svg",
-          "fetchedAt": "2026-10-11T09:45:28.993Z"
+          "url": "https://github.com/appwrite/appwrite/blob/c53dfd56101e553cb78c1c9d9bc2c96db362de9d/apps/console/public/logo.svg",
+          "fetchedAt": "2026-12-26T09:31:00.297Z"
         }
       }
     ],
