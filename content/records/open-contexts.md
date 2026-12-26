@@ -22,6 +22,10 @@ whyListed:
 caveats:
   - "Young project (first release September 2026)."
   - "Requires macOS 13 or later and Accessibility permission to switch and manage windows."
+seo:
+  title: "Open Contexts: Mac Window Switcher"
+  description: "Open Contexts is an open source Mac window switcher under the Apache License. Pick a window by title or pinyin, and group windows by project."
+addedAt: 2026-12-18
 ---
 
 ## Why it is worth using or studying

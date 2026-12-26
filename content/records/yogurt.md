@@ -22,15 +22,19 @@ licenses:
 links:
   website: https://yogurt.so
 whyListed:
-  - "Recording, transcription and summaries all run locally; nothing leaves the computer"
-  - "No bot joins the call: it records the call's audio on the computer itself"
-  - "Free with no limits, MIT licensed, installers for Mac, Windows and Linux"
+  - "Recording, transcription and summaries all run locally; nothing leaves the computer."
+  - "No bot joins the call: it records the call's audio on the computer itself."
+  - "Free with no limits, MIT licensed, installers for Mac, Windows and Linux."
 bestFor:
   - "People who want meeting notes without sending audio or transcripts to a cloud service"
   - "Calls on Zoom, Google Meet, Teams and others where a visible notetaker bot is unwelcome"
 caveats:
-  - "Downloads its transcription and summary models on first run"
-  - "Summaries are only as good as the local model your computer can run"
+  - "Young project (repository public since November 2026)."
+  - "Downloads its transcription and summary models on first run."
+  - "Summaries are only as good as the local model your computer can run."
+seo:
+  title: "Yogurt: Open Source AI Meeting Notes"
+  description: "Yogurt records, transcribes and summarizes meetings on your own Mac, Windows or Linux computer. Open source under the MIT License, with no account."
 addedAt: 2026-12-16
 submittedBy: christianmat
 ---
