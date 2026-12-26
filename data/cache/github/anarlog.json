@@ -3,7 +3,7 @@
   "slug": "anarlog",
   "repoUrl": "https://github.com/fastrepl/anarlog",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:33:20.240Z",
+  "lastSuccessAt": "2026-12-26T09:30:38.390Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:08:45.916Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "fastrepl/anarlog",
-      "stargazers_count": 10040,
-      "forks_count": 856,
-      "open_issues_count": 50,
+      "stargazers_count": 14555,
+      "forks_count": 1070,
+      "open_issues_count": 31,
       "language": "Rust",
-      "pushed_at": "2026-12-01T18:31:18Z",
-      "updated_at": "2026-12-01T08:05:17Z",
+      "pushed_at": "2026-12-26T09:29:35Z",
+      "updated_at": "2026-12-26T09:25:59Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -62,12 +62,18 @@
         "sqlite",
         "typescript",
         "whisper"
-      ]
+      ],
+      "created_at": "2024-12-09T02:51:21Z",
+      "owner": {
+        "login": "fastrepl",
+        "type": "Organization",
+        "html_url": "https://github.com/fastrepl"
+      }
     },
-    "latestReleaseAt": "2026-11-25T14:52:54Z",
+    "latestReleaseAt": "2026-12-25T17:38:42Z",
     "homepage": "https://anarlog.so",
     "sync": {
-      "syncedAt": "2026-12-01T18:33:20.240Z",
+      "syncedAt": "2026-12-26T09:30:38.390Z",
       "source": "api"
     }
   },
@@ -94,7 +100,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/fastrepl/anarlog/releases/latest",
         "facts": {
-          "tag": "desktop_v1.4.36",
+          "tag": "desktop_v2.0.22",
           "assets": [
             "anarlog-linux-aarch64.AppImage",
             "anarlog-linux-aarch64.deb",
@@ -104,8 +110,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v1.4.36",
-          "fetchedAt": "2026-11-30T03:18:24.393Z"
+          "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.22",
+          "fetchedAt": "2026-12-26T09:30:35.388Z"
         }
       },
       {
@@ -114,7 +120,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/fastrepl/anarlog/releases/latest",
         "facts": {
-          "tag": "desktop_v1.4.36",
+          "tag": "desktop_v2.0.22",
           "assets": [
             "anarlog-macos-aarch64.dmg",
             "anarlog-macos-x86_64.dmg"
@@ -122,8 +128,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v1.4.36",
-          "fetchedAt": "2026-11-30T03:18:24.393Z"
+          "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.22",
+          "fetchedAt": "2026-12-26T09:30:35.388Z"
         }
       },
       {
@@ -132,15 +138,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/fastrepl/anarlog/releases/latest",
         "facts": {
-          "tag": "desktop_v1.4.36",
+          "tag": "desktop_v2.0.22",
           "assets": [
             "anarlog-windows-x86_64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v1.4.36",
-          "fetchedAt": "2026-11-30T03:18:24.393Z"
+          "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.22",
+          "fetchedAt": "2026-12-26T09:30:35.388Z"
         }
       },
       {
@@ -151,7 +157,7 @@
         "facts": {
           "repository": "aur",
           "package": "anarlog-bin",
-          "version": "1.4.36",
+          "version": "2.0.22",
           "project": "anarlog",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -159,7 +165,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/anarlog/versions",
-          "fetchedAt": "2026-11-30T03:18:24.393Z"
+          "fetchedAt": "2026-12-26T09:30:35.388Z"
         }
       },
       {
@@ -170,7 +176,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "anarlog",
-          "version": "1.4.36",
+          "version": "2.0.22",
           "project": "anarlog",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -178,7 +184,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/anarlog/versions",
-          "fetchedAt": "2026-11-30T03:18:24.393Z"
+          "fetchedAt": "2026-12-26T09:30:35.388Z"
         }
       }
     ],

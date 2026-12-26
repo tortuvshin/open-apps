@@ -6,16 +6,6 @@
   "lastSuccessAt": "2026-12-01T18:29:53.891Z",
   "partialFailures": [
     {
-      "at": "2026-12-01T14:51:35.911Z",
-      "source": "candidates",
-      "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
-    },
-    {
-      "at": "2026-12-01T17:40:02.294Z",
-      "source": "api",
-      "reason": "GitHub API rate limit reached. Set GITHUB_TOKEN and rerun analyze."
-    },
-    {
       "at": "2026-12-01T17:40:02.294Z",
       "source": "candidates",
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
@@ -27,6 +17,16 @@
     },
     {
       "at": "2026-12-23T09:44:31.047Z",
+      "source": "html",
+      "reason": "not found"
+    },
+    {
+      "at": "2026-12-26T09:28:54.634Z",
+      "source": "api",
+      "reason": "repository not found"
+    },
+    {
+      "at": "2026-12-26T09:28:54.634Z",
       "source": "html",
       "reason": "not found"
     }

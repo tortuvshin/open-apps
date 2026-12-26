@@ -3,7 +3,7 @@
   "slug": "airdash",
   "repoUrl": "https://github.com/simonbengtsson/airdash",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:33:00.370Z",
+  "lastSuccessAt": "2026-12-26T09:30:25.417Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:08:40.356Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/simonbengtsson/airdash/releases{/id}",
       "deployments_url": "https://api.github.com/repos/simonbengtsson/airdash/deployments",
       "created_at": "2022-07-25T11:24:41Z",
-      "updated_at": "2026-12-01T13:40:29Z",
-      "pushed_at": "2026-08-27T19:08:30Z",
+      "updated_at": "2026-12-22T22:17:09Z",
+      "pushed_at": "2026-12-22T14:56:25Z",
       "git_url": "git://github.com/simonbengtsson/airdash.git",
       "ssh_url": "git@github.com:simonbengtsson/airdash.git",
       "clone_url": "https://github.com/simonbengtsson/airdash.git",
       "svn_url": "https://github.com/simonbengtsson/airdash",
       "homepage": "https://airdash-project.web.app",
       "size": 5202,
-      "stargazers_count": 672,
+      "stargazers_count": 674,
       "watchers_count": 667,
       "language": "Dart",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 126,
+      "forks_count": 127,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 18,
+      "open_issues_count": 6,
       "license": {
         "spdx_id": "MIT",
         "name": "MIT"
@@ -196,7 +196,7 @@
       "contributorsKnown": 5
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:33:00.370Z",
+      "syncedAt": "2026-12-26T09:30:25.417Z",
       "source": "api"
     },
     "languages": {
@@ -216,7 +216,7 @@
       "language": null,
       "topics": []
     },
-    "latestReleaseAt": "2024-09-02T11:16:28Z",
+    "latestReleaseAt": "2026-12-20T00:14:50Z",
     "homepage": "https://airdash-project.web.app"
   },
   "health": {
@@ -230,6 +230,7 @@
     "reasons": [
       "Pushed to within the last 6 months",
       "Strong adoption with maintenance signals",
+      "Recent release found",
       "Clear license found"
     ]
   },
@@ -237,70 +238,19 @@
     "channels": [
       {
         "type": "github-releases",
-        "platform": "android",
-        "label": "GitHub Releases",
-        "url": "https://github.com/simonbengtsson/airdash/releases/latest",
-        "facts": {
-          "tag": "v2.0.158",
-          "assets": [
-            "airdash.apk"
-          ]
-        },
-        "provenance": {
-          "source": "github-releases",
-          "url": "https://github.com/simonbengtsson/airdash/releases/tag/v2.0.158",
-          "fetchedAt": "2026-09-26T14:37:18.946Z"
-        }
-      },
-      {
-        "type": "github-releases",
-        "platform": "linux",
-        "label": "GitHub Releases",
-        "url": "https://github.com/simonbengtsson/airdash/releases/latest",
-        "facts": {
-          "tag": "v2.0.158",
-          "assets": [
-            "airdash.snap"
-          ]
-        },
-        "provenance": {
-          "source": "github-releases",
-          "url": "https://github.com/simonbengtsson/airdash/releases/tag/v2.0.158",
-          "fetchedAt": "2026-09-26T14:37:18.946Z"
-        }
-      },
-      {
-        "type": "github-releases",
         "platform": "macos",
         "label": "GitHub Releases",
         "url": "https://github.com/simonbengtsson/airdash/releases/latest",
         "facts": {
-          "tag": "v2.0.158",
+          "tag": "v3.0.0",
           "assets": [
             "airdash.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/simonbengtsson/airdash/releases/tag/v2.0.158",
-          "fetchedAt": "2026-09-26T14:37:18.946Z"
-        }
-      },
-      {
-        "type": "github-releases",
-        "platform": "windows",
-        "label": "GitHub Releases",
-        "url": "https://github.com/simonbengtsson/airdash/releases/latest",
-        "facts": {
-          "tag": "v2.0.158",
-          "assets": [
-            "airdash.msix"
-          ]
-        },
-        "provenance": {
-          "source": "github-releases",
-          "url": "https://github.com/simonbengtsson/airdash/releases/tag/v2.0.158",
-          "fetchedAt": "2026-09-26T14:37:18.946Z"
+          "url": "https://github.com/simonbengtsson/airdash/releases/tag/v3.0.0",
+          "fetchedAt": "2026-12-26T09:30:22.318Z"
         }
       },
       {
@@ -330,7 +280,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "airdash",
-          "version": "2.0.158",
+          "version": "3.0.0",
           "project": "airdash",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -338,7 +288,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/airdash/versions",
-          "fetchedAt": "2026-10-03T08:35:19.903Z"
+          "fetchedAt": "2026-12-26T09:30:22.318Z"
         }
       }
     ],

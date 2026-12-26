@@ -3,7 +3,7 @@
   "slug": "admin-portal",
   "repoUrl": "https://github.com/invoiceninja/admin-portal",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:32:22.468Z",
+  "lastSuccessAt": "2026-12-26T09:30:07.930Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:08:29.572Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "invoiceninja/admin-portal",
-      "stargazers_count": 1760,
-      "forks_count": 582,
+      "stargazers_count": 1761,
+      "forks_count": 583,
       "open_issues_count": 79,
       "language": "Dart",
-      "pushed_at": "2026-11-30T07:50:09Z",
-      "updated_at": "2026-11-28T11:39:01Z",
+      "pushed_at": "2026-12-24T06:41:23Z",
+      "updated_at": "2026-12-21T20:14:02Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -57,12 +57,18 @@
         "macos",
         "redux",
         "windows"
-      ]
+      ],
+      "created_at": "2018-05-15T10:50:36Z",
+      "owner": {
+        "login": "invoiceninja",
+        "type": "Organization",
+        "html_url": "https://github.com/invoiceninja"
+      }
     },
     "latestReleaseAt": "2026-11-05T08:19:03Z",
     "homepage": "https://demo.invoiceninja.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:32:22.468Z",
+      "syncedAt": "2026-12-26T09:30:07.930Z",
       "source": "api"
     }
   },
@@ -82,24 +88,7 @@
     ]
   },
   "candidates": {
-    "channels": [
-      {
-        "type": "flathub",
-        "platform": "linux",
-        "label": "Flathub",
-        "url": "https://flathub.org/apps/com.invoiceninja.InvoiceNinja",
-        "facts": {
-          "appId": "com.invoiceninja.InvoiceNinja",
-          "match": "metainfo",
-          "evidence": "https://github.com/invoiceninja/admin-portal/blob/6774daba09809e2576c815140356107869503375/flatpak/com.invoiceninja.InvoiceNinja.metainfo.xml"
-        },
-        "provenance": {
-          "source": "flathub",
-          "url": "https://flathub.org/api/v2/appstream/com.invoiceninja.InvoiceNinja",
-          "fetchedAt": "2026-11-08T09:55:54.945Z"
-        }
-      }
-    ],
+    "channels": [],
     "logos": [
       {
         "url": "https://github.com/invoiceninja/admin-portal/blob/806269400fce6a9845ce183fcf8e4828c29f5d65/fastlane/metadata/android/en-US/images/icon.png",

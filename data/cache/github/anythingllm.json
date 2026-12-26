@@ -3,7 +3,7 @@
   "slug": "anythingllm",
   "repoUrl": "https://github.com/Mintplex-Labs/anything-llm",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:33:25.358Z",
+  "lastSuccessAt": "2026-12-26T09:30:41.576Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:08:48.583Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Mintplex-Labs/anything-llm",
-      "stargazers_count": 68824,
-      "forks_count": 7798,
-      "open_issues_count": 377,
+      "stargazers_count": 69612,
+      "forks_count": 7931,
+      "open_issues_count": 360,
       "language": "JavaScript",
-      "pushed_at": "2026-11-24T21:12:02Z",
-      "updated_at": "2026-12-01T17:36:27Z",
+      "pushed_at": "2026-12-24T05:06:15Z",
+      "updated_at": "2026-12-26T08:11:45Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -64,12 +64,18 @@
         "rag",
         "self-hosted-ai",
         "vector-database"
-      ]
+      ],
+      "created_at": "2023-06-04T02:29:14Z",
+      "owner": {
+        "login": "Mintplex-Labs",
+        "type": "Organization",
+        "html_url": "https://github.com/Mintplex-Labs"
+      }
     },
-    "latestReleaseAt": "2026-11-17T20:38:19Z",
+    "latestReleaseAt": "2026-12-11T01:11:55Z",
     "homepage": "https://anythingllm.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:33:25.358Z",
+      "syncedAt": "2026-12-26T09:30:41.576Z",
       "source": "api"
     }
   },
@@ -96,7 +102,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Mintplex-Labs/anything-llm/releases/latest",
         "facts": {
-          "tag": "v1.20.0",
+          "tag": "v1.21.0",
           "assets": [
             "AnythingLLMDesktop-Arm64.AppImage",
             "AnythingLLMDesktop.AppImage"
@@ -104,8 +110,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0",
-          "fetchedAt": "2026-11-30T03:18:27.494Z"
+          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0",
+          "fetchedAt": "2026-12-26T09:30:38.898Z"
         }
       },
       {
@@ -114,7 +120,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Mintplex-Labs/anything-llm/releases/latest",
         "facts": {
-          "tag": "v1.20.0",
+          "tag": "v1.21.0",
           "assets": [
             "AnythingLLMDesktop-Silicon.dmg",
             "AnythingLLMDesktop.dmg"
@@ -122,8 +128,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0",
-          "fetchedAt": "2026-11-30T03:18:27.494Z"
+          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0",
+          "fetchedAt": "2026-12-26T09:30:38.898Z"
         }
       },
       {
@@ -132,7 +138,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Mintplex-Labs/anything-llm/releases/latest",
         "facts": {
-          "tag": "v1.20.0",
+          "tag": "v1.21.0",
           "assets": [
             "AnythingLLMDesktop-Arm64.exe",
             "AnythingLLMDesktop.exe"
@@ -140,8 +146,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0",
-          "fetchedAt": "2026-11-30T03:18:27.494Z"
+          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0",
+          "fetchedAt": "2026-12-26T09:30:38.898Z"
         }
       },
       {
@@ -152,7 +158,7 @@
         "facts": {
           "repository": "aur",
           "package": "anything-llm-appimage",
-          "version": "1.20.0",
+          "version": "1.21.0",
           "project": "anything-llm",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -160,7 +166,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/anything-llm/versions",
-          "fetchedAt": "2026-11-30T03:18:27.494Z"
+          "fetchedAt": "2026-12-26T09:30:38.898Z"
         }
       }
     ],

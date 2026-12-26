@@ -3,7 +3,7 @@
   "slug": "emdash",
   "repoUrl": "https://github.com/generalaction/emdash",
   "source": "api",
-  "lastSuccessAt": "2026-12-05T01:12:13.524Z",
+  "lastSuccessAt": "2026-12-26T09:32:25.781Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:13:15.234Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "generalaction/emdash",
-      "stargazers_count": 6342,
-      "forks_count": 694,
-      "open_issues_count": 91,
+      "stargazers_count": 6408,
+      "forks_count": 722,
+      "open_issues_count": 104,
       "language": "TypeScript",
-      "pushed_at": "2026-12-05T00:36:55Z",
-      "updated_at": "2026-12-05T00:11:50Z",
+      "pushed_at": "2026-12-26T09:26:02Z",
+      "updated_at": "2026-12-26T08:57:22Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,10 +66,10 @@
         "html_url": "https://github.com/generalaction"
       }
     },
-    "latestReleaseAt": "2026-12-03T09:32:58Z",
+    "latestReleaseAt": "2026-12-26T01:30:42Z",
     "homepage": "https://emdash.com/classic",
     "sync": {
-      "syncedAt": "2026-12-05T01:12:13.524Z",
+      "syncedAt": "2026-12-26T09:32:25.781Z",
       "source": "api"
     }
   },
@@ -96,7 +96,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/generalaction/emdash/releases/latest",
         "facts": {
-          "tag": "v1.2.14",
+          "tag": "v1.2.26",
           "assets": [
             "emdash-aarch64.rpm",
             "emdash-amd64.deb",
@@ -108,8 +108,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.14",
-          "fetchedAt": "2026-12-05T01:12:11.077Z"
+          "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.26",
+          "fetchedAt": "2026-12-26T09:32:23.176Z"
         }
       },
       {
@@ -118,7 +118,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/generalaction/emdash/releases/latest",
         "facts": {
-          "tag": "v1.2.14",
+          "tag": "v1.2.26",
           "assets": [
             "emdash-arm64.dmg",
             "emdash-x64.dmg"
@@ -126,8 +126,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.14",
-          "fetchedAt": "2026-12-05T01:12:11.077Z"
+          "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.26",
+          "fetchedAt": "2026-12-26T09:32:23.176Z"
         }
       },
       {
@@ -136,16 +136,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/generalaction/emdash/releases/latest",
         "facts": {
-          "tag": "v1.2.14",
+          "tag": "v1.2.26",
           "assets": [
-            "emdash-x64.exe",
-            "emdash-x64.msi"
+            "emdash-x64.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.14",
-          "fetchedAt": "2026-12-05T01:12:11.077Z"
+          "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.26",
+          "fetchedAt": "2026-12-26T09:32:23.176Z"
         }
       },
       {
@@ -156,15 +155,15 @@
         "facts": {
           "repository": "aur",
           "package": "emdash-bin",
-          "version": "1.2.14",
+          "version": "1.2.25",
           "project": "emdash",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/emdash/versions",
-          "fetchedAt": "2026-12-05T01:12:11.077Z"
+          "fetchedAt": "2026-12-26T09:32:23.176Z"
         }
       },
       {
@@ -175,7 +174,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "emdash",
-          "version": "1.2.14",
+          "version": "1.2.26",
           "project": "emdash",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -183,7 +182,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/emdash/versions",
-          "fetchedAt": "2026-12-05T01:12:11.077Z"
+          "fetchedAt": "2026-12-26T09:32:23.176Z"
         }
       }
     ],

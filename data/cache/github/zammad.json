@@ -3,7 +3,7 @@
   "slug": "zammad",
   "repoUrl": "https://github.com/zammad/zammad",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:32:11.175Z",
+  "lastSuccessAt": "2026-12-26T09:30:01.485Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:21:27.498Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "zammad/zammad",
-      "stargazers_count": 6163,
-      "forks_count": 1120,
-      "open_issues_count": 499,
+      "stargazers_count": 6232,
+      "forks_count": 1139,
+      "open_issues_count": 511,
       "language": "Ruby",
-      "pushed_at": "2026-12-01T16:46:14Z",
-      "updated_at": "2026-11-30T23:56:04Z",
+      "pushed_at": "2026-12-23T22:58:55Z",
+      "updated_at": "2026-12-26T09:14:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -63,18 +63,25 @@
         "vite",
         "vuejs",
         "zammad"
-      ]
+      ],
+      "created_at": "2012-04-02T08:50:33Z",
+      "owner": {
+        "login": "zammad",
+        "type": "Organization",
+        "html_url": "https://github.com/zammad"
+      }
     },
     "homepage": "https://zammad.org",
     "sync": {
-      "syncedAt": "2026-12-01T18:32:11.175Z",
+      "syncedAt": "2026-12-26T09:30:01.485Z",
       "source": "api"
     },
     "html": {
       "license": "AGPL-3.0",
       "language": null,
       "topics": []
-    }
+    },
+    "latestReleaseAt": "2026-12-07T10:49:09Z"
   },
   "health": {
     "status": "mature",
@@ -87,6 +94,7 @@
     "reasons": [
       "Pushed to within the last 6 months",
       "Strong adoption with maintenance signals",
+      "Recent release found",
       "Clear license found"
     ]
   },
@@ -119,15 +127,15 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "zammad",
-          "version": "7.2.3",
+          "version": "7.3.1",
           "project": "zammad",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/zammad/versions",
-          "fetchedAt": "2026-11-30T03:28:49.419Z"
+          "fetchedAt": "2026-12-26T09:29:59.294Z"
         }
       }
     ],

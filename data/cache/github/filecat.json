@@ -3,7 +3,7 @@
   "slug": "filecat",
   "repoUrl": "https://github.com/benny-cz/FileCat",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:21:46.107Z",
+  "lastSuccessAt": "2026-12-26T09:28:54.012Z",
   "partialFailures": [
     {
       "at": "2026-12-23T09:39:37.325Z",
@@ -20,12 +20,12 @@
   "github": {
     "repository": {
       "full_name": "benny-cz/FileCat",
-      "stargazers_count": 54,
+      "stargazers_count": 57,
       "forks_count": 6,
-      "open_issues_count": 3,
+      "open_issues_count": 2,
       "language": "C#",
-      "pushed_at": "2026-12-01T14:17:02Z",
-      "updated_at": "2026-12-01T01:10:41Z",
+      "pushed_at": "2026-12-26T04:24:44Z",
+      "updated_at": "2026-12-03T15:13:59Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -54,11 +54,17 @@
         "ubuntu",
         "viewers",
         "windows"
-      ]
+      ],
+      "created_at": "2026-09-26T19:03:42Z",
+      "owner": {
+        "login": "benny-cz",
+        "type": "User",
+        "html_url": "https://github.com/benny-cz"
+      }
     },
-    "latestReleaseAt": "2026-11-27T19:25:12Z",
+    "latestReleaseAt": "2026-12-25T23:37:29Z",
     "sync": {
-      "syncedAt": "2026-12-01T18:21:46.107Z",
+      "syncedAt": "2026-12-26T09:28:54.012Z",
       "source": "api"
     }
   },
@@ -84,16 +90,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/benny-cz/FileCat/releases/latest",
         "facts": {
-          "tag": "v1.0.0",
+          "tag": "v1.2.0",
           "assets": [
-            "FileCat-1.0.0-x86_64.AppImage",
-            "filecat_1.0.0_amd64.deb"
+            "FileCat-1.2.0-aarch64.AppImage",
+            "FileCat-1.2.0-x86_64.AppImage",
+            "filecat-1.2.0-1.fc45.x86_64.rpm",
+            "filecat-1.2.0-linux-amd64.deb",
+            "filecat-launch-guard-1.2.0-1.fc45.x86_64.rpm",
+            "filecat-tui-1.2.0-1.fc45.x86_64.rpm"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/benny-cz/FileCat/releases/tag/v1.0.0",
-          "fetchedAt": "2026-12-01T18:21:40.588Z"
+          "url": "https://github.com/benny-cz/FileCat/releases/tag/v1.2.0",
+          "fetchedAt": "2026-12-26T09:28:48.452Z"
         }
       },
       {
@@ -102,33 +112,30 @@
         "label": "GitHub Releases",
         "url": "https://github.com/benny-cz/FileCat/releases/latest",
         "facts": {
-          "tag": "v1.0.0",
+          "tag": "v1.2.0",
           "assets": [
-            "FileCat-1.0.0-win-arm64-setup.exe",
-            "FileCat-1.0.0-win-x64-setup.exe"
+            "FileCat-1.2.0-win-arm64-setup.exe",
+            "FileCat-1.2.0-win-x64-setup.exe",
+            "filecat-tui-1.2.0-win-arm64-setup.exe",
+            "filecat-tui-1.2.0-win-x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/benny-cz/FileCat/releases/tag/v1.0.0",
-          "fetchedAt": "2026-12-01T18:21:40.588Z"
+          "url": "https://github.com/benny-cz/FileCat/releases/tag/v1.2.0",
+          "fetchedAt": "2026-12-26T09:28:48.452Z"
         }
       }
     ],
     "logos": [],
     "screenshots": [
       {
-        "url": "https://github.com/benny-cz/FileCat/blob/f17423add1130e7e908c8605a91e6bbdc99484a3/docs/screenshots/ubuntu/ClassicDark.png",
-        "path": "docs/screenshots/ubuntu/ClassicDark.png",
-        "blobSha": "e5ba9ae3f775bf6954efa788fb1497dea640ae75",
+        "url": "https://www.filecat.eu/screenshots/ubuntu/ClassicDark.png",
         "format": "png",
-        "bytes": 239456,
-        "width": 1600,
-        "height": 960,
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/benny-cz/FileCat/blob/f17423add1130e7e908c8605a91e6bbdc99484a3/eng/linux/io.github.benny_cz.FileCat.metainfo.xml",
-          "fetchedAt": "2026-12-01T18:21:40.588Z"
+          "url": "https://github.com/benny-cz/FileCat/blob/9cff2856d6bedafdc5b27c28f0d941fd0701fb45/eng/flatpak/eu.filecat.FileCat.metainfo.xml",
+          "fetchedAt": "2026-12-26T09:28:48.452Z"
         }
       }
     ]
