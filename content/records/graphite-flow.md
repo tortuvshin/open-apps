@@ -8,14 +8,11 @@ sourceDescription: "A free, open-source, privacy-first notes app for Android by 
 platforms:
   - android
 tags:
-  - android
   - notes
   - markdown
-  - productivity
   - offline-first
   - privacy
   - encryption
-  - open-source
 licenses:
   - agpl-3.0
 links:
@@ -40,9 +37,13 @@ bestFor:
   - "Users who prefer Markdown and local data storage."
   - "People looking for an open-source alternative to cloud-based note-taking apps."
 caveats:
+  - "Young project (first release November 2026) with a small community."
   - "Available for Android only."
   - "No cloud synchronization between devices."
   - "Users are responsible for keeping their backups safe."
+seo:
+  title: "Graphite Flow: Offline Android Notes App"
+  description: "Graphite Flow is an Android notes app with Markdown, folders, reminders and encrypted backups. Open source under AGPL-3.0, with no internet permission."
 addedAt: 2026-12-20
 submittedBy: Webforgelabs-projects
 ---
