@@ -27,7 +27,8 @@ alternatives:
   - name: Grok Bot
   - name: Claude Duet
   - name: OpenAI Dots
-whyListed: "A self-hosted team of AI agents in shared spaces with handoffs, approvals and routines, where your keys and data stay on your own machine."
+whyListed:
+  - "A self-hosted team of AI agents in shared spaces with handoffs, approvals and routines, where your keys and data stay on your own machine."
 bestFor:
   - "People who want a team of AI agents they host themselves"
   - "Shared agent spaces with handoffs and approvals"
