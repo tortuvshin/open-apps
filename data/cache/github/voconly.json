@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "slug": "voconly",
+  "repoUrl": "https://github.com/xinkyle/Voconly",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T09:52:47.980Z",
+  "partialFailures": [],
+  "sourceDescription": "本地优先 AI 语音输入工具 | Local-first AI voice typing tool. 支持 Whisper/SenseVoice/Parakeet/Qwen asr，离线可用，LLM 智能润色. Open-source speech-to-text with LLM post-processing, works offline.",
+  "github": {
+    "repository": {
+      "full_name": "xinkyle/Voconly",
+      "stargazers_count": 186,
+      "forks_count": 15,
+      "open_issues_count": 20,
+      "language": "C++",
+      "pushed_at": "2026-12-21T12:56:34Z",
+      "updated_at": "2026-12-25T17:58:57Z",
+      "created_at": "2026-07-03T06:00:35Z",
+      "owner": {
+        "login": "xinkyle",
+        "type": "User",
+        "html_url": "https://github.com/xinkyle"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "asr",
+        "llm",
+        "local-ai",
+        "offline",
+        "offline-first",
+        "parakeet",
+        "parakeet-model",
+        "qwen3-asr",
+        "sensevoice",
+        "speech-recognition",
+        "speech-to-text",
+        "transcription",
+        "voice-input",
+        "voice-to-text",
+        "voice-typing",
+        "whisper"
+      ]
+    },
+    "latestReleaseAt": "2026-12-21T12:55:28Z",
+    "homepage": "https://www.voconly.com/",
+    "sync": {
+      "syncedAt": "2026-12-27T09:52:47.980Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/xinkyle/Voconly/releases/latest",
+        "facts": {
+          "tag": "v0.5.34",
+          "assets": [
+            "Voconly_0.5.34_aarch64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/xinkyle/Voconly/releases/tag/v0.5.34",
+          "fetchedAt": "2026-12-27T09:52:45.435Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/xinkyle/Voconly/releases/latest",
+        "facts": {
+          "tag": "v0.5.34",
+          "assets": [
+            "Voconly_0.5.34_x64-setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/xinkyle/Voconly/releases/tag/v0.5.34",
+          "fetchedAt": "2026-12-27T09:52:45.435Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/xinkyle/Voconly/blob/07eb0d25f219f0eebc976661042f410f2fb30c08/public/backup-original/logo.png",
+        "path": "public/backup-original/logo.png",
+        "blobSha": "9340da859f81f15b7bb16b5399c55e8aedd1b34f",
+        "format": "png",
+        "bytes": 42508,
+        "width": 741,
+        "height": 738,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/xinkyle/Voconly/blob/07eb0d25f219f0eebc976661042f410f2fb30c08/public/backup-original/logo.png",
+          "fetchedAt": "2026-12-27T09:52:45.435Z"
+        }
+      },
+      {
+        "url": "https://github.com/xinkyle/Voconly/blob/07eb0d25f219f0eebc976661042f410f2fb30c08/public/logo.png",
+        "path": "public/logo.png",
+        "blobSha": "39991ab2bdcf3d4523f818c000628970ffa00fa8",
+        "format": "png",
+        "bytes": 16505,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/xinkyle/Voconly/blob/07eb0d25f219f0eebc976661042f410f2fb30c08/public/logo.png",
+          "fetchedAt": "2026-12-27T09:52:45.435Z"
+        }
+      },
+      {
+        "url": "https://github.com/xinkyle/Voconly/blob/07eb0d25f219f0eebc976661042f410f2fb30c08/src-tauri/icons/icon-1024.png",
+        "path": "src-tauri/icons/icon-1024.png",
+        "blobSha": "862ddc9c5108fe63cb1f6f80bbea23f1327ab396",
+        "format": "png",
+        "bytes": 14449,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/xinkyle/Voconly/blob/07eb0d25f219f0eebc976661042f410f2fb30c08/src-tauri/icons/icon-1024.png",
+          "fetchedAt": "2026-12-27T09:52:45.435Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

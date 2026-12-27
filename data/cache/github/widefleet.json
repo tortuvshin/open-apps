@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "slug": "widefleet",
+  "repoUrl": "https://github.com/widefleet/widefleet",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T09:52:51.772Z",
+  "partialFailures": [],
+  "sourceDescription": "Open-source MCP gateway and platform for internal apps built with AI: company sign-in, access rules, a database and logs for every app.",
+  "github": {
+    "repository": {
+      "full_name": "widefleet/widefleet",
+      "stargazers_count": 109,
+      "forks_count": 5,
+      "open_issues_count": 67,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27T00:05:15Z",
+      "updated_at": "2026-12-21T19:45:27Z",
+      "created_at": "2026-10-09T11:45:35Z",
+      "owner": {
+        "login": "widefleet",
+        "type": "Organization",
+        "html_url": "https://github.com/widefleet"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ai",
+        "citizen-developer",
+        "database",
+        "deployment",
+        "developer-tools",
+        "docker",
+        "internal-tools",
+        "low-code",
+        "mcp",
+        "mcp-gateway",
+        "open-source",
+        "retool-alternative",
+        "rust",
+        "self-hosted",
+        "sso",
+        "svelte"
+      ]
+    },
+    "latestReleaseAt": "2026-12-17T17:08:23Z",
+    "homepage": "https://widefleet.com",
+    "sync": {
+      "syncedAt": "2026-12-27T09:52:51.772Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [
+      {
+        "url": "https://github.com/widefleet/widefleet/blob/8053a882d91bb5b7cf6780e7083781691f7e7965/apps/control-plane/static/icon-512.png",
+        "path": "apps/control-plane/static/icon-512.png",
+        "blobSha": "2c5b0574f1de3ce3262feff626399bb6112c756b",
+        "format": "png",
+        "bytes": 4145,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/widefleet/widefleet/blob/8053a882d91bb5b7cf6780e7083781691f7e7965/apps/control-plane/static/manifest.webmanifest",
+          "fetchedAt": "2026-12-27T09:52:48.530Z"
+        }
+      },
+      {
+        "url": "https://github.com/widefleet/widefleet/blob/8053a882d91bb5b7cf6780e7083781691f7e7965/plugins/widefleet/assets/logo-dark.svg",
+        "path": "plugins/widefleet/assets/logo-dark.svg",
+        "blobSha": "22525d9e08167b8ddf892f80d649f4d315352629",
+        "format": "svg",
+        "bytes": 402,
+        "width": 64,
+        "height": 64,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/widefleet/widefleet/blob/8053a882d91bb5b7cf6780e7083781691f7e7965/plugins/widefleet/assets/logo-dark.svg",
+          "fetchedAt": "2026-12-27T09:52:48.530Z"
+        }
+      },
+      {
+        "url": "https://github.com/widefleet/widefleet/blob/8053a882d91bb5b7cf6780e7083781691f7e7965/plugins/widefleet/assets/logo.svg",
+        "path": "plugins/widefleet/assets/logo.svg",
+        "blobSha": "0675f18490fd5b4cb01e1c9cfada92e5a2fe3e33",
+        "format": "svg",
+        "bytes": 402,
+        "width": 64,
+        "height": 64,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/widefleet/widefleet/blob/8053a882d91bb5b7cf6780e7083781691f7e7965/plugins/widefleet/assets/logo.svg",
+          "fetchedAt": "2026-12-27T09:52:48.530Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

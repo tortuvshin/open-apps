@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "slug": "spug",
+  "repoUrl": "https://github.com/openspug/spug",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T09:52:34.799Z",
+  "partialFailures": [],
+  "sourceDescription": "Spug is a lightweight agent-free automatic operation and maintenance platform designed for small and medium-sized enterprises. It integrates host management, host batch execution, host online terminal, file management, application release and deployment, pipelines, online task planning, configuration center, monitoring, alarm and so on.",
+  "github": {
+    "repository": {
+      "full_name": "openspug/spug",
+      "stargazers_count": 11145,
+      "forks_count": 2200,
+      "open_issues_count": 18,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-07T02:00:15Z",
+      "updated_at": "2026-12-26T16:38:22Z",
+      "created_at": "2018-01-31T15:52:53Z",
+      "owner": {
+        "login": "openspug",
+        "type": "Organization",
+        "html_url": "https://github.com/openspug"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "4.0",
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "AGPL-3.0"
+      },
+      "topics": [
+        "alert",
+        "ci",
+        "cicd",
+        "cmdb",
+        "deploy",
+        "devops",
+        "django-ops",
+        "jenkins",
+        "monitor",
+        "operations",
+        "ops",
+        "ops-admin",
+        "ops-tools",
+        "opsadmin",
+        "spug",
+        "task",
+        "webconsole",
+        "webshell",
+        "webssh"
+      ]
+    },
+    "latestReleaseAt": "2026-11-04T12:28:27Z",
+    "homepage": "https://ops.spug.cc",
+    "sync": {
+      "syncedAt": "2026-12-27T09:52:34.799Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [],
+    "logos": [
+      {
+        "url": "https://github.com/openspug/spug/blob/90ecc4c74ca72f8c62a80656f3c088af80b90ef7/spug_web/public/logo.png",
+        "path": "spug_web/public/logo.png",
+        "blobSha": "4430b59a860f39c1eab9feb9986a5bfa7ec6d298",
+        "format": "png",
+        "bytes": 11710,
+        "width": 400,
+        "height": 400,
+        "provenance": {
+          "source": "web-manifest",
+          "url": "https://github.com/openspug/spug/blob/90ecc4c74ca72f8c62a80656f3c088af80b90ef7/spug_web/public/manifest.json",
+          "fetchedAt": "2026-12-27T09:52:31.214Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

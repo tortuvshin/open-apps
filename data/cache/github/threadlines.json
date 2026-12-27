@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "threadlines",
+  "repoUrl": "https://github.com/Threadlines/threadlines",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T09:52:41.120Z",
+  "partialFailures": [],
+  "sourceDescription": "Free, open-source desktop GUI and ADE for Claude Code, Codex, OpenCode, Grok Build and more. Put several coding agents in one thread, with pull requests, a browser and Git.",
+  "github": {
+    "repository": {
+      "full_name": "Threadlines/threadlines",
+      "stargazers_count": 67,
+      "forks_count": 7,
+      "open_issues_count": 1,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27T09:47:33Z",
+      "updated_at": "2026-12-26T06:18:34Z",
+      "created_at": "2026-05-25T02:59:55Z",
+      "owner": {
+        "login": "Threadlines",
+        "type": "Organization",
+        "html_url": "https://github.com/Threadlines"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "ade",
+        "agent-client-protocol",
+        "agent-ide",
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "claude-code",
+        "claude-code-gui",
+        "codex",
+        "codex-gui",
+        "coding-agents",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "grok-build",
+        "opencode",
+        "self-hosted",
+        "worktrees"
+      ]
+    },
+    "latestReleaseAt": "2026-12-22T06:04:54Z",
+    "homepage": "https://www.threadlines.dev",
+    "sync": {
+      "syncedAt": "2026-12-27T09:52:41.120Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "listed",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/Threadlines/threadlines/releases/latest",
+        "facts": {
+          "tag": "v0.15.2",
+          "assets": [
+            "Threadlines-0.15.2-linux-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/Threadlines/threadlines/releases/tag/v0.15.2",
+          "fetchedAt": "2026-12-27T09:52:38.166Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/Threadlines/threadlines/releases/latest",
+        "facts": {
+          "tag": "v0.15.2",
+          "assets": [
+            "Threadlines-0.15.2-mac-arm64.dmg",
+            "Threadlines-0.15.2-mac-x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/Threadlines/threadlines/releases/tag/v0.15.2",
+          "fetchedAt": "2026-12-27T09:52:38.166Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/Threadlines/threadlines/releases/latest",
+        "facts": {
+          "tag": "v0.15.2",
+          "assets": [
+            "Threadlines-0.15.2-win-x64.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/Threadlines/threadlines/releases/tag/v0.15.2",
+          "fetchedAt": "2026-12-27T09:52:38.166Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/Threadlines/threadlines/blob/10dd700db9411549e04d59c36ca4412e712bed23/apps/desktop/resources/icon.png",
+        "path": "apps/desktop/resources/icon.png",
+        "blobSha": "6ef17797089fcee4542ef41255eb6c3dc8282c89",
+        "format": "png",
+        "bytes": 81648,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Threadlines/threadlines/blob/10dd700db9411549e04d59c36ca4412e712bed23/apps/desktop/resources/icon.png",
+          "fetchedAt": "2026-12-27T09:52:38.166Z"
+        }
+      },
+      {
+        "url": "https://github.com/Threadlines/threadlines/blob/10dd700db9411549e04d59c36ca4412e712bed23/apps/marketing/public/icon.png",
+        "path": "apps/marketing/public/icon.png",
+        "blobSha": "9766214388a5527ce66c163e266ff4886779e4bb",
+        "format": "png",
+        "bytes": 54301,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Threadlines/threadlines/blob/10dd700db9411549e04d59c36ca4412e712bed23/apps/marketing/public/icon.png",
+          "fetchedAt": "2026-12-27T09:52:38.166Z"
+        }
+      },
+      {
+        "url": "https://github.com/Threadlines/threadlines/blob/10dd700db9411549e04d59c36ca4412e712bed23/apps/web/public/icon-192.png",
+        "path": "apps/web/public/icon-192.png",
+        "blobSha": "e803c9c076aedd52ad15de06a17317cc0090e609",
+        "format": "png",
+        "bytes": 9700,
+        "width": 192,
+        "height": 192,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Threadlines/threadlines/blob/10dd700db9411549e04d59c36ca4412e712bed23/apps/web/public/icon-192.png",
+          "fetchedAt": "2026-12-27T09:52:38.166Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}
