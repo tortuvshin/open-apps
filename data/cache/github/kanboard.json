@@ -3,7 +3,7 @@
   "slug": "kanboard",
   "repoUrl": "https://github.com/kanboard/kanboard",
   "source": "api",
-  "lastSuccessAt": "2026-12-18T14:37:14.347Z",
+  "lastSuccessAt": "2026-12-27T17:03:13.987Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:14:44.332Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "kanboard/kanboard",
-      "stargazers_count": 10018,
-      "forks_count": 2040,
-      "open_issues_count": 149,
+      "stargazers_count": 10028,
+      "forks_count": 2052,
+      "open_issues_count": 150,
       "language": "PHP",
-      "pushed_at": "2026-12-18T05:43:07Z",
-      "updated_at": "2026-12-18T09:09:39Z",
+      "pushed_at": "2026-12-27T03:51:06Z",
+      "updated_at": "2026-12-27T08:54:39Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -62,10 +62,10 @@
         "html_url": "https://github.com/kanboard"
       }
     },
-    "latestReleaseAt": "2026-12-14T05:00:40Z",
+    "latestReleaseAt": "2026-12-21T00:31:05Z",
     "homepage": "https://kanboard.org",
     "sync": {
-      "syncedAt": "2026-12-18T14:37:14.347Z",
+      "syncedAt": "2026-12-27T17:03:13.987Z",
       "source": "api"
     },
     "html": {
@@ -118,15 +118,15 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "kanboard",
-          "version": "1.2.58",
+          "version": "1.2.60",
           "project": "kanboard",
           "match": "project-name",
-          "versionMatchesRelease": false
+          "versionMatchesRelease": true
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/kanboard/versions",
-          "fetchedAt": "2026-12-18T14:37:12.466Z"
+          "fetchedAt": "2026-12-27T17:03:11.548Z"
         }
       }
     ],
