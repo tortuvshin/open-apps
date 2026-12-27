@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "slug": "markeron",
+  "repoUrl": "https://github.com/ifer47/markeron",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T17:02:06.264Z",
+  "partialFailures": [],
+  "sourceDescription": "Free, open-source screen annotation for Windows and macOS. Draw over any app, press X to click through your marks, or pin screenshots side by side. Built for live demos, teaching and screen recording.",
+  "github": {
+    "repository": {
+      "full_name": "ifer47/markeron",
+      "stargazers_count": 1300,
+      "forks_count": 91,
+      "open_issues_count": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-24T06:04:04Z",
+      "updated_at": "2026-12-27T12:07:09Z",
+      "created_at": "2026-03-17T04:46:42Z",
+      "owner": {
+        "login": "ifer47",
+        "type": "User",
+        "html_url": "https://github.com/ifer47"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "canvas",
+        "desktop-annotation",
+        "desktop-app",
+        "drawing",
+        "macos",
+        "presentation",
+        "productivity",
+        "rust",
+        "screen-annotation",
+        "screen-capture",
+        "tailwindcss",
+        "tauri",
+        "tauri-app",
+        "typescript",
+        "vite",
+        "vue",
+        "vue3",
+        "vue3-typescript",
+        "whiteboard",
+        "windows"
+      ]
+    },
+    "latestReleaseAt": "2026-12-24T06:22:11Z",
+    "homepage": "https://markeron.cn/",
+    "sync": {
+      "syncedAt": "2026-12-27T17:02:06.264Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ifer47/markeron/releases/latest",
+        "facts": {
+          "tag": "v2.61.2",
+          "assets": [
+            "MarkerOn_2.61.2_aarch64.dmg",
+            "MarkerOn_2.61.2_x64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ifer47/markeron/releases/tag/v2.61.2",
+          "fetchedAt": "2026-12-27T17:02:04.080Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/ifer47/markeron/releases/latest",
+        "facts": {
+          "tag": "v2.61.2",
+          "assets": [
+            "MarkerOn_2.61.2_x64-setup.exe",
+            "MarkerOn_2.61.2_x64.msix",
+            "MarkerOn_2.61.2_x64_zh-CN.msi"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/ifer47/markeron/releases/tag/v2.61.2",
+          "fetchedAt": "2026-12-27T17:02:04.080Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "windows",
+        "label": "Scoop",
+        "url": "https://scoop.sh/#/apps?q=markeron",
+        "facts": {
+          "repository": "scoop",
+          "package": "markeron",
+          "version": "2.61.2",
+          "project": "markeron",
+          "match": "project-name",
+          "versionMatchesRelease": true
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/markeron/versions",
+          "fetchedAt": "2026-12-27T17:02:04.080Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/ifer47/markeron/blob/a8a5543f8413c39d2efd2657ea8b2ff4d4f22f7a/assets/app-icon.svg",
+        "path": "assets/app-icon.svg",
+        "blobSha": "1b68d4751c60e9f9bbbdc0dcc3d9758a9ded2095",
+        "format": "svg",
+        "bytes": 1048,
+        "width": 256,
+        "height": 256,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ifer47/markeron/blob/a8a5543f8413c39d2efd2657ea8b2ff4d4f22f7a/assets/app-icon.svg",
+          "fetchedAt": "2026-12-27T17:02:04.080Z"
+        }
+      },
+      {
+        "url": "https://github.com/ifer47/markeron/blob/a8a5543f8413c39d2efd2657ea8b2ff4d4f22f7a/src-tauri/icons/icon.png",
+        "path": "src-tauri/icons/icon.png",
+        "blobSha": "8c31dcf6ae9eb534f38115a245b587e39cb44521",
+        "format": "png",
+        "bytes": 9922,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/ifer47/markeron/blob/a8a5543f8413c39d2efd2657ea8b2ff4d4f22f7a/src-tauri/icons/icon.png",
+          "fetchedAt": "2026-12-27T17:02:04.080Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

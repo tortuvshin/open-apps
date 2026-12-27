@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "slug": "fern",
+  "repoUrl": "https://github.com/xgirls-dev/fern",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T17:02:03.560Z",
+  "partialFailures": [],
+  "sourceDescription": "A local AI studio for chat, images, video, and speech.",
+  "github": {
+    "repository": {
+      "full_name": "xgirls-dev/fern",
+      "stargazers_count": 12,
+      "forks_count": 2,
+      "open_issues_count": 3,
+      "language": "Python",
+      "pushed_at": "2026-12-08T06:46:12Z",
+      "updated_at": "2026-12-07T01:42:39Z",
+      "created_at": "2026-09-07T05:08:24Z",
+      "owner": {
+        "login": "xgirls-dev",
+        "type": "User",
+        "html_url": "https://github.com/xgirls-dev"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "generative-ai",
+        "local-ai",
+        "openvino"
+      ]
+    },
+    "latestReleaseAt": "2026-12-08T07:26:51Z",
+    "homepage": "https://prettybench.org/fern",
+    "sync": {
+      "syncedAt": "2026-12-27T17:02:03.560Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/xgirls-dev/fern/releases/latest",
+        "facts": {
+          "tag": "v0.1.56",
+          "assets": [
+            "Fern-0.1.56-x86_64.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/xgirls-dev/fern/releases/tag/v0.1.56",
+          "fetchedAt": "2026-12-27T17:01:59.735Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/xgirls-dev/fern/releases/latest",
+        "facts": {
+          "tag": "v0.1.56",
+          "assets": [
+            "Fern-Setup-0.1.56.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/xgirls-dev/fern/releases/tag/v0.1.56",
+          "fetchedAt": "2026-12-27T17:01:59.735Z"
+        }
+      },
+      {
+        "type": "package-manager",
+        "platform": "linux",
+        "label": "AUR",
+        "url": "https://aur.archlinux.org/packages/fern-bin",
+        "facts": {
+          "repository": "aur",
+          "package": "fern-bin",
+          "version": "1.8.2",
+          "project": "fern",
+          "match": "project-name",
+          "versionMatchesRelease": false
+        },
+        "provenance": {
+          "source": "repology",
+          "url": "https://repology.org/project/fern/versions",
+          "fetchedAt": "2026-12-27T17:01:59.735Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/xgirls-dev/fern/blob/6fd5a1478dc8eae7b5ce42041b863c0d15b99f44/apps/desktop/resources/brand/fern-icon.png",
+        "path": "apps/desktop/resources/brand/fern-icon.png",
+        "blobSha": "4fa0574bd383a7808f472e7a0127eb4067eb7a83",
+        "format": "png",
+        "bytes": 753113,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/xgirls-dev/fern/blob/6fd5a1478dc8eae7b5ce42041b863c0d15b99f44/apps/desktop/resources/brand/fern-icon.png",
+          "fetchedAt": "2026-12-27T17:01:59.735Z"
+        }
+      },
+      {
+        "url": "https://github.com/xgirls-dev/fern/blob/6fd5a1478dc8eae7b5ce42041b863c0d15b99f44/apps/desktop/resources/icon.png",
+        "path": "apps/desktop/resources/icon.png",
+        "blobSha": "c909629f6144d7618bbfcc0acfbdd089c98bc026",
+        "format": "png",
+        "bytes": 206790,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/xgirls-dev/fern/blob/6fd5a1478dc8eae7b5ce42041b863c0d15b99f44/apps/desktop/resources/icon.png",
+          "fetchedAt": "2026-12-27T17:01:59.735Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

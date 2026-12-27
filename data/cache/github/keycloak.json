@@ -3,7 +3,7 @@
   "slug": "keycloak",
   "repoUrl": "https://github.com/keycloak/keycloak",
   "source": "api",
-  "lastSuccessAt": "2026-12-18T14:37:23.950Z",
+  "lastSuccessAt": "2026-12-27T17:03:40.828Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:14:55.017Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "keycloak/keycloak",
-      "stargazers_count": 38441,
-      "forks_count": 9371,
-      "open_issues_count": 3808,
+      "stargazers_count": 38770,
+      "forks_count": 9450,
+      "open_issues_count": 3873,
       "language": "Java",
-      "pushed_at": "2026-12-18T14:31:24Z",
-      "updated_at": "2026-12-18T13:07:51Z",
+      "pushed_at": "2026-12-27T03:05:28Z",
+      "updated_at": "2026-12-27T15:51:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -60,10 +60,10 @@
         "html_url": "https://github.com/keycloak"
       }
     },
-    "latestReleaseAt": "2026-12-15T15:53:20Z",
+    "latestReleaseAt": "2026-12-21T08:32:23Z",
     "homepage": "https://www.keycloak.org",
     "sync": {
-      "syncedAt": "2026-12-18T14:37:23.950Z",
+      "syncedAt": "2026-12-27T17:03:40.828Z",
       "source": "api"
     },
     "html": {
@@ -97,7 +97,7 @@
         "facts": {
           "repository": "arch",
           "package": "keycloak",
-          "version": "26.8.3",
+          "version": "26.8.4",
           "project": "keycloak",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -105,7 +105,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/keycloak/versions",
-          "fetchedAt": "2026-12-18T14:37:21.652Z"
+          "fetchedAt": "2026-12-27T17:03:38.120Z"
         }
       },
       {
@@ -116,7 +116,7 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "keycloak",
-          "version": "26.8.3",
+          "version": "26.8.4",
           "project": "keycloak",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -124,7 +124,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/keycloak/versions",
-          "fetchedAt": "2026-12-18T14:37:21.652Z"
+          "fetchedAt": "2026-12-27T17:03:38.120Z"
         }
       }
     ],

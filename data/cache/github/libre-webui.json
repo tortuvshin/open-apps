@@ -3,7 +3,7 @@
   "slug": "libre-webui",
   "repoUrl": "https://github.com/libre-webui/libre-webui",
   "source": "api",
-  "lastSuccessAt": "2026-12-18T14:37:36.841Z",
+  "lastSuccessAt": "2026-12-27T17:04:08.042Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:06.013Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "libre-webui/libre-webui",
-      "stargazers_count": 121,
-      "forks_count": 16,
+      "stargazers_count": 125,
+      "forks_count": 17,
       "open_issues_count": 2,
       "language": "TypeScript",
-      "pushed_at": "2026-12-14T09:10:46Z",
-      "updated_at": "2026-12-13T22:27:04Z",
+      "pushed_at": "2026-12-23T18:39:44Z",
+      "updated_at": "2026-12-26T06:16:49Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -77,10 +77,10 @@
         "html_url": "https://github.com/libre-webui"
       }
     },
-    "latestReleaseAt": "2026-12-11T17:02:16Z",
+    "latestReleaseAt": "2026-12-22T18:35:36Z",
     "homepage": "https://librewebui.org",
     "sync": {
-      "syncedAt": "2026-12-18T14:37:36.841Z",
+      "syncedAt": "2026-12-27T17:04:08.042Z",
       "source": "api"
     },
     "html": {
@@ -104,7 +104,61 @@
     ]
   },
   "candidates": {
-    "channels": [],
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "linux",
+        "label": "GitHub Releases",
+        "url": "https://github.com/libre-webui/libre-webui/releases/latest",
+        "facts": {
+          "tag": "v0.47.0",
+          "assets": [
+            "Libre-WebUI-Desktop-0.47.0-amd64.deb",
+            "Libre-WebUI-Desktop-0.47.0.AppImage"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/libre-webui/libre-webui/releases/tag/v0.47.0",
+          "fetchedAt": "2026-12-27T17:04:05.374Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/libre-webui/libre-webui/releases/latest",
+        "facts": {
+          "tag": "v0.47.0",
+          "assets": [
+            "Libre-WebUI-Desktop-0.47.0-mac-arm64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/libre-webui/libre-webui/releases/tag/v0.47.0",
+          "fetchedAt": "2026-12-27T17:04:05.374Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/libre-webui/libre-webui/releases/latest",
+        "facts": {
+          "tag": "v0.47.0",
+          "assets": [
+            "Libre-WebUI-Desktop-0.47.0.exe",
+            "Libre-WebUI-Desktop-Setup-0.47.0.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/libre-webui/libre-webui/releases/tag/v0.47.0",
+          "fetchedAt": "2026-12-27T17:04:05.374Z"
+        }
+      }
+    ],
     "logos": [
       {
         "url": "https://github.com/libre-webui/libre-webui/blob/1eef74012d958e51ec7afb26685eaf12cd228f28/frontend/public/icon-512.png",
