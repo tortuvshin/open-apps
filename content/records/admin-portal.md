@@ -6,7 +6,7 @@ category: finance
 stack: flutter
 summary: The Invoice Ninja app for running an invoicing business — quotes, invoices, recurring
   billing, payments, expenses, projects and time tracking — on iOS, Android, Windows, macOS, Linux
-  and the web. It ships through the Microsoft Store, Mac App Store, Snap, Flatpak and F-Droid, and
+  and the web. It ships through the Microsoft Store, Mac App Store, Snap and Flatpak, and
   pairs with the most permissive self-host open-core line in the comparison set. It is one Flutter
   client built on Redux, under the OSI-approved Attribution Assurance License, which the README
   never mentions.
@@ -26,7 +26,6 @@ links:
   backend: https://github.com/invoiceninja/invoiceninja
   website: https://invoiceninja.com
   selfHost: https://www.invoiceninja.org
-  fDroid: https://f-droid.org/en/packages/com.invoiceninja.app/
   flutterHub: https://github.com/invoiceninja/flutter
 distribution:
   channels:
@@ -44,11 +43,6 @@ distribution:
       platform: android
       label: Google Play
       url: https://play.google.com/store/apps/details?id=com.invoiceninja.app
-      verified: true
-    - type: fdroid
-      platform: android
-      label: F-Droid
-      url: https://f-droid.org/en/packages/com.invoiceninja.app/
       verified: true
     - type: microsoft-store
       platform: windows
@@ -87,8 +81,7 @@ caveats:
   - The Flutter client is under the OSI-approved Attribution Assurance License, which requires a
     visible Invoice Ninja credit; the Laravel backend is source-available under the Elastic
     License 2.0, not OSI-open.
-  - The admin-portal README is silent on its license, and the F-Droid build carries a "Non-Free
-    Network Services" anti-feature warning.
+  - The admin-portal README is silent on its license, and the app is no longer available on F-Droid.
   - The Flutter Linux desktop client has a long-standing memory leak (upstream
     flutter/flutter#73402) that the maintainers defer rather than rewrite; community recommends the
     web client on Linux.
@@ -139,7 +132,7 @@ quality does not match the marketing.
 ## The whole money lifecycle, on six platforms
 
 One Flutter codebase ships the admin portal to iOS, Android, macOS, Windows, Linux (Snap and
-Flatpak), F-Droid, and web. The Flutter client wraps the full Invoice Ninja v5 surface — quotes,
+Flatpak), and web. The Flutter client wraps the full Invoice Ninja v5 surface — quotes,
 invoices, recurring invoices, credits, purchase orders, payments (Stripe, PayPal, Square,
 GoCardless), expenses, vendors, projects, time tracking, Kanban task boards, e-invoicing in
 twenty-plus regional formats (EN16931, PEPPOL, XInvoice, FatturaPA, Facturae, VERIFACTU,
@@ -166,8 +159,8 @@ license)" — copyright 2021 Hillel Coren — which requires prominent runtime a
 prohibits trademark use of "Invoice Ninja" without written permission. The Attribution
 Assurance License is OSI-approved, but its attribution terms are materially different from the
 BSD/MIT/Apache the casual reader might assume from "adapted from BSD," and
-the project's own README is silent on which license applies. F-Droid lists the build under
-"Attribution" with a "Non-Free Network Services" anti-feature warning; the iOS App Store and the
+the project's own README is silent on which license applies. F-Droid, which no longer carries
+the app, listed the build under "Attribution" with a "Non-Free Network Services" anti-feature warning; the iOS App Store and the
 official site describe the app variously as "100% free" or "100% source-available."
 
 In practice, this means you can run your business on Invoice Ninja indefinitely, fork and modify
