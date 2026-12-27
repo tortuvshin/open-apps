@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "slug": "superagent",
+  "repoUrl": "https://github.com/pungme/superagent-desktop",
+  "source": "api",
+  "lastSuccessAt": "2026-12-27T09:52:37.607Z",
+  "partialFailures": [],
+  "sourceDescription": "Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an iPhone app. No API key.",
+  "github": {
+    "repository": {
+      "full_name": "pungme/superagent-desktop",
+      "stargazers_count": 41,
+      "forks_count": 7,
+      "open_issues_count": 3,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27T09:42:41Z",
+      "updated_at": "2026-12-19T16:09:25Z",
+      "created_at": "2026-07-28T15:40:53Z",
+      "owner": {
+        "login": "pungme",
+        "type": "User",
+        "html_url": "https://github.com/pungme"
+      },
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT"
+      },
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-coding-assistant",
+        "antigravity",
+        "browser-automation",
+        "claude",
+        "claude-code",
+        "claude-code-gui",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "ios-simulator",
+        "local-first",
+        "macos",
+        "macos-app",
+        "mcp",
+        "openai-codex"
+      ]
+    },
+    "latestReleaseAt": "2026-12-20T09:46:34Z",
+    "homepage": "https://superagent.computer",
+    "sync": {
+      "syncedAt": "2026-12-27T09:52:37.607Z",
+      "source": "api"
+    }
+  },
+  "health": {
+    "status": "active",
+    "maturity": "useful",
+    "tier": "experimental",
+    "visibility": "keep",
+    "cleanupCandidate": false,
+    "staleReason": null,
+    "confidence": "high",
+    "reasons": [
+      "Pushed to within the last 6 months",
+      "Recent release found",
+      "Clear license found"
+    ]
+  },
+  "candidates": {
+    "channels": [
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/pungme/superagent-desktop/releases/latest",
+        "facts": {
+          "tag": "v2.1.36",
+          "assets": [
+            "SuperAgent.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/pungme/superagent-desktop/releases/tag/v2.1.36",
+          "fetchedAt": "2026-12-27T09:52:35.321Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "windows",
+        "label": "GitHub Releases",
+        "url": "https://github.com/pungme/superagent-desktop/releases/latest",
+        "facts": {
+          "tag": "v2.1.36",
+          "assets": [
+            "SuperAgent-Setup.exe"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/pungme/superagent-desktop/releases/tag/v2.1.36",
+          "fetchedAt": "2026-12-27T09:52:35.321Z"
+        }
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://github.com/pungme/superagent-desktop/blob/835c06e93f5fb52938ee0d610b000f35de6d9865/app/resources/icon.png",
+        "path": "app/resources/icon.png",
+        "blobSha": "bd1baf72fc3c319521a5cd505cc40c3946102b1f",
+        "format": "png",
+        "bytes": 68635,
+        "width": 1024,
+        "height": 1024,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/pungme/superagent-desktop/blob/835c06e93f5fb52938ee0d610b000f35de6d9865/app/resources/icon.png",
+          "fetchedAt": "2026-12-27T09:52:35.321Z"
+        }
+      }
+    ],
+    "screenshots": []
+  }
+}

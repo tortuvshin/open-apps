@@ -3,13 +3,8 @@
   "slug": "brethap",
   "repoUrl": "https://github.com/jithware/brethap",
   "source": "api",
-  "lastSuccessAt": "2026-12-04T13:33:05.017Z",
+  "lastSuccessAt": "2026-12-27T09:56:12.682Z",
   "partialFailures": [
-    {
-      "at": "2026-09-28T17:09:19.379Z",
-      "source": "candidates",
-      "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
-    },
     {
       "at": "2026-09-28T17:33:25.223Z",
       "source": "candidates",
@@ -29,17 +24,22 @@
       "at": "2026-09-30T16:14:21.943Z",
       "source": "candidates",
       "reason": "repology: repology.org skipped for this run (2 network errors, last: fetch failed (ECONNREFUSED))"
+    },
+    {
+      "at": "2026-12-27T09:56:12.682Z",
+      "source": "candidates",
+      "reason": "fdroid: The operation was aborted due to timeout"
     }
   ],
   "github": {
     "repository": {
       "full_name": "jithware/brethap",
-      "stargazers_count": 88,
+      "stargazers_count": 89,
       "forks_count": 17,
       "open_issues_count": 0,
       "language": "Dart",
       "pushed_at": "2026-10-08T17:19:00Z",
-      "updated_at": "2026-11-20T19:01:50Z",
+      "updated_at": "2026-12-23T11:20:06Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -58,7 +58,7 @@
     "latestReleaseAt": "2026-10-08T17:17:12Z",
     "homepage": "https://jithware.github.io/brethap",
     "sync": {
-      "syncedAt": "2026-12-04T13:33:05.017Z",
+      "syncedAt": "2026-12-27T09:56:12.682Z",
       "source": "api"
     }
   },
