@@ -182,6 +182,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Developer Tools
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI + GitHub Action packaging Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (MIT). ([Source](https://github.com/z99wE/BloodKit))
 - [9RouterX](https://openappscout.com/apps/9routerx/) - Single-binary Go LLM gateway with an embedded dashboard for multi-provider routing, automatic fallback, and token savings. ([Source](https://github.com/yanstd888/9routerx))
 - [AEGIS](https://openappscout.com/apps/aegis/) - Monitor local AI-agent processes, configured file activity and TCP endpoints on Windows. ([Source](https://github.com/antropos17/Aegis))
 - [AgentConnect](https://openappscout.com/apps/agentconnect/) - Self-hosted AI agents that work alongside your team in Slack, Discord, GitHub and Linear. ([Source](https://github.com/agentconnect-md/agentconnect))
