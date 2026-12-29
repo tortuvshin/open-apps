@@ -30,13 +30,12 @@ whyListed:
 caveats:
   - Young project (first release October 2026), listed as an exception to the 50-star guideline because it is a polished native viewer with regular releases and separate Apple silicon and Intel builds.
   - Requires macOS 12 or later and a DMG for your Mac's architecture.
-  - Current downloads are ad-hoc signed and lack Apple notarization.
 seo:
   index: false
   title: "LumaView: Open Source Image Viewer for Mac"
   description: LumaView is a native, MIT-licensed image viewer for macOS for browsing folders with the keyboard, checking EXIF data, playing animations and reading PDFs.
 addedAt: 2026-11-30
-updatedAt: 2026-12-03
+updatedAt: 2026-12-29
 submittedBy: ixiehao
 ---
 
@@ -51,4 +50,5 @@ document display in a native Swift macOS app. The project includes
 
 [Current DMGs](https://github.com/ixiehao/LumaView/releases/latest) are split
 between Apple silicon and Intel. Both require macOS 12 or later. The packages
-are not Apple-notarized, and the README covers first launch.
+are signed with Developer ID and notarized by Apple, with SHA-256 checksums.
+The README explains installation and first launch.
