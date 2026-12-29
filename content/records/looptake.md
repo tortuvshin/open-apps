@@ -40,14 +40,6 @@ caveats:
   - Cloud models read their inputs by URL, so a server that uses them needs a storage bucket that the internet can reach, such as Cloudflare R2 or Backblaze B2.
   - Contributions need a signed Contributor License Agreement.
   - The hosted version, Looptake Cloud, has a Free plan with a watermark and paid plans.
-relations:
-  - type: alternative-to
-    to: higgsfield
-    evidence:
-      type: self-described
-      url: https://github.com/loruorg/looptake
-      quote: "Open-source AI video studio with every Higgsfield feature"
-      checkedAt: 2026-12-29
 seo:
   index: false
   title: "Looptake: Open Source AI Video Studio"
