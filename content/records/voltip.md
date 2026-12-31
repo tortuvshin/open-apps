@@ -3,7 +3,7 @@ name: Voltip
 repoUrl: https://github.com/sunerpy/voltip
 category: productivity
 stack: tauri
-description: An AGPL-3.0 push-to-talk dictation app for Windows, macOS, Linux and Android that types speech at the cursor, recognised on-device or by a cloud service.
+description: An AGPL-3.0 voice dictation app for Windows, macOS, Linux and Android that types speech at the cursor, recognised on-device or by a cloud service.
 platforms:
   - windows
   - macos
@@ -29,15 +29,16 @@ caveats:
   - The Windows installer is not code-signed and the macOS app is not notarized.
   - A pure Wayland session has no global hotkey; bind a compositor shortcut to Voltip's toggle command instead.
 seo:
-  title: "Voltip: Push-to-Talk Voice Typing"
-  description: Voltip is an AGPL-3.0 push-to-talk dictation app for Windows, macOS, Linux and Android
-    that types at the cursor, with on-device or cloud recognition.
+  title: "Voltip: Open Source Voice Typing"
+  description: Voltip is an AGPL-3.0 voice dictation app for Windows, macOS, Linux and Android
+    that types at the cursor; desktop recognition can run offline.
 addedAt: 2026-10-22
-updatedAt: 2026-12-03
+updatedAt: 2026-12-31
 submittedBy: sunerpy
 ---
-Voltip records while a hotkey is held, recognises the speech and inserts the
-text at the cursor of the focused app. Recognition runs on the computer, with
+On desktop, press a shortcut to start dictation and press it again to stop;
+hold-to-talk is also available. Voltip inserts the recognised text at the cursor
+of the focused app. Recognition runs on the computer, with
 Qwen3-ASR 0.6B or 1.7B through transcribe.cpp (Vulkan on Windows and Linux,
 Metal on macOS, the CPU otherwise) or SenseVoice and Paraformer through
 sherpa-onnx, or through a cloud provider such as OpenAI, Groq, SiliconFlow,
