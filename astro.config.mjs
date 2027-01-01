@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: MIT
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
+import vibegarden from 'vibegarden/vite';
 import groveAstro from '@grove-dev/astro';
 import { loadConfig } from '@grove-dev/core';
 
@@ -18,7 +19,7 @@ export default defineConfig({
   trailingSlash: 'ignore',
   integrations: [groveAstro()],
   vite: {
-    plugins: [tailwindcss()],
+    plugins: [tailwindcss(), vibegarden()],
   },
   build: {
     format: 'directory',
