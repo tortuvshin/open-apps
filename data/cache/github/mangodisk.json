@@ -3,7 +3,7 @@
   "slug": "mangodisk",
   "repoUrl": "https://github.com/harry0703/MangoDisk",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:38:36.218Z",
+  "lastSuccessAt": "2027-01-02T09:56:58.175Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:28.082Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "harry0703/MangoDisk",
-      "stargazers_count": 7525,
-      "forks_count": 525,
-      "open_issues_count": 24,
+      "stargazers_count": 8446,
+      "forks_count": 559,
+      "open_issues_count": 28,
       "language": "Rust",
-      "pushed_at": "2026-12-19T13:42:21Z",
-      "updated_at": "2026-12-23T09:36:03Z",
+      "pushed_at": "2026-12-26T09:41:44Z",
+      "updated_at": "2027-01-02T09:52:13Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -77,10 +77,10 @@
         "html_url": "https://github.com/harry0703"
       }
     },
-    "latestReleaseAt": "2026-12-19T13:43:14Z",
+    "latestReleaseAt": "2026-12-26T09:43:16Z",
     "homepage": "https://mangodisk.app",
     "sync": {
-      "syncedAt": "2026-12-23T09:38:36.218Z",
+      "syncedAt": "2027-01-02T09:56:58.175Z",
       "source": "api"
     },
     "html": {
@@ -112,18 +112,18 @@
         "label": "GitHub Releases",
         "url": "https://github.com/harry0703/MangoDisk/releases/latest",
         "facts": {
-          "tag": "v3.0.2",
+          "tag": "v3.0.3",
           "assets": [
-            "MangoDisk-3.0.2-linux-arm64.AppImage",
-            "MangoDisk-3.0.2-linux-arm64.deb",
-            "MangoDisk-3.0.2-linux-x64.AppImage",
-            "MangoDisk-3.0.2-linux-x64.deb"
+            "MangoDisk-3.0.3-linux-arm64.AppImage",
+            "MangoDisk-3.0.3-linux-arm64.deb",
+            "MangoDisk-3.0.3-linux-x64.AppImage",
+            "MangoDisk-3.0.3-linux-x64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.2",
-          "fetchedAt": "2026-12-23T09:38:33.532Z"
+          "url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.3",
+          "fetchedAt": "2027-01-02T09:56:57.250Z"
         }
       },
       {
@@ -132,15 +132,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/harry0703/MangoDisk/releases/latest",
         "facts": {
-          "tag": "v3.0.2",
+          "tag": "v3.0.3",
           "assets": [
-            "MangoDisk-3.0.2-macos.dmg"
+            "MangoDisk-3.0.3-macos.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.2",
-          "fetchedAt": "2026-12-23T09:38:33.532Z"
+          "url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.3",
+          "fetchedAt": "2027-01-02T09:56:57.250Z"
         }
       },
       {
@@ -149,17 +149,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/harry0703/MangoDisk/releases/latest",
         "facts": {
-          "tag": "v3.0.2",
+          "tag": "v3.0.3",
           "assets": [
-            "MangoDisk-3.0.2-windows-cli.exe",
-            "MangoDisk-3.0.2-windows-portable.exe",
-            "MangoDisk-3.0.2-windows.exe"
+            "MangoDisk-3.0.3-windows-cli.exe",
+            "MangoDisk-3.0.3-windows-portable.exe",
+            "MangoDisk-3.0.3-windows.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.2",
-          "fetchedAt": "2026-12-23T09:38:33.532Z"
+          "url": "https://github.com/harry0703/MangoDisk/releases/tag/v3.0.3",
+          "fetchedAt": "2027-01-02T09:56:57.250Z"
         }
       },
       {
@@ -170,7 +170,7 @@
         "facts": {
           "repository": "aur",
           "package": "mangodisk-bin",
-          "version": "3.0.2",
+          "version": "3.0.3",
           "project": "mangodisk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -178,7 +178,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/mangodisk/versions",
-          "fetchedAt": "2026-12-23T09:38:33.532Z"
+          "fetchedAt": "2027-01-02T09:56:57.250Z"
         }
       },
       {
@@ -189,7 +189,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "mangodisk",
-          "version": "3.0.2",
+          "version": "3.0.3",
           "project": "mangodisk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -197,7 +197,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/mangodisk/versions",
-          "fetchedAt": "2026-12-23T09:38:33.532Z"
+          "fetchedAt": "2027-01-02T09:56:57.250Z"
         }
       },
       {
@@ -208,7 +208,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "mangodisk",
-          "version": "3.0.2",
+          "version": "3.0.3",
           "project": "mangodisk",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -216,7 +216,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/mangodisk/versions",
-          "fetchedAt": "2026-12-23T09:38:33.532Z"
+          "fetchedAt": "2027-01-02T09:56:57.250Z"
         }
       }
     ],

@@ -3,7 +3,7 @@
   "slug": "myagents",
   "repoUrl": "https://github.com/hAcKlyc/MyAgents",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:40:07.160Z",
+  "lastSuccessAt": "2027-01-02T09:57:26.310Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:48:52.143Z",
@@ -34,17 +34,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:40:07.160Z",
+      "syncedAt": "2027-01-02T09:57:26.310Z",
       "source": "api"
     },
     "repository": {
       "full_name": "hAcKlyc/MyAgents",
-      "stargazers_count": 607,
-      "forks_count": 97,
-      "open_issues_count": 51,
+      "stargazers_count": 620,
+      "forks_count": 102,
+      "open_issues_count": 45,
       "language": "TypeScript",
-      "pushed_at": "2026-12-20T07:38:44Z",
-      "updated_at": "2026-12-23T09:07:13Z",
+      "pushed_at": "2026-12-31T17:25:14Z",
+      "updated_at": "2027-01-02T00:36:05Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -81,7 +81,7 @@
         "html_url": "https://github.com/hAcKlyc"
       }
     },
-    "latestReleaseAt": "2026-12-20T07:38:59Z",
+    "latestReleaseAt": "2026-12-31T17:25:20Z",
     "homepage": "https://myagents.io"
   },
   "health": {
@@ -107,16 +107,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/hAcKlyc/MyAgents/releases/latest",
         "facts": {
-          "tag": "v0.6.3",
+          "tag": "v0.6.6",
           "assets": [
-            "MyAgents_0.6.3_aarch64.dmg",
-            "MyAgents_0.6.3_x64.dmg"
+            "MyAgents_0.6.6_aarch64.dmg",
+            "MyAgents_0.6.6_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.3",
-          "fetchedAt": "2026-12-23T09:40:04.163Z"
+          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.6",
+          "fetchedAt": "2027-01-02T09:57:25.382Z"
         }
       },
       {
@@ -125,15 +125,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/hAcKlyc/MyAgents/releases/latest",
         "facts": {
-          "tag": "v0.6.3",
+          "tag": "v0.6.6",
           "assets": [
-            "MyAgents_0.6.3_x64-setup.exe"
+            "MyAgents_0.6.6_x64-setup.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.3",
-          "fetchedAt": "2026-12-23T09:40:04.163Z"
+          "url": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.6",
+          "fetchedAt": "2027-01-02T09:57:25.382Z"
         }
       },
       {
@@ -144,7 +144,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "myagents",
-          "version": "0.6.3",
+          "version": "0.6.6",
           "project": "myagents",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -152,7 +152,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/myagents/versions",
-          "fetchedAt": "2026-12-23T09:40:04.163Z"
+          "fetchedAt": "2027-01-02T09:57:25.382Z"
         }
       }
     ],

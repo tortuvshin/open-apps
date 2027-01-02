@@ -3,7 +3,7 @@
   "slug": "openwork",
   "repoUrl": "https://github.com/different-ai/openwork",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:41:26.743Z",
+  "lastSuccessAt": "2027-01-02T09:58:00.647Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:47.787Z",
@@ -31,16 +31,16 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "The open-source alternative to Claude Cowork (powered by opencode)",
+  "sourceDescription": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
   "github": {
     "repository": {
       "full_name": "different-ai/openwork",
-      "stargazers_count": 24861,
-      "forks_count": 2556,
-      "open_issues_count": 473,
+      "stargazers_count": 24967,
+      "forks_count": 2573,
+      "open_issues_count": 445,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T09:41:21Z",
-      "updated_at": "2026-12-23T09:16:35Z",
+      "pushed_at": "2027-01-02T09:39:32Z",
+      "updated_at": "2027-01-02T09:31:13Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -71,10 +71,10 @@
         "html_url": "https://github.com/different-ai"
       }
     },
-    "latestReleaseAt": "2026-12-23T00:39:24Z",
+    "latestReleaseAt": "2026-12-31T02:00:42Z",
     "homepage": "https://openworklabs.com",
     "sync": {
-      "syncedAt": "2026-12-23T09:41:26.743Z",
+      "syncedAt": "2027-01-02T09:58:00.647Z",
       "source": "api"
     },
     "html": {
@@ -106,20 +106,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/different-ai/openwork/releases/latest",
         "facts": {
-          "tag": "v0.18.83",
+          "tag": "v0.18.85",
           "assets": [
-            "openwork-cloud-linux-arm64-0.18.83.AppImage",
-            "openwork-cloud-linux-x86_64-0.18.83.AppImage",
-            "openwork-enterprise-linux-arm64-0.18.83.AppImage",
-            "openwork-enterprise-linux-x86_64-0.18.83.AppImage",
-            "openwork-linux-arm64-0.18.83.AppImage",
-            "openwork-linux-x86_64-0.18.83.AppImage"
+            "openwork-cloud-linux-arm64-0.18.85.AppImage",
+            "openwork-cloud-linux-x86_64-0.18.85.AppImage",
+            "openwork-enterprise-linux-arm64-0.18.85.AppImage",
+            "openwork-enterprise-linux-x86_64-0.18.85.AppImage",
+            "openwork-linux-arm64-0.18.85.AppImage",
+            "openwork-linux-x86_64-0.18.85.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.83",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.85",
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       },
       {
@@ -128,20 +128,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/different-ai/openwork/releases/latest",
         "facts": {
-          "tag": "v0.18.83",
+          "tag": "v0.18.85",
           "assets": [
-            "openwork-cloud-mac-arm64-0.18.83.dmg",
-            "openwork-cloud-mac-x64-0.18.83.dmg",
-            "openwork-enterprise-mac-arm64-0.18.83.dmg",
-            "openwork-enterprise-mac-x64-0.18.83.dmg",
-            "openwork-mac-arm64-0.18.83.dmg",
-            "openwork-mac-x64-0.18.83.dmg"
+            "openwork-cloud-mac-arm64-0.18.85.dmg",
+            "openwork-cloud-mac-x64-0.18.85.dmg",
+            "openwork-enterprise-mac-arm64-0.18.85.dmg",
+            "openwork-enterprise-mac-x64-0.18.85.dmg",
+            "openwork-mac-arm64-0.18.85.dmg",
+            "openwork-mac-x64-0.18.85.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.83",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.85",
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       },
       {
@@ -150,20 +150,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/different-ai/openwork/releases/latest",
         "facts": {
-          "tag": "v0.18.83",
+          "tag": "v0.18.85",
           "assets": [
-            "openwork-cloud-win-arm64-0.18.83.exe",
-            "openwork-cloud-win-x64-0.18.83.exe",
-            "openwork-enterprise-win-arm64-0.18.83.exe",
-            "openwork-enterprise-win-x64-0.18.83.exe",
-            "openwork-win-arm64-0.18.83.exe",
-            "openwork-win-x64-0.18.83.exe"
+            "openwork-cloud-win-arm64-0.18.85.exe",
+            "openwork-cloud-win-x64-0.18.85.exe",
+            "openwork-enterprise-win-arm64-0.18.85.exe",
+            "openwork-enterprise-win-x64-0.18.85.exe",
+            "openwork-win-arm64-0.18.85.exe",
+            "openwork-win-x64-0.18.85.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.83",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.85",
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       },
       {
@@ -174,7 +174,7 @@
         "facts": {
           "repository": "aur",
           "package": "openwork",
-          "version": "0.18.83",
+          "version": "0.18.85",
           "project": "openwork",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -182,7 +182,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openwork/versions",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       },
       {
@@ -193,7 +193,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "openwork",
-          "version": "0.18.83",
+          "version": "0.18.85",
           "project": "openwork",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -201,7 +201,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openwork/versions",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       },
       {
@@ -212,7 +212,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "openwork",
-          "version": "0.18.81",
+          "version": "0.18.83",
           "project": "openwork",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -220,7 +220,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openwork/versions",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       },
       {
@@ -231,7 +231,7 @@
         "facts": {
           "repository": "scoop",
           "package": "openwork",
-          "version": "0.18.83",
+          "version": "0.18.85",
           "project": "openwork",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -239,7 +239,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/openwork/versions",
-          "fetchedAt": "2026-12-23T09:41:23.926Z"
+          "fetchedAt": "2027-01-02T09:57:59.333Z"
         }
       }
     ],

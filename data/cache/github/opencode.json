@@ -3,7 +3,7 @@
   "slug": "opencode",
   "repoUrl": "https://github.com/anomalyco/opencode",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:40:50.574Z",
+  "lastSuccessAt": "2027-01-02T09:57:45.077Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:18.986Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "anomalyco/opencode",
-      "stargazers_count": 235467,
-      "forks_count": 32465,
-      "open_issues_count": 4682,
+      "stargazers_count": 238819,
+      "forks_count": 33163,
+      "open_issues_count": 3864,
       "language": "Rust",
-      "pushed_at": "2026-12-23T09:37:00Z",
-      "updated_at": "2026-12-23T09:35:56Z",
+      "pushed_at": "2027-01-02T09:54:57Z",
+      "updated_at": "2027-01-02T09:57:13Z",
       "archived": false,
       "disabled": false,
       "default_branch": "dev",
@@ -56,10 +56,10 @@
         "html_url": "https://github.com/anomalyco"
       }
     },
-    "latestReleaseAt": "2026-12-22T10:06:34Z",
+    "latestReleaseAt": "2026-12-29T08:51:22Z",
     "homepage": "https://opencode.ai",
     "sync": {
-      "syncedAt": "2026-12-23T09:40:50.574Z",
+      "syncedAt": "2027-01-02T09:57:45.077Z",
       "source": "api"
     },
     "html": {
@@ -106,7 +106,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/anomalyco/opencode/releases/latest",
         "facts": {
-          "tag": "v2.6.7",
+          "tag": "v2.7.0",
           "assets": [
             "opencode-desktop-linux-aarch64.rpm",
             "opencode-desktop-linux-amd64.deb",
@@ -118,8 +118,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -128,7 +128,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/anomalyco/opencode/releases/latest",
         "facts": {
-          "tag": "v2.6.7",
+          "tag": "v2.7.0",
           "assets": [
             "opencode-desktop-mac-arm64.dmg",
             "opencode-desktop-mac-x64.dmg"
@@ -136,8 +136,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -146,7 +146,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/anomalyco/opencode/releases/latest",
         "facts": {
-          "tag": "v2.6.7",
+          "tag": "v2.7.0",
           "assets": [
             "opencode-desktop-win-arm64.exe",
             "opencode-desktop-win-x64.exe"
@@ -154,8 +154,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -166,7 +166,7 @@
         "facts": {
           "repository": "aur",
           "package": "opencode-beta",
-          "version": "2.6.7",
+          "version": "2.7.0",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -174,26 +174,26 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
         "type": "package-manager",
         "platform": "linux",
         "label": "Arch Linux",
-        "url": "https://archlinux.org/packages/?q=opencode",
+        "url": "https://archlinux.org/packages/?q=opencode-desktop",
         "facts": {
           "repository": "arch",
-          "package": "opencode",
+          "package": "opencode-desktop",
           "version": "2.6.7",
           "project": "opencode",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -204,7 +204,7 @@
         "facts": {
           "repository": "nix_unstable",
           "package": "opencode",
-          "version": "2.5.1",
+          "version": "2.6.7",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -212,7 +212,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -242,7 +242,7 @@
         "facts": {
           "repository": "homebrew_casks",
           "package": "opencode-desktop",
-          "version": "2.6.7",
+          "version": "2.7.0",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -250,7 +250,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -261,7 +261,7 @@
         "facts": {
           "repository": "chocolatey",
           "package": "opencode",
-          "version": "2.6.6",
+          "version": "2.6.7",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": false
@@ -269,7 +269,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       },
       {
@@ -280,7 +280,7 @@
         "facts": {
           "repository": "scoop",
           "package": "opencode",
-          "version": "2.6.7",
+          "version": "2.7.0",
           "project": "opencode",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -288,7 +288,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/opencode/versions",
-          "fetchedAt": "2026-12-23T09:40:47.455Z"
+          "fetchedAt": "2027-01-02T09:57:43.469Z"
         }
       }
     ],

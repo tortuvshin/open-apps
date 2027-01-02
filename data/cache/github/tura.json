@@ -3,7 +3,7 @@
   "slug": "tura",
   "repoUrl": "https://github.com/Tura-AI/tura",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:44:34.266Z",
+  "lastSuccessAt": "2027-01-02T09:59:20.722Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:31.590Z",
@@ -101,8 +101,8 @@
       "releases_url": "https://api.github.com/repos/Tura-AI/tura/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Tura-AI/tura/deployments",
       "created_at": "2026-07-06T13:58:44Z",
-      "updated_at": "2026-12-20T14:34:16Z",
-      "pushed_at": "2026-10-07T03:43:32Z",
+      "updated_at": "2026-12-30T10:45:20Z",
+      "pushed_at": "2026-12-28T04:38:22Z",
       "git_url": "git://github.com/Tura-AI/tura.git",
       "ssh_url": "git@github.com:Tura-AI/tura.git",
       "clone_url": "https://github.com/Tura-AI/tura.git",
@@ -118,7 +118,7 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 37,
+      "forks_count": 38,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -185,7 +185,7 @@
       "subscribers_count": 4
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:44:34.266Z",
+      "syncedAt": "2027-01-02T09:59:20.722Z",
       "source": "api"
     },
     "languages": {
@@ -235,7 +235,7 @@
       "language": null,
       "topics": []
     },
-    "latestReleaseAt": "2026-08-16T23:34:50Z",
+    "latestReleaseAt": "2026-12-28T04:02:01Z",
     "homepage": "https://turaai.net/"
   },
   "health": {
@@ -261,17 +261,17 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Tura-AI/tura/releases/latest",
         "facts": {
-          "tag": "v0.1.37",
+          "tag": "v0.1.38",
           "assets": [
-            "tura-gui-only-v0.1.37-linux-x64.AppImage",
-            "tura-gui-only-v0.1.37-linux-x64.deb",
-            "tura-gui-only-v0.1.37-linux-x64.rpm"
+            "tura-gui-only-v0.1.38-linux-x64.AppImage",
+            "tura-gui-only-v0.1.38-linux-x64.deb",
+            "tura-gui-only-v0.1.38-linux-x64.rpm"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Tura-AI/tura/releases/tag/v0.1.37",
-          "fetchedAt": "2026-09-26T14:40:56.285Z"
+          "url": "https://github.com/Tura-AI/tura/releases/tag/v0.1.38",
+          "fetchedAt": "2027-01-02T09:59:19.757Z"
         }
       },
       {
@@ -280,16 +280,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Tura-AI/tura/releases/latest",
         "facts": {
-          "tag": "v0.1.37",
+          "tag": "v0.1.38",
           "assets": [
-            "tura-gui-only-v0.1.37-macos-arm64.dmg",
-            "tura-gui-only-v0.1.37-macos-x64.dmg"
+            "tura-gui-only-v0.1.38-macos-arm64.dmg",
+            "tura-gui-only-v0.1.38-macos-x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Tura-AI/tura/releases/tag/v0.1.37",
-          "fetchedAt": "2026-09-26T14:40:56.285Z"
+          "url": "https://github.com/Tura-AI/tura/releases/tag/v0.1.38",
+          "fetchedAt": "2027-01-02T09:59:19.757Z"
         }
       },
       {
@@ -298,16 +298,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Tura-AI/tura/releases/latest",
         "facts": {
-          "tag": "v0.1.37",
+          "tag": "v0.1.38",
           "assets": [
-            "tura-gui-only-v0.1.37-windows-x64-setup.exe",
-            "tura-gui-only-v0.1.37-windows-x64.msi"
+            "tura-gui-only-v0.1.38-windows-x64-setup.exe",
+            "tura-gui-only-v0.1.38-windows-x64.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Tura-AI/tura/releases/tag/v0.1.37",
-          "fetchedAt": "2026-09-26T14:40:56.285Z"
+          "url": "https://github.com/Tura-AI/tura/releases/tag/v0.1.38",
+          "fetchedAt": "2027-01-02T09:59:19.757Z"
         }
       },
       {
@@ -318,7 +318,7 @@
         "facts": {
           "repository": "scoop",
           "package": "tura",
-          "version": "0.1.37",
+          "version": "0.1.38",
           "project": "tura",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -326,7 +326,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/tura/versions",
-          "fetchedAt": "2026-12-01T18:29:55.122Z"
+          "fetchedAt": "2027-01-02T09:59:19.757Z"
         }
       }
     ],
