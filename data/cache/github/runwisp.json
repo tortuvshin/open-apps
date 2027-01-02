@@ -3,7 +3,7 @@
   "slug": "runwisp",
   "repoUrl": "https://github.com/runwisp/runwisp",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:43:16.747Z",
+  "lastSuccessAt": "2027-01-02T09:58:44.294Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:44.795Z",
@@ -30,12 +30,12 @@
   "github": {
     "repository": {
       "full_name": "runwisp/runwisp",
-      "stargazers_count": 125,
-      "forks_count": 10,
-      "open_issues_count": 5,
+      "stargazers_count": 131,
+      "forks_count": 12,
+      "open_issues_count": 4,
       "language": "Go",
-      "pushed_at": "2026-12-23T04:14:58Z",
-      "updated_at": "2026-12-22T16:13:14Z",
+      "pushed_at": "2027-01-02T00:05:52Z",
+      "updated_at": "2026-12-31T09:32:38Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -72,10 +72,10 @@
         "html_url": "https://github.com/runwisp"
       }
     },
-    "latestReleaseAt": "2026-12-15T14:14:16Z",
+    "latestReleaseAt": "2027-01-01T16:19:47Z",
     "homepage": "https://runwisp.com/",
     "sync": {
-      "syncedAt": "2026-12-23T09:43:16.747Z",
+      "syncedAt": "2027-01-02T09:58:44.294Z",
       "source": "api"
     },
     "html": {
@@ -106,7 +106,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/runwisp/runwisp/releases/latest",
         "facts": {
-          "tag": "v1.14.0",
+          "tag": "v1.16.0",
           "assets": [
             "runwisp-linux-arm64.deb",
             "runwisp-linux-arm64.rpm",
@@ -116,8 +116,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/runwisp/runwisp/releases/tag/v1.14.0",
-          "fetchedAt": "2026-12-23T09:43:14.751Z"
+          "url": "https://github.com/runwisp/runwisp/releases/tag/v1.16.0",
+          "fetchedAt": "2027-01-02T09:58:43.320Z"
         }
       },
       {
@@ -128,15 +128,15 @@
         "facts": {
           "repository": "aur",
           "package": "runwisp-bin",
-          "version": "1.14.0",
+          "version": "1.15.0",
           "project": "runwisp",
           "match": "project-name",
-          "versionMatchesRelease": true
+          "versionMatchesRelease": false
         },
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/runwisp/versions",
-          "fetchedAt": "2026-12-23T09:43:14.751Z"
+          "fetchedAt": "2027-01-02T09:58:43.320Z"
         }
       }
     ],

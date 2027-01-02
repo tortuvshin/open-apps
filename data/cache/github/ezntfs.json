@@ -3,18 +3,18 @@
   "slug": "ezntfs",
   "repoUrl": "https://github.com/ixiehao/ezNTFS",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:37:36.923Z",
+  "lastSuccessAt": "2027-01-02T09:56:37.649Z",
   "partialFailures": [],
   "sourceDescription": "Read and write external NTFS disks on macOS with per-drive auto mount, verified copying, and safe ejection.",
   "github": {
     "repository": {
       "full_name": "ixiehao/ezNTFS",
-      "stargazers_count": 479,
-      "forks_count": 13,
-      "open_issues_count": 0,
+      "stargazers_count": 549,
+      "forks_count": 17,
+      "open_issues_count": 1,
       "language": "Swift",
-      "pushed_at": "2026-12-23T06:38:45Z",
-      "updated_at": "2026-12-23T09:18:27Z",
+      "pushed_at": "2027-01-01T18:20:11Z",
+      "updated_at": "2027-01-01T11:16:16Z",
       "created_at": "2026-11-21T00:24:52Z",
       "owner": {
         "login": "ixiehao",
@@ -35,23 +35,24 @@
         "swiftui"
       ]
     },
-    "latestReleaseAt": "2026-12-22T13:02:25Z",
+    "latestReleaseAt": "2026-12-31T03:30:22Z",
     "homepage": "https://ixiehao.github.io/ezNTFS/",
     "sync": {
-      "syncedAt": "2026-12-23T09:37:36.923Z",
+      "syncedAt": "2027-01-02T09:56:37.649Z",
       "source": "api"
     }
   },
   "health": {
-    "status": "active",
-    "maturity": "useful",
-    "tier": "listed",
+    "status": "mature",
+    "maturity": "mature",
+    "tier": "curated",
     "visibility": "keep",
     "cleanupCandidate": false,
     "staleReason": null,
     "confidence": "high",
     "reasons": [
       "Pushed to within the last 6 months",
+      "Strong adoption with maintenance signals",
       "Recent release found",
       "Clear license found"
     ]
@@ -64,16 +65,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ixiehao/ezNTFS/releases/latest",
         "facts": {
-          "tag": "v0.5.12",
+          "tag": "v1.0.1",
           "assets": [
-            "ezNTFS-0.5.12-Mac-AppleSilicon.pkg",
-            "ezNTFS-0.5.12-Mac-Intel-Monterey.pkg"
+            "ezNTFS-1.0.1-Mac-AppleSilicon.pkg",
+            "ezNTFS-1.0.1-Mac-Intel-Monterey.pkg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ixiehao/ezNTFS/releases/tag/v0.5.12",
-          "fetchedAt": "2026-12-23T09:37:34.168Z"
+          "url": "https://github.com/ixiehao/ezNTFS/releases/tag/v1.0.1",
+          "fetchedAt": "2027-01-02T09:56:36.680Z"
         }
       }
     ],

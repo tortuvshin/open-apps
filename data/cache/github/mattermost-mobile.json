@@ -3,7 +3,7 @@
   "slug": "mattermost-mobile",
   "repoUrl": "https://github.com/mattermost/mattermost-mobile",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:39:02.310Z",
+  "lastSuccessAt": "2027-01-02T09:57:03.928Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:40.341Z",
@@ -101,15 +101,15 @@
       "releases_url": "https://api.github.com/repos/mattermost/mattermost-mobile/releases{/id}",
       "deployments_url": "https://api.github.com/repos/mattermost/mattermost-mobile/deployments",
       "created_at": "2016-10-07T16:52:32Z",
-      "updated_at": "2026-12-20T02:42:27Z",
-      "pushed_at": "2026-12-23T04:41:36Z",
+      "updated_at": "2027-01-01T14:49:09Z",
+      "pushed_at": "2027-01-01T09:04:47Z",
       "git_url": "git://github.com/mattermost/mattermost-mobile.git",
       "ssh_url": "git@github.com:mattermost/mattermost-mobile.git",
       "clone_url": "https://github.com/mattermost/mattermost-mobile.git",
       "svn_url": "https://github.com/mattermost/mattermost-mobile",
       "homepage": "https://about.mattermost.com/",
       "size": 188960,
-      "stargazers_count": 2753,
+      "stargazers_count": 2756,
       "watchers_count": 2699,
       "language": "TypeScript",
       "has_issues": true,
@@ -118,11 +118,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 1719,
+      "forks_count": 1731,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 382,
+      "open_issues_count": 390,
       "license": {
         "spdx_id": "Apache-2.0",
         "name": "Apache-2.0"
@@ -219,7 +219,7 @@
       "openPullRequests": 88
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:39:02.310Z",
+      "syncedAt": "2027-01-02T09:57:03.928Z",
       "source": "api"
     },
     "html": {
@@ -254,14 +254,14 @@
         "url": "https://f-droid.org/packages/com.mattermost.rnbeta/",
         "facts": {
           "appId": "com.mattermost.rnbeta",
-          "suggestedVersionCode": 84704,
-          "evidence": "https://github.com/mattermost/mattermost-mobile/blob/2b393855ad03b3ebf1527b0f8431e33a534e98c4/android/app/build.gradle",
+          "suggestedVersionCode": 85004,
+          "evidence": "https://github.com/mattermost/mattermost-mobile/blob/cefb198d7d36a0abc4d288ee4209a134ada6b40d/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.mattermost.rnbeta",
-          "fetchedAt": "2026-12-23T09:38:45.477Z"
+          "fetchedAt": "2027-01-02T09:57:02.707Z"
         }
       }
     ],

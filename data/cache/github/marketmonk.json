@@ -3,7 +3,7 @@
   "slug": "marketmonk",
   "repoUrl": "https://github.com/brandonp2412/MarketMonk",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:38:41.544Z",
+  "lastSuccessAt": "2027-01-02T09:57:00.263Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:31.228Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:38:41.544Z",
+      "syncedAt": "2027-01-02T09:57:00.263Z",
       "source": "api"
     },
     "repository": {
       "full_name": "brandonp2412/MarketMonk",
       "stargazers_count": 73,
       "forks_count": 6,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "language": "Dart",
-      "pushed_at": "2026-12-23T00:32:03Z",
-      "updated_at": "2026-12-14T20:19:41Z",
+      "pushed_at": "2027-01-02T09:11:00Z",
+      "updated_at": "2026-12-26T20:12:52Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -65,10 +65,15 @@
         "fdroid",
         "finance",
         "flutter",
+        "interactive-brokers",
+        "investing",
         "investment",
         "linux",
         "open-source",
+        "personal-finance",
+        "portfolio-management",
         "portfolio-tracker",
+        "stock-market",
         "stock-tracker",
         "stocks",
         "windows",
@@ -81,7 +86,7 @@
         "html_url": "https://github.com/brandonp2412"
       }
     },
-    "latestReleaseAt": "2026-12-23T00:46:28Z",
+    "latestReleaseAt": "2026-12-24T06:35:35Z",
     "homepage": "https://brandonp2412.github.io/MarketMonk/"
   },
   "health": {
@@ -108,13 +113,13 @@
         "facts": {
           "appId": "com.codesail.market_monk",
           "suggestedVersionCode": 1166083,
-          "evidence": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/android/app/build.gradle",
+          "evidence": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.codesail.market_monk",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
@@ -123,7 +128,7 @@
         "label": "GitHub Releases",
         "url": "https://github.com/brandonp2412/MarketMonk/releases/latest",
         "facts": {
-          "tag": "v2.0.6",
+          "tag": "v2.0.7",
           "assets": [
             "app-arm64-v8a-release.apk",
             "app-armeabi-v7a-release.apk",
@@ -133,8 +138,8 @@
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/brandonp2412/MarketMonk/releases/tag/v2.0.6",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/releases/tag/v2.0.7",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       }
     ],
@@ -199,33 +204,33 @@
     ],
     "screenshots": [
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
-        "blobSha": "9d94b6904560c5ca9eedc230fe0790ff44221f4e",
+        "blobSha": "d5ef160086a700766be3b81d92741efce9c55a3d",
         "locale": "en-US",
         "format": "png",
-        "bytes": 167088,
+        "bytes": 165716,
         "width": 1080,
         "height": 1920,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
-        "blobSha": "c0ce14c52255960436e85d7f8915f3b4e64532bb",
+        "blobSha": "c4731aa5d3e83ee819be121ecc15f6edf06901f4",
         "locale": "en-US",
         "format": "png",
-        "bytes": 150447,
+        "bytes": 150564,
         "width": 1080,
         "height": 1920,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
@@ -244,68 +249,68 @@
         }
       },
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
-        "blobSha": "aa75915c4654512f0ced07145b2b9e1a7b0dd9e0",
+        "blobSha": "431d3651a203a2ec9a4cfb797b5e9434449066ce",
         "locale": "en-US",
         "format": "png",
-        "bytes": 168112,
+        "bytes": 166966,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/5_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/5_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/5_en-US.png",
-        "blobSha": "4576f97c421530b2dbb2c12d217be302e0649e3c",
+        "blobSha": "7d39868ea37006916ec1d5e084b087d647501682",
         "locale": "en-US",
         "format": "png",
-        "bytes": 188844,
+        "bytes": 187625,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/5_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/5_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/6_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/6_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/6_en-US.png",
-        "blobSha": "2dcc1ba99686a09f119b383f28d1e772fe25c6c6",
+        "blobSha": "548c18392cf35756a5f8c1b70fad73c4f800c15f",
         "locale": "en-US",
         "format": "png",
-        "bytes": 96198,
+        "bytes": 95789,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/6_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/6_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/7_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/7_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/7_en-US.png",
-        "blobSha": "d3d02ac4e11e944cbef8d09d9230c34f90296d8c",
+        "blobSha": "f373fd1e4752c9688dfd16390433104129fa93a4",
         "locale": "en-US",
         "format": "png",
-        "bytes": 170354,
+        "bytes": 170051,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/7_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/7_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       },
       {
-        "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/8_en-US.png",
+        "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/8_en-US.png",
         "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/8_en-US.png",
-        "blobSha": "bc18068ef79e03bcccad401b9bfc810ccbdbb571",
+        "blobSha": "9a4d1d3f4e4cc77ba81902468f568de7d422aeb8",
         "locale": "en-US",
         "format": "png",
-        "bytes": 149871,
+        "bytes": 148374,
         "provenance": {
           "source": "fastlane",
-          "url": "https://github.com/brandonp2412/MarketMonk/blob/6f8917ebcb7a480c2b7125a88fa5441e2162b99e/fastlane/metadata/android/en-US/images/phoneScreenshots/8_en-US.png",
-          "fetchedAt": "2026-12-23T09:38:36.697Z"
+          "url": "https://github.com/brandonp2412/MarketMonk/blob/8fd532fd31b33610618a2b2d589199ba588ea1bb/fastlane/metadata/android/en-US/images/phoneScreenshots/8_en-US.png",
+          "fetchedAt": "2027-01-02T09:56:58.601Z"
         }
       }
     ]

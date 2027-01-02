@@ -3,7 +3,7 @@
   "slug": "shotmap",
   "repoUrl": "https://github.com/ixiehao/ShotMap",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:43:24.961Z",
+  "lastSuccessAt": "2027-01-02T09:58:49.608Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:52.826Z",
@@ -21,16 +21,16 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "ShotMap — Video Contact Sheet Maker for Mac. Turn each clip into a screenshot grid with automatic frame selection, timeline edits and batch PNG/JPG/WebP export.",
+  "sourceDescription": "ClipArray (formerly ShotMap) — Video contact sheet maker for Mac. Choose highlight frames and batch-export PNG, JPG or WebP.",
   "github": {
     "repository": {
-      "full_name": "ixiehao/ShotMap",
+      "full_name": "ixiehao/ClipArray",
       "stargazers_count": 12,
-      "forks_count": 0,
-      "open_issues_count": 0,
+      "forks_count": 1,
+      "open_issues_count": 1,
       "language": "C",
-      "pushed_at": "2026-12-23T08:58:21Z",
-      "updated_at": "2026-12-20T05:39:19Z",
+      "pushed_at": "2027-01-02T09:52:23Z",
+      "updated_at": "2026-12-31T14:53:17Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -44,7 +44,8 @@
         "macos",
         "macos-app",
         "open-source",
-        "privacy",
+        "swift",
+        "video-preview",
         "video-storyboard",
         "video-thumbnail"
       ],
@@ -55,10 +56,10 @@
         "html_url": "https://github.com/ixiehao"
       }
     },
-    "latestReleaseAt": "2026-12-23T08:58:21Z",
-    "homepage": "https://ixiehao.github.io/ShotMap/",
+    "latestReleaseAt": "2027-01-01T10:31:31Z",
+    "homepage": "https://ixiehao.github.io/ClipArray/",
     "sync": {
-      "syncedAt": "2026-12-23T09:43:24.961Z",
+      "syncedAt": "2027-01-02T09:58:49.608Z",
       "source": "api"
     },
     "html": {
@@ -89,32 +90,32 @@
         "label": "GitHub Releases",
         "url": "https://github.com/ixiehao/ShotMap/releases/latest",
         "facts": {
-          "tag": "v0.2.26",
+          "tag": "v0.2.30",
           "assets": [
-            "ShotMap-0.2.26-Mac-AppleSilicon.dmg",
-            "ShotMap-0.2.26-Mac-Intel.dmg"
+            "ClipArray-0.2.30-Mac-AppleSilicon.dmg",
+            "ClipArray-0.2.30-Mac-Intel.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/ixiehao/ShotMap/releases/tag/v0.2.26",
-          "fetchedAt": "2026-12-23T09:43:22.365Z"
+          "url": "https://github.com/ixiehao/ClipArray/releases/tag/v0.2.30",
+          "fetchedAt": "2027-01-02T09:58:48.152Z"
         }
       }
     ],
     "logos": [
       {
-        "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/Assets/Brand/app-icon.svg",
+        "url": "https://github.com/ixiehao/ShotMap/blob/7d4b57e2b161178aceca738513f4647527f90ab7/Assets/Brand/app-icon.svg",
         "path": "Assets/Brand/app-icon.svg",
-        "blobSha": "9d834fc8e8737adf3ecbed6ab07335f80a690beb",
+        "blobSha": "7d58bf973123b3b4b7a0c2fd3dd50c23b3f183da",
         "format": "svg",
-        "bytes": 1232,
+        "bytes": 1234,
         "width": 512,
         "height": 512,
         "provenance": {
           "source": "repo-asset",
-          "url": "https://github.com/ixiehao/ShotMap/blob/41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1/Assets/Brand/app-icon.svg",
-          "fetchedAt": "2026-12-01T17:01:12.599Z"
+          "url": "https://github.com/ixiehao/ShotMap/blob/7d4b57e2b161178aceca738513f4647527f90ab7/Assets/Brand/app-icon.svg",
+          "fetchedAt": "2027-01-02T09:58:48.152Z"
         }
       },
       {

@@ -3,7 +3,7 @@
   "slug": "libretrack",
   "repoUrl": "https://github.com/proninyaroslav/libretrack",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:37:51.309Z",
+  "lastSuccessAt": "2027-01-02T09:56:44.092Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:12.119Z",
@@ -101,7 +101,7 @@
       "releases_url": "https://api.github.com/repos/proninyaroslav/libretrack/releases{/id}",
       "deployments_url": "https://api.github.com/repos/proninyaroslav/libretrack/deployments",
       "created_at": "2021-06-18T10:09:46Z",
-      "updated_at": "2026-12-12T01:27:05Z",
+      "updated_at": "2027-01-01T22:46:08Z",
       "pushed_at": "2026-06-30T19:05:23Z",
       "git_url": "git://github.com/proninyaroslav/libretrack.git",
       "ssh_url": "git@github.com:proninyaroslav/libretrack.git",
@@ -109,7 +109,7 @@
       "svn_url": "https://github.com/proninyaroslav/libretrack",
       "homepage": "",
       "size": 7872,
-      "stargazers_count": 376,
+      "stargazers_count": 378,
       "watchers_count": 356,
       "language": "Dart",
       "has_issues": true,
@@ -122,7 +122,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 42,
+      "open_issues_count": 43,
       "license": {
         "spdx_id": "GPL-3.0",
         "name": "GPL-3.0"
@@ -191,7 +191,7 @@
       "contributorsKnown": 6
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:37:51.309Z",
+      "syncedAt": "2027-01-02T09:56:44.092Z",
       "source": "api"
     },
     "languages": {
@@ -213,15 +213,15 @@
     "latestReleaseAt": "2024-12-30T14:59:40Z"
   },
   "health": {
-    "status": "active",
+    "status": "stale",
     "maturity": "useful",
     "tier": "listed",
     "visibility": "keep",
-    "cleanupCandidate": false,
-    "staleReason": null,
+    "cleanupCandidate": true,
+    "staleReason": "no_push_6_months",
     "confidence": "high",
     "reasons": [
-      "Pushed to within the last 6 months",
+      "No push in the last 6 months",
       "Clear license found"
     ]
   },

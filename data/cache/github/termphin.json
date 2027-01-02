@@ -3,7 +3,7 @@
   "slug": "termphin",
   "repoUrl": "https://github.com/Termphin/Termphin",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:39:59.997Z",
+  "lastSuccessAt": "2027-01-02T09:57:23.392Z",
   "partialFailures": [
     {
       "at": "2026-12-01T17:39:56.534Z",
@@ -24,17 +24,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:39:59.997Z",
+      "syncedAt": "2027-01-02T09:57:23.392Z",
       "source": "api"
     },
     "repository": {
       "full_name": "Termphin/Termphin",
-      "stargazers_count": 52,
-      "forks_count": 2,
-      "open_issues_count": 3,
+      "stargazers_count": 81,
+      "forks_count": 3,
+      "open_issues_count": 4,
       "language": "Dart",
-      "pushed_at": "2026-12-22T21:44:37Z",
-      "updated_at": "2026-12-22T02:28:52Z",
+      "pushed_at": "2027-01-02T09:47:47Z",
+      "updated_at": "2027-01-02T00:11:58Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,7 +66,7 @@
         "html_url": "https://github.com/Termphin"
       }
     },
-    "latestReleaseAt": "2026-12-20T10:58:24Z",
+    "latestReleaseAt": "2026-12-31T15:40:08Z",
     "homepage": "https://termphin.dev"
   },
   "health": {
@@ -91,15 +91,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Termphin/Termphin/releases/latest",
         "facts": {
-          "tag": "v1.19.0",
+          "tag": "v1.21.0",
           "assets": [
             "Termphin-x86_64.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.19.0",
-          "fetchedAt": "2026-12-23T09:39:56.443Z"
+          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.21.0",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
         }
       },
       {
@@ -108,19 +108,33 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Termphin/Termphin/releases/latest",
         "facts": {
-          "tag": "v1.19.0",
+          "tag": "v1.21.0",
           "assets": [
             "Termphin.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.19.0",
-          "fetchedAt": "2026-12-23T09:39:56.443Z"
+          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.21.0",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
         }
       }
     ],
     "logos": [
+      {
+        "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/assets/icons/termphin_icon.png",
+        "path": "assets/icons/termphin_icon.png",
+        "blobSha": "3e128e4506929bb0942c5c730dde1c1ad7b0c9ee",
+        "format": "png",
+        "bytes": 20899,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/assets/icons/termphin_icon.png",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
+        }
+      },
       {
         "url": "https://github.com/Termphin/Termphin/blob/a7dda568bfca6e3a42eb0da9636b089b4ad74127/assets/logo.png",
         "path": "assets/logo.png",
@@ -150,6 +164,61 @@
         }
       }
     ],
-    "screenshots": []
+    "screenshots": [
+      {
+        "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/docs/images/linux-files.png",
+        "path": "docs/images/linux-files.png",
+        "blobSha": "747389bbccacb44172a1f04383c49cb4656ecee1",
+        "format": "png",
+        "bytes": 255746,
+        "width": 2160,
+        "height": 1215,
+        "provenance": {
+          "source": "appstream",
+          "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/linux/packaging/dev.termphin.termphin.metainfo.xml",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
+        }
+      },
+      {
+        "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/docs/images/linux-machines.png",
+        "path": "docs/images/linux-machines.png",
+        "blobSha": "dc619a898c5972800f93a89f792c59d69c612616",
+        "format": "png",
+        "bytes": 126362,
+        "width": 2160,
+        "height": 1215,
+        "provenance": {
+          "source": "appstream",
+          "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/linux/packaging/dev.termphin.termphin.metainfo.xml",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
+        }
+      },
+      {
+        "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/docs/images/linux-split.png",
+        "path": "docs/images/linux-split.png",
+        "blobSha": "b8740ec97e6e40cc7c51f32e7ebe718ccc9fe839",
+        "format": "png",
+        "bytes": 312477,
+        "width": 2160,
+        "height": 1215,
+        "provenance": {
+          "source": "appstream",
+          "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/linux/packaging/dev.termphin.termphin.metainfo.xml",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
+        }
+      },
+      {
+        "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/docs/images/linux-tunnels.png",
+        "path": "docs/images/linux-tunnels.png",
+        "blobSha": "1daeefa761d78fca87aeb1a74ad6c0b3a5964f58",
+        "format": "png",
+        "bytes": 128348,
+        "provenance": {
+          "source": "appstream",
+          "url": "https://github.com/Termphin/Termphin/blob/ad4e82c7ae0666c797c2b14ca20545fa2658cc91/linux/packaging/dev.termphin.termphin.metainfo.xml",
+          "fetchedAt": "2027-01-02T09:57:21.391Z"
+        }
+      }
+    ]
   }
 }

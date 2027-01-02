@@ -3,7 +3,7 @@
   "slug": "rustdesk",
   "repoUrl": "https://github.com/rustdesk/rustdesk",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:43:18.779Z",
+  "lastSuccessAt": "2027-01-02T09:58:45.933Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:21:12.029Z",
@@ -39,17 +39,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:43:18.779Z",
+      "syncedAt": "2027-01-02T09:58:45.933Z",
       "source": "api"
     },
     "repository": {
       "full_name": "rustdesk/rustdesk",
-      "stargazers_count": 137109,
-      "forks_count": 22669,
-      "open_issues_count": 274,
+      "stargazers_count": 139174,
+      "forks_count": 22979,
+      "open_issues_count": 328,
       "language": "Rust",
-      "pushed_at": "2026-12-23T09:42:48Z",
-      "updated_at": "2026-12-23T09:43:11Z",
+      "pushed_at": "2027-01-01T16:15:34Z",
+      "updated_at": "2027-01-02T09:58:23Z",
       "archived": false,
       "disabled": false,
       "default_branch": "master",
@@ -113,13 +113,13 @@
         "facts": {
           "appId": "com.carriez.flutter_hbb",
           "suggestedVersionCode": 105050003,
-          "evidence": "https://github.com/rustdesk/rustdesk/blob/024d2def16a17e120197edcfcf7d0a4df330b253/flutter/android/app/build.gradle",
+          "evidence": "https://github.com/rustdesk/rustdesk/blob/0e8cfbf58014652b21589ca1d21eb95dd99fd469/flutter/android/app/build.gradle",
           "fastlane": "fastlane/metadata/android"
         },
         "provenance": {
           "source": "fdroid",
           "url": "https://f-droid.org/api/v1/packages/com.carriez.flutter_hbb",
-          "fetchedAt": "2026-12-23T09:43:17.239Z"
+          "fetchedAt": "2027-01-02T09:58:44.784Z"
         }
       },
       {
@@ -130,12 +130,12 @@
         "facts": {
           "appId": "com.rustdesk.RustDesk",
           "match": "metainfo",
-          "evidence": "https://github.com/rustdesk/rustdesk/blob/024d2def16a17e120197edcfcf7d0a4df330b253/flatpak/com.rustdesk.RustDesk.metainfo.xml"
+          "evidence": "https://github.com/rustdesk/rustdesk/blob/0e8cfbf58014652b21589ca1d21eb95dd99fd469/flatpak/com.rustdesk.RustDesk.metainfo.xml"
         },
         "provenance": {
           "source": "flathub",
           "url": "https://flathub.org/api/v2/appstream/com.rustdesk.RustDesk",
-          "fetchedAt": "2026-12-23T09:43:17.239Z"
+          "fetchedAt": "2027-01-02T09:58:44.784Z"
         }
       },
       {
@@ -429,8 +429,8 @@
         "format": "png",
         "provenance": {
           "source": "appstream",
-          "url": "https://github.com/rustdesk/rustdesk/blob/024d2def16a17e120197edcfcf7d0a4df330b253/flatpak/com.rustdesk.RustDesk.metainfo.xml",
-          "fetchedAt": "2026-12-23T09:43:17.239Z"
+          "url": "https://github.com/rustdesk/rustdesk/blob/0e8cfbf58014652b21589ca1d21eb95dd99fd469/flatpak/com.rustdesk.RustDesk.metainfo.xml",
+          "fetchedAt": "2027-01-02T09:58:44.784Z"
         }
       }
     ]
